@@ -20,6 +20,7 @@
       </div>
       <label id="search-label" for="practice-search" class="visually-hidden">Search by the start of a cue</label>
       <input id="practice-search" type="search" placeholder="Search cues…" autocomplete="off" spellcheck="false" aria-controls="question-area">
+      <div id="quick-practice" class="quick-practice" hidden role="group" aria-label="Quick practice controls"><label class="visually-hidden" for="quick-mode">Current answer mode</label><select id="quick-mode"><option value="full">Short</option><option value="medium">Medium</option><option value="long">Long notes</option><option value="summary">Summary</option><option value="headings">Headings</option><option value="blank">Blank</option><option value="sentences">Sentence steps</option><option value="heading-steps">Heading steps</option></select><button id="quick-prev" type="button" title="Previous" aria-label="Previous step" hidden>‹</button><button id="quick-next" type="button" hidden>Next</button><button id="quick-reset" type="button" title="Start over" aria-label="Start over" hidden>↺</button></div>
       <div class="display-controls">
         <details id="lookup-tools"><summary>More</summary>
           <div class="lookup-menu">
@@ -28,8 +29,7 @@
             </label>
             <label class="open-answer-mode">Open answers in
               <select id="default-answer-mode">
-                <option value="full">Short answer</option><option value="long">Long answer</option>
-                <option value="headings">Headings</option><option value="blank">Blank</option><option value="sentences">Sentence steps</option><option value="heading-steps">Heading steps</option>
+                <option value="full">Short</option><option value="medium">Medium</option><option value="long">Long notes</option><option value="summary">Summary</option><option value="headings">Headings</option><option value="blank">Blank</option><option value="sentences">Sentence steps</option><option value="heading-steps">Heading steps</option>
               </select>
             </label>
           </div>
@@ -51,7 +51,7 @@
     <div class="footer-brand"><img src="./well-connected-mark.svg" width="22" height="22" alt="">Well Connected · Ronan Downes</div>
     <p>Practice progress and recordings are saved in this browser on this device.</p>
   </footer>
-  <div class="audio-dock" id="audio-dock" role="group" aria-label="Audio player" hidden><span id="audio-caption" aria-live="polite"></span><select id="audio-speed" aria-label="Playback speed" title="Playback speed"><option value=".5">0.5×</option><option value=".75">0.75×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select><button type="button" data-action="pause-listening" aria-label="Pause playback" title="Pause playback">❚❚</button><button type="button" data-action="continue-listening" aria-label="Continue playback" title="Continue playback">▶</button><button type="button" data-action="stop-listening" aria-label="Stop playback" title="Stop playback">■</button></div>
+  <div class="audio-dock" id="audio-dock" role="group" aria-label="Audio player" hidden><span id="audio-caption" aria-live="polite"></span><select id="audio-speed" aria-label="Playback speed" title="Playback speed"><option value=".5">0.5×</option><option value=".75">0.75×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select><button type="button" data-action="pause-listening" aria-label="Pause playback" title="Pause playback">Pause</button><button type="button" data-action="continue-listening" aria-label="Resume playback" title="Resume playback">Play</button><button type="button" data-action="stop-listening" aria-label="Stop playback" title="Stop playback">Stop</button></div>
   <script src="./question-bank.js"></script>
   <script src="./practice.js"></script>
   <script src="./catalogue.js"></script>

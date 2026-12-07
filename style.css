@@ -165,3 +165,35 @@ main{padding-top:12px}
 @media(max-width:640px){.step-recall{padding:10px 12px}.step-line{font-size:16px}.step-recall[data-step-kind="heading-steps"] .step-line{font-size:17px}}
 @media(prefers-reduced-motion:reduce){.step-line{transition:none}}
 @media print{.step-list li{color:#111}.step-controls{display:none!important}}
+
+/* Compact practice controls. Existing answer typography and card layout are retained. */
+.practice-modes{margin:0 0 10px;gap:4px;align-items:center}
+.practice-modes button,.step-controls button,.practice-actions button{font-size:12px;padding:4px 7px;min-height:29px;white-space:nowrap}
+.practice-actions{margin-top:12px;margin-bottom:4px;gap:5px}
+.practice-actions .record-toggle{min-width:32px;height:32px;min-height:32px;padding:0}
+.practice-actions .record-toggle::before{width:13px;height:13px}
+.practice-actions button:disabled,.recording-take button:disabled,.quick-practice button:disabled{opacity:.42;cursor:default}
+.practice-speed{display:inline-flex;align-items:center;gap:4px;font-size:12px;color:var(--muted)}
+.practice-speed select,.quick-practice select,.quick-practice button{font:inherit;font-size:12px;min-height:29px;background:white;color:var(--blue);border:1px solid var(--line);border-radius:5px;padding:3px 6px}
+.quick-practice{display:none;align-items:center;gap:3px;white-space:nowrap}
+.quick-practice select{width:108px;max-width:108px}
+.quick-practice button{cursor:pointer;min-width:27px}
+@media(min-width:1050px){.quick-practice:not([hidden]){display:inline-flex}.lookup-row #practice-search{flex:0 1 160px;width:160px}.lookup-row{gap:5px}.site-title{margin-right:5px}}
+.step-controls{margin:7px 0 4px;gap:4px}
+.step-list{margin-top:7px}
+.recording-take{gap:5px;margin:5px 0}
+.recording-take button{font-size:12px;padding:4px 8px;min-height:29px}
+.recording-take span{font-size:13px;font-weight:600;min-width:50px}
+.audio-dock{left:50%;right:auto;bottom:8px;transform:translateX(-50%);max-width:calc(100vw - 16px);width:max-content;padding:5px 8px;gap:5px;font-size:12px;border-radius:8px}
+.audio-dock button{padding:4px 8px;min-width:48px;min-height:28px;font-size:12px}
+#audio-caption{max-width:200px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+body.audio-dock-open footer{padding-bottom:65px}
+.summary-kicker{font-size:13px;color:var(--muted)}
+.summary-section{margin:0 0 19px}
+.summary-section h3{margin:0 0 4px;font-size:1.04em;line-height:1.45}
+.summary-section ul{padding-left:1.25em;margin:0}
+.summary-section li{margin:4px 0}
+.card:fullscreen .toolbar,.question-screen .toolbar{position:static;padding:0}
+.card:fullscreen .practice-modes,.question-screen .practice-modes{position:sticky;top:0;z-index:3;padding:6px 0;background:var(--paper)}
+@media(max-width:640px){.practice-modes button,.step-controls button,.practice-actions button,.recording-take button{min-height:35px;font-size:13px}.practice-actions .record-toggle{height:36px;width:36px}.audio-dock{max-width:calc(100vw - 12px)}#audio-caption{max-width:130px}}
+@media print{.quick-practice,.practice-actions,.practice-modes,.step-controls{display:none!important}}

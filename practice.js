@@ -17,7 +17,7 @@ let pausedAudio=readPausedAudio();
 let playbackSpeed=1;try{const saved=Number(localStorage.getItem("competencies-playback-speed"));if([.5,.75,1,1.5,2].includes(saved))playbackSpeed=saved;}catch{}
 const speedControl=document.getElementById("audio-speed");
 speedControl.value=String(playbackSpeed).replace(/^0\./,".");
-speedControl.addEventListener("change",()=>{playbackSpeed=Number(speedControl.value)||1;try{localStorage.setItem("competencies-playback-speed",String(playbackSpeed));}catch{}const state=activePlayback||suspendedPlayback;if(state?.kind==="take")state.audio.playbackRate=playbackSpeed;});
+speedControl.addEventListener("change",()=>setPlaybackSpeed(speedControl.value));
 function openRecordingDatabase() {
  if (!recordingDatabase) recordingDatabase = new Promise((resolve, reject) => {
   if (!("indexedDB" in window)) { reject(new Error("Local audio storage unavailable")); return; }
@@ -63,7 +63,7 @@ function practiceStatus(id) {
  try { return localStorage.getItem("competencies-status-" + id) || "Answer ready"; }
  catch { return "Answer ready"; }
 }
-const recallModes=["headings","full","long","blank","sentences","heading-steps"];
+const recallModes=["full","medium","long","summary","headings","blank","sentences","heading-steps"];
 let defaultRecallMode="full";
 try{const saved=localStorage.getItem("competencies-default-answer-mode");if(recallModes.includes(saved))defaultRecallMode=saved;}catch{}
 const defaultModeSelect=document.getElementById("default-answer-mode");
@@ -76,6 +76,56 @@ defaultModeSelect.addEventListener("change",()=>{
   if(panel.querySelector('[data-mode="full"]:not([hidden])'))displayRecallMode(panel,mode);
  }
 });
+
+function openPracticePanel(){return document.querySelector('.card .answer:not([hidden])');}
+const quickPractice=document.getElementById("quick-practice"),quickMode=document.getElementById("quick-mode");
+const quickPrev=document.getElementById("quick-prev"),quickNext=document.getElementById("quick-next"),quickReset=document.getElementById("quick-reset");
+function quickTargets(panel){
+ if(!panel)return {};
+ const mode=panel.dataset.recallMode;
+ if(mode==="sentences"||mode==="heading-steps")return {prev:panel.querySelector(".step-prev"),next:panel.querySelector(".step-next"),reset:panel.querySelector(".step-reset")};
+ if(mode==="blank")return {next:panel.querySelector(".blank-next"),reset:panel.querySelector(".blank-reset")};
+ return {};
+}
+function syncQuickPractice(panel=openPracticePanel()){
+ const open=openPracticePanel();
+ if(!open){quickPractice.hidden=true;return;}
+ if(panel&&panel!==open)return;
+ panel=open;
+ quickPractice.hidden=false;
+ const selected=panel.dataset.recallMode||"full";
+ for(const opt of quickMode.options){
+  const button=panel.querySelector('[data-mode="'+opt.value+'"]');
+  opt.hidden=!button||button.hidden;opt.disabled=opt.hidden;
+ }
+ quickMode.value=selected;
+ const targets=quickTargets(panel);
+ for(const [button,target] of [[quickPrev,targets.prev],[quickNext,targets.next],[quickReset,targets.reset]]){
+  button.hidden=!target||target.hidden;
+  button.disabled=!!target?.disabled;
+ }
+ quickNext.textContent=targets.next?.textContent?.startsWith("Show")?"Show":"Next";
+}
+quickMode.addEventListener("change",()=>{const panel=openPracticePanel();if(panel)displayRecallMode(panel,quickMode.value);});
+for(const [button,key] of [[quickPrev,"prev"],[quickNext,"next"],[quickReset,"reset"]]){
+ button.addEventListener("click",()=>quickTargets(openPracticePanel())[key]?.click());
+}
+function speechModeForPanel(panel){
+ const view=panel?.dataset.recallMode;
+ if(view==="headings"||view==="heading-steps")return "headings";
+ if(["medium","long","summary"].includes(view))return view;
+ return "answer";
+}
+function setPlaybackSpeed(value){
+ playbackSpeed=Number(value)||1;
+ const selected=String(playbackSpeed).replace(/^0\./,".");
+ speedControl.value=selected;
+ for(const select of document.querySelectorAll(".card-audio-speed"))select.value=selected;
+ try{localStorage.setItem("competencies-playback-speed",String(playbackSpeed));}catch{}
+ const state=activePlayback||suspendedPlayback;
+ if(state?.kind==="take")state.audio.playbackRate=playbackSpeed;
+}
+
 function makeQuestionCard(question) {
  const wording = question.question;
  const card = document.createElement("article");
@@ -110,6 +160,7 @@ function makeQuestionCard(question) {
   }
   panel.hidden = !opening;
   toggle.setAttribute("aria-expanded", String(opening));
+  syncQuickPractice();
   if (!opening) {
    if (activePlayback?.questionId === question.id) pauseListening();
    closeQuestionScreen(card);
@@ -124,19 +175,22 @@ function prepareAnswer(card, question) {
  const audioId = question.id + "-recording";
  panel.innerHTML = `
    <div class="question-heading"><p class="full-question"></p><a class="edit-card" target="_blank" rel="noopener">Edit in GitHub</a></div>
+   <div class="toolbar practice-modes" role="group" aria-label="Answer practice">
+    <button type="button" data-mode="full">Short</button><button type="button" data-mode="medium">Medium</button><button type="button" data-mode="long">Long notes</button><button type="button" data-mode="summary">Summary</button><button type="button" data-mode="headings">Headings</button><button type="button" data-mode="blank">Blank</button><button type="button" data-mode="sentences">Sentence steps</button><button type="button" data-mode="heading-steps">Heading steps</button>
+   </div>
    <div class="blank-cue" hidden><div class="toolbar"><button type="button" class="blank-next">Show first heading</button><button type="button" class="blank-reset" hidden>Start over</button></div><p class="blank-current" role="status" aria-live="polite" aria-atomic="true"></p></div>
    <ol class="phase-disclosures" aria-label="Answer headings" hidden></ol>
-   <div class="answer-text"></div><div class="long-answer answer-text" hidden></div>
+   <div class="short-answer answer-text"></div><div class="medium-answer answer-text" hidden></div><div class="long-answer answer-text" hidden></div><div class="summary-answer answer-text" hidden></div>
    <section class="step-recall" aria-label="Step-by-step recall" hidden>
     <div class="step-recall-header"><strong class="step-title"></strong><span class="step-count" role="status" aria-live="polite"></span></div>
-    <ol class="step-list"></ol>
     <div class="toolbar step-controls" role="group" aria-label="Navigate recall steps">
-     <button type="button" class="step-prev">Previous</button><button type="button" class="step-next">Next</button><button type="button" class="step-reset">Start over</button>
+     <button type="button" class="step-prev">Previous</button><button type="button" class="step-next">Next</button><button type="button" class="step-reset">Reset</button>
     </div>
+    <ol class="step-list"></ol>
    </section>
-   <div class="toolbar" role="group" aria-label="Answer practice">
-    <button data-mode="full">Short answer</button><button data-mode="long">Long answer</button><button data-mode="headings">Headings</button><button data-mode="blank">Blank</button><button type="button" data-mode="sentences" title="Recall the short answer one sentence at a time">Sentence steps</button><button type="button" data-mode="heading-steps" title="Recall one bold heading at a time">Heading steps</button>
-    <span class="audio-row" data-audio-kind="speech"><button type="button" data-action="listen" aria-label="Play full answer" title="Play full answer">▶</button><button type="button" data-action="listen-headings" aria-label="Play headings" title="Play headings">▶ ≡</button><button type="button" data-action="pause-listening" hidden>Pause</button><button type="button" data-action="continue-listening" hidden>Continue</button><button type="button" data-action="stop-listening" hidden>Stop</button></span>
+   <div class="toolbar practice-actions" role="group" aria-label="Audio and recording">
+    <span class="audio-row" data-audio-kind="speech"><button type="button" data-action="listen" aria-label="Play answer" title="Play answer">Play</button><button type="button" data-action="listen-headings" aria-label="Play headings" title="Play headings">▶ ≡</button><button type="button" data-action="pause-listening" hidden>Pause</button><button type="button" data-action="continue-listening" hidden>Play</button><button type="button" data-action="stop-listening" disabled>Stop</button></span>
+    <label class="practice-speed">Speed <select class="card-audio-speed" aria-label="Playback speed"><option value=".5">0.5×</option><option value=".75">0.75×</option><option value="1">1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select></label>
     <span class="spacer"></span>
     <button type="button" class="record-toggle" id="${recordId}" data-action="record" aria-label="Record" title="Record"></button>
     <button type="button" data-action="practised">Mark practised</button>
@@ -173,7 +227,7 @@ function prepareAnswer(card, question) {
   } catch {}
   updatePracticeButton();
  });
- const shortAnswer=panel.querySelector(".answer-text");
+ const shortAnswer=panel.querySelector(".short-answer");
  shortAnswer.innerHTML = question.answer.map(text => "<p>" + escapeHtml(text) + "</p>").join("");
  if (question.referenceColumns && question.rows.length) {
   const table=document.createElement("table");
@@ -185,6 +239,21 @@ function prepareAnswer(card, question) {
   table.innerHTML=`<thead><tr>${columns}</tr></thead><tbody>${rows}</tbody>`;
   shortAnswer.append(table);
  }
+ const medium=panel.querySelector(".medium-answer");
+ medium.innerHTML=(question.mediumAnswer||[]).map(text=>"<p>"+escapeHtml(text)+"</p>").join("");
+ const summary=panel.querySelector(".summary-answer");
+ if(question.documentSummary?.length){
+  const label=document.createElement("p");label.className="summary-kicker";label.textContent="Condensed study reference · not the official text";summary.append(label);
+  for(const entry of question.documentSummary){
+   const section=document.createElement("section");section.className="summary-section";
+   const h=document.createElement("h3");h.textContent=entry.heading;h.dataset.summarySpeech="";section.append(h);
+   const ul=document.createElement("ul");
+   for(const point of entry.points||[]){const li=document.createElement("li");li.textContent=point;li.dataset.summarySpeech="";ul.append(li);}
+   section.append(ul);summary.append(section);
+  }
+ }
+ panel.querySelector('[data-mode="medium"]').hidden=!question.mediumAnswer?.length;
+ panel.querySelector('[data-mode="summary"]').hidden=!question.documentSummary?.length;
  const long=panel.querySelector(".long-answer");
  const detailed=question.longAnswer?.length?question.longAnswer:question.rows.map(([heading,recall])=>heading+": "+recall);
  long.innerHTML=(detailed.length?detailed:question.answer).map(text=>"<p>"+(question.phraseWall?.some(phrase=>text.replace(/\.$/,"")===phrase)?"<strong>"+escapeHtml(text)+"</strong>":escapeHtml(text))+"</p>").join("");
@@ -227,7 +296,7 @@ function prepareAnswer(card, question) {
    if(!url)continue;
    try{const u=new URL(url);if(u.protocol!=="https:")continue;const link=document.createElement("a");link.href=u.href;link.target="_blank";link.rel="noopener";link.textContent=label;if(sources.childNodes.length)sources.append(" · ");sources.append(link);}catch{}
   }
-  long.after(sources);
+  summary.after(sources);
  }
  buildPhaseDisclosures(card.querySelector(".phase-disclosures"), question);
  const cueBox=panel.querySelector(".blank-cue");
@@ -239,6 +308,7 @@ function prepareAnswer(card, question) {
   cueNext.textContent=blankIndex<0?"Show first heading":"Show next heading";
   cueNext.disabled=blankIndex>=blankHeadings.length-1;
   cueReset.hidden=blankIndex<0;
+  syncQuickPractice(panel);
  }
  cueNext.addEventListener("click",()=>{if(blankIndex+1<blankHeadings.length){blankIndex++;paintBlankCue();if(cueNext.disabled)cueReset.focus();}});
  cueReset.addEventListener("click",()=>{blankIndex=-1;paintBlankCue();cueNext.focus();});
@@ -250,7 +320,8 @@ function prepareAnswer(card, question) {
  for (const button of card.querySelectorAll("[data-mode]")) {
   button.addEventListener("click", () => displayRecallMode(panel, button.dataset.mode));
  }
- card.querySelector('[data-action="listen"]').addEventListener("click", event => listenAnswer(question, "answer", event.currentTarget));
+ card.querySelector('[data-action="listen"]').addEventListener("click", event => listenAnswer(question, speechModeForPanel(panel), event.currentTarget));
+ const cardSpeed=panel.querySelector(".card-audio-speed");cardSpeed.value=String(playbackSpeed).replace(/^0\./,".");cardSpeed.addEventListener("change",()=>setPlaybackSpeed(cardSpeed.value));
  card.querySelector('[data-action="listen-headings"]').addEventListener("click", event => listenAnswer(question, "headings", event.currentTarget));
  bindAudioControls(card.querySelector('[data-audio-kind="speech"]'));
  const record=card.querySelector('[data-action="record"]');
@@ -263,10 +334,11 @@ function prepareAnswer(card, question) {
 function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 // Keep the original answer text and its paragraph boundaries. Split only for recall and read-aloud.
 function sentenceRanges(question) {
- const text=question.answer.join(" ");
+ const paragraphs=question.answer;
+ const text=paragraphs.join(" ");
  const segmenter=typeof Intl.Segmenter==="function"?new Intl.Segmenter("en-IE",{granularity:"sentence"}):null;
  let base=0;const ranges=[];
- for(const [paragraph,raw] of question.answer.entries()){
+ for(const [paragraph,raw] of paragraphs.entries()){
   let pieces;
   if(segmenter)pieces=Array.from(segmenter.segment(raw),part=>({segment:part.segment,index:part.index}));
   else {
@@ -306,11 +378,13 @@ function setupStepRecall(panel,question){
   count.textContent=items.length?(index<0?"0 / "+items.length+" · Ready":(index+1)+" / "+items.length):"No "+noun+"s yet";
   previous.disabled=index<=0;
   next.disabled=!items.length||index===items.length-1;
-  next.textContent=index<0?"Start · first "+noun:"Next "+noun;
+  next.textContent=index<0?"Show first":"Next";
   reset.disabled=index<0;
+  panel.dataset.stepIndex=String(index);
+  syncQuickPractice(panel);
  }
  function choose(n,fromAudio=false){
-  if(!fromAudio&&activePlayback?.kind==="speech"&&activePlayback.questionId===question.id)pauseListening();
+  if(!fromAudio&&((activePlayback?.kind==="speech"&&activePlayback.questionId===question.id)||(pausedAudio?.kind==="speech"&&pausedAudio.questionId===question.id)))stopListening();
   index=Math.max(-1,Math.min(items.length-1,n));paint();
  }
  function start(newMode){
@@ -347,10 +421,12 @@ function displayRecallMode(panel, mode) {
   const buttonMode = button.dataset.mode;
   button.setAttribute("aria-pressed", String(buttonMode === mode));
  }
- panel.querySelector(".answer-text").hidden = mode !== "full";
+ panel.querySelector(".short-answer").hidden = mode !== "full";
+ panel.querySelector(".medium-answer").hidden = mode !== "medium";
  panel.querySelector(".long-answer").hidden = mode !== "long";
+ panel.querySelector(".summary-answer").hidden = mode !== "summary";
  const source=panel.querySelector(".policy-source");
- if (source) source.hidden = mode !== "full" && mode !== "long";
+ if (source) source.hidden = !["full","medium","long","summary"].includes(mode);
  const blankCue=panel.querySelector(".blank-cue");
  blankCue.hidden=mode!=="blank" || blankCue.dataset.empty==="true";
  if(!blankCue.hidden)blankCue.dispatchEvent(new Event("reset-blank-cue"));
@@ -359,12 +435,14 @@ function displayRecallMode(panel, mode) {
  const steps=panel.querySelector(".step-recall");
  steps.hidden=mode!=="sentences"&&mode!=="heading-steps";
  if(!steps.hidden)panel.dispatchEvent(new CustomEvent("start-recall-steps",{detail:mode}));
+ syncQuickPractice(panel);
+ syncAudioControls();
 }
 function readPausedAudio() {
  try { const p=JSON.parse(localStorage.getItem(audioStorageKey)||"null");
   if(p && typeof p.questionId==="string" && Number.isFinite(p.position) && p.position>=0 &&
     questionById.has(p.questionId) &&
-     (p.kind==="take" ? typeof p.takeId==="string" : p.kind==="speech" && ["headings","answer"].includes(p.mode))) return p;
+     (p.kind==="take" ? typeof p.takeId==="string" : p.kind==="speech" && ["headings","answer","medium","long","summary"].includes(p.mode))) return p;
  } catch {}
  return null;
 }
@@ -377,13 +455,13 @@ function paintAudioPosition(state=activePlayback||suspendedPlayback){
  if(state?.kind!=="speech")return;
  const card=document.getElementById(state.questionId);if(!card)return;
  const panel=card.querySelector(".answer");
- const stepMode=state.mode==="headings"?"heading-steps":"sentences";
- if(panel?.dataset.recallMode===stepMode){
+ const stepMode=state.mode==="headings"?"heading-steps":state.mode==="answer"?"sentences":"";
+ if(stepMode&&panel?.dataset.recallMode===stepMode){
   panel.dispatchEvent(new CustomEvent("recall-speech-position",{detail:{mode:stepMode,index:state.readingIndex??0}}));
   return;
  }
- if(state.mode==="headings")card.querySelectorAll(".phase-disclosures li")[state.readingIndex??0]?.classList.add("being-read");
- else card.querySelectorAll(".answer-text:not(.long-answer) > p")[state.paragraphIndex??state.readingIndex??0]?.classList.add("being-read");
+ const selectors={headings:".phase-disclosures li",answer:".short-answer > p",medium:".medium-answer > p",long:".long-answer > p",summary:".summary-answer [data-summary-speech]"};
+ card.querySelectorAll(selectors[state.mode]||selectors.answer)[state.mode==="headings"?state.readingIndex??0:state.paragraphIndex??state.readingIndex??0]?.classList.add("being-read");
 }
 function syncAudioControls() {
  paintAudioPosition();
@@ -392,28 +470,34 @@ function syncAudioControls() {
  if(dock){
   dock.hidden=!p;
   document.body.classList.toggle("audio-dock-open",!!p);
-  const title=p && (questions.find(q=>q.id===p.questionId)?.question||"Practice audio");
-  const mode=p?.kind==="take"?"Recording":p?.mode==="headings"?"Headings":"Answer";
-  dock.querySelector("#audio-caption").textContent=p?(activePlayback?"Playing":"Paused")+" · "+mode+" · "+title:"";
+  const title=p&&(questionById.get(p.questionId)?.cue||"Practice audio");
+  const mode=p?.kind==="take"?"Recording":({headings:"Headings",medium:"Medium",long:"Long notes",summary:"Summary",answer:"Short"})[p?.mode]||"Answer";
+  dock.querySelector("#audio-caption").textContent=p?title+" · "+mode+(activePlayback?" · Playing":" · Paused"):"";
  }
  for(const group of document.querySelectorAll('#audio-dock,[data-audio-kind]')){
   const id=group.closest(".card")?.id;
   const matches=x=>!!x&&(group===dock||(x.kind===group.dataset.audioKind&&x.questionId===id&&(x.kind!=="take"||x.takeId===group.dataset.takeId)));
   const playing=matches(activePlayback), paused=matches(pausedAudio)&&!activePlayback;
-  const speechRow=group.dataset.audioKind==="speech";
-  group.querySelector('[data-action="pause-listening"]').hidden=speechRow||!playing;
-  group.querySelector('[data-action="continue-listening"]').hidden=speechRow||!paused;
+  const speechRow=group.dataset.audioKind==="speech",takeRow=group.dataset.audioKind==="take";
+  group.querySelector('[data-action="pause-listening"]').hidden=speechRow||takeRow||!playing;
+  group.querySelector('[data-action="continue-listening"]').hidden=speechRow||takeRow||!paused;
   const stop=group.querySelector('[data-action="stop-listening"]');
-  stop.hidden=!(playing||paused);
+  stop.hidden=group===dock&&!(playing||paused);
+  stop.disabled=!(playing||paused);
   if(speechRow){
-   stop.textContent="■";stop.setAttribute("aria-label","Stop playback");stop.title="Stop playback";
-   for(const [action,mode,label] of [["listen","answer","full answer"],["listen-headings","headings","headings"]]){
+   const selected=speechModeForPanel(group.closest(".answer"));
+   for(const [action,mode,label] of [["listen",selected,"answer"],["listen-headings","headings","headings"]]){
     const button=group.querySelector('[data-action="'+action+'"]');
     const on=playing&&activePlayback.mode===mode, rest=paused&&pausedAudio.mode===mode;
-    button.textContent=(on?"❚❚":"▶")+(mode==="headings"?" ≡":"");
-    const name=(on?"Pause ":rest?"Continue ":"Play ")+label;
+    button.textContent=(on?"Pause":rest?"Resume":"Play")+(action==="listen-headings"?" ≡":"");
+    const name=(on?"Pause ":rest?"Resume ":"Play ")+label;
     button.setAttribute("aria-label",name);button.title=name;
+    if(action==="listen-headings")button.hidden=selected==="headings";
    }
+  }else if(takeRow){
+   const button=group.querySelector('[data-action="play-take"]');
+   button.textContent=playing?"Pause":paused?"Resume":"Play";
+   button.setAttribute("aria-label",button.textContent+" "+group.querySelector("span").textContent);
   }
  }
 }
@@ -435,10 +519,13 @@ function playbackPoint(state) {
 function pauseListening(moveFocus=false,group=null){
  if(!activePlayback)return;
  const state=activePlayback;
- savePausedAudio(playbackPoint(state));
+ const point=playbackPoint(state);
+ if(state.kind==="speech")point.position=state.sentenceStart??state.offset;
+ savePausedAudio(point);
  activePlayback=null;
  suspendedPlayback=state;
- if(state.kind==='speech') speechSynthesis.pause(); else state.audio.pause();
+ // Chrome's speechSynthesis.pause/resume can stall. Resume by replaying the current sentence instead.
+ if(state.kind==="speech")speechSynthesis.cancel();else state.audio.pause();
  syncAudioControls();
  if(moveFocus)group?.querySelector('[data-action="continue-listening"]')?.focus({preventScroll:true});
 }
@@ -471,11 +558,9 @@ async function continueListening(group){
  const p=pausedAudio;
  if(!p||resumingTake)return;
  const suspended=suspendedPlayback;
- if(suspended&&suspended.kind===p.kind&&suspended.questionId===p.questionId&&
-    (p.kind==="take"?suspended.takeId===p.takeId:suspended.mode===p.mode&&(speechSynthesis.paused||speechSynthesis.speaking||speechSynthesis.pending))){
+ if(suspended&&p.kind==="take"&&suspended.kind==="take"&&suspended.questionId===p.questionId&&suspended.takeId===p.takeId){
   suspendedPlayback=null;activePlayback=suspended;savePausedAudio(null);syncAudioControls();
-  if(p.kind==="speech") speechSynthesis.resume();
-  else suspended.audio.play().catch(()=>{if(activePlayback===suspended){finishListening(suspended);recordingStatus(p.questionId,"This take could not be played.");}});
+  suspended.audio.play().catch(()=>{if(activePlayback===suspended){finishListening(suspended);recordingStatus(p.questionId,"This take could not be played.");}});
   group?.querySelector('[data-action="pause-listening"]:not([hidden])')?.focus({preventScroll:true});
   return;
  }
@@ -499,16 +584,23 @@ function listenAnswer(question,mode,playButton,position=0) {
  if(playButton&&activePlayback?.kind==="speech"&&activePlayback.questionId===question.id&&activePlayback.mode===mode){pauseListening();playButton.focus({preventScroll:true});return;}
  if(playButton&&pausedAudio?.kind==="speech"&&pausedAudio.questionId===question.id&&pausedAudio.mode===mode){continueListening(playButton.closest(".audio-row"));playButton.focus({preventScroll:true});return;}
  const panel=document.getElementById(question.id)?.querySelector(".answer");
- const view=mode==="headings"?"headings":"full";
- const matchingStep=mode==="headings"?"heading-steps":"sentences";
+ const view=mode==="headings"?"headings":mode==="answer"?"full":mode;
+ const matchingStep=mode==="headings"?"heading-steps":mode==="answer"?"sentences":"";
  if(panel&&panel.dataset.recallMode!==matchingStep&&panel.dataset.recallMode!==view)displayRecallMode(panel,view);
  let text,ranges;
  if(mode==="headings"){
   const parts=question.rows.map(([heading])=>heading+".");
   let cursor=0;ranges=parts.map((part,paragraph)=>{const start=cursor;cursor+=part.length+1;return{start,end:cursor-1,paragraph};});
   text=parts.join(" ");
- }else ({text,ranges}=sentenceRanges(question));
+ }else{
+  const parts=mode==="medium"?question.mediumAnswer:mode==="long"?(question.longAnswer?.length?question.longAnswer:question.rows.map(([h,r])=>h+": "+r)):mode==="summary"?question.documentSummary?.flatMap(section=>[section.heading,...section.points]):question.answer;
+  ({text,ranges}=sentenceRanges({answer:parts||[]}));
+ }
  if(!ranges.length)return;
+ if(playButton&&position===0&&matchingStep&&panel?.dataset.recallMode===matchingStep){
+  const selected=Number(panel.dataset.stepIndex);
+  if(selected>=0&&ranges[selected])position=ranges[selected].start;
+ }
  if(position>=text.length)position=0;
  const state={kind:"speech",questionId:question.id,mode,offset:position,playButton,halt:()=>speechSynthesis.cancel()};
  function speakChunk(from){
@@ -518,6 +610,7 @@ function listenAnswer(question,mode,playButton,position=0) {
   if(from>=text.length){finishListening(state);return;}
   const chunkIndex=ranges.findIndex(r=>from>=r.start&&from<r.end);
   const partEnd=ranges[chunkIndex]?.end??text.length;
+  state.sentenceStart=ranges[chunkIndex]?.start??from;
   let end=Math.min(partEnd,from+180);
   if(end<partEnd){const slice=text.slice(from,end); const word=slice.lastIndexOf(" "); if(word>35)end=from+word;}
   state.readingIndex=Math.max(0,chunkIndex);state.paragraphIndex=ranges[chunkIndex]?.paragraph??0;paintAudioPosition(state);
@@ -535,6 +628,7 @@ function listenAnswer(question,mode,playButton,position=0) {
  speakChunk(position);
 }
 function playTake(take,questionId,playButton,position=0){
+ if(playButton&&activePlayback?.kind==="take"&&activePlayback.takeId===take.id){pauseListening();return;}
  if(playButton&&pausedAudio?.kind==="take"&&pausedAudio.takeId===take.id){continueListening(playButton.closest(".recording-take"));return;}
  take.url??=URL.createObjectURL(take.blob);
  const audio=new Audio(take.url);audio.playbackRate=playbackSpeed;
@@ -566,11 +660,10 @@ function downloadTake(take,questionId,number) {
  const type=(take.blob.type||"").toLowerCase();
  const extension=type.includes("mp4")||type.includes("aac")?"m4a":type.includes("ogg")?"ogg":type.includes("wav")?"wav":type.includes("mpeg")?"mp3":"webm";
  const cue=(questionById.get(questionId)?.cue||questionId).normalize("NFD").replace(/\p{M}/gu,"").replace(/[^a-zA-Z0-9_-]+/g,"-").replace(/^-+|-+$/g,"")||"Competency";
- const stamp=new Date(take.createdAt).toISOString().slice(0,19).replace(/:/g,"-").replace("T","_");
  const url=take.url??(take.url=URL.createObjectURL(take.blob));
  const link=document.createElement("a");
  link.href=url;
- link.download=cue+"-Take-"+number+"-"+stamp+"."+extension;
+ link.download=cue+" "+number+"."+extension;
  document.body.append(link);
  link.click();
  link.remove();
@@ -584,7 +677,7 @@ function showTakes(container,questionId) {
    row=document.createElement("div");
    row.className="recording-take";
    row.dataset.takeId=take.id;row.dataset.audioKind="take";
-   row.innerHTML='<span></span><button type="button" data-action="play-take">Play</button><button type="button" data-action="download-take">Download audio</button><button type="button" data-action="pause-listening" hidden>Pause</button><button type="button" data-action="continue-listening" hidden>Continue</button><button type="button" data-action="stop-listening" hidden>Stop</button>';
+   row.innerHTML='<span></span><button type="button" data-action="play-take">Play</button><button type="button" data-action="stop-listening" disabled>Stop</button><button type="button" data-action="download-take">Download</button><button type="button" data-action="pause-listening" hidden>Pause</button><button type="button" data-action="continue-listening" hidden>Continue</button>';
    row.querySelector('[data-action="play-take"]').addEventListener("click",event=>playTake(take,questionId,event.currentTarget));
    row.querySelector('[data-action="download-take"]').addEventListener("click",()=>downloadTake(take,questionId,(recordings.get(questionId)||[]).findIndex(item=>item.id===take.id)+1));
    bindAudioControls(row);
