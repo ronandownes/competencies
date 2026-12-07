@@ -75,11 +75,12 @@ function practiceStatus(id) {
 }
 const defaultModeSelect=document.getElementById("default-answer-mode");
 const recallModes = new Map(Array.from(defaultModeSelect.options, option => [option.value, option.text]));
-const stepUnits = {headings: "heading", sentences: "sentence", medium: "paragraph"};
+recallModes.set("star","STAR/R");
+const stepUnits = {headings: "heading", sentences: "sentence", medium: "paragraph", star: "step"};
 let defaultRecallMode = "headings";
 try {
  const saved = localStorage.getItem("competencies-default-answer-mode");
- if (recallModes.has(saved)) defaultRecallMode = saved;
+ if (saved !== "star" && recallModes.has(saved)) defaultRecallMode = saved;
 } catch {}
 defaultModeSelect.value=defaultRecallMode;
 defaultModeSelect.addEventListener("change",()=>{
@@ -143,7 +144,7 @@ for(const [button,key] of [[quickPrev,"prev"],[quickReset,"reset"]]){
 function speechModeForPanel(panel){
  const view=panel?.dataset.recallMode;
  if(view==="headings")return "headings";
- if(["medium","long","summary"].includes(view))return view;
+ if(["medium","long","summary","star"].includes(view))return view;
  return "answer";
 }
 function setPlaybackSpeed(value){
@@ -359,7 +360,7 @@ function prepareAnswer(card, question) {
   button.dataset.mode = mode;
   button.textContent = label;
   button.title = "Open " + label;
-  modes.querySelector(stepUnits[mode] ? ".step-modes" : ".reading-modes").append(button);
+  modes.querySelector(stepUnits[mode] && mode !== "star" ? ".step-modes" : ".reading-modes").append(button);
  }
  card.querySelector('[data-action="question-fullscreen"]').addEventListener("click", event => toggleQuestionScreen(card, event.currentTarget));
  panel.querySelector(".full-question").textContent = question.question;
@@ -538,6 +539,7 @@ function setupStepRecall(panel,question){
  const reset = section.querySelector(".step-reset");
  const itemsByMode = {
   headings: question.rows.map(([heading]) => heading),
+  star: (question.star || []).map(({heading, recall}) => ({heading, line: recall})),
   sentences: sentenceRanges(question).ranges.map(part => part.text),
   medium: question.blocks.medium.flatMap(block => blockLines(block).map((line, n) => ({
    line, heading: n === 0 ? block.heading : ""
@@ -596,7 +598,7 @@ function setupStepRecall(panel,question){
    const button = document.createElement("button");
    button.type = "button";
    button.className = "step-line";
-   if (mode === "medium") {
+   if (mode === "medium" || mode === "star") {
     if (value.heading) {
      const heading = document.createElement("span");
      heading.className = "step-section-title";
@@ -654,7 +656,7 @@ function readPausedAudio() {
  try { const p=JSON.parse(localStorage.getItem(audioStorageKey)||"null");
   if(p && typeof p.questionId==="string" && Number.isFinite(p.position) && p.position>=0 &&
     questionById.has(p.questionId) &&
-     (p.kind==="take" ? typeof p.takeId==="string" : p.kind==="speech" && ["headings","answer","medium","long","summary"].includes(p.mode))) return p;
+     (p.kind==="take" ? typeof p.takeId==="string" : p.kind==="speech" && ["headings","answer","medium","long","summary","star"].includes(p.mode))) return p;
  } catch {}
  return null;
 }
@@ -662,7 +664,7 @@ function savePausedAudio(point) {
  pausedAudio=point;
  try { if(point) localStorage.setItem(audioStorageKey,JSON.stringify(point)); else localStorage.removeItem(audioStorageKey); } catch {}
 }
-const speechStepModes = {headings: "headings", answer: "sentences", medium: "medium"};
+const speechStepModes = {headings: "headings", answer: "sentences", medium: "medium", star: "star"};
 function paintAudioPosition(state=activePlayback||suspendedPlayback){
  for(const el of document.querySelectorAll(".being-read"))el.classList.remove("being-read");
  if(state?.kind!=="speech" || !Number.isInteger(state.readingIndex))return;
@@ -670,7 +672,7 @@ function paintAudioPosition(state=activePlayback||suspendedPlayback){
  const panel=card.querySelector(".answer");
  const stepMode=speechStepModes[state.mode];
  if(stepMode&&panel?.dataset.recallMode===stepMode){
-  const index = stepMode === "medium" ? state.paragraphIndex : state.readingIndex;
+  const index = ["medium","star"].includes(stepMode) ? state.paragraphIndex : state.readingIndex;
   panel.dispatchEvent(new CustomEvent("recall-speech-position",{detail:{mode:stepMode,index}}));
   return;
  }
@@ -687,7 +689,7 @@ function syncAudioControls() {
   const number=p?.kind==="take"?(recordings.get(p.questionId)||[]).findIndex(take=>take.id===p.takeId)+1:0;
   const title=p&&recordingLabel(p.questionId,number);
   const answerMode = document.getElementById(p?.questionId)?.querySelector(".answer")?.dataset.recallMode;
-  const mode=p?.kind==="take"?"":({headings:"Headings",medium:"Medium",long:"Long notes",summary:"Summary",answer:answerMode==="sentences"?"Short":"Paragraphs"})[p?.mode]||"Answer";
+  const mode=p?.kind==="take"?"":({headings:"Headings",medium:"Medium",long:"Long notes",summary:"Summary",star:"STAR/R",answer:answerMode==="sentences"?"Short":"Paragraphs"})[p?.mode]||"Answer";
   dock.querySelector("#audio-caption").textContent=p?[title,mode,activePlayback?"Playing":"Paused"].filter(Boolean).join(" · "):"";
  }
  for(const group of document.querySelectorAll('#audio-dock,[data-audio-kind]')){
@@ -811,13 +813,13 @@ function listenAnswer(question,mode,playButton,position=0) {
   let cursor=0;ranges=parts.map((part,paragraph)=>{const start=cursor;cursor+=part.length+1;return{start,end:cursor-1,paragraph};});
   text=parts.join(" ");
  }else{
-  const parts=mode==="medium"?question.mediumAnswer:mode==="long"?(question.longAnswer?.length?question.longAnswer:question.rows.map(([h,r])=>h+": "+r)):mode==="summary"?question.documentSummary?.flatMap(section=>[section.heading,...section.points]):question.answer;
+  const parts=mode==="star"?(question.star||[]).map(({heading,recall})=>heading+". "+recall):mode==="medium"?question.mediumAnswer:mode==="long"?(question.longAnswer?.length?question.longAnswer:question.rows.map(([h,r])=>h+": "+r)):mode==="summary"?question.documentSummary?.flatMap(section=>[section.heading,...section.points]):question.answer;
   ({text,ranges}=sentenceRanges({answer:parts||[]}));
  }
  if(!ranges.length)return;
  if(playButton&&position===0&&matchingStep&&panel?.dataset.recallMode===matchingStep){
   const selected=Number(panel.dataset.stepIndex);
-  const firstRange=mode==="medium"?ranges.find(part=>part.paragraph===selected):ranges[selected];
+  const firstRange=["medium","star"].includes(mode)?ranges.find(part=>part.paragraph===selected):ranges[selected];
   if(firstRange)position=firstRange.start;
  }
  if(position>=text.length)position=0;

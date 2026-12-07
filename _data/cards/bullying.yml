@@ -11,8 +11,18 @@ answer:
   - "At St Caimin’s, I’d record the facts on the Bí Cineálta incident form in Appendix A, sign it and pass it promptly to the relevant Year Head."
   - "We’d involve parents early and support the student targeted, any witnesses and the boys whose behaviour was reported."
   - "I’d check back with the student personally the next school day. Within 20 school days of the initial discussion, the teacher responsible would review progress with the students and their parents to establish whether the bullying had stopped."
-referenceColumns: ["STAR/R", "Tutor example"]
 headings:
+  - heading: "Duty of care"
+    recall: "Prioritise students’ safety and wellbeing. Bullying is a children’s rights issue."
+  - heading: "Prevention"
+    recall: "Challenge ridicule and notice repeated exclusion in maths."
+  - heading: "Immediate response"
+    recall: "Stop the behaviour, check safety and listen privately."
+  - heading: "Report and support"
+    recall: "Record the facts, follow the school’s reporting route and support the students involved."
+  - heading: "Check back"
+    recall: "Follow up with the student and review whether the behaviour has stopped."
+star:
   - heading: "Situation"
     recall: "A student in my weekly tutor group came to me with a friend and told me she was being bullied."
   - heading: "Task"
