@@ -4,6 +4,7 @@ domain: Safeguarding and Child Protection
 position: 1
 created_at: "2026-12-07"
 answer:
+  - "My job is to ensure that the students under my care are safe from harm and that their wellbeing is at the centre of everything I do."
   - I’d start with what pupils see and hear in my maths classroom. Everyone should feel safe giving a wrong answer. If someone laughs at a mistake, I’d step in straight away and show the class how to discuss the idea respectfully.
   - During pair work, I’d watch for the pupil who is regularly left out. I’d give both pupils a turn to explain their thinking and check in privately with anyone who seems isolated.
   - I’d make sure pupils know they can tell me or another trusted adult about something they experience or witness. I’d thank them for telling me, explain what happens next and share the concern without delay with the person responsible under the school’s Bí Cineálta policy.
@@ -15,9 +16,18 @@ headings:
   - heading: Make it safe to tell
     recall: Identify a trusted adult, listen privately and act on the concern through the school’s policy.
 longAnswer:
+  - "My job is to ensure that the students under my care are safe from harm and that their wellbeing is at the centre of everything I do."
+  - "Prevent and address bullying behaviour."
+  - "I am fully committed to preventing and addressing bullying behaviour. We have a collective responsibility to address its negative impact. Bullying interferes with the rights of the child under the United Nations Convention on the Rights of the Child."
+  - "Bí Cineálta was published in 2024 and implemented on 1 September 2025, replacing the 2013 procedures."
+  - "Definition: targeted behaviour, online or offline, intended to cause physical, social or emotional harm, repeated over time and involving a real or perceived imbalance of power. A single harmful online post can constitute bullying if it is likely to be shared repeatedly."
+  - "Scope: Bí Cineálta concerns bullying behaviour between students. Allegations of student-to-staff bullying may be addressed through the school's Code of Behaviour. Allegations of staff-to-student bullying may be addressed through staff disciplinary procedures by the principal or board chairperson. Inappropriate behaviour that is not bullying is addressed through the Code of Behaviour as appropriate."
+  - "Parent includes foster parents, guardians and other people covered by the Education Act 1998 definition."
+  - "School-specific implementation: who addresses reported incidents; how students report; prevention initiatives; student support; consultation; recording, monitoring and follow-up."
   - I’d begin with the school’s Bí Cineálta policy so I know its prevention measures, how pupils can raise a concern and who is responsible for addressing it. I’d explain the reporting route in words a first-year pupil could use.
   - In maths, a wrong answer gives me a chance to model the respect I expect. I might ask a pupil to talk me through the step they took and thank them for showing their thinking. If another pupil mocked them, I’d intervene immediately. In pair work, I’d give both pupils time to speak and watch for repeated exclusion.
   - I’d also listen to pupils about the places and times they feel less safe. If a pupil identified a concern at a classroom door or on the stairs, I’d share it with the relevant colleague so it could inform supervision.
   - A pupil can tell a trusted adult about something they have seen as well as something they have experienced. I’d listen privately, thank them, explain my next step and inform the staff member responsible without delay. I’d continue to support the pupil while the concern is addressed.
-sourceLabel: "Bí Cineálta procedures · Chapter 5, §§5.1–5.2, pp. 33–36"
-sourceHref: "https://oide.ie/wp-content/uploads/2024/06/Bi-Cinealta-1.pdf#page=33"
+sourceLabel: "Bí Cineálta — original national procedures (2024)"
+sourceHref: "https://ronandownes.github.io/policy/documents/department/bi-cinealta.pdf"
+studyHref: "https://ronandownes.github.io/policy/"

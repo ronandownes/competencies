@@ -180,7 +180,7 @@ function prepareAnswer(card, question) {
  }
  const long=panel.querySelector(".long-answer");
  const detailed=question.longAnswer?.length?question.longAnswer:question.rows.map(([heading,recall])=>heading+": "+recall);
- long.innerHTML=(detailed.length?detailed:question.answer).map(text=>"<p>"+escapeHtml(text)+"</p>").join("");
+ long.innerHTML=(detailed.length?detailed:question.answer).map(text=>"<p>"+(question.id==="bullying"&&text==="Prevent and address bullying behaviour."?"<strong>"+escapeHtml(text)+"</strong>":escapeHtml(text))+"</p>").join("");
  if(question.sourceHref || question.studyHref){
   const sources=document.createElement("p");sources.className="sources policy-source";
   for(const [url,label] of [[question.sourceHref,question.sourceLabel||"Official source"],[question.studyHref,"Further study"]]){
