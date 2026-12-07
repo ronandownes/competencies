@@ -20,7 +20,7 @@ const questions = Object.entries(cardData || {}).map(([id, fields]) => {
 const questionById = new Map(questions.map(question => [question.id, question]));
 
 let activeRecorder=null, activeRecordingQuestion=null, requestingMicrophone=false;
-const recordings=new Map();
+const recordings=new Map(), deletedTakeIds=new Set(), transientTakeIds=new Set(), clearingQuestions=new Set();
 let activePlayback=null, suspendedPlayback=null, recordingDatabase=null, resumingTake=false;
 const audioStorageKey="competencies-paused-audio-v1";
 let pausedAudio=readPausedAudio();
@@ -54,7 +54,7 @@ async function loadStoredTakes() {
   request.onsuccess=()=>resolve(request.result);
   request.onerror=()=>reject(request.error);
  });
- for(const take of takes) if (questionById.has(take.questionId)) addTake(take);
+ for(const take of takes) if (questionById.has(take.questionId)&&!deletedTakeIds.has(take.id)) addTake(take);
  for(const question of questions) {
   const card=document.getElementById(question.id);
   if(card) showTakes(card.querySelector(".recording-takes"),question.id);
@@ -68,6 +68,31 @@ async function saveTake(take) {
   tx.onabort=tx.onerror=()=>reject(tx.error);
   tx.objectStore("takes").add(take);
  });
+}
+async function removeTakes(questionId, takes, container) {
+ if(!takes.length||clearingQuestions.has(questionId))return;
+ const ids=new Set(takes.map(take=>take.id));
+ clearingQuestions.add(questionId);
+ try {
+  const saved=takes.filter(take=>!transientTakeIds.has(take.id));
+  if(saved.length){
+   const db=await openRecordingDatabase();
+   await new Promise((resolve,reject)=>{
+    const tx=db.transaction("takes","readwrite");
+    tx.oncomplete=resolve;
+    tx.onabort=tx.onerror=()=>reject(tx.error);
+    const store=tx.objectStore("takes");
+    for(const take of saved)store.delete(take.id);
+   });
+  }
+  if([activePlayback,suspendedPlayback,pausedAudio].some(p=>p?.kind==="take"&&p.questionId===questionId&&ids.has(p.takeId)))stopListening();
+  for(const take of takes){deletedTakeIds.add(take.id);transientTakeIds.delete(take.id);if(take.url)URL.revokeObjectURL(take.url);}
+  recordings.set(questionId,(recordings.get(questionId)||[]).filter(take=>!ids.has(take.id)));
+  showTakes(container,questionId);
+  recordingStatus(questionId,takes.length===1?"Recording deleted.":takes.length+" recordings deleted.");
+  document.getElementById(questionId+"-record")?.focus({preventScroll:true});
+ }catch{recordingStatus(questionId,"Could not delete the recordings. They have been kept.");}
+ finally{clearingQuestions.delete(questionId);}
 }
 function practiceStatus(id) {
  try { return localStorage.getItem("competencies-status-" + id) || "Answer ready"; }
@@ -303,6 +328,7 @@ function prepareAnswer(card, question) {
      <div class="toolbar step-controls" role="group" aria-label="Navigate recall steps">
       <button type="button" class="step-prev" hidden aria-label="Previous step" title="Previous step">‹</button>
       <button type="button" class="step-next" hidden aria-label="Next step" title="Next step">›</button>
+      <button type="button" class="step-all" aria-pressed="false" hidden>Show all headings</button>
       <button type="button" class="step-reset" aria-label="Reset to first step" title="Reset to first step">Reset</button>
      </div>
     </div>
@@ -320,7 +346,7 @@ function prepareAnswer(card, question) {
     <button type="button" class="record-toggle" id="${recordId}" data-action="record" aria-label="Record" title="Record">Record</button>
     <span class="mic-meter" aria-hidden="true" hidden title="Live microphone level"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
    </div>
-   <div class="recording-panel" id="${audioId}"><div class="recording-takes" aria-label="Recorded answers"></div><p class="recording-status" role="status"></p></div>
+   <div class="recording-panel" id="${audioId}"><button type="button" class="clear-takes" hidden>Clear recordings</button><div class="recording-takes" aria-label="Recorded answers"></div><p class="recording-status" role="status"></p></div>
    <div class="toolbar practice-secondary" role="group" aria-label="Practice status and full screen">
     <button type="button" data-action="practised">Mark practised</button>
     <button type="button" class="fullscreen-toggle" data-action="question-fullscreen">Full screen question</button>
@@ -497,7 +523,12 @@ function prepareAnswer(card, question) {
  const record=card.querySelector('[data-action="record"]');
  setRecordButton(record,activeRecordingQuestion===question.id && activeRecorder?.state==="recording");
  record.addEventListener("click", () => recordToggle(recordId, audioId, question.id));
- showTakes(card.querySelector(".recording-takes"),question.id);
+ const takesContainer=card.querySelector(".recording-takes");
+ panel.querySelector(".clear-takes").addEventListener("click",()=>{
+  const takes=[...(recordings.get(question.id)||[])];
+  if(takes.length&&!clearingQuestions.has(question.id)&&window.confirm("Delete all "+takes.length+" recording"+(takes.length===1?"":"s")+" for "+question.cue+" from this browser?"))removeTakes(question.id,takes,takesContainer);
+ });
+ showTakes(takesContainer,question.id);
  if(question.promptOnly)for(const x of panel.querySelectorAll(".mode-group,[data-mode],.audio-row"))x.hidden=true;
 }
 function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
@@ -537,6 +568,8 @@ function setupStepRecall(panel,question){
  const previous = section.querySelector(".step-prev");
  const next = section.querySelector(".step-next");
  const reset = section.querySelector(".step-reset");
+ const showAll = section.querySelector(".step-all");
+ let allHeadings = false;
  const itemsByMode = {
   headings: question.rows.map(([heading]) => heading),
   star: (question.star || []).map(({heading, recall}) => ({heading, line: recall})),
@@ -552,23 +585,30 @@ function setupStepRecall(panel,question){
   panel.querySelector('[data-mode="' + name + '"]').hidden = values.length === 0;
  }
  function paint() {
+  const expanded=mode==="headings"&&allHeadings;
+  showAll.hidden=mode!=="headings"||items.length<2;
+  showAll.setAttribute("aria-pressed",String(expanded));
+  showAll.textContent=expanded?"Back to steps":"Show all headings";
+  list.style.maxHeight=expanded?"none":"";
   Array.from(list.children).forEach((row, n) => {
-   row.hidden = n > index;
+   row.hidden = !expanded && n > index;
    const line = row.firstElementChild;
-   if (n === index) line.setAttribute("aria-current", "step");
+   if (!expanded && n === index) line.setAttribute("aria-current", "step");
    else line.removeAttribute("aria-current");
   });
   const unit = mode === "medium" && structuredMedium ? "point" : stepUnits[mode];
   const label = recallModes.get(mode);
   const last = index === items.length - 1;
-  count.textContent = unit[0].toUpperCase() + unit.slice(1) + " " + (index + 1) + " of " + items.length;
-  announcement.textContent = ". " + list.children[index].textContent;
-  hint.textContent = last ? (items.length === 1 ? "All shown." : "All shown. Press Reset to start over.") : "Press " + label + " for the next " + unit + ".";
+  count.textContent = expanded ? items.length + " headings" : unit[0].toUpperCase() + unit.slice(1) + " " + (index + 1) + " of " + items.length;
+  announcement.textContent = expanded ? "" : ". " + list.children[index].textContent;
+  hint.textContent = expanded ? "All headings shown." : last ? (items.length === 1 ? "All shown." : "All shown. Press Reset to start over.") : "Press " + label + " for the next " + unit + ".";
   panel.querySelector('[data-mode="' + mode + '"]').title = hint.textContent;
-  previous.disabled = reset.disabled = index === 0;
-  next.disabled = last;
+  previous.disabled = expanded || index === 0;
+  reset.disabled = !expanded && index === 0;
+  next.disabled = expanded || last;
   panel.dataset.stepIndex = String(index);
 
+  if(expanded){list.scrollTop=0;syncQuickPractice(panel);return;}
   // Scroll inside the list so the mode button stays under the learner's finger.
   const spaceBelow = document.documentElement.clientHeight - list.getBoundingClientRect().top - 12;
   list.style.setProperty("--step-space", Math.max(112, Math.floor(spaceBelow)) + "px");
@@ -585,6 +625,7 @@ function setupStepRecall(panel,question){
   paint();
  }
  function advance() {
+  if(mode==="headings"&&allHeadings){allHeadings=false;paint();return;}
   if (index < items.length - 1) choose(index + 1);
  }
  function start(newMode) {
@@ -620,7 +661,8 @@ function setupStepRecall(panel,question){
  }
  previous.addEventListener("click",()=>choose(index-1));
  next.addEventListener("click",()=>choose(index+1));
- reset.addEventListener("click",()=>choose(0));
+ reset.addEventListener("click",()=>{if(mode==="headings")allHeadings=false;choose(0);});
+ showAll.addEventListener("click",()=>{allHeadings=!allHeadings;paint();});
  panel.addEventListener("start-recall-steps",event=>start(event.detail));
  panel.addEventListener("recall-speech-position",event=>{
   if(!section.hidden&&event.detail.mode===mode&&event.detail.index!==index)choose(event.detail.index,true);
@@ -817,7 +859,7 @@ function listenAnswer(question,mode,playButton,position=0) {
   ({text,ranges}=sentenceRanges({answer:parts||[]}));
  }
  if(!ranges.length)return;
- if(playButton&&position===0&&matchingStep&&panel?.dataset.recallMode===matchingStep){
+ if(playButton&&position===0&&matchingStep&&panel?.dataset.recallMode===matchingStep&&!(mode==="headings"&&panel.querySelector(".step-all")?.getAttribute("aria-pressed")==="true")){
   const selected=Number(panel.dataset.stepIndex);
   const firstRange=["medium","star"].includes(mode)?ranges.find(part=>part.paragraph===selected):ranges[selected];
   if(firstRange)position=firstRange.start;
@@ -898,16 +940,24 @@ function downloadTake(take,questionId,number) {
 }
 function showTakes(container,questionId) {
  if(!container)return;
- for(const [index,take] of (recordings.get(questionId)||[]).entries()){
+ const takes=recordings.get(questionId)||[];
+ const clear=container.parentElement?.querySelector(".clear-takes");
+ if(clear)clear.hidden=!takes.length;
+ for(const row of Array.from(container.children))if(!takes.some(take=>take.id===row.dataset.takeId))row.remove();
+ for(const [index,take] of takes.entries()){
   const number=index+1;
   let row=container.querySelector('[data-take-id="'+take.id+'"]');
   if(!row){
    row=document.createElement("div");
    row.className="recording-take";
    row.dataset.takeId=take.id;row.dataset.audioKind="take";
-   row.innerHTML='<span class="recording-name"></span><button type="button" data-action="play-take" title="Play">▶</button><button type="button" data-action="stop-listening" title="Stop" disabled>■</button><button type="button" data-action="download-take" title="Download audio">↓</button><button type="button" data-action="pause-listening" hidden>Pause</button><button type="button" data-action="continue-listening" hidden>Continue</button>';
+   row.innerHTML='<span class="recording-name"></span><button type="button" data-action="play-take" title="Play">▶</button><button type="button" data-action="stop-listening" title="Stop" disabled>■</button><button type="button" data-action="download-take" title="Download audio">↓</button><button type="button" data-action="delete-take">Delete</button><button type="button" data-action="pause-listening" hidden>Pause</button><button type="button" data-action="continue-listening" hidden>Continue</button>';
    row.querySelector('[data-action="play-take"]').addEventListener("click",event=>playTake(take,questionId,event.currentTarget));
    row.querySelector('[data-action="download-take"]').addEventListener("click",()=>downloadTake(take,questionId,(recordings.get(questionId)||[]).findIndex(item=>item.id===take.id)+1));
+   row.querySelector('[data-action="delete-take"]').addEventListener("click",()=>{
+    const number=(recordings.get(questionId)||[]).findIndex(item=>item.id===take.id)+1;
+    if(number&&!clearingQuestions.has(questionId)&&window.confirm("Delete "+recordingLabel(questionId,number)+" from this browser?"))removeTakes(questionId,[take],container);
+   });
    bindAudioControls(row);
   }
   const name=recordingLabel(questionId,number);
@@ -1019,6 +1069,7 @@ async function recordToggle(buttonId,panelId,questionId) {
     await saveTake(take);
     if(activeRecordingQuestion!==questionId)recordingStatus(questionId,"");
    } catch {
+    transientTakeIds.add(take.id);
     if(activeRecordingQuestion!==questionId)recordingStatus(questionId,"This take is available only until you close or reload this page.");
    }
   };
