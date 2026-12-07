@@ -300,9 +300,9 @@ function prepareAnswer(card, question) {
      <p class="step-position" role="status" aria-atomic="true"><strong class="step-count"></strong><span class="visually-hidden step-announcement"></span></p>
      <span class="step-hint"></span>
      <div class="toolbar step-controls" role="group" aria-label="Navigate recall steps">
-      <button type="button" class="step-prev" aria-label="Previous step" title="Previous step">‹</button>
-      <button type="button" class="step-next" aria-label="Next step" title="Next step">›</button>
-      <button type="button" class="step-reset" aria-label="Start over" title="Start over">↺</button>
+      <button type="button" class="step-prev" hidden aria-label="Previous step" title="Previous step">‹</button>
+      <button type="button" class="step-next" hidden aria-label="Next step" title="Next step">›</button>
+      <button type="button" class="step-reset" aria-label="Reset to first step" title="Reset to first step">Reset</button>
      </div>
     </div>
     <ol class="step-list"></ol>
@@ -535,7 +535,7 @@ function setupStepRecall(panel,question){
   const last = index === items.length - 1;
   count.textContent = unit[0].toUpperCase() + unit.slice(1) + " " + (index + 1) + " of " + items.length;
   announcement.textContent = ". " + list.children[index].textContent;
-  hint.textContent = last ? "Press " + label + " to start again." : "Press " + label + " for the next " + unit + ".";
+  hint.textContent = last ? (items.length === 1 ? "All shown." : "All shown. Press Reset to start over.") : "Press " + label + " for the next " + unit + ".";
   panel.querySelector('[data-mode="' + mode + '"]').title = hint.textContent;
   previous.disabled = reset.disabled = index === 0;
   next.disabled = last;
@@ -557,7 +557,7 @@ function setupStepRecall(panel,question){
   paint();
  }
  function advance() {
-  choose(index === items.length - 1 ? 0 : index + 1);
+  if (index < items.length - 1) choose(index + 1);
  }
  function start(newMode) {
   mode = newMode;
@@ -661,7 +661,7 @@ function syncAudioControls() {
   const number=p?.kind==="take"?(recordings.get(p.questionId)||[]).findIndex(take=>take.id===p.takeId)+1:0;
   const title=p&&recordingLabel(p.questionId,number);
   const answerMode = document.getElementById(p?.questionId)?.querySelector(".answer")?.dataset.recallMode;
-  const mode=p?.kind==="take"?"":({headings:"Headings",medium:"Medium",long:"Long notes",summary:"Summary",answer:answerMode==="sentences"?"Sentences":"Paragraphs"})[p?.mode]||"Answer";
+  const mode=p?.kind==="take"?"":({headings:"Headings",medium:"Medium",long:"Long notes",summary:"Summary",answer:answerMode==="sentences"?"Short":"Paragraphs"})[p?.mode]||"Answer";
   dock.querySelector("#audio-caption").textContent=p?[title,mode,activePlayback?"Playing":"Paused"].filter(Boolean).join(" · "):"";
  }
  for(const group of document.querySelectorAll('#audio-dock,[data-audio-kind]')){
