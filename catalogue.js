@@ -1,0 +1,274 @@
+"use strict";
+
+const area = document.getElementById("question-area");
+const search = document.getElementById("practice-search");
+const alphabet = document.getElementById("alphabet");
+const domains = document.getElementById("domain-picker");
+const postsPanel = document.getElementById("posts-panel");
+const toolsMenu = document.getElementById("lookup-tools");
+const sort = document.getElementById("sort-cues");
+const domainNames = new Map([
+  ["Assessment and Feedback", "Assessment"],
+  ["Classroom Management and Relationships", "Classroom"],
+  ["Community and Wider School Contribution", "Contribution"],
+  ["Curriculum and Planning", "Planning"],
+  ["Ethos and School Community", "Ethos"],
+  ["Inclusion and Student Support", "Inclusion"],
+  ["Professional Responsibilities and Reflective Practice", "Practice"],
+  ["Safeguarding and Child Protection", "Safeguarding"],
+  ["Teaching and Learning", "Teaching"]
+]);
+
+const cueKey = text => text.trim().normalize("NFD").replace(/\p{M}/gu, "").toLocaleLowerCase("en-IE");
+const entries = questions.map(question => ({
+  question, key: cueKey(question.cue), card: makeQuestionCard(question)
+})).sort((a, b) => a.key.localeCompare(b.key, "en-IE") || a.question.question.localeCompare(b.question.question, "en-IE"));
+const domainGroups = new Map();
+let view = "cues";
+let selectedDomain = "";
+
+function clearRoute() {
+  if (location.hash) history.replaceState(null, "", location.pathname + location.search);
+}
+
+function collapseCard() {
+  area.querySelector('.question-toggle[aria-expanded="true"]')?.click();
+}
+
+function focusCard(card) {
+  card.querySelector(".question-toggle").focus({preventScroll: true});
+  card.scrollIntoView({block: "nearest"});
+}
+
+function filterCues() {
+  const prefix = cueKey(search.value);
+  let count = 0;
+  const visibleDomains = new Set();
+  for (const {key, question, card} of entries) {
+    const show = key.startsWith(prefix) && (!selectedDomain || question.domain === selectedDomain);
+    if (!show && !card.hidden) card.querySelector('.question-toggle[aria-expanded="true"]')?.click();
+    card.hidden = !show;
+    if (show) {
+      count++;
+      visibleDomains.add(question.domain);
+    }
+  }
+  for (const [domain, heading] of domainGroups) heading.hidden = !visibleDomains.has(domain);
+  document.getElementById("no-matches").hidden = view === "posts" || count > 0;
+  document.getElementById("empty-label").textContent = prefix ? "No matching cues." : "No cues in this selection yet.";
+  if (view !== "posts") document.getElementById("result-count").textContent = count + (count === 1 ? " cue" : " cues");
+}
+
+function arrangeCards() {
+  for (const heading of domainGroups.values()) heading.remove();
+  domainGroups.clear();
+  if (view === "domains") {
+    for (const [domain, label] of domainNames) {
+      const members = entries.filter(entry => entry.question.domain === domain);
+      if (!members.length) continue;
+      const heading = document.createElement("h2");
+      heading.className = "domain-heading";
+      heading.textContent = label;
+      domainGroups.set(domain, heading);
+      area.append(heading, ...members.map(entry => entry.card));
+    }
+  } else {
+    const added = question => Date.parse(question.created_at || question.created || "") || 0;
+    const ordered = sort.value === "recent"
+      ? [...entries].sort((a, b) => added(b.question) - added(a.question))
+      : entries;
+    area.append(...ordered.map(entry => entry.card));
+  }
+  filterCues();
+}
+
+function setDomain(name) {
+  selectedDomain = name;
+  for (const button of domains.children) button.setAttribute("aria-current", String(button.dataset.domain === name));
+}
+
+function selectView(next, resetHash = true) {
+  collapseCard();
+  view = next;
+  search.value = "";
+  setDomain("");
+  alphabet.querySelector("[aria-current]")?.removeAttribute("aria-current");
+  if (resetHash) clearRoute();
+  for (const button of document.getElementById("views").children) {
+    button.setAttribute("aria-pressed", String(button.dataset.view === next));
+  }
+  alphabet.hidden = next !== "cues";
+  domains.hidden = next !== "domains";
+  document.getElementById("sort-label").hidden = next !== "cues";
+  area.hidden = search.hidden = document.getElementById("search-label").hidden = next === "posts";
+  postsPanel.hidden = next !== "posts";
+  toolsMenu.open = false;
+  if (next === "posts") {
+    document.getElementById("no-matches").hidden = true;
+    const count = postData.length;
+    document.getElementById("result-count").textContent = count + (count === 1 ? " post" : " posts");
+  } else {
+    arrangeCards();
+  }
+  window.scrollTo(0, 0);
+}
+
+function applySearch() {
+  clearRoute();
+  toolsMenu.open = false;
+  alphabet.querySelector("[aria-current]")?.removeAttribute("aria-current");
+  filterCues();
+  window.scrollTo(0, 0);
+}
+
+function openLinkedQuestion() {
+  const id = location.hash.slice(1);
+  if (!id) return;
+  const entry = entries.find(item => item.question.id === id);
+  if (!entry) return;
+  selectView("cues", false);
+  const toggle = entry.card.querySelector(".question-toggle");
+  toggle.click();
+  focusCard(entry.card);
+}
+
+function appendPostQuestions(group, title, references) {
+  if (!references?.length) return;
+  const heading = document.createElement("h3");
+  heading.textContent = title;
+  const list = document.createElement("ol");
+  for (const reference of references) {
+    const id = typeof reference === "string" ? reference : reference.id;
+    const question = questionById.get(id);
+    const wording = reference.wording || question?.question;
+    if (!wording) continue;
+    const item = document.createElement("li");
+    if (question) {
+      const link = document.createElement("a");
+      link.href = "#" + id;
+      link.textContent = wording;
+      item.append(link);
+    } else {
+      item.textContent = wording;
+    }
+    list.append(item);
+  }
+  if (list.childElementCount) group.append(heading, list);
+}
+
+function renderPosts() {
+  if (!postData.length) {
+    const empty = document.createElement("p");
+    empty.className = "empty-posts";
+    empty.textContent = "No teaching posts added yet.";
+    postsPanel.append(empty);
+    return;
+  }
+  const dates = new Intl.DateTimeFormat("en-IE", {dateStyle: "long", timeZone: "UTC"});
+  const ordered = [...postData].sort((a, b) => b.advertised.localeCompare(a.advertised));
+  for (const post of ordered) {
+    const group = document.createElement("details");
+    const summary = document.createElement("summary");
+    const date = document.createElement("time");
+    date.dateTime = post.advertised;
+    date.textContent = dates.format(new Date(post.advertised));
+    summary.append(post.title, " · ", date);
+    group.append(summary);
+    appendPostQuestions(group, "Preparation", post.preparation);
+    appendPostQuestions(group, "Questions asked", post.asked);
+    postsPanel.append(group);
+  }
+}
+
+for (const letter of "ABCDEFGHIJKLMNOPQRSTUVWXYZ") {
+  const first = entries.find(entry => entry.key.startsWith(letter.toLowerCase()));
+  const button = document.createElement("button");
+  button.type = "button";
+  button.textContent = letter;
+  button.disabled = !first;
+  button.setAttribute("aria-label", "Show cues starting with " + letter);
+  button.addEventListener("click", () => {
+    search.value = letter;
+    applySearch();
+    collapseCard();
+    button.setAttribute("aria-current", "location");
+    focusCard(first.card);
+  });
+  alphabet.append(button);
+}
+
+for (const question of questions) {
+  if (question.domain && !domainNames.has(question.domain)) domainNames.set(question.domain, question.domain);
+}
+for (const [domain, label] of [["", "All domains"], ...domainNames]) {
+  const button = document.createElement("button");
+  button.type = "button";
+  button.className = "domain";
+  button.textContent = label;
+  button.title = domain || label;
+  button.dataset.domain = domain;
+  button.addEventListener("click", () => {
+    setDomain(domain);
+    search.value = "";
+    applySearch();
+  });
+  domains.append(button);
+}
+for (const button of document.getElementById("views").children) {
+  button.addEventListener("click", () => selectView(button.dataset.view));
+}
+sort.addEventListener("change", arrangeCards);
+search.addEventListener("input", applySearch);
+document.getElementById("clear-search").addEventListener("click", () => {
+  search.value = "";
+  setDomain("");
+  applySearch();
+  search.focus();
+});
+search.addEventListener("keydown", event => {
+  if (event.isComposing) return;
+  if (event.key === "Escape") {
+    search.value = "";
+    applySearch();
+  } else if (event.key === "ArrowDown" || event.key === "Enter") {
+    const first = area.querySelector(".card:not([hidden])");
+    if (!first) return;
+    event.preventDefault();
+    const toggle = first.querySelector(".question-toggle");
+    if (event.key === "Enter" && toggle.getAttribute("aria-expanded") !== "true") toggle.click();
+    focusCard(first);
+  }
+});
+document.addEventListener("keydown", event => {
+  if (event.defaultPrevented || event.isComposing || event.ctrlKey || event.altKey || event.metaKey) return;
+  if (event.key === "Escape" && toolsMenu.open) {
+    toolsMenu.open = false;
+    toolsMenu.querySelector("summary").focus();
+    return;
+  }
+  if (view === "posts" || questionScreen || event.target.closest('input,textarea,select,dialog,[contenteditable="true"]')) return;
+  if (event.key === "/" || /^\p{L}$/u.test(event.key)) {
+    event.preventDefault();
+    search.focus({preventScroll: true});
+    search.value = event.key === "/" ? "" : event.key;
+    applySearch();
+  }
+});
+document.addEventListener("click", event => {
+  if (!toolsMenu.contains(event.target)) toolsMenu.open = false;
+});
+
+const header = document.getElementById("lookup-bar");
+new ResizeObserver(() => {
+  document.documentElement.style.setProperty("--lookup-offset", (header.offsetHeight + 6) + "px");
+}).observe(header);
+bindAudioControls(document.getElementById("audio-dock"));
+renderPosts();
+selectView("cues", false);
+openLinkedQuestion();
+window.addEventListener("hashchange", openLinkedQuestion);
+window.addEventListener("pagehide", () => {
+  if (activePlayback) savePausedAudio(playbackPoint(activePlayback));
+});
+syncAudioControls();
+loadStoredTakes().catch(() => {});

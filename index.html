@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#183a50">
+  <meta name="description" content="Practise your selected teaching interview questions.">
+  <title>Competencies · Well Connected</title>
+  <link rel="icon" type="image/svg+xml" href="./well-connected-mark.svg">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header id="lookup-bar">
+    <div class="lookup-row">
+      <h1 class="site-title"><img src="./well-connected-mark.svg" width="26" height="26" alt="">Competencies</h1>
+      <div id="views" class="view-switch" role="group" aria-label="Catalogue view">
+        <button type="button" data-view="cues" aria-pressed="true">Cues</button>
+        <button type="button" data-view="domains" aria-pressed="false">Domains</button>
+        <button type="button" data-view="posts" aria-pressed="false">Posts</button>
+      </div>
+      <label id="search-label" for="practice-search" class="visually-hidden">Search by the start of a cue</label>
+      <input id="practice-search" type="search" placeholder="Search cues…" autocomplete="off" spellcheck="false" aria-controls="question-area">
+      <div class="display-controls">
+        <details id="lookup-tools"><summary>More</summary>
+          <div class="lookup-menu">
+            <label id="sort-label" class="open-answer-mode">Sort cues
+              <select id="sort-cues"><option value="az">A–Z</option><option value="recent">Recently added</option></select>
+            </label>
+            <label class="open-answer-mode">Open answers in
+              <select id="default-answer-mode">
+                <option value="full">Short answer</option><option value="long">Long answer</option>
+                <option value="headings">Headings</option><option value="blank">Blank</option>
+              </select>
+            </label>
+          </div>
+        </details>
+        <button type="button" class="fullscreen-toggle" id="fullscreen-toggle" aria-pressed="false">Full screen</button>
+        <span class="visually-hidden" id="fullscreen-status" aria-live="polite"></span>
+      </div>
+    </div>
+    <nav id="alphabet" aria-label="Filter cues by first letter"></nav>
+    <nav id="domain-picker" class="domain-nav" aria-label="Filter by domain" hidden></nav>
+  </header>
+  <main>
+    <span id="result-count" role="status"></span>
+    <div id="question-area"></div>
+    <p id="no-matches" hidden><span id="empty-label"></span> <button type="button" id="clear-search">Clear filter</button></p>
+    <section id="posts-panel" aria-label="Teaching posts" hidden></section>
+  </main>
+  <footer>
+    <div class="footer-brand"><img src="./well-connected-mark.svg" width="22" height="22" alt="">Well Connected · Ronan Downes</div>
+    <p>Practice progress and recordings are saved in this browser on this device.</p>
+  </footer>
+  <div class="audio-dock" id="audio-dock" role="group" aria-label="Audio player" hidden><span id="audio-caption" aria-live="polite"></span><select id="audio-speed" aria-label="Playback speed" title="Playback speed"><option value=".5">0.5×</option><option value=".75">0.75×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select><button type="button" data-action="pause-listening" aria-label="Pause playback" title="Pause playback">❚❚</button><button type="button" data-action="continue-listening" aria-label="Continue playback" title="Continue playback">▶</button><button type="button" data-action="stop-listening" aria-label="Stop playback" title="Stop playback">■</button></div>
+  <script src="./question-bank.js"></script>
+  <script src="./practice.js"></script>
+  <script src="./catalogue.js"></script>
+</body>
+</html>
