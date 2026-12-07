@@ -141,3 +141,11 @@ main{padding-top:12px}
 @media(max-width:620px){.site-title{flex-basis:100%}.lookup-row #practice-search{min-width:100px}.lookup-row .display-controls{gap:4px}}
 @media(max-width:620px){#lookup-tools{position:static}.lookup-menu{left:10px;right:10px;top:100%;width:auto}}
 @media print{#result-count,.policy-source[hidden]{display:none}}
+
+/* Selected phrases: optional, reduced-motion-aware retrieval practice. */
+.phrase-wall{margin:0 0 1rem;padding:.75rem;border:1px solid #cbd9db;border-radius:.65rem;background:#fff}
+.phrase-wall summary{font-weight:600;cursor:pointer;color:#285d62}
+.phrase-stage{display:grid;place-items:center;min-height:110px;text-align:center;padding:1rem;overflow:hidden}
+.phrase-current{font-size:clamp(1.2rem,3vw,2rem);line-height:1.3;color:#285d62}
+.phrase-controls{justify-content:center;gap:.5rem}
+@media print{.phrase-wall{display:none!important}}

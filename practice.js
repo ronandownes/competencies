@@ -180,7 +180,40 @@ function prepareAnswer(card, question) {
  }
  const long=panel.querySelector(".long-answer");
  const detailed=question.longAnswer?.length?question.longAnswer:question.rows.map(([heading,recall])=>heading+": "+recall);
- long.innerHTML=(detailed.length?detailed:question.answer).map(text=>"<p>"+(question.id==="bullying"&&text==="Prevent and address bullying behaviour."?"<strong>"+escapeHtml(text)+"</strong>":escapeHtml(text))+"</p>").join("");
+ long.innerHTML=(detailed.length?detailed:question.answer).map(text=>"<p>"+(question.phraseWall?.some(phrase=>text.replace(/\.$/,"")===phrase)?"<strong>"+escapeHtml(text)+"</strong>":escapeHtml(text))+"</p>").join("");
+ if(Array.isArray(question.phraseWall)&&question.phraseWall.length){
+  const wall=document.createElement("details");
+  wall.className="phrase-wall";
+  wall.innerHTML='<summary>Phrase wall · retrieval practice</summary><div class="phrase-stage"><strong class="phrase-current" aria-live="polite"></strong></div><div class="toolbar phrase-controls"><button type="button" class="phrase-next">Next phrase</button><button type="button" class="phrase-play" aria-pressed="false">Play</button></div>';
+  const display=wall.querySelector(".phrase-current"),play=wall.querySelector(".phrase-play"),next=wall.querySelector(".phrase-next");
+  const phrases=question.phraseWall.filter(phrase=>typeof phrase==="string"&&phrase.trim());
+  let current=0,timer=null;
+  function paint(animate=false){
+   display.textContent=phrases[current]||"";
+   if(animate&&typeof display.animate==="function"&&!matchMedia("(prefers-reduced-motion: reduce)").matches){
+    display.getAnimations().forEach(animation=>animation.cancel());
+    const frames=Math.random()<.5?[{opacity:0,transform:"translateX(28px)"},{opacity:1,transform:"translateX(0)"}]:[{opacity:0,transform:"rotate(-5deg) scale(.93)"},{opacity:1,transform:"rotate(0) scale(1)"}];
+    display.animate(frames,{duration:360,easing:"ease-out"});
+   }
+  }
+  function advance(){
+   if(phrases.length>1)current=(current+1+Math.floor(Math.random()*(phrases.length-1)))%phrases.length;
+   paint(true);
+  }
+  function stop(){
+   if(timer!==null)clearInterval(timer);
+   timer=null;play.textContent="Play";play.setAttribute("aria-pressed","false");display.setAttribute("aria-live","polite");
+  }
+  next.addEventListener("click",advance);
+  play.addEventListener("click",()=>{
+   if(timer!==null){stop();return;}
+   play.textContent="Pause";play.setAttribute("aria-pressed","true");display.setAttribute("aria-live","off");advance();
+   timer=setInterval(()=>{if(!wall.open||!wall.isConnected||!wall.getClientRects().length||document.hidden){stop();return;}advance();},3600);
+  });
+  wall.addEventListener("toggle",()=>{if(!wall.open)stop();});
+  paint();
+  long.prepend(wall);
+ }
  if(question.sourceHref || question.studyHref){
   const sources=document.createElement("p");sources.className="sources policy-source";
   for(const [url,label] of [[question.sourceHref,question.sourceLabel||"Official source"],[question.studyHref,"Further study"]]){
