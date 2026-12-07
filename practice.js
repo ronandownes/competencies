@@ -198,6 +198,7 @@ function prepareAnswer(card, question) {
     <span class="audio-row" data-audio-kind="speech"><button type="button" data-action="listen" aria-label="Play answer" title="Play answer">Play</button><button type="button" data-action="listen-headings" aria-label="Play headings" title="Play headings">▶ ≡</button><button type="button" data-action="pause-listening" hidden>Pause</button><button type="button" data-action="continue-listening" hidden>Play</button><button type="button" data-action="stop-listening" disabled>Stop</button></span>
     <label class="practice-speed">Speed <select class="card-audio-speed" aria-label="Playback speed"><option value=".5">0.5×</option><option value=".75">0.75×</option><option value="1">1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select></label>
     <button type="button" class="record-toggle" id="${recordId}" data-action="record" aria-label="Record" title="Record">Record</button>
+    <span class="mic-meter" aria-hidden="true" hidden title="Live microphone level"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
    </div>
    <div class="recording-panel" id="${audioId}"><div class="recording-takes" aria-label="Recorded answers"></div><p class="recording-status" role="status"></p></div>
    <div class="toolbar practice-secondary" role="group" aria-label="Practice status and full screen">
@@ -660,6 +661,8 @@ function setRecordButton(button, recording) {
  if (!button) return;
  const label = recording ? "Stop recording" : "Record";
  button.dataset.recording = String(recording);
+ const meter=button.parentElement?.querySelector(".mic-meter");
+ if(meter){meter.hidden=!recording;if(!recording){meter.classList.remove("meter-unavailable");for(const bar of meter.children)bar.style.setProperty("--level",".16");}}
  button.textContent = recording ? "Stop rec" : "Record";
  button.setAttribute("aria-label", label);
  button.title = label;
@@ -708,6 +711,66 @@ function showTakes(container,questionId) {
  }
  syncAudioControls();
 }
+// Visualise the real microphone input without adding any sound to the speakers.
+function createMicrophoneMeter(button){
+ const meter=button.parentElement?.querySelector(".mic-meter");
+ if(!meter)return {connect(){},stop(){}};
+ const bars=Array.from(meter.children);
+ const AudioCtx=window.AudioContext||window.webkitAudioContext;
+ let context=null,source=null,analyser=null,frame=0,stopped=false,lastSample=0;
+ let history=bars.map(()=>.16);
+ const reduceMotion=window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches;
+ const unavailable=()=>{
+  if(stopped)return;
+  meter.classList.add("meter-unavailable");
+  meter.title="Recording is active; live microphone level is unavailable";
+ };
+ const stop=()=>{
+  if(stopped)return;
+  stopped=true;
+  if(frame)cancelAnimationFrame(frame);
+  try{source?.disconnect();}catch{}
+  try{analyser?.disconnect();}catch{}
+  if(context&&context.state!=="closed")context.close().catch(()=>{});
+  meter.classList.remove("meter-unavailable");
+  meter.title="Live microphone level";
+  for(const bar of bars)bar.style.setProperty("--level",".16");
+ };
+ // Create the context on the Record click, before the asynchronous microphone permission prompt.
+ try{
+  if(AudioCtx){
+   context=new AudioCtx();
+   context.resume().catch(()=>{});
+  }else unavailable();
+ }catch{unavailable();}
+ function connect(stream){
+  if(stopped||!context){unavailable();return;}
+  try{
+   source=context.createMediaStreamSource(stream);
+   analyser=context.createAnalyser();
+   analyser.fftSize=1024;
+   source.connect(analyser);
+   const samples=new Float32Array(analyser.fftSize);
+   const tick=now=>{
+    if(stopped)return;
+    if(context.state==="running"&&now-lastSample>=(reduceMotion?110:52)){
+     lastSample=now;
+     analyser.getFloatTimeDomainData(samples);
+     let sum=0;for(const value of samples)sum+=value*value;
+     const rms=Math.sqrt(sum/samples.length);
+     const db=20*Math.log10(Math.max(rms,1e-7));
+     const level=Math.max(.16,Math.min(1,.16+.84*(db+55)/37));
+     history.push(level);history.shift();
+     bars.forEach((bar,n)=>bar.style.setProperty("--level",history[n].toFixed(3)));
+    }
+    frame=requestAnimationFrame(tick);
+   };
+   context.resume().then(()=>{if(!stopped){meter.classList.remove("meter-unavailable");meter.title="Live microphone level";}}).catch(unavailable);
+   frame=requestAnimationFrame(tick);
+  }catch{unavailable();}
+ }
+ return {connect,stop};
+}
 async function recordToggle(buttonId,panelId,questionId) {
  const button=document.getElementById(buttonId);
  if(activeRecorder?.state==="recording") {
@@ -725,13 +788,15 @@ async function recordToggle(buttonId,panelId,questionId) {
  pauseListening();
  requestingMicrophone=true;
  let localStream;
+ const liveMeter=createMicrophoneMeter(button);
  try {
   localStream=await navigator.mediaDevices.getUserMedia({audio:true});
-  if(!button.isConnected){localStream.getTracks().forEach(track=>track.stop());return;}
+  if(!button.isConnected){liveMeter.stop();localStream.getTracks().forEach(track=>track.stop());return;}
   const captured=[];
   const mediaRecorder=new MediaRecorder(localStream);
   mediaRecorder.ondataavailable=event=>{if(event.data.size)captured.push(event.data);};
   mediaRecorder.onstop=async()=>{
+   liveMeter.stop();
    localStream.getTracks().forEach(track=>track.stop());
    if(activeRecorder===mediaRecorder){activeRecorder=null;activeRecordingQuestion=null;}
    setRecordButton(document.getElementById(buttonId),false);
@@ -748,12 +813,15 @@ async function recordToggle(buttonId,panelId,questionId) {
     if(activeRecordingQuestion!==questionId)recordingStatus(questionId,"This take is available only until you close or reload this page.");
    }
   };
+  mediaRecorder.addEventListener("error",()=>{liveMeter.stop();});
   mediaRecorder.start();
   activeRecorder=mediaRecorder;
   activeRecordingQuestion=questionId;
   setRecordButton(button,true);
-  recordingStatus(questionId,"Recording… press the red stop square when you’re done.");
+  liveMeter.connect(localStream);
+  recordingStatus(questionId,"Recording…");
  } catch {
+  liveMeter.stop();
   localStream?.getTracks().forEach(track=>track.stop());
   recordingStatus(questionId,"The microphone could not start.");
  } finally {

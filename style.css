@@ -227,3 +227,9 @@ body.audio-dock-open footer{padding-bottom:65px}
 #question-area .cue-domain{font-size:10px;font-weight:500;line-height:1.15;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:105px}
 #question-area .question-toggle .chevron{flex:none}
 @media(max-width:620px){#question-area .cue-domain{font-size:9px;max-width:84px}#question-area .question-toggle .question-meta{gap:4px}#question-area .question-toggle{gap:4px;padding-inline:7px}}
+
+/* Tiny live microphone waveform: 1 cm wide, no extra vertical row. */
+.audio-workbench .mic-meter:not([hidden]){display:inline-flex;flex:0 0 36px;width:36px;height:20px;align-items:center;justify-content:center;gap:2px;box-sizing:border-box}
+.mic-meter i{display:block;width:3px;height:17px;border-radius:3px;background:#c51d2d;transform:scaleY(var(--level,.16));transform-origin:center;flex:none;transition:transform 55ms linear}
+.mic-meter.meter-unavailable i{background:var(--muted)}
+@media(prefers-reduced-motion:reduce){.mic-meter i{transition:none}}
