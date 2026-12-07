@@ -1,0 +1,73 @@
+cue: Dimensions
+question: What are the four TY Student Dimensions, and how would you use student voice when planning TY Maths?
+domain: Curriculum and Planning
+position: 2
+created_at: "2026-12-07"
+answer:
+  - >-
+    The four Student Dimensions guide how I’d plan TY. Personal Growth means building confidence and taking responsibility.
+    Being a Learner means using feedback and becoming more independent. Civic and Community Engagement means contributing to school or community life.
+    Career Exploration connects students’ interests with first-hand experience of work.
+  - >-
+    In TY Maths I’d ask, “What school issue could we investigate with data?”
+    If students chose food waste, they could compare leftovers per meal and recommend a change to the canteen team.
+    Afterwards I’d ask, “What can you do now that you needed help with before?” I’d use their answers to plan the next module.
+headings:
+  - heading: Personal Growth
+    recall: Build confidence, look after wellbeing and take responsibility for decisions.
+  - heading: Being a Learner
+    recall: Set a learning goal, try different strategies and use feedback to work more independently.
+  - heading: Civic and Community Engagement
+    recall: Work with others to make a difference in the school or wider community.
+  - heading: Career Exploration
+    recall: Explore how your interests and strengths fit different pathways and learn from first-hand experience of work.
+mediumAnswer:
+  - >-
+    The four Student Dimensions guide what we plan for students across TY.
+    Personal Growth includes confidence, wellbeing and taking responsibility.
+    Being a Learner is about setting goals, using feedback and becoming more independent.
+    Civic and Community Engagement gives students a chance to act on an issue they care about.
+    Career Exploration helps them connect their strengths and interests with possible pathways, including through work placement.
+  - >-
+    Before planning a maths project, I’d ask students what they’d like to get better at and what problem in school they’d like to investigate.
+    If they chose food waste, they could compare leftovers per meal across the week and present one recommendation to the canteen team.
+    They could also ask the canteen manager how those figures affect what gets ordered.
+  - >-
+    Afterwards I’d ask each student to choose a graph for their TY portfolio and explain one decision they made for themselves.
+    If they could draw the graph but needed help interpreting it, I’d start the next module with that.
+longAnswer:
+  - >-
+    In planning I’d distinguish the student experience from the developmental indicator.
+    Presenting a recommendation to the canteen team is an experience I can organise.
+    A student who previously needed prompting and can now explain their graph independently is showing growth.
+  - >-
+    I’d start with a short student-voice form. I’d ask what students want to feel more confident doing, how they tackle unfamiliar maths,
+    what local issue they want to investigate and whose work they are curious about.
+    I’d bring their suggestions back to the class and agree a project and an audience with them.
+  - >-
+    Suppose the class chose food waste. Monday might have the most leftovers simply because more meals were served.
+    How could we compare days fairly? Students could calculate grams of leftovers per meal, graph the results and discuss a change with the canteen team.
+    Speaking to the manager about ordering food would also show how someone uses these calculations at work.
+  - >-
+    For their TY portfolio, students could keep the graph and explain what they did independently, where feedback helped and what they would try next.
+    I’d review those reflections with the TY team and tell the class which suggestion we were taking into the next module.
+documentSummary:
+  - heading: Personal Growth
+    points:
+      - Students build confidence, care for their wellbeing and take responsibility for their choices.
+      - What would you like to feel more confident doing by the end of TY?
+  - heading: Being a Learner
+    points:
+      - Students set goals, try strategies and use feedback to become more independent.
+      - When a maths problem is unfamiliar, what helps you make a start?
+  - heading: Civic and Community Engagement
+    points:
+      - Students work with others to improve something that matters to their school or community.
+      - What issue in our school or community would you like us to investigate with data?
+  - heading: Career Exploration
+    points:
+      - Students explore where their interests and strengths might lead through work experience and conversations with people in different roles.
+      - Whose working day would you like to see, and what would you ask them about how they use maths?
+sourceLabel: Oide Student Dimensions poster (English page)
+sourceHref: https://oide.ie/wp-content/uploads/2023/09/Student-Dimensions-poster-2.pdf#page=1
+studyHref: https://curriculumonline.ie/getmedia/5849acbf-0326-487a-beec-3db6b5878470/TY-Programme-Statement-ENG-INT.pdf#page=12
