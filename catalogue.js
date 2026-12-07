@@ -7,6 +7,22 @@ const domains = document.getElementById("domain-picker");
 const postsPanel = document.getElementById("posts-panel");
 const toolsMenu = document.getElementById("lookup-tools");
 const sort = document.getElementById("sort-cues");
+// Show frequently used settings directly on wide screens; retain the compact More menu on smaller screens.
+const wideSettings=window.matchMedia("(min-width: 1200px)");
+const visibleSettings=document.getElementById("visible-settings");
+const settingsLabels=[document.getElementById("sort-label"),document.getElementById("default-mode-label")];
+function arrangeHeaderSettings(){
+  const showDirect=wideSettings.matches;
+  const destination=showDirect?visibleSettings:toolsMenu.querySelector(".lookup-menu");
+  for(const label of settingsLabels)destination.append(label);
+  visibleSettings.hidden=!showDirect;
+  toolsMenu.hidden=showDirect;
+  toolsMenu.open=false;
+}
+if(wideSettings.addEventListener)wideSettings.addEventListener("change",arrangeHeaderSettings);
+else wideSettings.addListener(arrangeHeaderSettings);
+arrangeHeaderSettings();
+
 const domainNames = new Map([
   ["Assessment and Feedback", "Assessment"],
   ["Classroom Management and Relationships", "Classroom"],

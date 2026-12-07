@@ -22,13 +22,14 @@
       <input id="practice-search" type="search" placeholder="Search cues…" autocomplete="off" spellcheck="false" aria-controls="question-area">
       <div id="quick-practice" class="quick-practice" hidden role="group" aria-label="Quick practice controls"><label class="visually-hidden" for="quick-mode">Current answer mode</label><select id="quick-mode"><option value="full">Short</option><option value="medium">Medium</option><option value="long">Long notes</option><option value="summary">Summary</option><option value="headings">Headings</option><option value="blank">Blank</option><option value="sentences">Sentence steps</option><option value="heading-steps">Heading steps</option></select><button id="quick-prev" type="button" title="Previous" aria-label="Previous step" hidden>‹</button><button id="quick-next" type="button" hidden>Next</button><button id="quick-reset" type="button" title="Start over" aria-label="Start over" hidden>↺</button></div>
       <div class="display-controls">
+        <div id="visible-settings" class="visible-settings" hidden aria-label="Practice settings"></div>
         <details id="lookup-tools"><summary>More</summary>
           <div class="lookup-menu">
-            <label id="sort-label" class="open-answer-mode">Sort cues
-              <select id="sort-cues"><option value="az">A–Z</option><option value="recent">Recently added</option></select>
+            <label id="sort-label" class="open-answer-mode"><span class="setting-label">Sort</span>
+              <select id="sort-cues" aria-label="Sort cues" title="Sort cues"><option value="az">A–Z</option><option value="recent">Recent</option></select>
             </label>
-            <label class="open-answer-mode">Open answers in
-              <select id="default-answer-mode">
+            <label id="default-mode-label" class="open-answer-mode"><span class="setting-label">Open in</span>
+              <select id="default-answer-mode" aria-label="Default opening answer mode" title="Default opening answer mode">
                 <option value="full">Short</option><option value="medium">Medium</option><option value="long">Long notes</option><option value="summary">Summary</option><option value="headings">Headings</option><option value="blank">Blank</option><option value="sentences">Sentence steps</option><option value="heading-steps">Heading steps</option>
               </select>
             </label>

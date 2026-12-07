@@ -233,3 +233,13 @@ body.audio-dock-open footer{padding-bottom:65px}
 .mic-meter i{display:block;width:3px;height:17px;border-radius:3px;background:#c51d2d;transform:scaleY(var(--level,.16));transform-origin:center;flex:none;transition:transform 55ms linear}
 .mic-meter.meter-unavailable i{background:var(--muted)}
 @media(prefers-reduced-motion:reduce){.mic-meter i{transition:none}}
+
+/* Expose the two existing More settings in the available desktop header space. */
+.visible-settings:not([hidden]){display:inline-flex;align-items:center;gap:4px;flex:none;white-space:nowrap}
+.visible-settings .open-answer-mode{gap:3px;margin:0;font-size:11px}
+.visible-settings .setting-label{font-size:10px;color:var(--muted)}
+.visible-settings select{height:30px;font:inherit;font-size:12px;padding:3px 4px;max-width:101px;border-radius:5px}
+.visible-settings #sort-cues{width:63px}
+.visible-settings #default-answer-mode{width:101px}
+@media(min-width:1200px){.lookup-row{gap:4px;flex-wrap:wrap}.lookup-row #practice-search{flex:1 1 95px;width:110px;min-width:70px;max-width:175px}.lookup-row .display-controls{gap:5px}.lookup-row .view-switch button{padding-inline:9px}.site-title{margin-right:3px}.quick-practice select{width:100px;max-width:100px}.lookup-row .fullscreen-toggle{white-space:nowrap;padding-inline:7px}.visible-settings .setting-label{display:none}}
+@media print{.visible-settings{display:none!important}}

@@ -179,7 +179,7 @@ function prepareAnswer(card, question) {
  const recordId = question.id + "-record";
  const audioId = question.id + "-recording";
  panel.innerHTML = `
-   <div class="question-heading"><p class="full-question"></p><a class="edit-card" target="_blank" rel="noopener">Edit in GitHub</a></div>
+   <div class="question-heading"><p class="full-question"></p><a class="edit-card" target="_blank" rel="noopener">GitHub</a></div>
    <div class="toolbar practice-modes" role="group" aria-label="Answer practice">
     <button type="button" data-mode="full">Short</button><button type="button" data-mode="medium">Medium</button><button type="button" data-mode="long">Long notes</button><button type="button" data-mode="summary">Summary</button><button type="button" data-mode="headings">Headings</button><button type="button" data-mode="blank">Blank</button><button type="button" data-mode="sentences">Sentence steps</button><button type="button" data-mode="heading-steps">Heading steps</button>
    </div>
@@ -211,8 +211,8 @@ function prepareAnswer(card, question) {
  panel.querySelector(".full-question").textContent = question.question;
  const domain=document.createElement("p");domain.className="sources";domain.style.margin="0 0 12px";domain.textContent="Domain: "+question.domain;panel.querySelector(".question-heading").after(domain);
  const edit = panel.querySelector(".edit-card");
- edit.href = "https://github.com/ronandownes/competencies/edit/main/_data/cards/" + encodeURIComponent(question.id) + ".yml";
- edit.setAttribute("aria-label", "Edit " + question.cue + " in GitHub");
+ edit.href = "https://github.com/ronandownes/competencies/blob/main/_data/cards/" + encodeURIComponent(question.id) + ".yml";
+ edit.setAttribute("aria-label", "View " + question.cue + " on GitHub");
  if (question.schoolNote) {
   const note=document.createElement("p");
   note.className="sources";
