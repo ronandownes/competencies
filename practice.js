@@ -466,6 +466,19 @@ function recordingStatus(questionId, message) {
  const status=document.getElementById(questionId+"-recording")?.querySelector(".recording-status");
  if(status) status.textContent=message;
 }
+function downloadTake(take,questionId,number) {
+ const type=(take.blob.type||"").toLowerCase();
+ const extension=type.includes("mp4")||type.includes("aac")?"m4a":type.includes("ogg")?"ogg":type.includes("wav")?"wav":type.includes("mpeg")?"mp3":"webm";
+ const cue=(questionById.get(questionId)?.cue||questionId).normalize("NFD").replace(/\p{M}/gu,"").replace(/[^a-zA-Z0-9_-]+/g,"-").replace(/^-+|-+$/g,"")||"Competency";
+ const stamp=new Date(take.createdAt).toISOString().slice(0,19).replace(/:/g,"-").replace("T","_");
+ const url=take.url??(take.url=URL.createObjectURL(take.blob));
+ const link=document.createElement("a");
+ link.href=url;
+ link.download=cue+"-Take-"+number+"-"+stamp+"."+extension;
+ document.body.append(link);
+ link.click();
+ link.remove();
+}
 function showTakes(container,questionId) {
  if(!container)return;
  for(const [index,take] of (recordings.get(questionId)||[]).entries()){
@@ -475,12 +488,14 @@ function showTakes(container,questionId) {
    row=document.createElement("div");
    row.className="recording-take";
    row.dataset.takeId=take.id;row.dataset.audioKind="take";
-   row.innerHTML='<span></span><button type="button" data-action="play-take">Play</button><button type="button" data-action="pause-listening" hidden>Pause</button><button type="button" data-action="continue-listening" hidden>Continue</button><button type="button" data-action="stop-listening" hidden>Stop</button>';
+   row.innerHTML='<span></span><button type="button" data-action="play-take">Play</button><button type="button" data-action="download-take">Download audio</button><button type="button" data-action="pause-listening" hidden>Pause</button><button type="button" data-action="continue-listening" hidden>Continue</button><button type="button" data-action="stop-listening" hidden>Stop</button>';
    row.querySelector('[data-action="play-take"]').addEventListener("click",event=>playTake(take,questionId,event.currentTarget));
+   row.querySelector('[data-action="download-take"]').addEventListener("click",()=>downloadTake(take,questionId,(recordings.get(questionId)||[]).findIndex(item=>item.id===take.id)+1));
    bindAudioControls(row);
   }
   row.querySelector("span").textContent="Take "+number;
   row.querySelector('[data-action="play-take"]').setAttribute("aria-label","Play take "+number);
+  row.querySelector('[data-action="download-take"]').setAttribute("aria-label","Download audio for take "+number);
   if(container.children[index]!==row)container.insertBefore(row,container.children[index]||null);
  }
  syncAudioControls();
