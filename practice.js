@@ -188,15 +188,18 @@ function prepareAnswer(card, question) {
     </div>
     <ol class="step-list"></ol>
    </section>
+   <div class="audio-workbench" role="group" aria-label="Playback, recording and downloads" tabindex="0">
    <div class="toolbar practice-actions" role="group" aria-label="Audio and recording">
     <span class="audio-row" data-audio-kind="speech"><button type="button" data-action="listen" aria-label="Play answer" title="Play answer">Play</button><button type="button" data-action="listen-headings" aria-label="Play headings" title="Play headings">▶ ≡</button><button type="button" data-action="pause-listening" hidden>Pause</button><button type="button" data-action="continue-listening" hidden>Play</button><button type="button" data-action="stop-listening" disabled>Stop</button></span>
     <label class="practice-speed">Speed <select class="card-audio-speed" aria-label="Playback speed"><option value=".5">0.5×</option><option value=".75">0.75×</option><option value="1">1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select></label>
-    <span class="spacer"></span>
-    <button type="button" class="record-toggle" id="${recordId}" data-action="record" aria-label="Record" title="Record"></button>
+    <button type="button" class="record-toggle" id="${recordId}" data-action="record" aria-label="Record" title="Record">Record</button>
+   </div>
+   <div class="recording-panel" id="${audioId}"><div class="recording-takes" aria-label="Recorded answers"></div><p class="recording-status" role="status"></p></div>
+   <div class="toolbar practice-secondary" role="group" aria-label="Practice status and full screen">
     <button type="button" data-action="practised">Mark practised</button>
     <button type="button" class="fullscreen-toggle" data-action="question-fullscreen">Full screen question</button>
    </div>
-   <div class="recording-panel" id="${audioId}"><p class="recording-status" role="status"></p><div class="recording-takes" aria-label="Recorded takes"></div></div>
+   </div>
   `;
  card.querySelector('[data-action="question-fullscreen"]').addEventListener("click", event => toggleQuestionScreen(card, event.currentTarget));
  panel.querySelector(".full-question").textContent = question.question;
@@ -470,9 +473,10 @@ function syncAudioControls() {
  if(dock){
   dock.hidden=!p;
   document.body.classList.toggle("audio-dock-open",!!p);
-  const title=p&&(questionById.get(p.questionId)?.cue||"Practice audio");
-  const mode=p?.kind==="take"?"Recording":({headings:"Headings",medium:"Medium",long:"Long notes",summary:"Summary",answer:"Short"})[p?.mode]||"Answer";
-  dock.querySelector("#audio-caption").textContent=p?title+" · "+mode+(activePlayback?" · Playing":" · Paused"):"";
+  const number=p?.kind==="take"?(recordings.get(p.questionId)||[]).findIndex(take=>take.id===p.takeId)+1:0;
+  const title=p&&recordingLabel(p.questionId,number);
+  const mode=p?.kind==="take"?"":({headings:"Headings",medium:"Medium",long:"Long notes",summary:"Summary",answer:"Short"})[p?.mode]||"Answer";
+  dock.querySelector("#audio-caption").textContent=p?[title,mode,activePlayback?"Playing":"Paused"].filter(Boolean).join(" · "):"";
  }
  for(const group of document.querySelectorAll('#audio-dock,[data-audio-kind]')){
   const id=group.closest(".card")?.id;
@@ -483,7 +487,7 @@ function syncAudioControls() {
   group.querySelector('[data-action="continue-listening"]').hidden=speechRow||takeRow||!paused;
   const stop=group.querySelector('[data-action="stop-listening"]');
   stop.hidden=group===dock&&!(playing||paused);
-  stop.disabled=!(playing||paused);
+  stop.disabled=speechRow?!(p&&p.questionId===id):!(playing||paused);
   if(speechRow){
    const selected=speechModeForPanel(group.closest(".answer"));
    for(const [action,mode,label] of [["listen",selected,"answer"],["listen-headings","headings","headings"]]){
@@ -496,8 +500,10 @@ function syncAudioControls() {
    }
   }else if(takeRow){
    const button=group.querySelector('[data-action="play-take"]');
-   button.textContent=playing?"Pause":paused?"Resume":"Play";
-   button.setAttribute("aria-label",button.textContent+" "+group.querySelector("span").textContent);
+   const name=group.querySelector(".recording-name").textContent;
+   const action=playing?"Pause":paused?"Resume":"Play";
+   button.textContent=playing?"❚❚":"▶";
+   button.setAttribute("aria-label",action+" "+name);button.title=action+" "+name;
   }
  }
 }
@@ -649,12 +655,17 @@ function setRecordButton(button, recording) {
  if (!button) return;
  const label = recording ? "Stop recording" : "Record";
  button.dataset.recording = String(recording);
+ button.textContent = recording ? "Stop rec" : "Record";
  button.setAttribute("aria-label", label);
  button.title = label;
 }
 function recordingStatus(questionId, message) {
  const status=document.getElementById(questionId+"-recording")?.querySelector(".recording-status");
  if(status) status.textContent=message;
+}
+function recordingLabel(questionId,number) {
+ const cue=questionById.get(questionId)?.cue||questionId;
+ return Number.isInteger(number)&&number>0?cue+" "+number:cue;
 }
 function downloadTake(take,questionId,number) {
  const type=(take.blob.type||"").toLowerCase();
@@ -677,14 +688,17 @@ function showTakes(container,questionId) {
    row=document.createElement("div");
    row.className="recording-take";
    row.dataset.takeId=take.id;row.dataset.audioKind="take";
-   row.innerHTML='<span></span><button type="button" data-action="play-take">Play</button><button type="button" data-action="stop-listening" disabled>Stop</button><button type="button" data-action="download-take">Download</button><button type="button" data-action="pause-listening" hidden>Pause</button><button type="button" data-action="continue-listening" hidden>Continue</button>';
+   row.innerHTML='<span class="recording-name"></span><button type="button" data-action="play-take" title="Play">▶</button><button type="button" data-action="stop-listening" title="Stop" disabled>■</button><button type="button" data-action="download-take" title="Download audio">↓</button><button type="button" data-action="pause-listening" hidden>Pause</button><button type="button" data-action="continue-listening" hidden>Continue</button>';
    row.querySelector('[data-action="play-take"]').addEventListener("click",event=>playTake(take,questionId,event.currentTarget));
    row.querySelector('[data-action="download-take"]').addEventListener("click",()=>downloadTake(take,questionId,(recordings.get(questionId)||[]).findIndex(item=>item.id===take.id)+1));
    bindAudioControls(row);
   }
-  row.querySelector("span").textContent="Take "+number;
-  row.querySelector('[data-action="play-take"]').setAttribute("aria-label","Play take "+number);
-  row.querySelector('[data-action="download-take"]').setAttribute("aria-label","Download audio for take "+number);
+  const name=recordingLabel(questionId,number);
+  row.querySelector(".recording-name").textContent=name;
+  const download=row.querySelector('[data-action="download-take"]');
+  download.setAttribute("aria-label","Download "+name);download.title="Download "+name;
+  const stop=row.querySelector('[data-action="stop-listening"]');
+  stop.setAttribute("aria-label","Stop "+name);stop.title="Stop "+name;
   if(container.children[index]!==row)container.insertBefore(row,container.children[index]||null);
  }
  syncAudioControls();

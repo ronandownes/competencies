@@ -6,7 +6,7 @@ The first card is [How do you avoid bullying?](_data/cards/bullying.yml), under 
 
 ## Adding a card
 
-Keep one YAML file per chosen question in `_data/cards/`. The filename is its permanent ID. The fields follow the original Interview bank, including `cue`, `question`, `domain`, `answer`, `headings`, `longAnswer` and `sourceHref`. Jekyll builds the question bank from these files.
+Keep one YAML file per chosen question in `_data/cards/`. The filename is its permanent ID. Each card must have exactly one keyword as its `cue` (for example, `Bullying`, not `Preventing bullying`). The complete question belongs in `question`. Recorded answers use that single keyword plus a sequential number, both on screen and in downloaded filenames (for example, `Bullying 1.webm`). The fields follow the original Interview bank, including `cue`, `question`, `domain`, `answer`, `headings`, `longAnswer` and `sourceHref`. Jekyll builds the question bank from these files.
 
 ## Adding a teaching post
 
