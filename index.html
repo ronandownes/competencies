@@ -24,7 +24,14 @@ layout: null
       </div>
       <label id="search-label" for="practice-search" class="visually-hidden">Search by the start of a cue</label>
       <input id="practice-search" type="search" placeholder="Search cues…" autocomplete="off" spellcheck="false" aria-controls="question-area">
-      <div id="quick-practice" class="quick-practice" hidden role="group" aria-label="Quick practice controls"><label class="visually-hidden" for="quick-mode">Current answer mode</label><select id="quick-mode"><option value="full">Short</option><option value="medium">Medium</option><option value="long">Long notes</option><option value="summary">Summary</option><option value="headings">Headings</option><option value="blank">Blank</option><option value="sentences">Sentence steps</option><option value="heading-steps">Heading steps</option></select><button id="quick-prev" type="button" title="Previous" aria-label="Previous step" hidden>‹</button><button id="quick-next" type="button" hidden>Next</button><button id="quick-reset" type="button" title="Start over" aria-label="Start over" hidden>↺</button></div>
+      <div id="quick-practice" class="quick-practice" hidden role="group" aria-label="Quick practice controls">
+        <div class="quick-mode-switch">
+          <button id="quick-advance" type="button"></button>
+          <label class="quick-picker" title="Choose study mode"><span class="visually-hidden">Choose study mode</span><select id="quick-mode"></select></label>
+        </div>
+        <button id="quick-prev" type="button" title="Previous step" aria-label="Previous step" hidden>‹</button>
+        <button id="quick-reset" type="button" title="Start over" aria-label="Start over" hidden>↺</button>
+      </div>
       <div class="display-controls">
         <div id="visible-settings" class="visible-settings" hidden aria-label="Practice settings"></div>
         <details id="lookup-tools"><summary>More</summary>
@@ -34,7 +41,13 @@ layout: null
             </label>
             <label id="default-mode-label" class="open-answer-mode"><span class="setting-label">Open in</span>
               <select id="default-answer-mode" aria-label="Default opening answer mode" title="Default opening answer mode">
-                <option value="full">Short</option><option value="medium">Medium</option><option value="long">Long notes</option><option value="summary">Summary</option><option value="headings">Headings</option><option value="blank">Blank</option><option value="sentences">Sentence steps</option><option value="heading-steps">Heading steps</option>
+                <option value="headings">Headings</option>
+                <option value="sentences">Sentences</option>
+                <option value="medium">Medium</option>
+                <option value="paragraphs">Paragraphs</option>
+                <option value="long">Long notes</option>
+                <option value="summary">Summary</option>
+                <option value="blank">Blank</option>
               </select>
             </label>
           </div>

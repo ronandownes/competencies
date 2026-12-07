@@ -73,56 +73,76 @@ function practiceStatus(id) {
  try { return localStorage.getItem("competencies-status-" + id) || "Answer ready"; }
  catch { return "Answer ready"; }
 }
-const recallModes=["full","medium","long","summary","headings","blank","sentences","heading-steps"];
-let defaultRecallMode="full";
-try{const saved=localStorage.getItem("competencies-default-answer-mode");if(recallModes.includes(saved))defaultRecallMode=saved;}catch{}
 const defaultModeSelect=document.getElementById("default-answer-mode");
+const recallModes = new Map(Array.from(defaultModeSelect.options, option => [option.value, option.text]));
+const stepUnits = {headings: "heading", sentences: "sentence", medium: "paragraph"};
+let defaultRecallMode = "headings";
+try {
+ const saved = localStorage.getItem("competencies-default-answer-mode");
+ if (recallModes.has(saved)) defaultRecallMode = saved;
+} catch {}
 defaultModeSelect.value=defaultRecallMode;
 defaultModeSelect.addEventListener("change",()=>{
- const mode=defaultModeSelect.value;if(!recallModes.includes(mode))return;
+ const mode=defaultModeSelect.value;if(!recallModes.has(mode))return;
  defaultRecallMode=mode;
  try{localStorage.setItem("competencies-default-answer-mode",mode);}catch{}
  for(const panel of document.querySelectorAll(".answer:not([hidden])")) {
-  if(panel.querySelector('[data-mode="full"]:not([hidden])'))displayRecallMode(panel,mode);
+  if(panel.querySelector('[data-mode]:not([hidden])'))displayRecallMode(panel,mode);
  }
 });
 
 function openPracticePanel(){return document.querySelector('.card .answer:not([hidden])');}
 const quickPractice=document.getElementById("quick-practice"),quickMode=document.getElementById("quick-mode");
-const quickPrev=document.getElementById("quick-prev"),quickNext=document.getElementById("quick-next"),quickReset=document.getElementById("quick-reset");
+const quickPrev=document.getElementById("quick-prev"),quickAdvance=document.getElementById("quick-advance"),quickReset=document.getElementById("quick-reset");
+for (const [mode, label] of recallModes) quickMode.add(new Option(label, mode));
 function quickTargets(panel){
  if(!panel)return {};
  const mode=panel.dataset.recallMode;
- if(mode==="sentences"||mode==="heading-steps")return {prev:panel.querySelector(".step-prev"),next:panel.querySelector(".step-next"),reset:panel.querySelector(".step-reset")};
- if(mode==="blank")return {next:panel.querySelector(".blank-next"),reset:panel.querySelector(".blank-reset")};
- return {};
+ const button=panel.querySelector('[data-mode="'+mode+'"]');
+ if(stepUnits[mode])return {advance:button,prev:panel.querySelector(".step-prev"),reset:panel.querySelector(".step-reset")};
+ if(mode==="blank")return {advance:panel.querySelector(".blank-next"),reset:panel.querySelector(".blank-reset")};
+ return {advance:button};
 }
 function syncQuickPractice(panel=openPracticePanel()){
  const open=openPracticePanel();
- if(!open){quickPractice.hidden=true;return;}
+ if(!open?.dataset.recallMode){quickPractice.hidden=true;return;}
  if(panel&&panel!==open)return;
  panel=open;
  quickPractice.hidden=false;
- const selected=panel.dataset.recallMode||"full";
+ const selected=panel.dataset.recallMode;
  for(const opt of quickMode.options){
   const button=panel.querySelector('[data-mode="'+opt.value+'"]');
   opt.hidden=!button||button.hidden;opt.disabled=opt.hidden;
  }
  quickMode.value=selected;
  const targets=quickTargets(panel);
- for(const [button,target] of [[quickPrev,targets.prev],[quickNext,targets.next],[quickReset,targets.reset]]){
+ quickAdvance.textContent=recallModes.get(selected);
+ quickAdvance.title=selected==="blank"?targets.advance.textContent:targets.advance.title;
+ if(panel.querySelector(".answer-text:not([hidden])"))quickAdvance.title="Read from the beginning";
+ quickAdvance.disabled=targets.advance.disabled;
+ for(const [button,target] of [[quickPrev,targets.prev],[quickReset,targets.reset]]){
   button.hidden=!target||target.hidden;
   button.disabled=!!target?.disabled;
  }
- quickNext.textContent=targets.next?.textContent?.startsWith("Show")?"Show":"Next";
 }
-quickMode.addEventListener("change",()=>{const panel=openPracticePanel();if(panel)displayRecallMode(panel,quickMode.value);});
-for(const [button,key] of [[quickPrev,"prev"],[quickNext,"next"],[quickReset,"reset"]]){
+quickMode.addEventListener("change",()=>{
+ const panel=openPracticePanel();
+ if(!panel)return;
+ displayRecallMode(panel,quickMode.value);
+ panel.querySelector(".practice-modes").scrollIntoView({block:"nearest"});
+});
+quickAdvance.addEventListener("click",()=>{
+ const panel=openPracticePanel();
+ const reading=panel?.querySelector(".answer-text:not([hidden])");
+ if(reading)reading.scrollIntoView({block:"start"});
+ else quickTargets(panel).advance?.click();
+});
+for(const [button,key] of [[quickPrev,"prev"],[quickReset,"reset"]]){
  button.addEventListener("click",()=>quickTargets(openPracticePanel())[key]?.click());
 }
 function speechModeForPanel(panel){
  const view=panel?.dataset.recallMode;
- if(view==="headings"||view==="heading-steps")return "headings";
+ if(view==="headings")return "headings";
  if(["medium","long","summary"].includes(view))return view;
  return "answer";
 }
@@ -171,10 +191,10 @@ function makeQuestionCard(question) {
    if (previous && previous !== toggle) previous.click();
    if (!panel.hasChildNodes()) prepareAnswer(card, question);
    panel.querySelector(".full-question").textContent = question.question;
-   if (!question.promptOnly) displayRecallMode(panel, defaultRecallMode);
   }
   panel.hidden = !opening;
   toggle.setAttribute("aria-expanded", String(opening));
+  if (opening && !question.promptOnly) displayRecallMode(panel, defaultRecallMode);
   syncQuickPractice();
   if (!opening) {
    if (activePlayback?.questionId === question.id) pauseListening();
@@ -182,6 +202,20 @@ function makeQuestionCard(question) {
   }
  });
  return card;
+}
+
+function appendAnswerLine(element, line, phrases = []) {
+ if (typeof line !== "string") {
+  const lead = document.createElement("strong");
+  lead.textContent = line.lead;
+  element.append(lead, " " + line.text);
+ } else if (phrases.includes(line.replace(/\.$/, ""))) {
+  const strong = document.createElement("strong");
+  strong.textContent = line;
+  element.append(strong);
+ } else {
+  element.append(line);
+ }
 }
 
 function renderAnswer(container, blocks, phrases = []) {
@@ -203,17 +237,7 @@ function renderAnswer(container, blocks, phrases = []) {
   for (const line of blockLines(block)) {
    const element = document.createElement(parent.tagName === "UL" ? "li" : "p");
    element.dataset.answerLine = "";
-   if (typeof line !== "string") {
-    const lead = document.createElement("strong");
-    lead.textContent = line.lead;
-    element.append(lead, " " + line.text);
-   } else if (phrases.includes(line.replace(/\.$/, ""))) {
-    const strong = document.createElement("strong");
-    strong.textContent = line;
-    element.append(strong);
-   } else {
-    element.textContent = line;
-   }
+   appendAnswerLine(element, line, phrases);
    parent.append(element);
   }
  }
@@ -266,19 +290,24 @@ function prepareAnswer(card, question) {
  panel.innerHTML = `
    <div class="question-heading"><p class="full-question"></p><a class="edit-card" target="_blank" rel="noopener">GitHub</a></div>
    <div class="toolbar practice-modes" role="group" aria-label="Answer practice">
-    <button type="button" data-mode="full">Short</button><button type="button" data-mode="medium">Medium</button><button type="button" data-mode="long">Long notes</button><button type="button" data-mode="summary">Summary</button><button type="button" data-mode="headings">Headings</button><button type="button" data-mode="blank">Blank</button><button type="button" data-mode="sentences">Sentence steps</button><button type="button" data-mode="heading-steps">Heading steps</button>
+    <div class="mode-group step-modes" role="group" aria-label="Step-by-step practice"></div>
+    <div class="mode-group reading-modes" role="group" aria-label="Reading and recall"></div>
     <button type="button" class="notes-toggle" aria-expanded="false" aria-controls="${question.id}-notes">My notes</button>
    </div>
    <div class="blank-cue" hidden><div class="toolbar"><button type="button" class="blank-next">Show first heading</button><button type="button" class="blank-reset" hidden>Start over</button></div><p class="blank-current" role="status" aria-live="polite" aria-atomic="true"></p></div>
-   <ol class="phase-disclosures" aria-label="Answer headings" hidden></ol>
-   <div class="short-answer answer-text"></div><div class="medium-answer answer-text" hidden></div><div class="long-answer answer-text" hidden></div><div class="summary-answer answer-text" hidden></div>
    <section class="step-recall" aria-label="Step-by-step recall" hidden>
-    <div class="step-recall-header"><strong class="step-title"></strong><span class="step-count" role="status" aria-live="polite"></span></div>
-    <div class="toolbar step-controls" role="group" aria-label="Navigate recall steps">
-     <button type="button" class="step-prev">Previous</button><button type="button" class="step-next">Next</button><button type="button" class="step-reset">Reset</button>
+    <div class="step-recall-header">
+     <p class="step-position" role="status" aria-atomic="true"><strong class="step-count"></strong><span class="visually-hidden step-announcement"></span></p>
+     <span class="step-hint"></span>
+     <div class="toolbar step-controls" role="group" aria-label="Navigate recall steps">
+      <button type="button" class="step-prev" aria-label="Previous step" title="Previous step">‹</button>
+      <button type="button" class="step-next" aria-label="Next step" title="Next step">›</button>
+      <button type="button" class="step-reset" aria-label="Start over" title="Start over">↺</button>
+     </div>
     </div>
     <ol class="step-list"></ol>
    </section>
+   <div class="short-answer answer-text" hidden></div><div class="long-answer answer-text" hidden></div><div class="summary-answer answer-text" hidden></div>
    <div class="cue-notes" id="${question.id}-notes" hidden>
     <div class="notes-heading"><label for="${question.id}-note-text">My notes on <span></span></label><small role="status"></small></div>
     <textarea id="${question.id}-note-text" rows="3" spellcheck="true"></textarea>
@@ -297,6 +326,15 @@ function prepareAnswer(card, question) {
    </div>
    </div>
   `;
+ const modes = panel.querySelector(".practice-modes");
+ for (const [mode, label] of recallModes) {
+  const button = document.createElement("button");
+  button.type = "button";
+  button.dataset.mode = mode;
+  button.textContent = label;
+  button.title = "Open " + label;
+  modes.querySelector(stepUnits[mode] ? ".step-modes" : ".reading-modes").append(button);
+ }
  card.querySelector('[data-action="question-fullscreen"]').addEventListener("click", event => toggleQuestionScreen(card, event.currentTarget));
  panel.querySelector(".full-question").textContent = question.question;
  panel.querySelector(".notes-heading label span").textContent = question.cue;
@@ -340,8 +378,6 @@ function prepareAnswer(card, question) {
   table.innerHTML=`<thead><tr>${columns}</tr></thead><tbody>${rows}</tbody>`;
   shortAnswer.append(table);
  }
- const medium=panel.querySelector(".medium-answer");
- renderAnswer(medium, question.blocks.medium);
  const summary=panel.querySelector(".summary-answer");
  if(question.documentSummary?.length){
   const label=document.createElement("p");label.className="summary-kicker";label.textContent="Condensed study reference · not the official text";summary.append(label);
@@ -353,7 +389,6 @@ function prepareAnswer(card, question) {
    section.append(ul);summary.append(section);
   }
  }
- panel.querySelector('[data-mode="medium"]').hidden=!question.mediumAnswer?.length;
  panel.querySelector('[data-mode="summary"]').hidden=!question.documentSummary?.length;
  const long=panel.querySelector(".long-answer");
  const detailed=question.longAnswer.length?question.blocks.long:question.rows.map(([heading,recall])=>heading+": "+recall);
@@ -399,7 +434,6 @@ function prepareAnswer(card, question) {
   }
   summary.after(sources);
  }
- buildPhaseDisclosures(card.querySelector(".phase-disclosures"), question);
  const cueBox=panel.querySelector(".blank-cue");
  if (question.recallPrompt) {
   const prompt = document.createElement("p");
@@ -419,13 +453,15 @@ function prepareAnswer(card, question) {
  }
  cueNext.addEventListener("click",()=>{if(blankIndex+1<blankHeadings.length){blankIndex++;paintBlankCue();if(cueNext.disabled)cueReset.focus();}});
  cueReset.addEventListener("click",()=>{blankIndex=-1;paintBlankCue();cueNext.focus();});
- setupStepRecall(panel,question);
- panel.querySelector('[data-mode="heading-steps"]').hidden=!blankHeadings.length;
- panel.querySelector('[data-mode="sentences"]').hidden=!question.answer.length;
+ const advanceStep = setupStepRecall(panel, question);
+ panel.querySelector('[data-mode="blank"]').hidden=!blankHeadings.length;
  cueBox.addEventListener("reset-blank-cue",()=>{blankIndex=-1;paintBlankCue();});
- if(!blankHeadings.length)cueBox.dataset.empty="true";
- for (const button of card.querySelectorAll("[data-mode]")) {
-  button.addEventListener("click", () => displayRecallMode(panel, button.dataset.mode));
+ for (const button of modes.querySelectorAll("[data-mode]")) {
+  const mode = button.dataset.mode;
+  button.addEventListener("click", () => {
+   if (mode === panel.dataset.recallMode && stepUnits[mode]) advanceStep();
+   else displayRecallMode(panel, mode);
+  });
  }
  card.querySelector('[data-action="listen"]').addEventListener("click", event => listenAnswer(question, speechModeForPanel(panel), event.currentTarget));
  const cardSpeed=panel.querySelector(".card-audio-speed");cardSpeed.value=String(playbackSpeed).replace(/^0\./,".");cardSpeed.addEventListener("change",()=>setPlaybackSpeed(cardSpeed.value));
@@ -435,8 +471,7 @@ function prepareAnswer(card, question) {
  setRecordButton(record,activeRecordingQuestion===question.id && activeRecorder?.state==="recording");
  record.addEventListener("click", () => recordToggle(recordId, audioId, question.id));
  showTakes(card.querySelector(".recording-takes"),question.id);
- displayRecallMode(panel,question.promptOnly?"full":defaultRecallMode);
- if(question.promptOnly)for(const x of panel.querySelectorAll("[data-mode],.audio-row,.answer-text,.phase-disclosures"))x.hidden=true;
+ if(question.promptOnly)for(const x of panel.querySelectorAll(".mode-group,[data-mode],.audio-row"))x.hidden=true;
 }
 function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 // Keep the original answer text and its paragraph boundaries. Split only for recall and read-aloud.
@@ -467,80 +502,124 @@ function sentenceRanges(question) {
  return {text,ranges};
 }
 function setupStepRecall(panel,question){
- const section=panel.querySelector(".step-recall");
- const list=section.querySelector(".step-list"),title=section.querySelector(".step-title"),count=section.querySelector(".step-count");
- const previous=section.querySelector(".step-prev"),next=section.querySelector(".step-next"),reset=section.querySelector(".step-reset");
- const sentences=sentenceRanges(question).ranges.map(part=>part.text);
- const headings=question.rows.map(([heading])=>heading);
- let mode="",items=[],index=-1;
- function paint(){
-  Array.from(list.children).forEach((li,n)=>{
-   const current=n===index;
-   li.classList.toggle("step-current",current);
-   const button=li.querySelector("button");
-   if(current)button.setAttribute("aria-current","step");
-   else button.removeAttribute("aria-current");
+ const section = panel.querySelector(".step-recall");
+ const list = section.querySelector(".step-list");
+ const count = section.querySelector(".step-count");
+ const announcement = section.querySelector(".step-announcement");
+ const hint = section.querySelector(".step-hint");
+ const previous = section.querySelector(".step-prev");
+ const next = section.querySelector(".step-next");
+ const reset = section.querySelector(".step-reset");
+ const itemsByMode = {
+  headings: question.rows.map(([heading]) => heading),
+  sentences: sentenceRanges(question).ranges.map(part => part.text),
+  medium: question.blocks.medium.flatMap(block => blockLines(block).map((line, n) => ({
+   line, heading: n === 0 ? block.heading : ""
+  })))
+ };
+ const structuredMedium = question.blocks.medium.some(block => typeof block !== "string");
+ const positions = new Map();
+ let mode, items, index;
+ for (const [name, values] of Object.entries(itemsByMode)) {
+  panel.querySelector('[data-mode="' + name + '"]').hidden = values.length === 0;
+ }
+ function paint() {
+  Array.from(list.children).forEach((row, n) => {
+   row.hidden = n > index;
+   const line = row.firstElementChild;
+   if (n === index) line.setAttribute("aria-current", "step");
+   else line.removeAttribute("aria-current");
   });
-  const noun=mode==="heading-steps"?"heading":"sentence";
-  count.textContent=items.length?(index<0?"0 / "+items.length+" · Ready":(index+1)+" / "+items.length):"No "+noun+"s yet";
-  previous.disabled=index<=0;
-  next.disabled=!items.length||index===items.length-1;
-  next.textContent=index<0?"Show first":"Next";
-  reset.disabled=index<0;
-  panel.dataset.stepIndex=String(index);
+  const unit = mode === "medium" && structuredMedium ? "point" : stepUnits[mode];
+  const label = recallModes.get(mode);
+  const last = index === items.length - 1;
+  count.textContent = unit[0].toUpperCase() + unit.slice(1) + " " + (index + 1) + " of " + items.length;
+  announcement.textContent = ". " + list.children[index].textContent;
+  hint.textContent = last ? "Press " + label + " to start again." : "Press " + label + " for the next " + unit + ".";
+  panel.querySelector('[data-mode="' + mode + '"]').title = hint.textContent;
+  previous.disabled = reset.disabled = index === 0;
+  next.disabled = last;
+  panel.dataset.stepIndex = String(index);
+
+  // Scroll inside the list so the mode button stays under the learner's finger.
+  const spaceBelow = document.documentElement.clientHeight - list.getBoundingClientRect().top - 12;
+  list.style.setProperty("--step-space", Math.max(112, Math.floor(spaceBelow)) + "px");
+  const viewport = list.getBoundingClientRect();
+  const line = list.children[index].getBoundingClientRect();
+  if (line.top < viewport.top || line.height >= list.clientHeight) list.scrollTop += line.top - viewport.top;
+  else if (line.bottom > viewport.bottom) list.scrollTop += line.bottom - viewport.bottom;
   syncQuickPractice(panel);
  }
  function choose(n,fromAudio=false){
   if(!fromAudio&&((activePlayback?.kind==="speech"&&activePlayback.questionId===question.id)||(pausedAudio?.kind==="speech"&&pausedAudio.questionId===question.id)))stopListening();
-  index=Math.max(-1,Math.min(items.length-1,n));paint();
+  index = Math.max(0, Math.min(items.length - 1, n));
+  positions.set(mode, index);
+  paint();
  }
- function start(newMode){
-  mode=newMode;items=mode==="heading-steps"?headings:sentences;index=-1;
-  title.textContent=mode==="heading-steps"?"Headings · one point at a time":"Short answer · one sentence at a time";
-  section.dataset.stepKind=mode;
+ function advance() {
+  choose(index === items.length - 1 ? 0 : index + 1);
+ }
+ function start(newMode) {
+  mode = newMode;
+  items = itemsByMode[mode];
+  index = positions.get(mode) || 0;
+  section.dataset.stepKind = mode;
   list.replaceChildren();
-  for(const [n,value] of items.entries()){
-   const li=document.createElement("li"),button=document.createElement("button");
-   button.type="button";button.className="step-line";button.textContent=value;
-   button.addEventListener("click",()=>choose(n));li.append(button);list.append(li);
+  for (const [n, value] of items.entries()) {
+   const row = document.createElement("li");
+   const button = document.createElement("button");
+   button.type = "button";
+   button.className = "step-line";
+   if (mode === "medium") {
+    if (value.heading) {
+     const heading = document.createElement("span");
+     heading.className = "step-section-title";
+     heading.textContent = value.heading;
+     button.append(heading, " ");
+    }
+    appendAnswerLine(button, value.line);
+   } else button.textContent = value;
+   button.addEventListener("click", () => {
+    if (n === index) {
+     advance();
+     list.children[index].firstElementChild.focus({preventScroll: true});
+    } else choose(n);
+   });
+   row.append(button);
+   list.append(row);
   }
   paint();
  }
  previous.addEventListener("click",()=>choose(index-1));
  next.addEventListener("click",()=>choose(index+1));
- reset.addEventListener("click",()=>choose(-1));
+ reset.addEventListener("click",()=>choose(0));
  panel.addEventListener("start-recall-steps",event=>start(event.detail));
  panel.addEventListener("recall-speech-position",event=>{
   if(!section.hidden&&event.detail.mode===mode&&event.detail.index!==index)choose(event.detail.index,true);
  });
-}
-function buildPhaseDisclosures(container, question) {
- for(const [heading] of question.rows){
-  const item=document.createElement("li");item.textContent=heading;container.appendChild(item);
- }
+ return advance;
 }
 function displayRecallMode(panel, mode) {
- if (activePlayback?.kind==="speech" && activePlayback.questionId===panel.closest(".card")?.id) pauseListening();
  const requested=panel.querySelector('[data-mode="'+mode+'"]');
- if(!requested||requested.hidden)mode="full";
+ if(!requested||requested.hidden)mode=panel.querySelector("[data-mode]:not([hidden])")?.dataset.mode;
+ if(!mode || mode === panel.dataset.recallMode)return;
+ if (activePlayback?.kind==="speech" && activePlayback.questionId===panel.closest(".card")?.id) pauseListening();
  panel.dataset.recallMode=mode;
  for (const button of panel.querySelectorAll("[data-mode]")) {
   const buttonMode = button.dataset.mode;
   button.setAttribute("aria-pressed", String(buttonMode === mode));
+  button.title = "Open " + recallModes.get(buttonMode);
  }
- panel.querySelector(".short-answer").hidden = mode !== "full";
- panel.querySelector(".medium-answer").hidden = mode !== "medium";
+ panel.querySelector(".short-answer").hidden = mode !== "paragraphs";
  panel.querySelector(".long-answer").hidden = mode !== "long";
  panel.querySelector(".summary-answer").hidden = mode !== "summary";
  const source=panel.querySelector(".policy-source");
- if (source) source.hidden = !["full","medium","long","summary"].includes(mode);
+ if (source) source.hidden = !["paragraphs","medium","long","summary"].includes(mode);
  const blankCue=panel.querySelector(".blank-cue");
- blankCue.hidden=mode!=="blank" || blankCue.dataset.empty==="true";
+ blankCue.hidden=mode!=="blank";
  if(!blankCue.hidden)blankCue.dispatchEvent(new Event("reset-blank-cue"));
- const phases=panel.querySelector(".phase-disclosures");
- phases.hidden=mode!=="headings"||!phases.childElementCount;
  const steps=panel.querySelector(".step-recall");
- steps.hidden=mode!=="sentences"&&mode!=="heading-steps";
+ steps.hidden=!stepUnits[mode];
  if(!steps.hidden)panel.dispatchEvent(new CustomEvent("start-recall-steps",{detail:mode}));
  syncQuickPractice(panel);
  syncAudioControls();
@@ -557,18 +636,20 @@ function savePausedAudio(point) {
  pausedAudio=point;
  try { if(point) localStorage.setItem(audioStorageKey,JSON.stringify(point)); else localStorage.removeItem(audioStorageKey); } catch {}
 }
+const speechStepModes = {headings: "headings", answer: "sentences", medium: "medium"};
 function paintAudioPosition(state=activePlayback||suspendedPlayback){
  for(const el of document.querySelectorAll(".being-read"))el.classList.remove("being-read");
- if(state?.kind!=="speech")return;
+ if(state?.kind!=="speech" || !Number.isInteger(state.readingIndex))return;
  const card=document.getElementById(state.questionId);if(!card)return;
  const panel=card.querySelector(".answer");
- const stepMode=state.mode==="headings"?"heading-steps":state.mode==="answer"?"sentences":"";
+ const stepMode=speechStepModes[state.mode];
  if(stepMode&&panel?.dataset.recallMode===stepMode){
-  panel.dispatchEvent(new CustomEvent("recall-speech-position",{detail:{mode:stepMode,index:state.readingIndex??0}}));
+  const index = stepMode === "medium" ? state.paragraphIndex : state.readingIndex;
+  panel.dispatchEvent(new CustomEvent("recall-speech-position",{detail:{mode:stepMode,index}}));
   return;
  }
- const selectors={headings:".phase-disclosures li",answer:".short-answer [data-answer-line]",medium:".medium-answer [data-answer-line]",long:".long-answer [data-answer-line]",summary:".summary-answer [data-summary-speech]"};
- card.querySelectorAll(selectors[state.mode]||selectors.answer)[state.mode==="headings"?state.readingIndex??0:state.paragraphIndex??state.readingIndex??0]?.classList.add("being-read");
+ const selector = {answer:".short-answer [data-answer-line]",long:".long-answer [data-answer-line]",summary:".summary-answer [data-summary-speech]"}[state.mode];
+ if (selector) card.querySelectorAll(selector)[state.paragraphIndex]?.classList.add("being-read");
 }
 function syncAudioControls() {
  paintAudioPosition();
@@ -579,7 +660,8 @@ function syncAudioControls() {
   document.body.classList.toggle("audio-dock-open",!!p);
   const number=p?.kind==="take"?(recordings.get(p.questionId)||[]).findIndex(take=>take.id===p.takeId)+1:0;
   const title=p&&recordingLabel(p.questionId,number);
-  const mode=p?.kind==="take"?"":({headings:"Headings",medium:"Medium",long:"Long notes",summary:"Summary",answer:"Short"})[p?.mode]||"Answer";
+  const answerMode = document.getElementById(p?.questionId)?.querySelector(".answer")?.dataset.recallMode;
+  const mode=p?.kind==="take"?"":({headings:"Headings",medium:"Medium",long:"Long notes",summary:"Summary",answer:answerMode==="sentences"?"Sentences":"Paragraphs"})[p?.mode]||"Answer";
   dock.querySelector("#audio-caption").textContent=p?[title,mode,activePlayback?"Playing":"Paused"].filter(Boolean).join(" · "):"";
  }
  for(const group of document.querySelectorAll('#audio-dock,[data-audio-kind]')){
@@ -694,8 +776,8 @@ function listenAnswer(question,mode,playButton,position=0) {
  if(playButton&&activePlayback?.kind==="speech"&&activePlayback.questionId===question.id&&activePlayback.mode===mode){pauseListening();playButton.focus({preventScroll:true});return;}
  if(playButton&&pausedAudio?.kind==="speech"&&pausedAudio.questionId===question.id&&pausedAudio.mode===mode){continueListening(playButton.closest(".audio-row"));playButton.focus({preventScroll:true});return;}
  const panel=document.getElementById(question.id)?.querySelector(".answer");
- const view=mode==="headings"?"headings":mode==="answer"?"full":mode;
- const matchingStep=mode==="headings"?"heading-steps":mode==="answer"?"sentences":"";
+ const view=mode==="answer"?"paragraphs":mode;
+ const matchingStep=speechStepModes[mode];
  if(panel&&panel.dataset.recallMode!==matchingStep&&panel.dataset.recallMode!==view)displayRecallMode(panel,view);
  let text,ranges;
  if(mode==="headings"){
@@ -709,7 +791,8 @@ function listenAnswer(question,mode,playButton,position=0) {
  if(!ranges.length)return;
  if(playButton&&position===0&&matchingStep&&panel?.dataset.recallMode===matchingStep){
   const selected=Number(panel.dataset.stepIndex);
-  if(selected>=0&&ranges[selected])position=ranges[selected].start;
+  const firstRange=mode==="medium"?ranges.find(part=>part.paragraph===selected):ranges[selected];
+  if(firstRange)position=firstRange.start;
  }
  if(position>=text.length)position=0;
  const state={kind:"speech",questionId:question.id,mode,offset:position,playButton,halt:()=>speechSynthesis.cancel()};
