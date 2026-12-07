@@ -193,6 +193,42 @@ body.audio-dock-open footer{padding-bottom:65px}
 .summary-section h3{margin:0 0 4px;font-size:1.04em;line-height:1.45}
 .summary-section ul{padding-left:1.25em;margin:0}
 .summary-section li{margin:4px 0}
+.structured-answer {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:.85rem 2rem;
+  padding:1rem 1.15rem;
+  line-height:1.5;
+}
+.structured-answer > p {grid-column:1/-1;max-width:80ch;margin:0}
+.structured-answer section {min-width:0;border-top:1px solid var(--line);padding-top:.55rem}
+.structured-answer h3 {margin:0 0 .45rem;font-size:1rem;color:var(--blue)}
+.structured-answer ul {padding-inline-start:1.2em;margin:0}
+.structured-answer li + li,.structured-answer section p + p {margin-top:.45rem}
+.structured-answer li::marker {color:var(--blue)}
+.structured-answer section p {margin:0;max-width:65ch}
+.structured-answer strong {color:var(--ink)}
+.practice-modes .notes-toggle {margin-inline-start:auto}
+.practice-modes .notes-toggle[aria-expanded=true] {border-color:var(--blue);background:var(--pale)}
+.cue-notes {margin:.75rem 0}
+.notes-heading {display:flex;flex-wrap:wrap;align-items:baseline;gap:.2rem .8rem;margin-bottom:.3rem}
+.notes-heading label,.recall-prompt {font-weight:600}
+.notes-heading small {color:var(--muted)}
+.cue-notes textarea {
+  display:block;
+  width:100%;
+  min-height:5rem;
+  padding:.55rem .7rem;
+  resize:vertical;
+  border:1px solid #879da9;
+  border-radius:6px;
+  color:var(--ink);
+  font:inherit;
+  line-height:1.5;
+}
+.cue-notes textarea:focus-visible {outline:2px solid var(--blue);outline-offset:2px}
+.recall-prompt {max-width:65ch;margin:.4rem 0 .65rem}
+@media(max-width:760px){.structured-answer{grid-template-columns:1fr;gap:.65rem;padding:.8rem .9rem}}
 .card:fullscreen .toolbar,.question-screen .toolbar{position:static;padding:0}
 .card:fullscreen .practice-modes,.question-screen .practice-modes{position:sticky;top:0;z-index:3;padding:6px 0;background:var(--paper)}
 @media(max-width:640px){.practice-modes button,.step-controls button,.practice-actions button,.recording-take button{min-height:35px;font-size:13px}.practice-actions .record-toggle{height:36px;width:36px}.audio-dock{max-width:calc(100vw - 12px)}#audio-caption{max-width:130px}}

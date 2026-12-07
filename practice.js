@@ -1,9 +1,19 @@
 "use strict";
 
+function blockLines(block) {
+ return typeof block === "string" ? [block] : block.points || block.paragraphs || [];
+}
+
+function spokenParagraphs(blocks) {
+ return blocks.flatMap(blockLines).map(line => typeof line === "string" ? line : line.lead + " " + line.text);
+}
+
 const questions = Object.entries(cardData || {}).map(([id, fields]) => {
- const answer = fields.answer || [];
+ const blocks = {short: fields.answer || [], medium: fields.mediumAnswer || [], long: fields.longAnswer || []};
+ const answer = spokenParagraphs(blocks.short);
  return {
-  ...fields, id, answer, promptOnly: answer.length === 0,
+  ...fields, id, blocks, answer, mediumAnswer: spokenParagraphs(blocks.medium),
+  longAnswer: spokenParagraphs(blocks.long), promptOnly: answer.length === 0,
   rows: (fields.headings || []).map(({heading, recall}) => [heading, recall])
  };
 });
@@ -174,6 +184,81 @@ function makeQuestionCard(question) {
  return card;
 }
 
+function renderAnswer(container, blocks, phrases = []) {
+ container.classList.toggle("structured-answer", blocks.some(block => typeof block !== "string"));
+ for (const block of blocks) {
+  let parent = container;
+  if (typeof block !== "string") {
+   const section = document.createElement("section");
+   const heading = document.createElement("h3");
+   heading.textContent = block.heading;
+   section.append(heading);
+   container.append(section);
+   parent = section;
+   if (block.points) {
+    parent = document.createElement("ul");
+    section.append(parent);
+   }
+  }
+  for (const line of blockLines(block)) {
+   const element = document.createElement(parent.tagName === "UL" ? "li" : "p");
+   element.dataset.answerLine = "";
+   if (typeof line !== "string") {
+    const lead = document.createElement("strong");
+    lead.textContent = line.lead;
+    element.append(lead, " " + line.text);
+   } else if (phrases.includes(line.replace(/\.$/, ""))) {
+    const strong = document.createElement("strong");
+    strong.textContent = line;
+    element.append(strong);
+   } else {
+    element.textContent = line;
+   }
+   parent.append(element);
+  }
+ }
+}
+
+function setupCueNotes(panel, question) {
+ const button = panel.querySelector(".notes-toggle");
+ const box = panel.querySelector(".cue-notes");
+ const editor = box.querySelector("textarea");
+ const status = box.querySelector("[role=status]");
+ const key = "competencies-note-" + question.id;
+ const unavailable = "Browser storage is unavailable. These notes are only available in this tab.";
+
+ function showStatus(message) {
+  if (status.textContent !== message) status.textContent = message;
+ }
+ function loadNote() {
+  try {
+   const value = localStorage.getItem(key) || "";
+   if (editor.value !== value) editor.value = value;
+   showStatus(value ? "Saved in this browser." : "Notes save in this browser.");
+  } catch {
+   showStatus(unavailable);
+  }
+ }
+ loadNote();
+ button.addEventListener("click", () => {
+  box.hidden = !box.hidden;
+  button.setAttribute("aria-expanded", String(!box.hidden));
+  if (!box.hidden) editor.focus();
+ });
+ editor.addEventListener("input", () => {
+  try {
+   if (editor.value) localStorage.setItem(key, editor.value);
+   else localStorage.removeItem(key);
+   showStatus(editor.value ? "Saved in this browser." : "Notes save in this browser.");
+  } catch {
+   showStatus(unavailable);
+  }
+ });
+ window.addEventListener("storage", event => {
+  if (event.key === key || event.key === null) loadNote();
+ });
+}
+
 function prepareAnswer(card, question) {
  const panel = card.querySelector(".answer");
  const recordId = question.id + "-record";
@@ -182,6 +267,7 @@ function prepareAnswer(card, question) {
    <div class="question-heading"><p class="full-question"></p><a class="edit-card" target="_blank" rel="noopener">GitHub</a></div>
    <div class="toolbar practice-modes" role="group" aria-label="Answer practice">
     <button type="button" data-mode="full">Short</button><button type="button" data-mode="medium">Medium</button><button type="button" data-mode="long">Long notes</button><button type="button" data-mode="summary">Summary</button><button type="button" data-mode="headings">Headings</button><button type="button" data-mode="blank">Blank</button><button type="button" data-mode="sentences">Sentence steps</button><button type="button" data-mode="heading-steps">Heading steps</button>
+    <button type="button" class="notes-toggle" aria-expanded="false" aria-controls="${question.id}-notes">My notes</button>
    </div>
    <div class="blank-cue" hidden><div class="toolbar"><button type="button" class="blank-next">Show first heading</button><button type="button" class="blank-reset" hidden>Start over</button></div><p class="blank-current" role="status" aria-live="polite" aria-atomic="true"></p></div>
    <ol class="phase-disclosures" aria-label="Answer headings" hidden></ol>
@@ -193,6 +279,10 @@ function prepareAnswer(card, question) {
     </div>
     <ol class="step-list"></ol>
    </section>
+   <div class="cue-notes" id="${question.id}-notes" hidden>
+    <div class="notes-heading"><label for="${question.id}-note-text">My notes on <span></span></label><small role="status"></small></div>
+    <textarea id="${question.id}-note-text" rows="3" spellcheck="true"></textarea>
+   </div>
    <div class="audio-workbench" role="group" aria-label="Playback, recording and downloads" tabindex="0">
    <div class="toolbar practice-actions" role="group" aria-label="Audio and recording">
     <span class="audio-row" data-audio-kind="speech"><button type="button" data-action="listen" aria-label="Play answer" title="Play answer">Play</button><button type="button" data-action="listen-headings" aria-label="Play headings" title="Play headings">▶ ≡</button><button type="button" data-action="pause-listening" hidden>Pause</button><button type="button" data-action="continue-listening" hidden>Play</button><button type="button" data-action="stop-listening" disabled>Stop</button></span>
@@ -209,6 +299,8 @@ function prepareAnswer(card, question) {
   `;
  card.querySelector('[data-action="question-fullscreen"]').addEventListener("click", event => toggleQuestionScreen(card, event.currentTarget));
  panel.querySelector(".full-question").textContent = question.question;
+ panel.querySelector(".notes-heading label span").textContent = question.cue;
+ setupCueNotes(panel, question);
  const domain=document.createElement("p");domain.className="sources";domain.style.margin="0 0 12px";domain.textContent="Domain: "+question.domain;panel.querySelector(".question-heading").after(domain);
  const edit = panel.querySelector(".edit-card");
  edit.href = "https://github.com/ronandownes/competencies/blob/main/_data/cards/" + encodeURIComponent(question.id) + ".yml";
@@ -237,7 +329,7 @@ function prepareAnswer(card, question) {
   updatePracticeButton();
  });
  const shortAnswer=panel.querySelector(".short-answer");
- shortAnswer.innerHTML = question.answer.map(text => "<p>" + escapeHtml(text) + "</p>").join("");
+ renderAnswer(shortAnswer, question.blocks.short);
  if (question.referenceColumns && question.rows.length) {
   const table=document.createElement("table");
   table.className="reference-table";
@@ -249,7 +341,7 @@ function prepareAnswer(card, question) {
   shortAnswer.append(table);
  }
  const medium=panel.querySelector(".medium-answer");
- medium.innerHTML=(question.mediumAnswer||[]).map(text=>"<p>"+escapeHtml(text)+"</p>").join("");
+ renderAnswer(medium, question.blocks.medium);
  const summary=panel.querySelector(".summary-answer");
  if(question.documentSummary?.length){
   const label=document.createElement("p");label.className="summary-kicker";label.textContent="Condensed study reference · not the official text";summary.append(label);
@@ -264,8 +356,8 @@ function prepareAnswer(card, question) {
  panel.querySelector('[data-mode="medium"]').hidden=!question.mediumAnswer?.length;
  panel.querySelector('[data-mode="summary"]').hidden=!question.documentSummary?.length;
  const long=panel.querySelector(".long-answer");
- const detailed=question.longAnswer?.length?question.longAnswer:question.rows.map(([heading,recall])=>heading+": "+recall);
- long.innerHTML=(detailed.length?detailed:question.answer).map(text=>"<p>"+(question.phraseWall?.some(phrase=>text.replace(/\.$/,"")===phrase)?"<strong>"+escapeHtml(text)+"</strong>":escapeHtml(text))+"</p>").join("");
+ const detailed=question.longAnswer.length?question.blocks.long:question.rows.map(([heading,recall])=>heading+": "+recall);
+ renderAnswer(long, detailed.length?detailed:question.blocks.short, question.phraseWall || []);
  if(Array.isArray(question.phraseWall)&&question.phraseWall.length){
   const wall=document.createElement("details");
   wall.className="phrase-wall";
@@ -309,6 +401,12 @@ function prepareAnswer(card, question) {
  }
  buildPhaseDisclosures(card.querySelector(".phase-disclosures"), question);
  const cueBox=panel.querySelector(".blank-cue");
+ if (question.recallPrompt) {
+  const prompt = document.createElement("p");
+  prompt.className = "recall-prompt";
+  prompt.textContent = question.recallPrompt;
+  cueBox.prepend(prompt);
+ }
  const cueNext=cueBox.querySelector(".blank-next"),cueReset=cueBox.querySelector(".blank-reset"),cueCurrent=cueBox.querySelector(".blank-current");
  const blankHeadings=question.rows.map(([heading])=>heading);
  let blankIndex=-1;
@@ -469,7 +567,7 @@ function paintAudioPosition(state=activePlayback||suspendedPlayback){
   panel.dispatchEvent(new CustomEvent("recall-speech-position",{detail:{mode:stepMode,index:state.readingIndex??0}}));
   return;
  }
- const selectors={headings:".phase-disclosures li",answer:".short-answer > p",medium:".medium-answer > p",long:".long-answer > p",summary:".summary-answer [data-summary-speech]"};
+ const selectors={headings:".phase-disclosures li",answer:".short-answer [data-answer-line]",medium:".medium-answer [data-answer-line]",long:".long-answer [data-answer-line]",summary:".summary-answer [data-summary-speech]"};
  card.querySelectorAll(selectors[state.mode]||selectors.answer)[state.mode==="headings"?state.readingIndex??0:state.paragraphIndex??state.readingIndex??0]?.classList.add("being-read");
 }
 function syncAudioControls() {

@@ -4,14 +4,23 @@ domain: Curriculum and Planning
 position: 2
 created_at: "2026-12-07"
 answer:
-  - >-
-    The four Student Dimensions guide how I’d plan TY. Personal Growth means building confidence and taking responsibility.
-    Being a Learner means using feedback and becoming more independent. Civic and Community Engagement means contributing to school or community life.
-    Career Exploration connects students’ interests with first-hand experience of work.
-  - >-
-    In TY Maths I’d ask, “What school issue could we investigate with data?”
-    If students chose food waste, they could compare leftovers per meal and recommend a change to the canteen team.
-    Afterwards I’d ask, “What can you do now that you needed help with before?” I’d use their answers to plan the next module.
+  - The Student Dimensions describe four ways a young person can develop during TY. I’d use them to choose experiences and recognise progress.
+  - heading: The four dimensions
+    points:
+      - lead: Personal Growth
+        text: means growing in confidence and taking responsibility for decisions.
+      - lead: Being a Learner
+        text: means choosing a strategy, using feedback and working more independently.
+      - lead: Civic and Community Engagement
+        text: means working with others to improve something in the school or community.
+      - lead: Career Exploration
+        text: connects students’ interests with possible pathways through first-hand experience of work.
+  - heading: Student voice in TY Maths
+    paragraphs:
+      - I’d ask, “What school issue would you like to investigate with data?”
+      - If students chose food waste, they could compare grams of leftovers per meal and recommend a change to the canteen team.
+      - Afterwards I’d ask, “What can you now do independently?” If they could draw the graph but struggled to explain it, we’d work on interpreting it next.
+recallPrompt: Name the four dimensions from memory. What would you ask your TY Maths class, and how could their answers change your plan?
 headings:
   - heading: Personal Growth
     recall: Build confidence, look after wellbeing and take responsibility for decisions.
@@ -22,35 +31,38 @@ headings:
   - heading: Career Exploration
     recall: Explore how your interests and strengths fit different pathways and learn from first-hand experience of work.
 mediumAnswer:
-  - >-
-    The four Student Dimensions guide what we plan for students across TY.
-    Personal Growth includes confidence, wellbeing and taking responsibility.
-    Being a Learner is about setting goals, using feedback and becoming more independent.
-    Civic and Community Engagement gives students a chance to act on an issue they care about.
-    Career Exploration helps them connect their strengths and interests with possible pathways, including through work placement.
-  - >-
-    Before planning a maths project, I’d ask students what they’d like to get better at and what problem in school they’d like to investigate.
-    If they chose food waste, they could compare leftovers per meal across the week and present one recommendation to the canteen team.
-    They could also ask the canteen manager how those figures affect what gets ordered.
-  - >-
-    Afterwards I’d ask each student to choose a graph for their TY portfolio and explain one decision they made for themselves.
-    If they could draw the graph but needed help interpreting it, I’d start the next module with that.
+  - Before planning a maths project, I’d ask students what they’d like to get better at and which school issue they’d like to investigate. Suppose they chose food waste.
+  - heading: Where the dimensions show up
+    points:
+      - lead: Personal Growth
+        text: might show in a student who volunteers to present the group’s findings.
+      - lead: Being a Learner
+        text: might show when a student uses feedback to improve a graph independently.
+      - lead: Civic and Community Engagement
+        text: comes through making a recommendation the canteen team can use.
+      - lead: Career Exploration
+        text: comes through asking the canteen manager how the figures influence food orders.
+  - heading: Evidence for the next module
+    paragraphs:
+      - I’d ask each student to choose a graph for their TY portfolio and explain one decision they made for themselves.
+      - If students could construct the graph but needed help interpreting it, I’d start the next module by asking them to explain what a graph tells its audience.
 longAnswer:
-  - >-
-    In planning I’d distinguish the student experience from the developmental indicator.
-    Presenting a recommendation to the canteen team is an experience I can organise.
-    A student who previously needed prompting and can now explain their graph independently is showing growth.
-  - >-
-    I’d start with a short student-voice form. I’d ask what students want to feel more confident doing, how they tackle unfamiliar maths,
-    what local issue they want to investigate and whose work they are curious about.
-    I’d bring their suggestions back to the class and agree a project and an audience with them.
-  - >-
-    Suppose the class chose food waste. Monday might have the most leftovers simply because more meals were served.
-    How could we compare days fairly? Students could calculate grams of leftovers per meal, graph the results and discuss a change with the canteen team.
-    Speaking to the manager about ordering food would also show how someone uses these calculations at work.
-  - >-
-    For their TY portfolio, students could keep the graph and explain what they did independently, where feedback helped and what they would try next.
-    I’d review those reflections with the TY team and tell the class which suggestion we were taking into the next module.
+  - heading: Student experience and developmental indicator
+    points:
+      - An experience is an opportunity I can plan. Here, students would present a recommendation to the canteen team.
+      - A developmental indicator helps me recognise growth. A student who previously needed prompts might now explain their graph and justify a recommendation independently.
+  - heading: Listening before planning
+    paragraphs:
+      - I’d ask what students want to feel more confident doing, how they tackle unfamiliar maths, which local issue they want to investigate and whose work they are curious about.
+      - I’d bring their suggestions back to the class and agree a project and an audience with them.
+  - heading: Comparing days fairly
+    paragraphs:
+      - Suppose Monday has the most leftovers. Does it also have the most waste per meal? More students may simply have eaten in the canteen that day.
+      - Students could divide the mass of leftovers by the number of meals served, graph the daily figures and ask the canteen manager how that evidence might affect food orders.
+  - heading: Portfolio and follow-up
+    paragraphs:
+      - Each student could keep the graph and explain what they did independently, where feedback helped and what they would try next.
+      - I’d review those reflections with the TY team, then tell the class which suggestion we were taking into the next module.
 documentSummary:
   - heading: Personal Growth
     points:
