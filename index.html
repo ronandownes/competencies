@@ -1,13 +1,17 @@
+---
+layout: null
+---
 <!doctype html>
 <html lang="en-IE">
 <head>
+  {% assign build_version = site.time | date: '%Y%m%d%H%M%S' %}
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#183a50">
   <meta name="description" content="Practise your selected teaching interview questions.">
   <title>Competencies · Well Connected</title>
   <link rel="icon" type="image/svg+xml" href="./well-connected-mark.svg">
-  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./style.css?v={{ build_version }}">
 </head>
 <body>
   <header id="lookup-bar">
@@ -43,7 +47,7 @@
     <nav id="domain-picker" class="domain-nav" aria-label="Filter by domain" hidden></nav>
   </header>
   <main>
-    <span id="result-count" role="status"></span>
+    <div class="catalogue-meta"><span id="result-count" role="status"></span><a id="build-stamp" href="https://github.com/ronandownes/competencies/commits/main/" target="_blank" rel="noopener" title="View repository change history. The timestamp is the GitHub Pages build time.">Build {{ site.time | date: "%d %b %Y %H:%M %Z" }}</a></div>
     <div id="question-area"></div>
     <p id="no-matches" hidden><span id="empty-label"></span> <button type="button" id="clear-search">Clear filter</button></p>
     <section id="posts-panel" aria-label="Teaching posts" hidden></section>
@@ -53,8 +57,8 @@
     <p>Practice progress and recordings are saved in this browser on this device.</p>
   </footer>
   <div class="audio-dock" id="audio-dock" role="group" aria-label="Audio player" hidden><span id="audio-caption" aria-live="polite"></span><select id="audio-speed" aria-label="Playback speed" title="Playback speed"><option value=".5">0.5×</option><option value=".75">0.75×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select><button type="button" data-action="pause-listening" aria-label="Pause playback" title="Pause playback">Pause</button><button type="button" data-action="continue-listening" aria-label="Resume playback" title="Resume playback">Play</button><button type="button" data-action="stop-listening" aria-label="Stop playback" title="Stop playback">Stop</button></div>
-  <script src="./question-bank.js"></script>
-  <script src="./practice.js"></script>
-  <script src="./catalogue.js"></script>
+  <script src="./question-bank.js?v={{ build_version }}"></script>
+  <script src="./practice.js?v={{ build_version }}"></script>
+  <script src="./catalogue.js?v={{ build_version }}"></script>
 </body>
 </html>

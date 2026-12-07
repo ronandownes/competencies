@@ -243,3 +243,6 @@ body.audio-dock-open footer{padding-bottom:65px}
 .visible-settings #default-answer-mode{width:101px}
 @media(min-width:1200px){.lookup-row{gap:4px;flex-wrap:wrap}.lookup-row #practice-search{flex:1 1 95px;width:110px;min-width:70px;max-width:175px}.lookup-row .display-controls{gap:5px}.lookup-row .view-switch button{padding-inline:9px}.site-title{margin-right:3px}.quick-practice select{width:100px;max-width:100px}.lookup-row .fullscreen-toggle{white-space:nowrap;padding-inline:7px}.visible-settings .setting-label{display:none}}
 @media print{.visible-settings{display:none!important}}
+
+/* Keep the deployment timestamp on the existing catalogue count line. */
+.catalogue-meta{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:0 0 6px}.catalogue-meta #result-count{margin:0}.catalogue-meta #build-stamp{font-size:10px;line-height:1.2;color:var(--muted);text-decoration:none;white-space:nowrap;flex:none}.catalogue-meta #build-stamp:hover{text-decoration:underline}@media(max-width:420px){.catalogue-meta #build-stamp{font-size:9px}}@media print{.catalogue-meta #build-stamp{display:none}}
