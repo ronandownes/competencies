@@ -220,3 +220,10 @@ body.audio-dock-open footer{padding-bottom:65px}
 .card:fullscreen .audio-workbench .toolbar,.question-screen .audio-workbench .toolbar{position:static;padding:0}
 @media(max-width:640px){.audio-workbench .practice-actions .record-toggle{min-height:35px;height:35px}.audio-workbench .recording-take button{min-width:32px;min-height:32px}.audio-workbench .practice-secondary button{min-height:35px}}
 @media print{.audio-workbench{display:none!important}}
+
+/* Domain remains visible in Cues without adding a second line to a card. */
+#question-area .question-toggle .question-title{min-width:0;flex:1 1 auto}
+#question-area .question-toggle .question-meta{min-width:0;flex:0 1 auto;gap:6px;align-items:center}
+#question-area .cue-domain{font-size:10px;font-weight:500;line-height:1.15;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:105px}
+#question-area .question-toggle .chevron{flex:none}
+@media(max-width:620px){#question-area .cue-domain{font-size:9px;max-width:84px}#question-area .question-toggle .question-meta{gap:4px}#question-area .question-toggle{gap:4px;padding-inline:7px}}

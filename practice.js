@@ -134,15 +134,20 @@ function makeQuestionCard(question) {
  const panelId = question.id + "-answer";
  card.innerHTML = `
   <button type="button" class="question-toggle" aria-expanded="false" aria-controls="${panelId}">
-   <span class="question-title"></span><span class="chevron" aria-hidden="true">⌄</span>
+   <span class="question-title"></span><span class="question-meta"><span class="cue-domain"></span><span class="chevron" aria-hidden="true">⌄</span></span>
   </button>
   <section class="answer" id="${panelId}" hidden></section>`;
  const panel = card.querySelector(".answer");
  const toggle = card.querySelector(".question-toggle");
  const title = card.querySelector(".question-title");
  title.textContent = question.cue;
+ const domainLabel=card.querySelector(".cue-domain");
+ const domain=question.domain||"";
+ domainLabel.textContent=domainNames.get(domain)||domain;
+ domainLabel.title=domain;
+ domainLabel.hidden=!domain;
  toggle.title = wording;
- toggle.setAttribute("aria-label", question.cue + ". " + wording);
+ toggle.setAttribute("aria-label", [question.cue,domain,wording].filter(Boolean).join(". "));
  if (question.promptOnly) {
   const tag = document.createElement("small");
   tag.className = "prompt-tag";
