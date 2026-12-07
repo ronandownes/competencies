@@ -386,7 +386,8 @@ function prepareAnswer(card, question) {
   button.dataset.mode = mode;
   button.textContent = label;
   button.title = "Open " + label;
-  modes.querySelector(stepUnits[mode] && mode !== "star" ? ".step-modes" : ".reading-modes").append(button);
+  const group=modes.querySelector(stepUnits[mode] ? ".step-modes" : ".reading-modes");
+  if(mode==="star")group.prepend(button);else group.append(button);
  }
  card.querySelector('[data-action="question-fullscreen"]').addEventListener("click", event => toggleQuestionScreen(card, event.currentTarget));
  panel.querySelector(".full-question").textContent = question.question;
@@ -569,7 +570,7 @@ function setupStepRecall(panel,question){
  const next = section.querySelector(".step-next");
  const reset = section.querySelector(".step-reset");
  const showAll = section.querySelector(".step-all");
- let allHeadings = false;
+ let expanded = true;
  const itemsByMode = {
   headings: question.rows.map(([heading]) => heading),
   star: (question.star || []).map(({heading, recall}) => ({heading, line: recall})),
@@ -585,10 +586,9 @@ function setupStepRecall(panel,question){
   panel.querySelector('[data-mode="' + name + '"]').hidden = values.length === 0;
  }
  function paint() {
-  const expanded=mode==="headings"&&allHeadings;
-  showAll.hidden=mode!=="headings"||items.length<2;
+  showAll.hidden=items.length<2;
   showAll.setAttribute("aria-pressed",String(expanded));
-  showAll.textContent=expanded?"Back to steps":"Show all headings";
+  showAll.textContent=expanded?"Step through":mode==="headings"?"Show all headings":"Show all";
   list.style.maxHeight=expanded?"none":"";
   Array.from(list.children).forEach((row, n) => {
    row.hidden = !expanded && n > index;
@@ -599,14 +599,15 @@ function setupStepRecall(panel,question){
   const unit = mode === "medium" && structuredMedium ? "point" : stepUnits[mode];
   const label = recallModes.get(mode);
   const last = index === items.length - 1;
-  count.textContent = expanded ? items.length + " headings" : unit[0].toUpperCase() + unit.slice(1) + " " + (index + 1) + " of " + items.length;
+  count.textContent = expanded ? label + " · full view" : unit[0].toUpperCase() + unit.slice(1) + " " + (index + 1) + " of " + items.length;
   announcement.textContent = expanded ? "" : ". " + list.children[index].textContent;
-  hint.textContent = expanded ? "All headings shown." : last ? (items.length === 1 ? "All shown." : "All shown. Press Reset to start over.") : "Press " + label + " for the next " + unit + ".";
+  hint.textContent = expanded ? "Press " + label + " again to start at the first " + unit + "." : last ? (items.length === 1 ? "All shown." : "All shown. Press Reset to start over.") : "Press " + label + " for the next " + unit + ".";
   panel.querySelector('[data-mode="' + mode + '"]').title = hint.textContent;
   previous.disabled = expanded || index === 0;
   reset.disabled = !expanded && index === 0;
   next.disabled = expanded || last;
   panel.dataset.stepIndex = String(index);
+  panel.dataset.stepExpanded = String(expanded);
 
   if(expanded){list.scrollTop=0;syncQuickPractice(panel);return;}
   // Scroll inside the list so the mode button stays under the learner's finger.
@@ -625,13 +626,14 @@ function setupStepRecall(panel,question){
   paint();
  }
  function advance() {
-  if(mode==="headings"&&allHeadings){allHeadings=false;paint();return;}
+  if(expanded){expanded=false;choose(0);return;}
   if (index < items.length - 1) choose(index + 1);
  }
  function start(newMode) {
   mode = newMode;
   items = itemsByMode[mode];
   index = positions.get(mode) || 0;
+  expanded=true;
   section.dataset.stepKind = mode;
   list.replaceChildren();
   for (const [n, value] of items.entries()) {
@@ -649,6 +651,7 @@ function setupStepRecall(panel,question){
     appendAnswerLine(button, value.line);
    } else button.textContent = value;
    button.addEventListener("click", () => {
+    if(expanded){expanded=false;choose(n);return;}
     if (n === index) {
      advance();
      list.children[index].firstElementChild.focus({preventScroll: true});
@@ -661,8 +664,8 @@ function setupStepRecall(panel,question){
  }
  previous.addEventListener("click",()=>choose(index-1));
  next.addEventListener("click",()=>choose(index+1));
- reset.addEventListener("click",()=>{if(mode==="headings")allHeadings=false;choose(0);});
- showAll.addEventListener("click",()=>{allHeadings=!allHeadings;paint();});
+ reset.addEventListener("click",()=>{expanded=false;choose(0);});
+ showAll.addEventListener("click",()=>{if(expanded){expanded=false;choose(0);}else{expanded=true;paint();}});
  panel.addEventListener("start-recall-steps",event=>start(event.detail));
  panel.addEventListener("recall-speech-position",event=>{
   if(!section.hidden&&event.detail.mode===mode&&event.detail.index!==index)choose(event.detail.index,true);
@@ -859,7 +862,7 @@ function listenAnswer(question,mode,playButton,position=0) {
   ({text,ranges}=sentenceRanges({answer:parts||[]}));
  }
  if(!ranges.length)return;
- if(playButton&&position===0&&matchingStep&&panel?.dataset.recallMode===matchingStep&&!(mode==="headings"&&panel.querySelector(".step-all")?.getAttribute("aria-pressed")==="true")){
+ if(playButton&&position===0&&matchingStep&&panel?.dataset.recallMode===matchingStep&&panel.dataset.stepExpanded!=="true"){
   const selected=Number(panel.dataset.stepIndex);
   const firstRange=["medium","star"].includes(mode)?ranges.find(part=>part.paragraph===selected):ranges[selected];
   if(firstRange)position=firstRange.start;
