@@ -327,6 +327,32 @@ function prepareAnswer(card, question) {
    </div>
   `;
  const modes = panel.querySelector(".practice-modes");
+ if (question.caseStudies?.length) {
+  const reading = document.createElement("details");
+  reading.className = "case-studies";
+  const label = document.createElement("summary");
+  label.textContent = `Published stories (${question.caseStudies.length})`;
+  const list = document.createElement("ul");
+  for (const study of question.caseStudies) {
+   const item = document.createElement("li");
+   const title = document.createElement("strong");
+   title.textContent = study.title;
+   const body = document.createElement("p");
+   body.textContent = study.description;
+   if (study.href?.startsWith("https://")) {
+    const link = document.createElement("a");
+    link.href = study.href;
+    link.target = "_blank";
+    link.rel = "noopener";
+    link.textContent = study.source;
+    body.append(" ", link);
+   }
+   item.append(title, body);
+   list.append(item);
+  }
+  reading.append(label, list);
+  modes.after(reading);
+ }
  for (const [mode, label] of recallModes) {
   const button = document.createElement("button");
   button.type = "button";
