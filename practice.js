@@ -63,7 +63,7 @@ function practiceStatus(id) {
  try { return localStorage.getItem("competencies-status-" + id) || "Answer ready"; }
  catch { return "Answer ready"; }
 }
-const recallModes=["headings","full","long","blank"];
+const recallModes=["headings","full","long","blank","sentences","heading-steps"];
 let defaultRecallMode="full";
 try{const saved=localStorage.getItem("competencies-default-answer-mode");if(recallModes.includes(saved))defaultRecallMode=saved;}catch{}
 const defaultModeSelect=document.getElementById("default-answer-mode");
@@ -127,8 +127,15 @@ function prepareAnswer(card, question) {
    <div class="blank-cue" hidden><div class="toolbar"><button type="button" class="blank-next">Show first heading</button><button type="button" class="blank-reset" hidden>Start over</button></div><p class="blank-current" role="status" aria-live="polite" aria-atomic="true"></p></div>
    <ol class="phase-disclosures" aria-label="Answer headings" hidden></ol>
    <div class="answer-text"></div><div class="long-answer answer-text" hidden></div>
+   <section class="step-recall" aria-label="Step-by-step recall" hidden>
+    <div class="step-recall-header"><strong class="step-title"></strong><span class="step-count" role="status" aria-live="polite"></span></div>
+    <ol class="step-list"></ol>
+    <div class="toolbar step-controls" role="group" aria-label="Navigate recall steps">
+     <button type="button" class="step-prev">Previous</button><button type="button" class="step-next">Next</button><button type="button" class="step-reset">Start over</button>
+    </div>
+   </section>
    <div class="toolbar" role="group" aria-label="Answer practice">
-    <button data-mode="full">Short answer</button><button data-mode="long">Long answer</button><button data-mode="headings">Headings</button><button data-mode="blank">Blank</button><button type="button" data-action="step-by-step" title="Reveal one heading at a time">Step by step</button>
+    <button data-mode="full">Short answer</button><button data-mode="long">Long answer</button><button data-mode="headings">Headings</button><button data-mode="blank">Blank</button><button type="button" data-mode="sentences" title="Recall the short answer one sentence at a time">Sentence steps</button><button type="button" data-mode="heading-steps" title="Recall one bold heading at a time">Heading steps</button>
     <span class="audio-row" data-audio-kind="speech"><button type="button" data-action="listen" aria-label="Play full answer" title="Play full answer">▶</button><button type="button" data-action="listen-headings" aria-label="Play headings" title="Play headings">▶ ≡</button><button type="button" data-action="pause-listening" hidden>Pause</button><button type="button" data-action="continue-listening" hidden>Continue</button><button type="button" data-action="stop-listening" hidden>Stop</button></span>
     <span class="spacer"></span>
     <button type="button" class="record-toggle" id="${recordId}" data-action="record" aria-label="Record" title="Record"></button>
@@ -235,9 +242,9 @@ function prepareAnswer(card, question) {
  }
  cueNext.addEventListener("click",()=>{if(blankIndex+1<blankHeadings.length){blankIndex++;paintBlankCue();if(cueNext.disabled)cueReset.focus();}});
  cueReset.addEventListener("click",()=>{blankIndex=-1;paintBlankCue();cueNext.focus();});
- const stepButton=panel.querySelector('[data-action="step-by-step"]');
- stepButton.hidden=!blankHeadings.length;
- stepButton.addEventListener("click",()=>{displayRecallMode(panel,"blank");cueNext.focus();});
+ setupStepRecall(panel,question);
+ panel.querySelector('[data-mode="heading-steps"]').hidden=!blankHeadings.length;
+ panel.querySelector('[data-mode="sentences"]').hidden=!question.answer.length;
  cueBox.addEventListener("reset-blank-cue",()=>{blankIndex=-1;paintBlankCue();});
  if(!blankHeadings.length)cueBox.dataset.empty="true";
  for (const button of card.querySelectorAll("[data-mode]")) {
@@ -254,12 +261,88 @@ function prepareAnswer(card, question) {
  if(question.promptOnly)for(const x of panel.querySelectorAll("[data-mode],.audio-row,.answer-text,.phase-disclosures"))x.hidden=true;
 }
 function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+// Keep the original answer text and its paragraph boundaries. Split only for recall and read-aloud.
+function sentenceRanges(question) {
+ const text=question.answer.join(" ");
+ const segmenter=typeof Intl.Segmenter==="function"?new Intl.Segmenter("en-IE",{granularity:"sentence"}):null;
+ let base=0;const ranges=[];
+ for(const [paragraph,raw] of question.answer.entries()){
+  let pieces;
+  if(segmenter)pieces=Array.from(segmenter.segment(raw),part=>({segment:part.segment,index:part.index}));
+  else {
+   pieces=[];let from=0;
+   for(const match of raw.matchAll(/[.!?…]+["”’)]*(?=\s+|$)/g)){
+    const end=match.index+match[0].length;
+    pieces.push({segment:raw.slice(from,end),index:from});from=end;
+   }
+   if(from<raw.length)pieces.push({segment:raw.slice(from),index:from});
+  }
+  for(const piece of pieces){
+   const value=piece.segment.trim();
+   if(!value)continue;
+   const start=base+piece.index+piece.segment.length-piece.segment.trimStart().length;
+   ranges.push({text:value,start,end:start+value.length,paragraph});
+  }
+  base+=raw.length+1;
+ }
+ return {text,ranges};
+}
+function setupStepRecall(panel,question){
+ const section=panel.querySelector(".step-recall");
+ const list=section.querySelector(".step-list"),title=section.querySelector(".step-title"),count=section.querySelector(".step-count");
+ const previous=section.querySelector(".step-prev"),next=section.querySelector(".step-next"),reset=section.querySelector(".step-reset");
+ const sentences=sentenceRanges(question).ranges.map(part=>part.text);
+ const headings=question.rows.map(([heading])=>heading);
+ let mode="",items=[],index=-1;
+ function paint(){
+  Array.from(list.children).forEach((li,n)=>{
+   const current=n===index;
+   li.classList.toggle("step-current",current);
+   const button=li.querySelector("button");
+   if(current)button.setAttribute("aria-current","step");
+   else button.removeAttribute("aria-current");
+  });
+  const noun=mode==="heading-steps"?"heading":"sentence";
+  count.textContent=items.length?(index<0?"0 / "+items.length+" · Ready":(index+1)+" / "+items.length):"No "+noun+"s yet";
+  previous.disabled=index<=0;
+  next.disabled=!items.length||index===items.length-1;
+  next.textContent=index<0?"Start · first "+noun:"Next "+noun;
+  reset.disabled=index<0;
+ }
+ function choose(n,fromAudio=false){
+  if(!fromAudio&&activePlayback?.kind==="speech"&&activePlayback.questionId===question.id)pauseListening();
+  index=Math.max(-1,Math.min(items.length-1,n));paint();
+ }
+ function start(newMode){
+  mode=newMode;items=mode==="heading-steps"?headings:sentences;index=-1;
+  title.textContent=mode==="heading-steps"?"Headings · one point at a time":"Short answer · one sentence at a time";
+  section.dataset.stepKind=mode;
+  list.replaceChildren();
+  for(const [n,value] of items.entries()){
+   const li=document.createElement("li"),button=document.createElement("button");
+   button.type="button";button.className="step-line";button.textContent=value;
+   button.addEventListener("click",()=>choose(n));li.append(button);list.append(li);
+  }
+  paint();
+ }
+ previous.addEventListener("click",()=>choose(index-1));
+ next.addEventListener("click",()=>choose(index+1));
+ reset.addEventListener("click",()=>choose(-1));
+ panel.addEventListener("start-recall-steps",event=>start(event.detail));
+ panel.addEventListener("recall-speech-position",event=>{
+  if(!section.hidden&&event.detail.mode===mode&&event.detail.index!==index)choose(event.detail.index,true);
+ });
+}
 function buildPhaseDisclosures(container, question) {
  for(const [heading] of question.rows){
   const item=document.createElement("li");item.textContent=heading;container.appendChild(item);
  }
 }
 function displayRecallMode(panel, mode) {
+ if (activePlayback?.kind==="speech" && activePlayback.questionId===panel.closest(".card")?.id) pauseListening();
+ const requested=panel.querySelector('[data-mode="'+mode+'"]');
+ if(!requested||requested.hidden)mode="full";
+ panel.dataset.recallMode=mode;
  for (const button of panel.querySelectorAll("[data-mode]")) {
   const buttonMode = button.dataset.mode;
   button.setAttribute("aria-pressed", String(buttonMode === mode));
@@ -273,7 +356,9 @@ function displayRecallMode(panel, mode) {
  if(!blankCue.hidden)blankCue.dispatchEvent(new Event("reset-blank-cue"));
  const phases=panel.querySelector(".phase-disclosures");
  phases.hidden=mode!=="headings"||!phases.childElementCount;
- if (activePlayback?.kind==="speech" && activePlayback.questionId===panel.closest(".card")?.id) pauseListening();
+ const steps=panel.querySelector(".step-recall");
+ steps.hidden=mode!=="sentences"&&mode!=="heading-steps";
+ if(!steps.hidden)panel.dispatchEvent(new CustomEvent("start-recall-steps",{detail:mode}));
 }
 function readPausedAudio() {
  try { const p=JSON.parse(localStorage.getItem(audioStorageKey)||"null");
@@ -291,8 +376,14 @@ function paintAudioPosition(state=activePlayback||suspendedPlayback){
  for(const el of document.querySelectorAll(".being-read"))el.classList.remove("being-read");
  if(state?.kind!=="speech")return;
  const card=document.getElementById(state.questionId);if(!card)return;
+ const panel=card.querySelector(".answer");
+ const stepMode=state.mode==="headings"?"heading-steps":"sentences";
+ if(panel?.dataset.recallMode===stepMode){
+  panel.dispatchEvent(new CustomEvent("recall-speech-position",{detail:{mode:stepMode,index:state.readingIndex??0}}));
+  return;
+ }
  if(state.mode==="headings")card.querySelectorAll(".phase-disclosures li")[state.readingIndex??0]?.classList.add("being-read");
- else card.querySelectorAll(".answer-text p")[state.readingIndex??0]?.classList.add("being-read");
+ else card.querySelectorAll(".answer-text:not(.long-answer) > p")[state.paragraphIndex??state.readingIndex??0]?.classList.add("being-read");
 }
 function syncAudioControls() {
  paintAudioPosition();
@@ -409,10 +500,15 @@ function listenAnswer(question,mode,playButton,position=0) {
  if(playButton&&pausedAudio?.kind==="speech"&&pausedAudio.questionId===question.id&&pausedAudio.mode===mode){continueListening(playButton.closest(".audio-row"));playButton.focus({preventScroll:true});return;}
  const panel=document.getElementById(question.id)?.querySelector(".answer");
  const view=mode==="headings"?"headings":"full";
- if(panel&&panel.querySelector('[data-mode="'+view+'"]')?.getAttribute("aria-pressed")!=="true")displayRecallMode(panel,view);
- const parts=mode==="headings"?question.rows.map(([heading])=>heading+"."):question.answer;
- let cursor=0;const ranges=parts.map(part=>{const start=cursor;cursor+=part.length+1;return{start,end:cursor-1};});
- const text=parts.join(" ");
+ const matchingStep=mode==="headings"?"heading-steps":"sentences";
+ if(panel&&panel.dataset.recallMode!==matchingStep&&panel.dataset.recallMode!==view)displayRecallMode(panel,view);
+ let text,ranges;
+ if(mode==="headings"){
+  const parts=question.rows.map(([heading])=>heading+".");
+  let cursor=0;ranges=parts.map((part,paragraph)=>{const start=cursor;cursor+=part.length+1;return{start,end:cursor-1,paragraph};});
+  text=parts.join(" ");
+ }else ({text,ranges}=sentenceRanges(question));
+ if(!ranges.length)return;
  if(position>=text.length)position=0;
  const state={kind:"speech",questionId:question.id,mode,offset:position,playButton,halt:()=>speechSynthesis.cancel()};
  function speakChunk(from){
@@ -424,7 +520,7 @@ function listenAnswer(question,mode,playButton,position=0) {
   const partEnd=ranges[chunkIndex]?.end??text.length;
   let end=Math.min(partEnd,from+180);
   if(end<partEnd){const slice=text.slice(from,end); const word=slice.lastIndexOf(" "); if(word>35)end=from+word;}
-  state.readingIndex=Math.max(0,chunkIndex);paintAudioPosition(state);
+  state.readingIndex=Math.max(0,chunkIndex);state.paragraphIndex=ranges[chunkIndex]?.paragraph??0;paintAudioPosition(state);
   state.offset=from;
   const speech=new SpeechSynthesisUtterance(text.slice(from,end));
   speech.lang="en-IE";speech.rate=.88*playbackSpeed;state.speech=speech;
