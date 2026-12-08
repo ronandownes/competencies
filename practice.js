@@ -102,16 +102,18 @@ const defaultModeSelect=document.getElementById("default-answer-mode");
 const recallModes = new Map(Array.from(defaultModeSelect.options, option => [option.value, option.text]));
 recallModes.set("star","STAR/R");
 const stepUnits = {headings: "heading", sentences: "sentence", medium: "paragraph", star: "step"};
-let defaultRecallMode = "headings";
+let defaultRecallMode = "sentences";
+const openingModeKey = "competencies-opening-answer-v2";
 try {
- const saved = localStorage.getItem("competencies-default-answer-mode");
+ const prior = localStorage.getItem("competencies-default-answer-mode");
+ const saved = localStorage.getItem(openingModeKey) || (prior !== "headings" ? prior : null);
  if (saved !== "star" && recallModes.has(saved)) defaultRecallMode = saved;
 } catch {}
 defaultModeSelect.value=defaultRecallMode;
 defaultModeSelect.addEventListener("change",()=>{
  const mode=defaultModeSelect.value;if(!recallModes.has(mode))return;
  defaultRecallMode=mode;
- try{localStorage.setItem("competencies-default-answer-mode",mode);}catch{}
+ try{localStorage.setItem(openingModeKey,mode);}catch{}
  for(const panel of document.querySelectorAll(".answer:not([hidden])")) {
   if(panel.querySelector('[data-mode]:not([hidden])'))displayRecallMode(panel,mode);
  }
@@ -315,7 +317,7 @@ function prepareAnswer(card, question) {
  const recordId = question.id + "-record";
  const audioId = question.id + "-recording";
  panel.innerHTML = `
-   <div class="question-heading"><p class="full-question"></p><a class="edit-card" target="_blank" rel="noopener">GitHub</a></div>
+   <div class="question-heading"><p class="full-question"></p><a class="edit-card" target="_blank" rel="noopener">Edit in GitHub</a></div>
    <div class="toolbar practice-modes" role="group" aria-label="Answer practice">
     <div class="mode-group step-modes" role="group" aria-label="Step-by-step practice"></div>
     <div class="mode-group reading-modes" role="group" aria-label="Reading and recall"></div>
@@ -382,7 +384,7 @@ function prepareAnswer(card, question) {
   modes.after(reading);
  }
  const conciseBullying=question.id==="bullying";
- const cardModeOrder=conciseBullying ? ["headings","sentences","medium","long","star","blank","paragraphs","summary"].map(mode=>[mode,mode==="long"?"Long":recallModes.get(mode)]) : recallModes;
+ const cardModeOrder=conciseBullying ? ["sentences","headings","medium","long","star","blank","paragraphs","summary"].map(mode=>[mode,mode==="long"?"Long":recallModes.get(mode)]) : recallModes;
  for (const [mode, label] of cardModeOrder) {
   const button = document.createElement("button");
   button.type = "button";
@@ -399,8 +401,8 @@ function prepareAnswer(card, question) {
  setupCueNotes(panel, question);
  const domain=document.createElement("p");domain.className="sources";domain.style.margin="0 0 12px";domain.textContent="Domain: "+question.domain;panel.querySelector(".question-heading").after(domain);
  const edit = panel.querySelector(".edit-card");
- edit.href = "https://github.com/ronandownes/competencies/blob/main/_data/cards/" + encodeURIComponent(question.id) + ".yml";
- edit.setAttribute("aria-label", "View " + question.cue + " on GitHub");
+ edit.href = "https://github.com/ronandownes/competencies/edit/main/_data/cards/" + encodeURIComponent(question.id) + ".yml";
+ edit.setAttribute("aria-label", "Edit " + question.cue + " in GitHub");
  if (question.schoolNote) {
   const note=document.createElement("p");
   note.className="sources";
