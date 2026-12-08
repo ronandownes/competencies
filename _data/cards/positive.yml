@@ -1,0 +1,24 @@
+cue: Positive
+question: "How do you create a positive classroom environment?"
+domain: Classroom Management and Relationships
+position: 5
+created_at: "2026-12-08"
+answer:
+  - "I aim from the outset to create a caring, positive and disciplined classroom, where every pupil is valued equally and treated fairly."
+  - "From the first day I teach and practise clear routines: how we come in, get started and listen when someone else is speaking. In maths, I make it clear that a wrong answer gives us something to work with, not something to laugh at."
+  - "I recognise specific positive behaviour: for example, ‘You let your partner finish, then explained where your answers differed.’ If a pupil struggles to get started, I check what’s getting in the way and offer a first step or a visual prompt. The support may differ, but the learning expectation stays high."
+headings:
+  - heading: "Set the tone"
+    recall: "Create a caring, positive and disciplined classroom where every pupil is valued equally and treated fairly."
+  - heading: "Teach the routines"
+    recall: "Practise entry, the first task and listening from day one."
+  - heading: "Recognise what works"
+    recall: "Name the specific behaviour you want pupils to repeat."
+  - heading: "Keep expectations high"
+    recall: "Remove barriers to getting started without lowering the learning goal."
+mediumAnswer:
+  - "I aim from the outset to create a caring, positive and disciplined classroom, where every pupil is valued equally and treated fairly. That means pupils know how the room works and feel safe asking a question or offering an answer they’re not sure about."
+  - "From day one, I teach and practise routines for arriving, starting a task and listening to others. I reinforce what I want to see by naming it: ‘You checked your partner’s reasoning without interrupting them.’ In maths, I use an error to examine the reasoning, not to embarrass the pupil who made it."
+  - "I also check that pupils can access the work. If someone hasn’t started, I look for the barrier and might offer a diagram, clarify the instructions or model the first move. Then I check what they can do independently. I keep the routine consistent and the learning goal ambitious, even when the support differs."
+sourceLabel: "St Caimin’s Code of Behaviour, p. 12"
+sourceHref: "https://www.saintcaimins.ie/policies"
