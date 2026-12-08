@@ -1,0 +1,23 @@
+cue: Reluctant
+question: "How would you help a reluctant pupil who says they hate maths and lacks the confidence to start?"
+domain: Teaching and Learning
+position: 3
+created_at: "2026-12-08"
+answer:
+  - "If a student says ‘I hate maths’ or won’t start, I check in privately. I ask what makes it hard to get started and use one short question to find out what they can already do."
+  - "I keep the same learning goal but make the first step accessible. I might use a clearly laid-out worksheet, a diagram or a short interactive task. I model the first move if needed, then let them try the next one themselves."
+  - "I make the early win specific: ‘You drew the diagram yourself this time, and it showed you where to start.’ An app can celebrate small gains, and I acknowledge improvement without making the score a public comparison."
+  - "I finish with one fresh, low-stakes exit question without the scaffold. That tells me whether they can use the idea independently and what I need to teach next."
+headings:
+  - heading: "Find the barrier"
+    recall: "Ask privately and check prior knowledge without making assumptions."
+  - heading: "Make a start possible"
+    recall: "Keep the goal and make the first step accessible."
+  - heading: "Recognise the early win"
+    recall: "Name what the pupil did better, not just the score."
+  - heading: "Check independently"
+    recall: "Use a fresh, low-stakes exit question and use the result to plan the next step."
+mediumAnswer:
+  - "I wouldn’t assume a pupil who says ‘I hate maths’ lacks motivation. I’d speak to them privately and ask which part feels difficult. It might be a gap in prior knowledge, unclear instructions, or not wanting to get something wrong in front of others. A short starting question helps me check rather than guess."
+  - "I’d give them a task with an accessible first step and a worthwhile mathematical goal. A clear worksheet, a visual model or an interactive app can help them get going. I’d model one move if needed, then reduce the support. I’d acknowledge what improved, not just announce their score. Going from nine out of ten to ten is worth noticing, but what did they learn to do?"
+  - "I’d use a fresh, low-stakes exit question to check whether they can apply the idea on their own. If they can, that’s evidence the confidence is carrying over. If not, I’d change the support and check again rather than just give them more of the same."
