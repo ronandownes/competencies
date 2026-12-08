@@ -139,10 +139,11 @@ function syncQuickPractice(panel=openPracticePanel()){
  for(const opt of quickMode.options){
   const button=panel.querySelector('[data-mode="'+opt.value+'"]');
   opt.hidden=!button||button.hidden;opt.disabled=opt.hidden;
+  if(button)opt.text=button.textContent;
  }
  quickMode.value=selected;
  const targets=quickTargets(panel);
- quickAdvance.textContent=recallModes.get(selected);
+ quickAdvance.textContent=panel.querySelector('[data-mode="'+selected+'"]')?.textContent||recallModes.get(selected);
  quickAdvance.title=selected==="blank"?targets.advance.textContent:targets.advance.title;
  if(panel.querySelector(".answer-text:not([hidden])"))quickAdvance.title="Read from the beginning";
  quickAdvance.disabled=targets.advance.disabled;
@@ -380,14 +381,17 @@ function prepareAnswer(card, question) {
   reading.append(label, list);
   modes.after(reading);
  }
- for (const [mode, label] of recallModes) {
+ const conciseBullying=question.id==="bullying";
+ const cardModeOrder=conciseBullying ? ["headings","sentences","medium","long","star","blank","paragraphs","summary"].map(mode=>[mode,mode==="long"?"Long":recallModes.get(mode)]) : recallModes;
+ for (const [mode, label] of cardModeOrder) {
   const button = document.createElement("button");
   button.type = "button";
   button.dataset.mode = mode;
   button.textContent = label;
   button.title = "Open " + label;
-  const group=modes.querySelector(stepUnits[mode] ? ".step-modes" : ".reading-modes");
-  if(mode==="star")group.prepend(button);else group.append(button);
+  const staged=stepUnits[mode]&&(!conciseBullying||mode!=="star");
+  const group=modes.querySelector(staged ? ".step-modes" : ".reading-modes");
+  if(mode==="star"&&!conciseBullying)group.prepend(button);else group.append(button);
  }
  card.querySelector('[data-action="question-fullscreen"]').addEventListener("click", event => toggleQuestionScreen(card, event.currentTarget));
  panel.querySelector(".full-question").textContent = question.question;
@@ -443,11 +447,12 @@ function prepareAnswer(card, question) {
    section.append(ul);summary.append(section);
   }
  }
- panel.querySelector('[data-mode="summary"]').hidden=!question.documentSummary?.length;
+ panel.querySelector('[data-mode="summary"]').hidden=conciseBullying||!question.documentSummary?.length;
+ if(conciseBullying)panel.querySelector('[data-mode="paragraphs"]').hidden=true;
  const long=panel.querySelector(".long-answer");
  const detailed=question.longAnswer.length?question.blocks.long:question.rows.map(([heading,recall])=>heading+": "+recall);
  renderAnswer(long, detailed.length?detailed:question.blocks.short, question.phraseWall || []);
- if(Array.isArray(question.phraseWall)&&question.phraseWall.length){
+ if(!conciseBullying&&Array.isArray(question.phraseWall)&&question.phraseWall.length){
   const wall=document.createElement("details");
   wall.className="phrase-wall";
   wall.innerHTML='<summary>Phrase wall · retrieval practice</summary><div class="phrase-stage"><strong class="phrase-current" aria-live="polite"></strong></div><div class="toolbar phrase-controls"><button type="button" class="phrase-next">Next phrase</button><button type="button" class="phrase-play" aria-pressed="false">Play</button></div>';
@@ -681,7 +686,7 @@ function displayRecallMode(panel, mode) {
  for (const button of panel.querySelectorAll("[data-mode]")) {
   const buttonMode = button.dataset.mode;
   button.setAttribute("aria-pressed", String(buttonMode === mode));
-  button.title = "Open " + recallModes.get(buttonMode);
+  button.title = "Open " + button.textContent;
  }
  panel.querySelector(".short-answer").hidden = mode !== "paragraphs";
  panel.querySelector(".long-answer").hidden = mode !== "long";
