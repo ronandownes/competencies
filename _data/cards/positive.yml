@@ -5,9 +5,10 @@ practice_order: 1
 position: 5
 created_at: "2026-12-08"
 answer:
-  - "I create a caring, positive, responsive and supportive classroom. I share your seven core values, including care, respect, community and inclusion. I believe those values are conducive to excellence in teaching and learning."
+  - "I create a caring, positive, responsive and supportive classroom. I share your seven core values, including care, respect, community and inclusion."
   - "(For recall: equality, justice and fairness.)"
-  - "In my classroom, pupils feel safe to contribute before their learning is fully secure. Hearing their reasoning helps me uncover misconceptions, revisit the steps with them and reinforce the precise mathematical language they’re reaching for. Their job is to talk it through with each other and have a go, without worrying about getting it right the first time."
+  - "I believe those values are conducive to excellence in teaching and learning."
+  - "In my classroom, pupils feel confident enough to express what they understand at each stage, even before their mathematical language is fully secure. Like a French teacher, I restate what they’re reaching for in more precise language. As pupils grow more confident speaking maths, the whole class learns to sharpen its language and move towards mathematically precise exposition."
   - "From day one, I teach and practise clear routines: how we come in, get started and listen when someone else is speaking. I praise good behaviour, individually and collectively."
   - "If a pupil struggles to get started, I check in with them, find out what’s getting in the way and give them a first step without lowering the learning goal."
 headings:
@@ -20,10 +21,11 @@ headings:
   - heading: "Keep expectations high"
     recall: "Remove barriers to getting started without lowering the learning goal."
 mediumAnswer:
-  - "I create a caring, positive, responsive and supportive classroom. I share your seven core values, including care, respect, community and inclusion. I believe those values are conducive to excellence in teaching and learning."
+  - "I create a caring, positive, responsive and supportive classroom. I share your seven core values, including care, respect, community and inclusion."
   - "(For recall: equality, justice and fairness.)"
+  - "I believe those values are conducive to excellence in teaching and learning."
   - "From day one, I teach and practise routines for arriving, starting a task and listening when someone else is speaking. I make it clear that pupils deserve the same attention when they’re speaking as I do. I praise good behaviour, individually and collectively."
-  - "I want pupils to feel safe contributing before their learning is fully secure. In maths, hearing how they got an answer helps me uncover misconceptions and decide what to revisit."
+  - "I encourage pupils to express what they understand before their mathematical language is fully secure. Like a French teacher, I restate their ideas more precisely without taking over. As more pupils speak, the whole class hears how mathematical ideas can be expressed more precisely."
   - "If a pupil is reluctant to start, I check in privately and find out what’s getting in the way. I might use a diagram, clarify the instructions or model the first move. I use agreed accommodations and, when needed, coordinate with learning support and the SNA, where one is assigned. I keep the learning goal high and check what the pupil can do independently."
 sourceLabel: "St Caimin’s Code of Behaviour, p. 12"
 sourceHref: "https://www.saintcaimins.ie/policies"
