@@ -5,11 +5,11 @@ practice_order: 2
 position: 6
 created_at: "2026-12-08"
 answer:
-  - "I start with the smallest prompt that will work. If two pupils are chatting while I’m explaining a task, I move closer or give a quiet reminder. If the room needs a reset, I raise my hand and wait, or say, ‘Three, two, one, we’re back.’ Then I get straight back to the maths."
+  - "In the first instance, I deal with low-level disruption myself as the subject teacher. I use a quiet nudge to get pupils back on task without calling them out. If two pupils are chatting while I’m explaining a task, I move closer or give a quiet reminder. If the room needs a reset, I raise my hand and wait, or say, ‘Three, two, one, we’re back.’ Then I get straight back to the maths."
   - "If one pupil is still not getting started, I check in quietly. Do they know what to do first? I make the first step manageable if they need help and acknowledge it when they get back on task."
   - "If it keeps happening, I speak to the pupil privately, agree what needs to change and use the school’s Code of Behaviour. I don’t treat a first lapse and persistent disruption as the same thing."
 headings:
-  - heading: "Smallest prompt"
+  - heading: "Quiet nudge"
     recall: "Use proximity, a quiet reminder or the established class signal."
   - heading: "Protect the lesson"
     recall: "Get back to the learning without a public argument."
