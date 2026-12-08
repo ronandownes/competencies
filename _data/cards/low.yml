@@ -1,0 +1,25 @@
+cue: Low
+question: "How would you deal with low-level disruption without stopping the learning for everyone else?"
+domain: Classroom Management and Relationships
+practice_order: 2
+position: 6
+created_at: "2026-12-08"
+answer:
+  - "I start with the smallest prompt that will work. If two pupils are chatting while I’m explaining a task, I move closer or give a quiet reminder. If the room needs a reset, I raise my hand and wait, or say, ‘Three, two, one, we’re back.’ Then I get straight back to the maths."
+  - "If one pupil is still not getting started, I check in quietly. Do they know what to do first? I make the first step manageable if they need help and acknowledge it when they get back on task."
+  - "If it keeps happening, I speak to the pupil privately, agree what needs to change and use the school’s Code of Behaviour. I don’t treat a first lapse and persistent disruption as the same thing."
+headings:
+  - heading: "Smallest prompt"
+    recall: "Use proximity, a quiet reminder or the established class signal."
+  - heading: "Protect the lesson"
+    recall: "Get back to the learning without a public argument."
+  - heading: "Check the barrier"
+    recall: "Clarify the first step, then recognise the return to learning."
+  - heading: "Notice the pattern"
+    recall: "If it repeats, speak privately and follow the Code of Behaviour."
+mediumAnswer:
+  - "I distinguish a pupil who is not ready to learn from behaviour that is starting to disrupt the learning of others. For an isolated lapse, I correct it calmly and as unobtrusively as I can, without stopping the lesson for the whole class."
+  - "If the same pupil keeps getting side-tracked, I speak with them privately. I describe what I saw and its effect, ask what would help them get started, and agree one clear next step. I notice the improvement, rather than only speaking to them when something goes wrong."
+  - "Minor breaches stay with me as subject teacher. Where behaviour persists I follow the school’s Code and Ladder of Referral, not a series of empty warnings."
+sourceLabel: "St Caimin’s Code of Behaviour, pp. 12–15"
+sourceHref: "https://www.saintcaimins.ie/policies"

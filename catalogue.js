@@ -81,6 +81,10 @@ function arrangeCards() {
   if (view === "domains") {
     for (const [domain, label] of domainNames) {
       const members = entries.filter(entry => entry.question.domain === domain);
+      if (members.some(({question})=>Number.isFinite(question.practice_order))) {
+        const order=({question})=>Number.isFinite(question.practice_order)?question.practice_order:Infinity;
+        members.sort((a,b)=>order(a)-order(b)||a.key.localeCompare(b.key,"en-IE"));
+      }
       if (!members.length) continue;
       const heading = document.createElement("h2");
       heading.className = "domain-heading";

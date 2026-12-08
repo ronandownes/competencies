@@ -1,0 +1,21 @@
+cue: Safety
+question: "What would you do if a physical fight broke out or a pupil was at immediate risk?"
+domain: Classroom Management and Relationships
+practice_order: 4
+position: 7
+created_at: "2026-12-08"
+answer:
+  - "A fight is a safety issue, not ordinary low-level disruption. I call for staff support immediately and give the other pupils a clear direction to move to safety. I stay calm and follow the school’s emergency procedure rather than trying to manage it on my own."
+  - "Once the immediate danger is dealt with, I make sure anyone hurt gets first aid or emergency help as needed. I report promptly to school leadership, record what I saw and what I did, and keep accounts from others separate from my own observations."
+headings:
+  - heading: "Get help"
+    recall: "Treat immediate danger as urgent and call for staff support."
+  - heading: "Keep pupils safe"
+    recall: "Give bystanders clear directions and follow the school emergency procedure."
+  - heading: "Care and report"
+    recall: "Arrange first aid as needed, alert leadership and make an objective record."
+mediumAnswer:
+  - "I don’t work through the ordinary referral ladder while students are in danger. I call for support immediately, direct other pupils away and follow the school’s emergency procedures. I don’t improvise physical intervention."
+  - "When it is safe, I check that anyone hurt is receiving help and report the incident to school leadership. I make an objective record of what I directly observed and the steps I took. The designated staff then handle the formal follow-up."
+sourceLabel: "St Caimin’s Code of Behaviour, pp. 17–20"
+sourceHref: "https://www.saintcaimins.ie/policies"
