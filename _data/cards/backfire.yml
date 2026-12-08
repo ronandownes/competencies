@@ -4,6 +4,7 @@ domain: Classroom Management and Relationships
 practice_order: 5
 position: 8
 created_at: "2026-12-08"
+starOnly: true
 answer:
   - "A few years ago, I corrected a pupil in front of the class when I could have spoken to them privately. The pupil got up and left the room. I sought help, went after the pupil and later discussed the incident with the Deputy Principal, who gave me direct feedback on how I had handled it."
   - "Looking back, the expectation was reasonable, but addressing it publicly escalated the situation. I learned that I can uphold the Code of Behaviour without putting a pupil on the spot."
@@ -17,3 +18,14 @@ headings:
     recall: "The expectation was reasonable; my decision to correct the pupil publicly escalated the incident."
   - heading: "Change my response"
     recall: "Intervene discreetly; if a pupil leaves, alert staff and ensure appropriate supervision."
+star:
+  - heading: "Situation"
+    recall: "A few years ago, I corrected a pupil in front of the class. The pupil got up and left the room."
+  - heading: "Task"
+    recall: "I needed to respond to the pupil leaving and ensure both they and the class were appropriately supervised."
+  - heading: "Action"
+    recall: "I sought help and went after the pupil. Afterwards, I discussed my response with the Deputy Principal and listened to their feedback."
+  - heading: "Result"
+    recall: "The feedback helped me see that the expectation was reasonable, but addressing it publicly had escalated the situation."
+  - heading: "Reflection"
+    recall: "I now intervene discreetly where possible. If a pupil leaves the room, my first step is to alert the appropriate staff and ensure that both the pupil and the class are supervised, in line with school procedure."

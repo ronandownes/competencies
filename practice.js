@@ -223,7 +223,7 @@ function makeQuestionCard(question) {
   }
   panel.hidden = !opening;
   toggle.setAttribute("aria-expanded", String(opening));
-  if (opening && !question.promptOnly) displayRecallMode(panel, defaultRecallMode);
+  if (opening && !question.promptOnly) displayRecallMode(panel, question.starOnly ? "star" : defaultRecallMode);
   syncQuickPractice();
   if (!opening) {
    if (activePlayback?.questionId === question.id) pauseListening();
@@ -537,6 +537,10 @@ function prepareAnswer(card, question) {
   if(takes.length&&!clearingQuestions.has(question.id)&&window.confirm("Delete all "+takes.length+" recording"+(takes.length===1?"":"s")+" for "+question.cue+" from this browser?"))removeTakes(question.id,takes,takesContainer);
  });
  showTakes(takesContainer,question.id);
+ if(question.starOnly&&question.star?.length){
+  for(const button of modes.querySelectorAll('[data-mode]:not([data-mode="star"])'))button.hidden=true;
+  panel.querySelector('[data-action="listen-headings"]').hidden=true;
+ }
  if(question.promptOnly)for(const x of panel.querySelectorAll(".mode-group,[data-mode],.audio-row"))x.hidden=true;
 }
 function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
@@ -579,7 +583,7 @@ function setupStepRecall(panel,question){
  const showAll = section.querySelector(".step-all");
  let expanded = true;
  const itemsByMode = {
-  headings: question.rows.map(([heading]) => heading),
+  headings: question.rows.map(([heading, recall]) => question.headingPrompts ? {heading, recall} : heading),
   star: (question.star || []).map(({heading, recall}) => ({heading, line: recall})),
   sentences: sentenceRanges(question).ranges.map(part => part.text),
   medium: question.blocks.medium.flatMap(block => blockLines(block).map((line, n) => ({
@@ -608,7 +612,7 @@ function setupStepRecall(panel,question){
   const last = index === items.length - 1;
   count.textContent = expanded ? label + " · full view" : unit[0].toUpperCase() + unit.slice(1) + " " + (index + 1) + " of " + items.length;
   announcement.textContent = expanded ? "" : ". " + list.children[index].textContent;
-  hint.textContent = expanded ? "Press " + label + " again to start at the first " + unit + "." : last ? (items.length === 1 ? "All shown." : "All shown. Press Reset to start over.") : "Press " + label + " for the next " + unit + ".";
+  hint.textContent = expanded ? (mode === "headings" && question.headingPrompts ? "Choose a heading to reveal your opening words." : "Press " + label + " again to start at the first " + unit + ".") : last ? (items.length === 1 ? "All shown." : "All shown. Press Reset to start over.") : "Press " + label + " for the next " + unit + ".";
   panel.querySelector('[data-mode="' + mode + '"]').title = hint.textContent;
   previous.disabled = expanded || index === 0;
   reset.disabled = !expanded && index === 0;
@@ -656,6 +660,12 @@ function setupStepRecall(panel,question){
      button.append(heading, " ");
     }
     appendAnswerLine(button, value.line);
+   } else if (mode === "headings" && question.headingPrompts) {
+    button.textContent=value.heading;
+    const prompt=document.createElement("span");
+    prompt.className="heading-starter";
+    prompt.textContent=value.recall;
+    button.append(prompt);
    } else button.textContent = value;
    button.addEventListener("click", () => {
     if(expanded){expanded=false;choose(n);return;}

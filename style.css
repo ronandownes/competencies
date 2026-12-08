@@ -306,3 +306,6 @@ body.audio-dock-open footer{padding-bottom:65px}
 
 /* Keep the deployment timestamp on the existing catalogue count line. */
 .catalogue-meta{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin:0 0 6px}.catalogue-meta #result-count{margin:0}.catalogue-meta #build-stamp{font-size:10px;line-height:1.2;color:var(--muted);text-decoration:none;white-space:nowrap;flex:none}.catalogue-meta #build-stamp:hover{text-decoration:underline}@media(max-width:420px){.catalogue-meta #build-stamp{font-size:9px}}@media print{.catalogue-meta #build-stamp{display:none}}
+
+.heading-starter{display:none;margin-top:.25em;font-weight:400;font-size:1rem}
+.step-line[aria-current="step"] .heading-starter{display:block}

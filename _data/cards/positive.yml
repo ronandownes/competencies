@@ -4,27 +4,34 @@ domain: Classroom Management and Relationships
 practice_order: 1
 position: 5
 created_at: "2026-12-08"
+headingPrompts: true
 answer:
-  - "From day one, I set high standards for behaviour, engagement and how pupils interact with one another."
-  - "I teach and practise clear routines and reinforce punctuality."
-  - "I communicate expectations clearly, give precise instructions and put a short starter on the board so pupils can begin promptly."
-  - "I acknowledge effort, achievement and progress from each pupil’s starting point. Parents play a vital role in promoting positive behaviour, so I make a point of sharing that progress with them."
+  - "From day one, I set high standards for behaviour, engagement and how pupils speak and listen to one another. That’s how I give effect to the school’s mission: a safe, secure learning environment built on mutual respect."
+  - "I teach and practise clear routines and explain why punctuality matters. I give precise instructions, model what to do and ask pupils to model it back. A short starter on the board gets everyone working promptly, and active learning keeps downtime to a minimum."
+  - "I acknowledge effort, achievement and progress from each pupil’s starting point. Parents play a vital role, so I make a point of sharing positive progress with them, not just contacting home when something goes wrong."
+  - "If disruption occurs, I address it early and use the school’s graduated sanctions where appropriate. That protects teaching and learning for everyone."
 headings:
   - heading: "Set the tone"
-    recall: "Create a caring, positive, responsive and supportive classroom."
+    recall: "From day one, I set high standards for behaviour, engagement and how pupils speak and listen to one another."
   - heading: "Teach the routines"
-    recall: "Practise entry, the first task and listening from day one."
+    recall: "I teach and practise clear routines and explain why punctuality matters."
   - heading: "Praise good behaviour"
-    recall: "Praise good behaviour individually and collectively."
+    recall: "I acknowledge effort, achievement and progress from each pupil’s starting point."
   - heading: "Keep expectations high"
-    recall: "Remove barriers to getting started without lowering the learning goal."
+    recall: "If disruption occurs, I address it early and use the school’s graduated sanctions where appropriate."
 mediumAnswer:
-  - "I create a caring, positive, responsive and supportive classroom. I share your seven core values, including care, respect, community and inclusion."
-  - "(For recall: equality, justice and fairness.)"
-  - "I believe those values are conducive to excellence in teaching and learning."
-  - "From day one, I teach and practise routines for arriving, starting a task and listening when someone else is speaking. I make it clear that pupils deserve the same attention when they’re speaking as I do. I praise good behaviour, individually and collectively."
-  - "I encourage pupils to express what they understand before their mathematical language is fully secure. Like a French teacher, I restate their ideas more precisely without taking over. As more pupils speak, the whole class hears how mathematical ideas can be expressed more precisely."
-  - "If a pupil is reluctant to start, I check in privately and find out what’s getting in the way. I might use a diagram, clarify the instructions or model the first move. I use agreed accommodations and, when needed, coordinate with learning support and the SNA, where one is assigned. I keep the learning goal high and check what the pupil can do independently."
+  - heading: "Set the tone"
+    paragraphs:
+      - "From day one, I set high standards for behaviour, engagement and how pupils speak and listen to one another. Mutual respect gives effect to the school’s mission by creating a safe, secure learning environment for every pupil."
+  - heading: "Teach the routines"
+    paragraphs:
+      - "I teach and practise clear routines and explain why punctuality matters. I give precise instructions, model what to do and ask pupils to model it back. A starter on the board gives everyone a clear first task. I plan transitions and keep pupils actively engaged so there is little downtime."
+  - heading: "Praise good behaviour"
+    paragraphs:
+      - "I acknowledge effort, achievement and progress from each pupil’s starting point, individually and collectively. I use positive contact with home to recognise progress, so parents hear from me when things are going well, not only when I have a concern."
+  - heading: "Keep expectations high"
+    paragraphs:
+      - "I deal with disruption early and discreetly. If a pupil is struggling to get started, I check what is getting in the way and adjust the support without lowering the learning goal. If disruption persists, I follow the school’s Code of Behaviour and apply graduated sanctions as appropriate, so teaching and learning can continue."
 longAnswer:
   - heading: "Follow-up: recognising achievement, progress and effort"
     paragraphs:
