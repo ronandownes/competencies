@@ -1,5 +1,5 @@
 cue: Positive
-question: "How do you   promote positive behaviour?"
+question: "How do you promote positive behaviour?"
 domain: Classroom Management and Relationships
 practice_order: 1
 position: 5
@@ -8,7 +8,7 @@ answer:
   - "My classroom is positive, responsive and supportive. I hold all your core values, especially care, respect and inclusion."
   - "These are conducive to excellence in student learning, which is the central aim of everything I do in my day-to-day practice."
   - "In my classroom, pupils feel confident enough to express what they understand at each stage, even before their mathematical language is fully secure. I restate what they’re reaching for in more precise language. As pupils grow more confident speaking maths, that dialogue helps the whole class sharpen its language and move towards mathematically precise exposition."
-  - "From day one, I teach and practise clear routines: how we come in, get started and listen when someone else is speaking. I praise good behaviour, individually and collectively."
+  - "From day one, I teach and practise clear routines: how we come in, get started and listen respectfully to whoever is speaking. I praise good behaviour, individually and collectively. That’s how I put mutual respect into practice and help create a safe and secure learning environment."
   - "If a pupil struggles to get started, I check in with them, find out what’s getting in the way and give them a first step without lowering the learning goal."
 headings:
   - heading: "Set the tone"
@@ -26,5 +26,13 @@ mediumAnswer:
   - "From day one, I teach and practise routines for arriving, starting a task and listening when someone else is speaking. I make it clear that pupils deserve the same attention when they’re speaking as I do. I praise good behaviour, individually and collectively."
   - "I encourage pupils to express what they understand before their mathematical language is fully secure. Like a French teacher, I restate their ideas more precisely without taking over. As more pupils speak, the whole class hears how mathematical ideas can be expressed more precisely."
   - "If a pupil is reluctant to start, I check in privately and find out what’s getting in the way. I might use a diagram, clarify the instructions or model the first move. I use agreed accommodations and, when needed, coordinate with learning support and the SNA, where one is assigned. I keep the learning goal high and check what the pupil can do independently."
+longAnswer:
+  - heading: "St Caimin’s Code of Behaviour: objectives"
+    points:
+      - "Promote positive behaviour and give meaning to the school’s mission statement."
+      - "Create a safe and secure learning environment for every student by encouraging mutual respect across the school community."
+      - "Set out how the school prevents poor behaviour and acknowledges good behaviour."
+      - "Protect teaching and learning from disruption."
+      - "Set out graduated sanctions for misbehaviour."
 sourceLabel: "St Caimin’s Code of Behaviour, p. 12"
 sourceHref: "https://www.saintcaimins.ie/policies"
