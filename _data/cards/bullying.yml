@@ -4,14 +4,10 @@ domain: Safeguarding and Child Protection
 position: 1
 created_at: "2026-12-07"
 answer:
-  - "My duty of care is to keep every student safe from harm and prioritise their well-being. Bullying is a children’s rights issue."
-  - "In maths, I challenge ridicule and exclusion."
-  - "I build regular check-ins into my classroom routines so students know they can raise a concern with me privately."
-  - "I take supervision and monitoring seriously. On my twice-weekly duty, I arrive on time, stay visible in my assigned area, and remain vigilant and responsive to issues as they arise. At changeover, I’m visible at my classroom door, where I can keep an eye on both the room and the corridor."
-  - "If two boys targeted a classmate, I’d stop the behaviour, check the student was safe, and make sure they were heard and reassured in private. I’d establish the what, where, when and why before deciding whether it met the Bí Cineálta definition."
-  - "At St Caimin’s, I’d record the facts on the Bí Cineálta incident form in Appendix A, sign it and pass it promptly to the relevant Year Head."
-  - "We’d involve parents early and support the student targeted, any witnesses and the boys whose behaviour was reported."
-  - "I’d check back with the student personally the next school day. Within 20 school days of the initial discussion, the teacher responsible would review progress with the students and their parents to establish whether the bullying had stopped."
+  - "If I see bullying behaviour or receive a report of it, I act straight away. I hear and reassure the student, establish the what, where, when and why, and ask how they would like the situation addressed."
+  - "Once I determine that bullying behaviour has occurred, I record it and address it under Bí Cineálta. At St Caimin’s, I’d complete and sign the Appendix A incident form and pass it without delay to the relevant Year Head."
+  - "We’d involve parents early and support the student who experienced the bullying, the witnesses and the pupils whose behaviour was reported. I would check back with the student. The teacher responsible reviews progress with the students and parents within 20 school days of the initial discussion."
+  - "To prevent bullying, I build regular check-ins into my classroom routine. On my twice-weekly supervision duty I arrive on time, stay visible in my assigned area, and remain vigilant and responsive. At changeover, I’m at my classroom door so I can see both the room and the corridor."
 headings:
   - heading: "Duty of care"
     recall: "Prioritise students’ safety and wellbeing. Bullying is a children’s rights issue."
@@ -25,11 +21,11 @@ headings:
     recall: "Follow up with the student and review whether the behaviour has stopped."
 star:
   - heading: "Situation"
-    recall: "I had built regular check-ins into my classroom routine. During one, a student let me know they wanted to speak in private. They stayed back with a friend and told me classmates had repeatedly mocked and imitated them."
+    recall: "As their tutor, I built in regular check-ins so students could voice concerns in a supportive and confidential setting. During one check-in, a student told me they wanted to speak. They stayed back with a friend and reported that classmates had repeatedly mocked and imitated them."
   - heading: "Task"
     recall: "My duty of care was to stop the behaviour, record the facts and report the incident through the school’s anti-bullying procedure, and check whether anything had changed for the student. I also wanted the other students to know they could speak to a trusted adult rather than having to tackle it themselves."
   - heading: "Action"
-    recall: "I heard and reassured the student and their friend in a confidential conversation. I established what had happened, where and when, and asked why without assuming a motive. I challenged the behaviour and heard each pupil’s account separately after class. The behaviour was targeted, repeated and intended to humiliate, so I recorded the facts and reported them without delay to the Year Head. I reassured the pupils that they’d be heard and could take responsibility and make amends. The Year Head led the response and I stayed involved as tutor."
+    recall: "I heard and reassured the student and their friend in a confidential conversation. I asked the student how they wanted the situation addressed and what would help them feel safe. I established what had happened, where and when, and asked why without assuming a motive. I challenged the behaviour and heard each pupil’s account separately after class. I determined that the behaviour was targeted, repeated and intended to humiliate. I recorded the facts and addressed it under the school’s anti-bullying procedure, reporting it without delay to the Year Head. I reassured the pupils that they’d be heard and could take responsibility and make amends. The Year Head led the response and I stayed involved as tutor."
   - heading: "Result"
     recall: "Two weeks later, I went back to the student myself. They told me it hadn’t happened again. That was what the student reported at the check-in, not an assumption I made because no further complaint had come in."
   - heading: "Reflection"
