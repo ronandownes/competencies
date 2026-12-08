@@ -1,0 +1,24 @@
+cue: Challenging
+question: "How do you identify and respond to challenging behaviour, and when do you use the Ladder of Referral?"
+domain: Classroom Management and Relationships
+position: 4
+created_at: "2026-12-08"
+answer:
+  - "I identify challenging behaviour by what I see and its impact on learning or safety. A pupil who hasn’t started may need a clearer first step. Repeated calling out or refusing to follow a routine is different: it disrupts other pupils’ learning. If anyone is unsafe, I act straight away and get help."
+  - "I reset the room without turning it into a public argument. I raise my hand and wait, or say, ‘Three, two, one, we’re back.’ Then I speak to the pupil privately, explain the impact and agree what they can do next. I make the first bit of work manageable, help them restart and acknowledge the change."
+  - "If it persists, I follow the school’s Ladder of Referral. At St Caimin’s, I handle minor breaches as the subject teacher. Where warranted, I record it in the journal for a parent to countersign. If the behaviour continues after intervention, or the incident is more serious, I use the incident sheet or online system to refer to the Year Head."
+headings:
+  - heading: "Identify the impact"
+    recall: "Name the behaviour, its impact on learning or safety, and whether it is repeated."
+  - heading: "Reset the room"
+    recall: "Use the familiar signal or countdown. Don’t turn it into a public argument."
+  - heading: "Speak privately"
+    recall: "Explain the impact, agree a manageable next step and support a return to learning."
+  - heading: "Use the Ladder of Referral"
+    recall: "Handle minor breaches; record or refer as the seriousness and persistence warrant."
+mediumAnswer:
+  - "St Caimin’s Code makes a useful distinction: Level 1 is not ready to learn; Level 2 disrupts the learning environment; Level 3 includes dangerous or damaging behaviour. I look at what happened, its effect on others and whether it is recurring. I don’t assume that a pupil who hasn’t started is being deliberately defiant."
+  - "I use familiar routines to settle the class, rather than arguing across the room. When I speak to the pupil privately, I name the behaviour and its effect, hear their response, and agree one thing they can do to rejoin the lesson. I reduce the first step if that helps, not the learning expectation. I notice when the behaviour changes."
+  - "I use consequences proportionately and follow the school’s Ladder of Referral. I deal with minor breaches, make a journal entry for a parent to countersign where appropriate, and refer persistent or more serious incidents to the Year Head through the incident sheet or online system. For an immediate safety concern, I get support straight away. Detention is assigned by the Year Head, Deputy Principal or Principal, not by the subject teacher."
+sourceLabel: "St Caimin’s Code of Behaviour, pp. 13–20"
+sourceHref: "https://www.saintcaimins.ie/policies"
