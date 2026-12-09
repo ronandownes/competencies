@@ -7,7 +7,7 @@ headings:
   - heading: Lock
     recall: "Lock the screen. Lock paper records in the press."
   - heading: Project
-    recall: "Close pupil records before projecting."
+    recall: "Close pupil records before projecting. Use a fresh example instead of showing a pupil’s script."
   - heading: Share
     recall: "Approved systems. Authorised people only. Check recipient and attachment."
   - heading: Retain
@@ -16,5 +16,6 @@ headings:
     recall: "Report suspected breaches straight away."
 answer:
   - "Lock. Project carefully. Share securely. Follow retention policy. Report breaches."
+  - "Taking the name off a script doesn’t make it anonymous. If the pupil can still be identified from handwriting or context, it’s still personal data."
 sourceLabel: "DPC Toolkit for Schools · pp. 32–34"
 sourceHref: "https://www.dataprotection.ie/sites/default/files/uploads/2024-12/DataProtection-ToolkitforSchools_EN_0.pdf#page=32"
