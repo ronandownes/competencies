@@ -489,6 +489,7 @@ function prepareAnswer(card, question) {
  }
  if(question.sourceHref || question.studyHref){
   const sources=document.createElement("p");sources.className="sources policy-source";
+  if(question.showSourcesInPractice) sources.dataset.showInPractice = "true";
   for(const [url,label] of [[question.sourceHref,question.sourceLabel||"Official source"],[question.studyHref,"Further study"]]){
    if(!url)continue;
    try{const u=new URL(url);if(u.protocol!=="https:")continue;const link=document.createElement("a");link.href=u.href;link.target="_blank";link.rel="noopener";link.textContent=label;if(sources.childNodes.length)sources.append(" · ");sources.append(link);}catch{}
@@ -704,7 +705,7 @@ function displayRecallMode(panel, mode) {
  panel.querySelector(".long-answer").hidden = mode !== "long";
  panel.querySelector(".summary-answer").hidden = mode !== "summary";
  const source=panel.querySelector(".policy-source");
- if (source) source.hidden = !["paragraphs","medium","long","summary"].includes(mode);
+ if (source) source.hidden = !source.dataset.showInPractice && !["paragraphs","medium","long","summary"].includes(mode);
  const blankCue=panel.querySelector(".blank-cue");
  blankCue.hidden=mode!=="blank";
  if(!blankCue.hidden)blankCue.dispatchEvent(new Event("reset-blank-cue"));

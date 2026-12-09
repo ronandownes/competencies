@@ -1,0 +1,62 @@
+cue: GDPR
+question: What does GDPR mean to you, and how do you protect students’ personal information?
+domain: Safeguarding and Child Protection
+position: 9
+created_at: "2026-12-09"
+headingPrompts: true
+answer:
+  - I build privacy into how I plan a lesson. I collect only the information I need, keep it accurate and secure, and share it only with people authorised to use it for that purpose.
+  - For example, I scanned my Sixth Years’ scripts, handed the originals back and returned individual feedback privately through the school-approved system. If I want to discuss a common mistake with the class, I make up a fresh example for the board.
+  - If I suspect a breach, such as a report going to the wrong parent, I report it immediately through the school’s data protection procedure.
+headings:
+  - heading: Plan for privacy
+    recall: What information do I need for this lesson, and who needs to see it?
+  - heading: Return feedback privately
+    recall: Think of the Sixth Year scripts. How did each pupil receive their own feedback?
+  - heading: Check what the class sees
+    recall: Before projecting, check the teaching window and silence notifications. Use a fresh example to discuss a mistake.
+  - heading: Report a concern
+    recall: Who is the school’s named contact, and what would I do if a report went to the wrong parent?
+recallPrompt: How would you protect a pupil’s information when marking, projecting and sending feedback?
+mediumAnswer:
+  - Privacy by design means thinking ahead about what a lesson needs. Privacy by default means that individual feedback is visible only to the pupil and the staff who need it. I use school-approved systems and check the sharing settings.
+  - When I returned my Sixth Years’ scripts, I handed back the originals and shared each pupil’s digital feedback privately. Before projecting, I close unrelated windows, silence notifications and check the actual classroom display. I use a fictional example to teach a common error.
+  - Before sending a report, I check the recipient and the attachment. If something goes to the wrong person, I alert the principal or the school’s named data protection contact immediately, explain what was sent and when, and help contain the disclosure.
+longAnswer:
+  - heading: Using a digital tool
+    paragraphs:
+      - I start with the maths I want pupils to learn. If the task works with fictional data, that is what I use. Before using a new tool with identifiable work, I check which tools the school has approved and who can see what I upload.
+  - heading: A parent asks for records
+    paragraphs:
+      - I pass the request promptly to the school’s named data protection contact. The records concern the pupil, so the school checks the requester’s authority, takes account of the pupil’s capacity to exercise their own rights and protects information about other people.
+  - heading: A report goes to the wrong parent
+    paragraphs:
+      - I report it immediately, record what was disclosed and to whom, and follow the school’s instructions to contain it. That may include contacting the recipient and asking them to confirm deletion. The data controller assesses the risk and decides whom it must notify.
+star:
+  - heading: Situation
+    recall: I had corrected my Sixth Years’ scripts and wanted each pupil to have individual feedback.
+  - heading: Task
+    recall: Return the originals and give each pupil private access to their own feedback.
+  - heading: Action
+    recall: I scanned the scripts, handed back the originals and returned each pupil’s digital feedback through the school-approved system.
+  - heading: Result
+    recall: Each pupil had their paper script back and could revisit their own feedback privately.
+  - heading: Reflection
+    recall: I can use a common error as the starting point for a new worked example. That lets the whole class discuss the maths while the pupil’s script stays private.
+documentSummary:
+  - heading: Principles and lawful use · p. 14
+    points:
+      - Identify the purpose and the lawful basis. Keep records relevant, accurate and secure, and follow the school’s retention schedule.
+  - heading: Retention and technology · pp. 32–35
+    points:
+      - Use these pages when considering how long to keep a record or whether a new learning platform should handle pupil information.
+  - heading: Breaches · pp. 38–40
+    points:
+      - On page 39 the toolkit works through a school report sent to the wrong parent. Read it with two questions in mind. What can I do immediately? What must the school decide?
+  - heading: Requests for records · p. 50 onwards
+    points:
+      - The school checklist sets out how to recognise an access request and handle it through the right channel.
+sourceLabel: "Policy reading · DPC Data Protection Toolkit for Schools (PDF, p. 14)"
+sourceHref: "https://www.dataprotection.ie/sites/default/files/uploads/2024-12/DataProtection-ToolkitforSchools_EN_0.pdf#page=14"
+studyHref: "https://ronandownes.github.io/policy/references.html#gdpr"
+showSourcesInPractice: true
