@@ -134,6 +134,27 @@ main{padding-top:12px}
 #posts-panel h3{margin:.8rem 0 .2rem;font-size:1rem}
 #posts-panel a{color:var(--blue)}
 .answer .policy-source{margin:8px 0 12px}
+.cue-glossary {
+ margin: 0 0 1rem;
+ padding: 0;
+ min-width: 0;
+ border: 0;
+}
+.cue-glossary legend { padding: 0; font-weight: 650; color: var(--ink); }
+.cue-glossary .glossary-terms { gap: .35rem; margin: .35rem 0 0; }
+.glossary-terms button { min-height: 36px; padding: .3rem .65rem; }
+.glossary-result { display: flex; flex-wrap: wrap; align-items: baseline; gap: .6rem; }
+.glossary-result [role="status"]:not(:empty) { margin-top: .5rem; font-weight: 600; }
+.hear-term {
+ padding: .25rem;
+ background: transparent;
+ border: 0;
+ color: var(--blue);
+ font: inherit;
+ text-decoration: underline;
+ cursor: pointer;
+}
+.cue-glossary button:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
 .look-up-empty{color:var(--muted)}
 .being-read{background:#fff1b7!important;color:#182a36!important;outline:2px solid #d4ae39;outline-offset:-2px;border-radius:4px}
 #audio-speed{font:inherit;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:6px;padding:4px}

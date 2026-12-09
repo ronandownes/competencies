@@ -4,6 +4,16 @@ domain: Safeguarding and Child Protection
 position: 9
 created_at: "2026-12-09"
 headingPrompts: true
+glossary:
+  CJEU: Court of Justice of the European Union
+  DPC: Data Protection Commission
+  DPIA: Data Protection Impact Assessment
+  DPO: Data Protection Officer
+  EEA: European Economic Area
+  ETB: Education and Training Board
+  GDPR: General Data Protection Regulation
+  ICT: Information and Communication Technology
+  SAR: Subject Access Request
 answer:
   - I build privacy into how I plan a lesson. I collect only the information I need, keep it accurate and secure, and share it only with people authorised to use it for that purpose.
   - For example, I scanned my Sixth Years’ scripts, handed the originals back and returned individual feedback privately through the school-approved system. If I want to discuss a common mistake with the class, I make up a fresh example for the board.
