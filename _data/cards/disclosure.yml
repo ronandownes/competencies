@@ -13,40 +13,36 @@
   ],
   "headings": [
     {
-      "heading": "Welfare",
-      "recall": "Student learning and student welfare."
+      "heading": "Welfare and awareness",
+      "recall": "Pastoral care; changes in behaviour or mood; signs of abuse or neglect."
     },
     {
-      "heading": "Awareness",
-      "recall": "Pastorally aware; baseline behaviour; indicators of abuse or neglect."
+      "heading": "Listen",
+      "recall": "Time and space; the child’s own words."
     },
     {
-      "heading": "Composure",
-      "recall": "Sensitivity; listen attentively; time and space; own pace and language."
+      "heading": "Reassure and explain",
+      "recall": "They were right to tell me; who I need to tell and what happens next."
     },
     {
-      "heading": "Reassurance",
-      "recall": "Limits of confidentiality; next steps; supportive, not investigative; avoid leading questions and confirm understanding."
+      "heading": "Support, don’t investigate",
+      "recall": "Clarify only if needed; no leading questions."
     },
     {
-      "heading": "Record",
-      "recall": "Factual, signed and dated written record as soon as possible; child's own words."
+      "heading": "Tell the DLP",
+      "recall": "Without delay; Deputy DLP if unavailable."
     },
     {
-      "heading": "Report",
-      "recall": "DLP or Deputy DLP without delay; reasonable grounds; statutory threshold."
+      "heading": "Record, sign and date",
+      "recall": "Factual written record, promptly, using the child’s own words."
     },
     {
-      "heading": "Responsibility",
-      "recall": "Individual statutory responsibility under Children First Act 2015; joint or independent reporting to Tusla."
+      "heading": "Report to Tusla",
+      "recall": "My statutory responsibility; jointly if possible, independently if necessary."
     },
     {
-      "heading": "Protection",
-      "recall": "Urgent intervention: telephone Tusla; if immediate danger and Tusla unavailable, contact Gardaí without delay; life-threatening emergency: 999 or 112."
-    },
-    {
-      "heading": "Support",
-      "recall": "Confidentiality; ongoing pastoral support."
+      "heading": "Safety and pastoral care",
+      "recall": "If immediate danger, call Gardaí on 999 or 112; continue pastoral care."
     }
   ],
   "longAnswer": [
@@ -187,6 +183,6 @@
     "An Garda Síochána",
     "ongoing pastoral support"
   ],
-  "printHref": "./print/disclosure-v4.pdf",
-  "printVersion": "V4"
+  "printHref": "./print/Safeguarding_Disclosure_Answer_V5.pdf",
+  "printVersion": "V5"
 }

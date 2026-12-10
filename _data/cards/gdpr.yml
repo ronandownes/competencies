@@ -3,7 +3,7 @@ question: What does GDPR mean to you, and how do you protect students’ persona
 domain: Safeguarding and Child Protection
 position: 9
 created_at: "2026-12-09"
-headingPrompts: true
+headingPrompts: false
 glossary:
   CJEU: Court of Justice of the European Union
   DPC: Data Protection Commission
@@ -20,14 +20,14 @@ answer:
   - "When I returned my Sixth Years’ maths scripts, I handed back the originals and shared each student’s feedback privately. If I want to teach from a common mistake, I write a fresh example for the board. The class gets the maths lesson without seeing anyone’s marks or work."
   - "If a report went to the wrong parent, I’d notify the Principal or the school’s designated data protection contact immediately, record what was shared and help contain the breach. The school, as data controller, assesses the risk and decides whether it must notify the Data Protection Commission."
 headings:
-  - heading: Follow the Data Protection Policy
-    recall: I follow the school’s Data Protection Policy and its procedures for handling student information and reporting breaches.
-  - heading: Return feedback privately
-    recall: Think of the Sixth Year scripts. How did each pupil receive their own feedback?
-  - heading: Check what the class sees
-    recall: Before projecting, check the teaching window and silence notifications. Use a fresh example to discuss a mistake.
-  - heading: Report a concern
-    recall: Who is the school’s named contact, and what would I do if a report went to the wrong parent?
+  - heading: "Data Protection Policy"
+    recall: "Follow the school’s policy and procedures; my duty of care extends to student data."
+  - heading: "Use the minimum; keep it secure"
+    recall: "School-approved systems, authorised access and retention rules."
+  - heading: "Return feedback privately"
+    recall: "Individual feedback; fresh examples for the board."
+  - heading: "Report and contain a breach"
+    recall: "Report to the school; the controller assesses risk and decides whether it must notify the DPC."
 recallPrompt: How would you protect a pupil’s information when marking, projecting and sending feedback?
 mediumAnswer:
   - Privacy by design means thinking ahead about what a lesson needs. Privacy by default means that individual feedback is visible only to the pupil and the staff who need it. I use school-approved systems and check the sharing settings.
@@ -71,3 +71,5 @@ sourceLabel: "Policy reading · Data Protection Toolkit for Schools (PDF) · Dat
 sourceHref: "https://www.dataprotection.ie/sites/default/files/uploads/2024-12/DataProtection-ToolkitforSchools_EN_0.pdf"
 studyHref: "https://ronandownes.github.io/policy/references.html#gdpr"
 showSourcesInPractice: true
+printHref: "./print/Safeguarding_GDPR_Answer_V3.pdf"
+printVersion: "V3"

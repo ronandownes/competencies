@@ -362,3 +362,8 @@ body.audio-dock-open footer{padding-bottom:65px}
  #print-sheet .sheet-body{font-size:14.5pt;line-height:1.35}
  #print-sheet .sheet-body p{break-inside:avoid}
 }
+
+/* Keep each signpost together and let the row wrap between signposts. */
+.answer-sheet ul.sheet-cues{display:flex;flex-wrap:wrap;column-gap:12px;row-gap:2px;list-style:none;padding:0}
+.answer-sheet .sheet-cues li{max-width:100%;overflow-wrap:break-word}
+.answer-sheet .sheet-cues li::before{content:"";display:inline-block;width:.27em;height:.27em;border-radius:50%;background:currentColor;vertical-align:.2em;margin-right:.45em}
