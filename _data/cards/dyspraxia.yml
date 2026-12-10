@@ -1,18 +1,18 @@
 {
   "cue": "Dyspraxia",
-  "question": "How do you support a pupil with dyspraxia in your maths classroom?",
+  "question": "How do you support a student with dyspraxia in your maths classroom?",
   "domain": "Inclusion and Student Support",
   "created_at": "2026-12-10",
   "headingPrompts": true,
   "answer": [
-    "I support according to need, not diagnosis. I check the support plan, speak with the pupil and find out whether handwriting, using equipment or organising the task is getting in the way of the maths.",
-    "If the learning goal is interpreting a graph, I can give the pupil prepared axes so they can focus on the mathematical thinking. If drawing axes is the goal, I teach that explicitly and break it into manageable steps.",
-    "I agree the support with the pupil, check whether it helps them show what they know and adjust it with the SEN team where needed."
+    "I support according to need, not diagnosis. I check the support plan and speak with the student. I find out whether handwriting, using equipment such as a ruler or calculator, or organising the task is getting in the way of the maths.",
+    "If the learning goal is interpreting a graph, I can give the student prepared axes so they can focus on the mathematical thinking. If drawing axes is the goal, I teach that explicitly and break it into manageable steps.",
+    "I agree the support with the student, check whether it helps them show what they know and adjust it with the SEN team where needed."
   ],
   "headings": [
     {
       "heading": "Barrier",
-      "recall": "Ask the pupil what gets in the way, and check the agreed support plan."
+      "recall": "Check the support plan and ask the student whether handwriting, equipment or organising the task is the barrier."
     },
     {
       "heading": "Learning goal",
@@ -24,27 +24,28 @@
     },
     {
       "heading": "Review",
-      "recall": "Check what helped the pupil show their understanding and work independently."
+      "recall": "Check what helped the student show their understanding and work independently."
     }
   ],
   "mediumAnswer": [
-    "Dyspraxia is often discussed as developmental coordination disorder, or DCD. I start with the pupil’s strengths and the specific task they find difficult. I check their agreed supports and ask what helps.",
+    "Dyspraxia is often discussed as developmental coordination disorder, or DCD. I start with the student’s strengths and the specific task they find difficult. I check their agreed supports and ask what helps.",
     "I keep the maths demanding. If my goal is interpreting a graph, I can provide prepared axes or the graph itself. If constructing a graph is the learning goal, I model how to set up the scale and plot points and scaffold that work rather than remove it.",
-    "Depending on the pupil and the learning goal, I might provide a clean worksheet instead of requiring a lot of board copying, or let them explain a solution aloud. I review with the pupil whether the support helps and liaise with the SEN team."
+    "Depending on the student and the learning goal, I might provide a clean worksheet instead of requiring a lot of board copying, or let them explain a solution aloud. I review with the student whether the support helps and liaise with the SEN team."
   ],
   "longAnswer": [
     {
       "heading": "Plan for the actual barrier",
       "points": [
-        "Check what the pupil says helps and any support already agreed. Do not equate slow handwriting, difficulty with a ruler, or a busy page with weak maths.",
-        "Choose one change and see whether it lets the pupil participate and show their understanding. Keep the mathematical success criteria clear."
+        "Check what the student says helps and any support already agreed. Do not equate slow handwriting, difficulty with a ruler, or a busy page with weak maths.",
+        "Choose one change and see whether it lets the student participate and show their understanding. Keep the mathematical success criteria clear.",
+        "In a learning-support session, ask the student to show you where using the calculator, tablet or computer gets difficult. If using the tool is itself the skill, model one step at a time and let the student practise it independently."
       ]
     },
     {
       "heading": "Maths example",
       "points": [
         "When reading a distance–time graph is the goal, provide the graph and ask the same interpretation question as you ask the class.",
-        "When constructing a graph is the goal, model a usable sequence: label the axes, choose a scale, plot the point, then check it. Fade the prompts as the pupil becomes more independent."
+        "When constructing a graph is the goal, model a usable sequence: label the axes, choose a scale, plot the point, then check it. Fade the prompts as the student becomes more independent."
       ]
     }
   ],
