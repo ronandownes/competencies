@@ -1,0 +1,55 @@
+{
+  "cue": "Dyspraxia",
+  "question": "How do you support a pupil with dyspraxia in your maths classroom?",
+  "domain": "Inclusion and Student Support",
+  "created_at": "2026-12-10",
+  "headingPrompts": true,
+  "answer": [
+    "I support according to need, not diagnosis. I check the support plan, speak with the pupil and find out whether handwriting, using equipment or organising the task is getting in the way of the maths.",
+    "If the learning goal is interpreting a graph, I can give the pupil prepared axes so they can focus on the mathematical thinking. If drawing axes is the goal, I teach that explicitly and break it into manageable steps.",
+    "I agree the support with the pupil, check whether it helps them show what they know and adjust it with the SEN team where needed."
+  ],
+  "headings": [
+    {
+      "heading": "Barrier",
+      "recall": "Ask the pupil what gets in the way, and check the agreed support plan."
+    },
+    {
+      "heading": "Learning goal",
+      "recall": "Separate the mathematical thinking from a motor or recording demand that is not the goal."
+    },
+    {
+      "heading": "Support",
+      "recall": "Use prepared axes, a clear layout or a brief demonstration according to need."
+    },
+    {
+      "heading": "Review",
+      "recall": "Check what helped the pupil show their understanding and work independently."
+    }
+  ],
+  "mediumAnswer": [
+    "Dyspraxia is often discussed as developmental coordination disorder, or DCD. I start with the pupil’s strengths and the specific task they find difficult. I check their agreed supports and ask what helps.",
+    "I keep the maths demanding. If my goal is interpreting a graph, I can provide prepared axes or the graph itself. If constructing a graph is the learning goal, I model how to set up the scale and plot points and scaffold that work rather than remove it.",
+    "Depending on the pupil and the learning goal, I might provide a clean worksheet instead of requiring a lot of board copying, or let them explain a solution aloud. I review with the pupil whether the support helps and liaise with the SEN team."
+  ],
+  "longAnswer": [
+    {
+      "heading": "Plan for the actual barrier",
+      "points": [
+        "Check what the pupil says helps and any support already agreed. Do not equate slow handwriting, difficulty with a ruler, or a busy page with weak maths.",
+        "Choose one change and see whether it lets the pupil participate and show their understanding. Keep the mathematical success criteria clear."
+      ]
+    },
+    {
+      "heading": "Maths example",
+      "points": [
+        "When reading a distance–time graph is the goal, provide the graph and ask the same interpretation question as you ask the class.",
+        "When constructing a graph is the goal, model a usable sequence: label the axes, choose a scale, plot the point, then check it. Fade the prompts as the pupil becomes more independent."
+      ]
+    }
+  ],
+  "sourceHref": "https://www.dyspraxia.ie/Educational-Supports",
+  "sourceLabel": "Dyspraxia/DCD Ireland classroom guidance",
+  "studyHref": "https://www.ncse.ie/teachers/resources-for-teachers/therapy-resources/occupational-therapy-resources-for-teachers/",
+  "showSourcesInPractice": true
+}
