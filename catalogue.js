@@ -284,7 +284,7 @@ new ResizeObserver(() => {
 }).observe(header);
 bindAudioControls(document.getElementById("audio-dock"));
 renderPosts();
-selectView("cues", false);
+selectView("domains", false);
 openLinkedQuestion();
 window.addEventListener("hashchange", openLinkedQuestion);
 window.addEventListener("pagehide", () => {
