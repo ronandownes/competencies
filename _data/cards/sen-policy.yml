@@ -8,6 +8,7 @@
   "answer": [
     "In my class, every student is valued equally. I create a positive learning environment that supports students’ academic, social and emotional development so they can realise their individual potential.",
     "I give pupils consistent opportunities to experience success through clear learning intentions, appropriate support and meaningful challenge. I protect and enhance the self-esteem of the learner by giving feedback discreetly and making progress visible.",
+    "If the symbols are out of reach, I let the pupil start with a diagram or explain their reasoning aloud. Then I connect that same reasoning to the symbols.",
     "I implement the whole-school policy by working with the student, parents and colleagues to agree supports and review how well they work."
   ],
   "headings": [
@@ -24,6 +25,10 @@
       "recall": "Give every pupil consistent opportunities to experience success."
     },
     {
+      "heading": "Access",
+      "recall": "Start with a diagram or an explanation aloud, then connect that same reasoning to the symbols."
+    },
+    {
       "heading": "Self-esteem",
       "recall": "Protect and enhance the self-esteem of the learner."
     },
@@ -35,6 +40,7 @@
   "mediumAnswer": [
     "In my class, every student is valued equally. I aim to create a positive learning environment where students develop academically, socially and emotionally and realise their individual potential.",
     "That means giving consistent opportunities to experience success. I make the learning goal clear, change the route into the task where needed and provide real challenge for pupils who are ready for it.",
+    "If the symbols are out of reach, I let the pupil start with a diagram or explain their reasoning aloud. Then I connect that same reasoning to the symbols.",
     "I protect and enhance the self-esteem of the learner. I give specific, discreet feedback that shows the pupil what they have achieved and what to work on next.",
     "I implement the whole-school policy alongside the student, parents, the SEN team and other relevant staff. We agree supports and review whether they are helping the pupil participate and learn."
   ],
@@ -57,6 +63,7 @@
     {
       "heading": "Classroom example",
       "points": [
+        "If the symbols are out of reach, I let the pupil start with a diagram or explain their reasoning aloud. Then I connect that same reasoning to the symbols.",
         "Set a clear learning intention and give a pupil an accessible first step. For a pupil who already sees the pattern, ask them to justify why it works rather than giving them more of the same.",
         "Recognise progress without drawing unwanted attention. Give feedback that helps the pupil see their next attainable step and experience success again."
       ]
