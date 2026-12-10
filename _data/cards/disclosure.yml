@@ -6,14 +6,15 @@
   "headingPrompts": false,
   "answer": [
     "Alongside student learning, my students' welfare is central to everything I do.",
-    "I am pastorally aware and professionally prepared. I remain alert to changes in my students' baseline behaviour and to indicators of abuse or neglect.",
-    "I would respond to a disclosure with composure, tact and sensitivity. I would listen attentively and allow the child to communicate at their own pace.",
-    "I would reassure the child, explain the limits of confidentiality and outline what will happen next.",
-    "My role is supportive, not investigative. I would seek clarification only where necessary, avoid leading questions and confirm my understanding with the child.",
-    "I would make a factual, contemporaneous written record, using the child's own words where possible, sign and date it, and report without delay to the DLP or the Deputy DLP in their absence.",
+    "I am pastorally aware and alert to changes in my students' baseline behaviour and to indicators of abuse or neglect.",
+    "In the event of a disclosure, I would respond with composure and sensitivity, listen attentively and give the child time and space to communicate at their own pace and in their own language.",
+    "I would reassure the child, explain the limits of confidentiality and outline what happens next.",
+    "My role is supportive, not investigative. I would avoid leading questions and confirm my understanding.",
+    "I would report without delay to the DLP or, in their absence, the Deputy DLP, and make a factual, signed and dated written record as soon as possible, using the child's own words where possible.",
     "Together, we would consider reasonable grounds for concern and the statutory threshold of harm.",
     "As a mandated person under the Children First Act 2015, I retain individual statutory responsibility for reporting to Tusla, jointly with the DLP where agreed or independently where necessary.",
-    "I would take any immediate protective action required, maintain confidentiality and provide ongoing pastoral support."
+    "If urgent intervention is required, I would telephone Tusla. In a life-threatening emergency, I would contact An Garda Síochána immediately.",
+    "I would maintain confidentiality and provide ongoing pastoral support."
   ],
   "headings": [
     {
@@ -22,23 +23,19 @@
     },
     {
       "heading": "Awareness",
-      "recall": "Pastorally aware, professionally prepared; baseline behaviour; indicators of abuse or neglect."
+      "recall": "Pastorally aware; baseline behaviour; indicators of abuse or neglect."
     },
     {
       "heading": "Composure",
-      "recall": "Tact and sensitivity; listen attentively; own pace."
+      "recall": "Sensitivity; listen attentively; time and space; own pace and language."
     },
     {
-      "heading": "Confidentiality",
-      "recall": "Reassure; limits of confidentiality; next steps."
-    },
-    {
-      "heading": "Clarification",
-      "recall": "Supportive, not investigative; clarification only; no leading questions; confirm understanding."
+      "heading": "Reassurance",
+      "recall": "Limits of confidentiality; next steps; supportive, not investigative; avoid leading questions and confirm understanding."
     },
     {
       "heading": "Record",
-      "recall": "Factual, contemporaneous, child's own words, sign and date."
+      "recall": "Factual, signed and dated written record as soon as possible; child's own words."
     },
     {
       "heading": "Report",
@@ -50,7 +47,7 @@
     },
     {
       "heading": "Protection",
-      "recall": "Immediate protective action where required."
+      "recall": "Urgent intervention: telephone Tusla; if immediate danger and Tusla unavailable, contact Gardaí without delay; life-threatening emergency: 999 or 112."
     },
     {
       "heading": "Support",
@@ -122,9 +119,11 @@
       ]
     },
     {
-      "heading": "What if there is immediate danger? — §§6.1.5–6, pp. 58–59",
+      "heading": "What if there is immediate danger? — §§6.1.5–6, p. 59",
       "points": [
-        "Urgent telephone report to Tusla; written report follows. If Tusla cannot be contacted and the child is in immediate danger, contact An Garda Síochána without delay."
+        "Telephone Tusla immediately when urgent intervention is needed. A written report follows; a mandated report initially made otherwise than in writing must be submitted within three days.",
+        "If a child is in immediate danger and Tusla cannot be contacted, contact An Garda Síochána without delay. Call 999 or 112 for an immediate threat to life or serious injury. Keep the child safely supervised and do not leave the child exposed to harm while awaiting intervention.",
+        "Sources: Child Protection Procedures for Schools 2025, §§6.1.5–6, p. 59; Garda emergency guidance: https://www.garda.ie/en/contact-us/when-to-call-999-112/"
       ]
     },
     {
@@ -176,22 +175,23 @@
   "studyHref": "https://www.saintcaimins.ie/child-protection",
   "highlightPhrases": [
     "my students' welfare",
-    "pastorally aware and professionally prepared",
+    "pastorally aware",
     "baseline behaviour",
     "indicators of abuse or neglect",
-    "composure, tact and sensitivity",
-    "listen attentively",
+    "composure and sensitivity",
+    "own pace and in their own language",
     "limits of confidentiality",
     "supportive, not investigative",
-    "factual, contemporaneous written record",
     "report without delay",
+    "factual, signed and dated written record",
+    "child's own words",
     "reasonable grounds for concern",
     "statutory threshold of harm",
-    "Children First Act 2015",
     "individual statutory responsibility",
-    "immediate protective action",
+    "telephone Tusla",
+    "An Garda Síochána",
     "ongoing pastoral support"
   ],
-  "printHref": "./print/disclosure.pdf",
-  "printVersion": "V3"
+  "printHref": "./print/disclosure-v4.pdf",
+  "printVersion": "V4"
 }
