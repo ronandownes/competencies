@@ -1,0 +1,36 @@
+cue: Referral
+question: "When and why would you refer a student to the Student Support Team, and what process would you follow?"
+domain: Inclusion and Student Support
+created_at: "2026-12-10"
+headingPrompts: true
+answer:
+  - "The wellbeing of every student is central to my role as a teacher. I would consider a referral where a learning, social, emotional or behavioural concern is persistent, significant or requires coordinated support beyond what I can provide in the classroom."
+  - "I would identify the concern, speak discreetly with the student, review relevant information and put appropriate classroom supports in place. I would consult the relevant tutor, Year Head or learning support staff as appropriate."
+  - "If further support is needed, I would follow the school's agreed referral procedure, giving an objective account of the concern, the steps already taken and the student's awareness of the referral. I would share information securely and only with those who need it."
+  - "I would continue supporting the student, implement agreed strategies and review progress with the relevant staff. If there is a child protection concern or immediate risk, I would follow the safeguarding or emergency procedure without waiting for a routine referral."
+headings:
+  - heading: "Recognise"
+    recall: "Learning, social, emotional or behavioural concerns requiring additional support."
+  - heading: "Intervene"
+    recall: "Listen to the student, establish the barrier, provide appropriate classroom support."
+  - heading: "Consult"
+    recall: "Liaise with relevant colleagues and involve parents as appropriate."
+  - heading: "Refer"
+    recall: "Use the approved confidential referral process; record observations, actions and student awareness."
+  - heading: "Follow up"
+    recall: "Implement agreed supports and review progress."
+mediumAnswer:
+  - "The wellbeing of every student is central to my role as a teacher. I would consider a referral where a learning, social, emotional or behavioural concern is persistent, significant or requires coordinated support beyond what I can provide in the classroom."
+  - "I would identify the concern, speak discreetly with the student, review relevant information and put appropriate classroom supports in place. I would consult the relevant tutor, Year Head or learning support staff as appropriate."
+  - "Consult the appropriate staff and involve parents where appropriate, in accordance with school procedures."
+  - "If further support is needed, I would follow the school's agreed referral procedure, giving an objective account of the concern, the steps already taken and the student's awareness of the referral. I would share information securely and only with those who need it."
+  - "I would continue supporting the student, implement agreed strategies and review progress with the relevant staff. If there is a child protection concern or immediate risk, I would follow the safeguarding or emergency procedure without waiting for a routine referral."
+longAnswer:
+  - heading: "When to escalate immediately"
+    paragraphs:
+      - "A routine Student Support Team referral is not a substitute for urgent action. Follow the school's child protection procedures for safeguarding concerns and its emergency procedures for immediate danger."
+  - heading: "Professional record and follow-up"
+    points:
+      - "Distinguish observations from assumptions; record the impact on the student's learning or wellbeing."
+      - "Use approved school systems, respect confidentiality and involve the student appropriately."
+      - "Agree a plan, implement relevant supports and monitor progress."
