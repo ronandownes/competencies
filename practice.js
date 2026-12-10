@@ -199,14 +199,15 @@ function makeQuestionCard(question) {
  const panel = card.querySelector(".answer");
  const toggle = card.querySelector(".question-toggle");
  const title = card.querySelector(".question-title");
- title.textContent = question.cue;
+ const displayTitle = question.cardTitle || question.cue;
+ title.textContent = displayTitle;
  const domainLabel=card.querySelector(".cue-domain");
  const domain=question.domain||"";
  domainLabel.textContent=domainNames.get(domain)||domain;
  domainLabel.title=domain;
  domainLabel.hidden=!domain;
  toggle.title = wording;
- toggle.setAttribute("aria-label", [question.cue,domain,wording].filter(Boolean).join(". "));
+ toggle.setAttribute("aria-label", [displayTitle,domain,wording].filter(Boolean).join(". "));
  if (question.promptOnly) {
   const tag = document.createElement("small");
   tag.className = "prompt-tag";
