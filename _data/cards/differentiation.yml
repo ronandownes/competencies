@@ -1,0 +1,37 @@
+cue: Differentiation
+question: "How do you differentiate your teaching to meet the needs of all learners?"
+domain: Inclusion and Student Support
+created_at: "2026-12-10"
+headingPrompts: true
+answer:
+  - "I display and regularly revisit clear learning intentions derived from the curriculum learning outcomes. I express them in accessible, student-centred language so that students understand what they will be able to do if we are successful together."
+  - "I scaffold the learning, providing different levels of support according to students' individual needs. I maintain clear expectations for both behaviour and learning."
+  - "I also differentiate homework so that every student receives a realistic, achievable and appropriately challenging assignment. I use technology and discreet communication to do this without drawing unnecessary attention to differences between students."
+  - "My objective is to maintain high expectations for every student while providing the individual support they need to experience success and become increasingly independent learners."
+headings:
+  - heading: "Learning intentions"
+    recall: "Display and regularly revisit clear learning intentions derived from curriculum learning outcomes."
+  - heading: "Student-centred language"
+    recall: "Explain what I am promising students they will be able to do if we are successful together."
+  - heading: "Scaffolding"
+    recall: "Provide different levels of support and gradually reduce support as students become independent."
+  - heading: "Expectations"
+    recall: "Be clear about both behavioural and learning expectations; maintain high expectations for all."
+  - heading: "Differentiated homework"
+    recall: "Give each student a realistic, achievable and appropriately challenging assignment."
+  - heading: "Discreet communication"
+    recall: "Use technology and discreet communication to allocate homework and protect students' dignity."
+mediumAnswer:
+  - "I display and regularly revisit clear learning intentions derived from the curriculum learning outcomes. I express them in accessible, student-centred language so that students understand what they will be able to do if we are successful together."
+  - "I use scaffolding to make learning accessible without unnecessarily lowering the learning goal. For example, in mathematics I might provide a worked example, a partially completed problem or a prompt for the first step, while offering more independent or challenging tasks where appropriate."
+  - "I maintain clear expectations for both behaviour and learning."
+  - "I also differentiate homework so that every student receives a realistic, achievable and appropriately challenging assignment. I use technology and discreet communication to do this without drawing unnecessary attention to differences between students."
+  - "I use formative assessment to check whether the support is working and adapt the level of scaffolding and challenge as students progress."
+longAnswer:
+  - heading: "Follow-up: differentiation in mathematics"
+    points:
+      - "Translate a curriculum learning outcome into a specific, accessible learning intention."
+      - "Use worked examples, partially worked examples and independent questions to vary the level of support."
+      - "Provide extension or additional challenge as appropriate."
+      - "Differentiate homework discreetly using approved school technology and individual communication."
+      - "Use evidence of learning to adjust support and promote independence."
