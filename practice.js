@@ -406,9 +406,14 @@ function printAnswerSheet(sheet) {
  document.getElementById("print-sheet")?.remove();
  const copy=sheet.cloneNode(true);copy.id="print-sheet";copy.hidden=false;
  document.body.append(copy);document.body.classList.add("printing-answer");
- const cleanup=()=>{copy.remove();document.body.classList.remove("printing-answer");};
+ const cleanup=()=>{
+  if(document.getElementById("print-sheet")!==copy)return;
+  copy.remove();document.body.classList.remove("printing-answer");
+ };
  window.addEventListener("afterprint",cleanup,{once:true});
- try{window.print();}finally{cleanup();}
+ try{window.print();}catch(error){
+  window.removeEventListener("afterprint",cleanup);cleanup();throw error;
+ }
 }
 function setupExtraReading(panel,question) {
  const extras=document.createElement("div");extras.className="extra-reading";
@@ -668,12 +673,22 @@ function prepareAnswer(card, question) {
  modes.querySelector(".reading-modes").hidden=true;
  setupExtraReading(panel,question);
  if(!question.promptOnly&&!question.starOnly) {
-  const button=document.createElement(question.printHref?"a":"button");
-  button.className="print-answer-link";
-  button.textContent=question.printHref?"Download PDF":"Print / Save PDF";
-  if(question.printHref){button.href=question.printHref;button.download="";button.setAttribute("aria-label","Download "+question.cue+" PDF");}
-  else {button.type="button";button.addEventListener("click",()=>printAnswerSheet(shortAnswer));}
-  modes.append(button);
+  const actions=document.createElement("div");
+  actions.className="answer-print-actions mode-group";
+  actions.setAttribute("role","group");
+  actions.setAttribute("aria-label","Print and download");
+  const print=document.createElement("button");
+  print.type="button";print.className="print-answer-link";print.textContent="Print";
+  print.addEventListener("click",()=>printAnswerSheet(shortAnswer));
+  actions.append(print);
+  if(question.printHref){
+   const download=document.createElement("a");
+   download.className="print-answer-link";download.textContent="Download PDF";
+   download.href=question.printHref;download.download="";
+   download.setAttribute("aria-label","Download "+question.cue+" PDF");
+   actions.append(download);
+  }
+  modes.append(actions);
  }
  if(question.promptOnly)for(const x of panel.querySelectorAll(".mode-group,[data-mode],.audio-row"))x.hidden=true;
 }
@@ -837,8 +852,8 @@ function displayRecallMode(panel, mode) {
  panel.querySelector(".short-answer").hidden = mode !== "paragraphs";
  const extras=panel.querySelector(".extra-reading");
  if(extras)extras.hidden=mode!=="paragraphs"&&mode!=="star";
- const printLink=panel.querySelector(".print-answer-link");
- if(printLink)printLink.hidden=mode!=="paragraphs";
+ const printActions=panel.querySelector(".answer-print-actions");
+ if(printActions)printActions.hidden=mode!=="paragraphs";
  const source=panel.querySelector(".policy-source");
  if(source)source.hidden=false;
  const blankCue=panel.querySelector(".blank-cue");
