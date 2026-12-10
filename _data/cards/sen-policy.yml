@@ -1,0 +1,65 @@
+{
+  "cue": "SEN",
+  "cardTitle": "SEN Policy",
+  "question": "What are the main aims of a whole-school SEN policy, and how do you put them into practice?",
+  "domain": "Inclusion and Student Support",
+  "created_at": "2026-12-10",
+  "headingPrompts": true,
+  "answer": [
+    "In my class, every student is valued equally. I create a positive learning environment that supports students’ academic, social and emotional development so they can realise their individual potential.",
+    "I give pupils consistent opportunities to experience success through clear learning intentions, appropriate support and meaningful challenge. I protect and enhance the self-esteem of the learner by giving feedback discreetly and making progress visible.",
+    "I implement the whole-school policy by working with the student, parents and colleagues to agree supports and review how well they work."
+  ],
+  "headings": [
+    {
+      "heading": "Equal value",
+      "recall": "In my class, every student is valued equally."
+    },
+    {
+      "heading": "Potential",
+      "recall": "A positive learning environment helps students realise their individual potential."
+    },
+    {
+      "heading": "Success",
+      "recall": "Give every pupil consistent opportunities to experience success."
+    },
+    {
+      "heading": "Self-esteem",
+      "recall": "Protect and enhance the self-esteem of the learner."
+    },
+    {
+      "heading": "Collaboration",
+      "recall": "Implement the whole-school policy with students, parents and colleagues."
+    }
+  ],
+  "mediumAnswer": [
+    "In my class, every student is valued equally. I aim to create a positive learning environment where students develop academically, socially and emotionally and realise their individual potential.",
+    "That means giving consistent opportunities to experience success. I make the learning goal clear, change the route into the task where needed and provide real challenge for pupils who are ready for it.",
+    "I protect and enhance the self-esteem of the learner. I give specific, discreet feedback that shows the pupil what they have achieved and what to work on next.",
+    "I implement the whole-school policy alongside the student, parents, the SEN team and other relevant staff. We agree supports and review whether they are helping the pupil participate and learn."
+  ],
+  "longAnswer": [
+    {
+      "heading": "Rationale and scope",
+      "points": [
+        "The policy describes the school’s provision for students with special educational needs, including students with exceptional ability. It guides the wider school community: the Board of Management, principal, teachers, ancillary staff and parents.",
+        "The purpose is to help students access and benefit from an appropriate education. Equal value means taking differing needs seriously, including the need for extension and challenge."
+      ]
+    },
+    {
+      "heading": "Support in practice",
+      "points": [
+        "Supplementary teaching is additional instruction, such as targeted literacy or numeracy teaching. It can happen within the classroom through team teaching or in a small group or individual setting, depending on need.",
+        "Additional support can include help with organisation, engagement or self-regulation. It does not automatically mean an SNA or a separate class. Agree the support and who will provide it.",
+        "Promote collaboration among teachers and involve parents, alongside the student, in planning and reviewing the support."
+      ]
+    },
+    {
+      "heading": "Classroom example",
+      "points": [
+        "Set a clear learning intention and give a pupil an accessible first step. For a pupil who already sees the pattern, ask them to justify why it works rather than giving them more of the same.",
+        "Recognise progress without drawing unwanted attention. Give feedback that helps the pupil see their next attainable step and experience success again."
+      ]
+    }
+  ]
+}
