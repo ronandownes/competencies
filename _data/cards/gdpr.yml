@@ -15,22 +15,17 @@ glossary:
   ICT: Information and Communication Technology
   SAR: Subject Access Request
 answer:
-  - "I follow the school’s Data Protection Policy and its procedures for handling student information and reporting breaches. My duty of care extends to student data."
-  - "In practice, that means data minimisation and confidentiality. I use only the information I need for the task, keep it in school-approved systems and share it only with people authorised to see it. I follow the school’s retention rules."
-  - "When I returned my Sixth Years’ maths scripts, I handed back the originals and shared each student’s feedback privately. If I want to teach from a common mistake, I write a fresh example for the board. The class gets the maths lesson without seeing anyone’s marks or work."
-  - "If a report went to the wrong parent, I’d notify the Principal or the school’s designated data protection contact immediately, record what was shared and help contain the breach. The school, as data controller, assesses the risk and decides whether it must notify the Data Protection Commission."
+  - "I follow the school’s Data Protection Policy and its procedures for handling student information and reporting breaches. My duty of care extends to student data. When I ring a parent, I use the school phone, not my personal mobile."
+  - "I hand each student their own maths script and give feedback privately. If the class needs to go over a common mistake, I write a fresh example for the board instead of showing anyone’s marked work."
+  - "If I suspect a data breach, for example if a report goes to the wrong parent, I tell the Principal straight away, explain what happened and help contain it. The school decides whether it needs to notify the Data Protection Commission."
 headings:
   - heading: "Follow the policy"
-    recall: "Follow the school’s Data Protection Policy and its procedures."
+    recall: "Ring parents from the school phone, not my personal mobile."
   - heading: "Protect the information"
-    recall: "Use only what you need, keep it secure, and return scripts and feedback privately."
+    recall: "Hand back scripts privately; use a fresh example on the board."
   - heading: "Report to the Principal"
-    recall: "At St Caimin’s, report even a suspected breach straight away and help contain it."
+    recall: "Report a suspected breach straight away and help contain it."
 recallPrompt: How would you protect a pupil’s information when marking, projecting and sending feedback?
-mediumAnswer:
-  - Privacy by design means thinking ahead about what a lesson needs. Privacy by default means that individual feedback is visible only to the pupil and the staff who need it. I use school-approved systems and check the sharing settings.
-  - When I returned my Sixth Years’ scripts, I handed back the originals and shared each pupil’s digital feedback privately. Before projecting, I close unrelated windows, silence notifications and check the actual classroom display. I use a fictional example to teach a common error.
-  - Before sending a report, I check the recipient and the attachment. If something goes to the wrong person, I alert the principal or the school’s named data protection contact immediately, explain what was sent and when, and help contain the disclosure.
 longAnswer:
   - heading: Using a digital tool
     paragraphs:
@@ -69,5 +64,3 @@ sourceLabel: "Policy reading · Data Protection Toolkit for Schools (PDF) · Dat
 sourceHref: "https://www.dataprotection.ie/sites/default/files/uploads/2024-12/DataProtection-ToolkitforSchools_EN_0.pdf"
 studyHref: "https://ronandownes.github.io/policy/references.html#gdpr"
 showSourcesInPractice: true
-printHref: "./print/Safeguarding_GDPR_Answer_V3.pdf"
-printVersion: "V3"

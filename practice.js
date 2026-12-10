@@ -405,6 +405,10 @@ function renderTypesetAnswer(container, question) {
 function printAnswerSheet(sheet) {
  document.getElementById("print-sheet")?.remove();
  const copy=sheet.cloneNode(true);copy.id="print-sheet";copy.hidden=false;
+ const brand=document.createElement("p");brand.className="sheet-kicker";
+ const logo=document.createElement("img");logo.src="./well-connected-mark.svg";logo.width=21;logo.height=21;logo.alt="";
+ logo.style.cssText="vertical-align:middle;margin-right:0.45em";
+ brand.append(logo,"Well Connected · Ronan Downes");copy.prepend(brand);
  document.body.append(copy);document.body.classList.add("printing-answer");
  const cleanup=()=>{
   if(document.getElementById("print-sheet")!==copy)return;
