@@ -14,6 +14,8 @@ layout: null
   <link rel="stylesheet" href="./style.css?v={{ build_version }}">
   <style>
     .subject-menu{position:relative;flex:none}
+    .phrase-wall-link{flex:none;white-space:nowrap;color:var(--blue);background:white;border:1px solid var(--line);border-radius:7px;padding:5px 9px;font-size:14px;text-decoration:none}
+    .phrase-wall-link:hover,.phrase-wall-link:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
     .subject-menu>summary{cursor:pointer;white-space:nowrap;color:var(--blue);background:white;border:1px solid var(--line);border-radius:7px;padding:5px 9px;font-size:14px}
     .subject-menu>summary:focus-visible,.subject-links a:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
     .subject-links{position:absolute;z-index:5;top:calc(100% + 4px);left:0;min-width:140px;padding:5px;background:white;border:1px solid var(--line);border-radius:8px;box-shadow:var(--shadow)}
@@ -43,6 +45,7 @@ layout: null
           <a href="/learning-outcomes/pe.html">PE</a>
         </nav>
       </details>
+      <a class="phrase-wall-link" href="./phrase-wall.html">Phrase Wall</a>
       <label id="search-label" for="practice-search" class="visually-hidden">Search by the start of a cue</label>
       <input id="practice-search" type="search" placeholder="Search cues…" autocomplete="off" spellcheck="false" aria-controls="question-area">
       <div id="quick-practice" class="quick-practice" hidden role="group" aria-label="Quick practice controls">
