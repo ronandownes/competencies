@@ -367,3 +367,5 @@ body.audio-dock-open footer{padding-bottom:65px}
 .answer-sheet ul.sheet-cues{display:flex;flex-wrap:wrap;column-gap:12px;row-gap:2px;list-style:none;padding:0}
 .answer-sheet .sheet-cues li{max-width:100%;overflow-wrap:break-word}
 .answer-sheet .sheet-cues li::before{content:"";display:inline-block;width:.27em;height:.27em;border-radius:50%;background:currentColor;vertical-align:.2em;margin-right:.45em}
+
+.domain-heading-button{display:inline-block;font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-align:left}.domain-heading-button:hover{text-decoration:underline}.domain-heading-button:focus-visible{outline:2px solid var(--blue);outline-offset:3px;border-radius:2px}

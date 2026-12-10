@@ -90,7 +90,13 @@ function arrangeCards() {
       if (!members.length) continue;
       const heading = document.createElement("h2");
       heading.className = "domain-heading";
-      heading.textContent = label;
+      const backToDomain = document.createElement("button");
+      backToDomain.type = "button";
+      backToDomain.className = "domain-heading-button";
+      backToDomain.textContent = label;
+      backToDomain.title = "Return to the " + label + " questions";
+      backToDomain.addEventListener("click", () => showDomain(domain));
+      heading.append(backToDomain);
       domainGroups.set(domain, heading);
       area.append(heading, ...members.map(entry => entry.card));
     }
@@ -107,6 +113,13 @@ function arrangeCards() {
 function setDomain(name) {
   selectedDomain = name;
   for (const button of domains.children) button.setAttribute("aria-current", String(button.dataset.domain === name));
+}
+
+function showDomain(domain) {
+  collapseCard();
+  setDomain(domain);
+  search.value = "";
+  applySearch();
 }
 
 function selectView(next, resetHash = true) {
@@ -269,11 +282,7 @@ for (const [domain, label] of domainNames) {
   button.textContent = label;
   button.title = domain || label;
   button.dataset.domain = domain;
-  button.addEventListener("click", () => {
-    setDomain(domain);
-    search.value = "";
-    applySearch();
-  });
+  button.addEventListener("click", () => showDomain(domain));
   domains.append(button);
 }
 for (const button of document.getElementById("views").children) {
