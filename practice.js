@@ -99,19 +99,19 @@ function practiceStatus(id) {
  catch { return "Answer ready"; }
 }
 const defaultModeSelect=document.getElementById("default-answer-mode");
-const recallModes = new Map(Array.from(defaultModeSelect.options, option => [option.value, option.text]));
-recallModes.set("star","STAR/R");
+const recallModes = new Map([["paragraphs","Answer"],["headings","Headings"],["blank","Blank"],["star","STAR/R"],["sentences","Short"],["medium","Medium"],["long","Long notes"],["summary","Summary"]]);
+const mainModes = new Set(["paragraphs","headings","blank"]);
 const stepUnits = {headings: "heading", sentences: "sentence", medium: "paragraph", star: "step"};
-let defaultRecallMode = "sentences";
-const openingModeKey = "competencies-opening-answer-v2";
+let defaultRecallMode = "paragraphs";
+const openingModeKey = "competencies-opening-answer-v3";
 try {
  const prior = localStorage.getItem("competencies-default-answer-mode");
  const saved = localStorage.getItem(openingModeKey) || (prior !== "headings" ? prior : null);
- if (saved !== "star" && recallModes.has(saved)) defaultRecallMode = saved;
+ if (mainModes.has(saved)) defaultRecallMode = saved;
 } catch {}
 defaultModeSelect.value=defaultRecallMode;
 defaultModeSelect.addEventListener("change",()=>{
- const mode=defaultModeSelect.value;if(!recallModes.has(mode))return;
+ const mode=defaultModeSelect.value;if(!mainModes.has(mode))return;
  defaultRecallMode=mode;
  try{localStorage.setItem(openingModeKey,mode);}catch{}
  for(const panel of document.querySelectorAll(".answer:not([hidden])")) {
@@ -366,6 +366,70 @@ function makeGlossary(question) {
  return glossary;
 }
 
+
+function emphasisePhrases(container, phrases) {
+ const selected=(phrases||[]).filter(p=>typeof p==="string"&&p.length>3&&p.length<=100).sort((a,b)=>b.length-a.length);
+ if(!selected.length)return;
+ for(const element of container.querySelectorAll("[data-answer-line]")){
+  if(element.children.length)continue;
+  const raw=element.textContent;
+  let index=0, changed=false;
+  const fragment=document.createDocumentFragment();
+  while(index<raw.length){
+   let best=null, at=raw.length;
+   for(const phrase of selected){const next=raw.indexOf(phrase,index);if(next>=0&&next<at){best=phrase;at=next;}}
+   if(!best){fragment.append(raw.slice(index));break;}
+   fragment.append(raw.slice(index,at));
+   const strong=document.createElement("strong");strong.textContent=best;fragment.append(strong);
+   changed=true;index=at+best.length;
+  }
+  if(changed)element.replaceChildren(fragment);
+ }
+}
+function renderTypesetAnswer(container, question) {
+ container.classList.add("answer-sheet");
+ const kicker=document.createElement("p");kicker.className="sheet-kicker";kicker.textContent="COMPETENCIES  /  "+(domainNames.get(question.domain)||question.domain||"").toUpperCase();
+ const heading=document.createElement("h2");heading.className="sheet-title";heading.textContent=question.cardTitle||question.cue;
+ container.append(kicker,heading);
+ if(question.rows.length){
+  const cues=document.createElement("p");cues.className="sheet-cues";cues.textContent=question.rows.map(row=>row[0]).join("  ·  ");container.append(cues);
+ }
+ const body=document.createElement("div");body.className="sheet-body";renderAnswer(body,question.blocks.short);
+ emphasisePhrases(body,question.highlightPhrases||question.phraseWall);
+ container.append(body);
+}
+function printAnswerSheet(sheet) {
+ document.getElementById("print-sheet")?.remove();
+ const copy=sheet.cloneNode(true);copy.id="print-sheet";copy.hidden=false;
+ document.body.append(copy);document.body.classList.add("printing-answer");
+ const cleanup=()=>{copy.remove();document.body.classList.remove("printing-answer");};
+ window.addEventListener("afterprint",cleanup,{once:true});
+ try{window.print();}finally{cleanup();}
+}
+function setupExtraReading(panel,question) {
+ const extras=document.createElement("div");extras.className="extra-reading";
+ const details=(title,nodes)=>{
+  const available=nodes.filter(Boolean);if(!available.length)return;
+  const block=document.createElement("details");const label=document.createElement("summary");label.textContent=title;block.append(label);
+  for(const node of available){node.hidden=false;block.append(node);}extras.append(block);
+ };
+ const summary=panel.querySelector(".summary-answer"),long=panel.querySelector(".long-answer");
+ if(question.id==="disclosure"&&question.documentSummary?.length){summary.querySelector(".summary-kicker")?.remove();details("Follow-up questions",[summary]);}
+ const references=[question.documentSummary?.length&&question.id!=="disclosure"?summary:null,question.longAnswer.length?long:null,panel.querySelector(".policy-source"),panel.querySelector(".cue-glossary"),panel.querySelector(".case-studies")];
+ if(question.star?.length&&!question.starOnly){
+  const story=document.createElement("div");story.className="research-star";
+  const label=document.createElement("h3");label.textContent="STAR/R example";story.append(label);
+  for(const row of question.star){const p=document.createElement("p");const strong=document.createElement("strong");strong.textContent=row.heading+": ";p.append(strong,row.recall);story.append(p);}references.push(story);
+ }
+ const domain=Array.from(panel.querySelectorAll(".sources")).find(el=>el.textContent.startsWith("Domain: "));
+ if(domain)references.unshift(domain);
+ const edit=panel.querySelector(".edit-card");if(edit)references.push(edit);
+ details("Further reading",references);
+ const notesButton=panel.querySelector(".notes-toggle"),notes=panel.querySelector(".cue-notes");
+ if(notesButton&&notes){const block=document.createElement("details");const label=document.createElement("summary");label.textContent="My notes";block.append(label,notesButton,notes);block.addEventListener("toggle",()=>{const isOpen=notesButton.getAttribute("aria-expanded")==="true";if(block.open!==isOpen)notesButton.click();});extras.append(block);}
+ panel.querySelector(".audio-workbench").before(extras);
+}
+
 function prepareAnswer(card, question) {
  const panel = card.querySelector(".answer");
  const recordId = question.id + "-record";
@@ -438,16 +502,14 @@ function prepareAnswer(card, question) {
   modes.after(reading);
  }
  const conciseBullying=question.id==="bullying";
- const cardModeOrder=conciseBullying ? ["sentences","headings","medium","long","star","blank","paragraphs","summary"].map(mode=>[mode,mode==="long"?"Long":recallModes.get(mode)]) : recallModes;
+ const cardModeOrder=recallModes;
  for (const [mode, label] of cardModeOrder) {
   const button = document.createElement("button");
   button.type = "button";
   button.dataset.mode = mode;
   button.textContent = label;
   button.title = "Open " + label;
-  const staged=stepUnits[mode]&&(!conciseBullying||mode!=="star");
-  const group=modes.querySelector(staged ? ".step-modes" : ".reading-modes");
-  if(mode==="star"&&!conciseBullying)group.prepend(button);else group.append(button);
+  modes.querySelector(".step-modes").append(button);
  }
  card.querySelector('[data-action="question-fullscreen"]').addEventListener("click", event => toggleQuestionScreen(card, event.currentTarget));
  panel.querySelector(".full-question").textContent = question.question;
@@ -482,7 +544,7 @@ function prepareAnswer(card, question) {
   updatePracticeButton();
  });
  const shortAnswer=panel.querySelector(".short-answer");
- renderAnswer(shortAnswer, question.blocks.short);
+ renderTypesetAnswer(shortAnswer, question);
  if (question.referenceColumns && question.rows.length) {
   const table=document.createElement("table");
   table.className="reference-table";
@@ -596,6 +658,18 @@ function prepareAnswer(card, question) {
  if(question.starOnly&&question.star?.length){
   for(const button of modes.querySelectorAll('[data-mode]:not([data-mode="star"])'))button.hidden=true;
   panel.querySelector('[data-action="listen-headings"]').hidden=true;
+ } else {
+  for(const button of modes.querySelectorAll("[data-mode]")) if(!mainModes.has(button.dataset.mode))button.hidden=true;
+ }
+ modes.querySelector(".reading-modes").hidden=true;
+ setupExtraReading(panel,question);
+ if(!question.promptOnly&&!question.starOnly) {
+  const button=document.createElement(question.printHref?"a":"button");
+  button.className="print-answer-link";
+  button.textContent=question.printHref?"Download PDF":"Print / Save PDF";
+  if(question.printHref){button.href=question.printHref;button.download="";button.setAttribute("aria-label","Download "+question.cue+" PDF");}
+  else {button.type="button";button.addEventListener("click",()=>printAnswerSheet(shortAnswer));}
+  modes.append(button);
  }
  if(question.promptOnly)for(const x of panel.querySelectorAll(".mode-group,[data-mode],.audio-row"))x.hidden=true;
 }
@@ -757,10 +831,12 @@ function displayRecallMode(panel, mode) {
   button.title = "Open " + button.textContent;
  }
  panel.querySelector(".short-answer").hidden = mode !== "paragraphs";
- panel.querySelector(".long-answer").hidden = mode !== "long";
- panel.querySelector(".summary-answer").hidden = mode !== "summary";
+ const extras=panel.querySelector(".extra-reading");
+ if(extras)extras.hidden=mode!=="paragraphs"&&mode!=="star";
+ const printLink=panel.querySelector(".print-answer-link");
+ if(printLink)printLink.hidden=mode!=="paragraphs";
  const source=panel.querySelector(".policy-source");
- if (source) source.hidden = !source.dataset.showInPractice && !["paragraphs","medium","long","summary"].includes(mode);
+ if(source)source.hidden=false;
  const blankCue=panel.querySelector(".blank-cue");
  blankCue.hidden=mode!=="blank";
  if(!blankCue.hidden)blankCue.dispatchEvent(new Event("reset-blank-cue"));

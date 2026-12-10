@@ -330,3 +330,35 @@ body.audio-dock-open footer{padding-bottom:65px}
 
 .heading-starter{display:none;margin-top:.25em;font-weight:400;font-size:1rem}
 .step-line[aria-current="step"] .heading-starter{display:block}
+
+/* One definitive answer, typeset to match the printable interview sheet. */
+.answer-sheet{background:#fff;border:0;border-radius:0;color:#171717;padding:clamp(18px,4vw,48px);max-width:850px;margin:12px auto 16px;box-shadow:none}
+.answer-sheet .sheet-kicker{font:700 11px/1.35 Arial,sans-serif;letter-spacing:.065em;color:#444;margin:0 0 8px}
+.answer-sheet .sheet-title{font:700 clamp(30px,5vw,46px)/1.12 Georgia,"Times New Roman",serif;margin:0 0 14px;padding-bottom:15px;border-bottom:1px solid #444;color:#171717}
+.answer-sheet .sheet-cues{font:700 13px/1.65 Arial,sans-serif;color:#333;margin:0 0 22px}
+.answer-sheet .sheet-body{font:400 20px/1.48 Georgia,"Times New Roman",serif}
+.answer-sheet .sheet-body p{margin:0 0 .72em;max-width:none}
+.answer-sheet .sheet-body strong{color:inherit;font-weight:700}
+.answer-sheet .sheet-body.structured-answer{display:block}
+.answer-sheet .sheet-body section{margin-bottom:1em}
+.practice-modes{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.practice-modes .step-modes{display:flex;flex-wrap:wrap;gap:5px}
+.practice-modes .print-answer-link{font:600 13px/1.2 system-ui,sans-serif;display:inline-block;margin-left:auto;padding:7px 11px;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--blue);text-decoration:none;cursor:pointer}
+.extra-reading{max-width:850px;margin:8px auto 16px}
+.extra-reading>details{border-top:1px solid var(--line);padding:10px 0}
+.extra-reading>details>summary{cursor:pointer;color:var(--blue);font-size:14px;font-weight:600}
+.extra-reading>details> :not(summary){margin-top:10px}
+.extra-reading .answer-text{font-size:16px;line-height:1.55;padding:12px;border:0;background:#fff}
+.extra-reading .notes-toggle{display:none}
+#print-sheet{display:none}
+@media(max-width:640px){.answer-sheet .sheet-body{font-size:18px}.answer-sheet{padding:18px 12px}.practice-modes .print-answer-link{margin-left:0}}
+@media print{
+ @page{size:A4;margin:16mm}
+ body.printing-answer> :not(#print-sheet){display:none!important}
+ body.printing-answer #print-sheet{display:block!important;position:static!important;padding:0!important;margin:0!important;max-width:none!important;background:#fff;box-shadow:none}
+ #print-sheet .sheet-kicker{font-size:9pt}
+ #print-sheet .sheet-title{font-size:30pt}
+ #print-sheet .sheet-cues{font-size:9.6pt;line-height:1.5}
+ #print-sheet .sheet-body{font-size:14.5pt;line-height:1.35}
+ #print-sheet .sheet-body p{break-inside:avoid}
+}

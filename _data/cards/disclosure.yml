@@ -3,92 +3,77 @@
   "question": "What is your approach to safeguarding, and what would you do if a child made a disclosure of abuse to you?",
   "domain": "Safeguarding and Child Protection",
   "created_at": "2026-12-10",
-  "headingPrompts": true,
+  "headingPrompts": false,
   "answer": [
-    "The safety and welfare of every child are paramount. Safeguarding is proactive: I am vigilant, pastorally aware and professionally prepared. I undertake regular child protection training, most recently in autumn 2026, and remain alert to indicators of abuse or neglect.",
-    "In the event of a disclosure, I would respond with composure, tact and sensitivity, listening attentively and facilitating disclosure without pressure.",
-    "I would reassure the child that they were right to disclose, endeavour to preserve their trust and explain the limits of confidentiality and the procedures that will follow.",
-    "My role is supportive, not investigative. I would seek clarification only where necessary, avoid leading questions and confirm my understanding of the child's account.",
-    "I would make a detailed, contemporaneous written record, preferably using the child's own words, sign and date it, and report the matter without delay to the DLP, or the Deputy DLP in their absence.",
-    "Together, we would consider reasonable grounds for concern and whether the statutory threshold of harm has been reached. As a mandated person under the Children First Act 2015, I retain individual statutory responsibility for reporting to Tusla, jointly with the DLP where we agree the threshold is met, or independently where necessary.",
-    "I would take any immediate protective action required and maintain an ongoing supportive relationship with the child."
-  ],
-  "mediumAnswer": [
-    "The safety and welfare of every child are paramount. Safeguarding is proactive: I am vigilant, pastorally aware and professionally prepared. I undertake regular child protection training, most recently in autumn 2026, and remain alert to indicators of abuse or neglect.",
-    "Through positive relationships with my students, I develop an awareness of their baseline behaviour and demeanour. Changes can alert me to welfare concerns, but are not proof of abuse.",
-    "In the event of a disclosure, I would respond with composure, tact and sensitivity, listening attentively and facilitating disclosure without pressure. I would allow the child to communicate at their own pace and in their own language.",
-    "I would reassure the child that they were right to disclose, endeavour to preserve their trust and explain the limits of confidentiality and the procedures that will follow. I would not promise secrecy or express opinions about the alleged perpetrator.",
-    "My role is supportive, not investigative. I would seek clarification only where necessary, avoid leading questions and confirm my understanding of the child's account. Determining the truth of the allegation or the child's credibility is not my responsibility.",
-    "I would make a detailed, contemporaneous written record, preferably using the child's own words, sign and date it, and report the matter without delay to the DLP, or the Deputy DLP in their absence. I would record what I observed and when, describe any visible injuries without taking photographs, and check the written record with the child where possible.",
-    "Together, we would consider reasonable grounds for concern and whether the statutory threshold of harm has been reached. As a mandated person under the Children First Act 2015, I retain individual statutory responsibility for reporting to Tusla, jointly with the DLP where we agree the threshold is met, or independently where necessary.",
-    "Where we agree there are reasonable grounds for concern below the mandated threshold, the DLP makes a non-mandated report to Tusla. If doubt remains about the threshold, a mandated report must be made.",
-    "I would take any immediate protective action required and maintain an ongoing supportive relationship with the child."
+    "Alongside student learning, my students' welfare is central to everything I do.",
+    "I am pastorally aware and professionally prepared. I remain alert to changes in my students' baseline behaviour and to indicators of abuse or neglect.",
+    "I would respond to a disclosure with composure, tact and sensitivity. I would listen attentively and allow the child to communicate at their own pace.",
+    "I would reassure the child, explain the limits of confidentiality and outline what will happen next.",
+    "My role is supportive, not investigative. I would seek clarification only where necessary, avoid leading questions and confirm my understanding with the child.",
+    "I would make a factual, contemporaneous written record, using the child's own words where possible, sign and date it, and report without delay to the DLP or the Deputy DLP in their absence.",
+    "Together, we would consider reasonable grounds for concern and the statutory threshold of harm.",
+    "As a mandated person under the Children First Act 2015, I retain individual statutory responsibility for reporting to Tusla, jointly with the DLP where agreed or independently where necessary.",
+    "I would take any immediate protective action required, maintain confidentiality and provide ongoing pastoral support."
   ],
   "headings": [
     {
-      "heading": "Paramount",
-      "recall": "Safety and welfare; immediate protection where necessary."
+      "heading": "Welfare",
+      "recall": "Student learning and student welfare."
     },
     {
-      "heading": "Proactive",
-      "recall": "Vigilant, pastorally aware and professionally prepared; training; indicators; baseline."
+      "heading": "Awareness",
+      "recall": "Pastorally aware, professionally prepared; baseline behaviour; indicators of abuse or neglect."
     },
     {
-      "heading": "Receive",
-      "recall": "Composure, tact and sensitivity; attentive listening; own pace and language."
+      "heading": "Composure",
+      "recall": "Tact and sensitivity; listen attentively; own pace."
     },
     {
-      "heading": "Trust",
-      "recall": "Reassure; preserve trust; limits of confidentiality; explain what follows."
+      "heading": "Confidentiality",
+      "recall": "Reassure; limits of confidentiality; next steps."
     },
     {
-      "heading": "Clarify",
-      "recall": "Supportive, not investigative; no leading questions; confirm understanding."
+      "heading": "Clarification",
+      "recall": "Supportive, not investigative; clarification only; no leading questions; confirm understanding."
     },
     {
       "heading": "Record",
-      "recall": "Detailed contemporaneous written record; child's actual words; sign and date; no photographs."
+      "recall": "Factual, contemporaneous, child's own words, sign and date."
     },
     {
       "heading": "Report",
-      "recall": "DLP without delay; DDLP if absent; reasonable grounds for concern."
+      "recall": "DLP or Deputy DLP without delay; reasonable grounds; statutory threshold."
     },
     {
-      "heading": "Threshold",
-      "recall": "Joint consideration of defined threshold of harm; joint mandated report or independent report where required."
+      "heading": "Responsibility",
+      "recall": "Individual statutory responsibility under Children First Act 2015; joint or independent reporting to Tusla."
+    },
+    {
+      "heading": "Protection",
+      "recall": "Immediate protective action where required."
     },
     {
       "heading": "Support",
-      "recall": "Immediate protective action; ongoing supportive relationship; confidentiality."
+      "recall": "Confidentiality; ongoing pastoral support."
     }
   ],
   "longAnswer": [
     {
-      "heading": "Proactive safeguarding — national procedures p. 7; school statement pp. 5–6",
+      "heading": "School statement — printed pp. 4–11",
       "paragraphs": [
-        "The safety and welfare of every child are paramount. Safeguarding is proactive: I am vigilant, pastorally aware and professionally prepared. I undertake regular child protection training, most recently in autumn 2026, and remain alert to indicators of abuse or neglect.",
-        "Through positive relationships with my students, I develop an awareness of their baseline behaviour and demeanour. Changes can alert me to welfare concerns, but are not proof of abuse."
-      ]
-    },
-    {
-      "heading": "Receiving a disclosure — §2.9, pp. 27–28; §4.2.5, pp. 37–38",
-      "paragraphs": [
-        "In the event of a disclosure, I would respond with composure, tact and sensitivity, listening attentively and facilitating disclosure without pressure. I would allow the child to communicate at their own pace and in their own language.",
-        "I would reassure the child that they were right to disclose, endeavour to preserve their trust and explain the limits of confidentiality and the procedures that will follow. I would not promise secrecy or express opinions about the alleged perpetrator.",
-        "My role is supportive, not investigative. I would seek clarification only where necessary, avoid leading questions and confirm my understanding of the child's account. Determining the truth of the allegation or the child's credibility is not my responsibility."
+        "The school's statement adopts the 2025 national procedures without modification (p. 4). Staff training and reporting requirements are set out on p. 6.",
+        "The risk assessment identifies one-to-one teaching and learning support as specific risk areas (p. 8), SEN and vulnerable students (p. 9), training and vulnerable groups (p. 10), and work experience and media (p. 11). Follow local safeguards including visibility measures for one-to-one teaching."
       ]
     },
     {
       "heading": "Recording and reporting — §2.9, p. 28; §5.1.1–2, p. 47",
       "paragraphs": [
-        "I would make a detailed, contemporaneous written record, preferably using the child's own words, sign and date it, and report the matter without delay to the DLP, or the Deputy DLP in their absence.",
         "Record observations and when they occurred, and preserve the child's account in detail. Describe visible injuries; no photographs. Do not anonymise the original record. Do not request a written account from the child, although they may provide one voluntarily. Check the record with the child where practicable. Give the signed and dated record to the DLP for the case file."
       ]
     },
     {
       "heading": "Statutory reporting — §§4.2.1–5, pp. 35–38; §§5.1.3–6, pp. 48–49",
       "paragraphs": [
-        "Together, we would consider reasonable grounds for concern and whether the statutory threshold of harm has been reached. As a mandated person under the Children First Act 2015, I retain individual statutory responsibility for reporting to Tusla, jointly with the DLP where we agree the threshold is met, or independently where necessary.",
         "If the DLP is uncertain, the DLP consults Tusla and advises the teacher of the outcome. If either remains in doubt about the threshold, a mandated report must be made. If both agree there are reasonable grounds below the threshold, the DLP reports to Tusla. A teacher who reports independently gives the DLP a copy. As a mandated person, I must also assist Tusla if lawfully requested (§4.2.9, p. 39)."
       ]
     },
@@ -106,13 +91,6 @@
     }
   ],
   "documentSummary": [
-    {
-      "heading": "School statement — printed pp. 4–11",
-      "points": [
-        "The school's statement adopts the 2025 national procedures without modification (p. 4). Staff training and reporting requirements are set out on p. 6.",
-        "The risk assessment identifies one-to-one teaching and learning support as specific risk areas (p. 8), SEN and vulnerable students (p. 9), training and vulnerable groups (p. 10), and work experience and media (p. 11). Follow local safeguards including visibility measures for one-to-one teaching."
-      ]
-    },
     {
       "heading": "What if the DLP disagrees? — §5.1.6, p. 49",
       "points": [
@@ -195,5 +173,25 @@
   ],
   "sourceLabel": "Child Protection Procedures for Schools 2025 — §§2.9 (pp. 27–28), 4.2.5 (pp. 37–38), 5.1 (pp. 47–49), 6.1 (pp. 58–59)",
   "sourceHref": "https://assets.gov.ie/static/documents/09fe3ad4/Child_Protection_Procedures_for_Schools_2025.pdf#page=29",
-  "studyHref": "https://www.saintcaimins.ie/child-protection"
+  "studyHref": "https://www.saintcaimins.ie/child-protection",
+  "highlightPhrases": [
+    "my students' welfare",
+    "pastorally aware and professionally prepared",
+    "baseline behaviour",
+    "indicators of abuse or neglect",
+    "composure, tact and sensitivity",
+    "listen attentively",
+    "limits of confidentiality",
+    "supportive, not investigative",
+    "factual, contemporaneous written record",
+    "report without delay",
+    "reasonable grounds for concern",
+    "statutory threshold of harm",
+    "Children First Act 2015",
+    "individual statutory responsibility",
+    "immediate protective action",
+    "ongoing pastoral support"
+  ],
+  "printHref": "./print/disclosure.pdf",
+  "printVersion": "V3"
 }
