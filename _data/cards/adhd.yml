@@ -1,0 +1,33 @@
+cue: ADHD
+question: "How do you support a student with ADHD in your classroom?"
+domain: Inclusion and Student Support
+created_at: "2026-12-10"
+headingPrompts: true
+answer:
+  - "I seat the student near me, where appropriate, and provide regular, discreet check-ins. I offer fidget aids, opportunities for movement breaks and a well-matched learning partner."
+  - "I agree these supports with the student, including the choice of learning partner, and explain why we are using them."
+  - "I co-create success criteria with the student, co-assess their progress and review with them how effective our strategies are in helping them overcome barriers to learning and achieve those criteria."
+headings:
+  - heading: "Seating"
+    recall: "Seat the student near me, where appropriate."
+  - heading: "Discreet check-ins"
+    recall: "Check in regularly without drawing unnecessary attention."
+  - heading: "Fidget aids"
+    recall: "Offer appropriate aids to support attention and self-regulation."
+  - heading: "Movement breaks"
+    recall: "Agree opportunities for movement."
+  - heading: "Learning partner"
+    recall: "Choose a well-matched learning partner with the student and explain the purpose of the pairing without disclosing private information."
+  - heading: "Co-create, co-assess, co-review"
+    recall: "Agree success criteria, assess progress together and review the effectiveness of the strategies."
+mediumAnswer:
+  - "I begin by identifying the barriers the individual student experiences and listening to their perspective. Where appropriate, I seat them near me so I can check in regularly and discreetly."
+  - "I provide access to appropriate fidget aids and opportunities for movement breaks. I agree a well-matched learning partner with the student, explaining the purpose of the arrangement without sharing confidential information."
+  - "I co-create clear success criteria with the student and maintain high expectations for their learning. We co-assess their progress and review which strategies are working, adapting them where necessary. The objective is to help the student overcome barriers to learning and develop greater independence."
+longAnswer:
+  - heading: "Co-create, co-assess and co-review"
+    points:
+      - "Agree an observable success criterion with the student, such as getting started independently or completing an agreed section of a mathematics task."
+      - "Check progress together against the agreed criterion and ask the student which supports help."
+      - "Adjust the strategies where needed, in consultation with relevant learning support staff and in line with the student's support plan where applicable."
+      - "Maintain the learning goal and protect the student's dignity and confidentiality."
