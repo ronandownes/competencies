@@ -1,0 +1,41 @@
+{
+  "cue": "Safeguarding",
+  "question": "What is your general approach to safeguarding?",
+  "domain": "Safeguarding and Child Protection",
+  "created_at": "2026-12-10",
+  "headingPrompts": false,
+  "answer": [
+    "Alongside student learning, my students’ welfare is central to everything I do. I’m pastorally aware and alert to changes in their baseline behaviour and to indicators of abuse or neglect.",
+    "Safeguarding is part of everyday practice. I supervise actively, maintain professional boundaries and take concerns about bullying or online safety seriously.",
+    "I keep my child protection training up to date and make sure I know the school’s Child Safeguarding Statement, its reporting procedures and who the DLP and Deputy DLP are.",
+    "I want students to know there’s a trusted adult they can come to. If I have a concern, I act on it promptly. I don’t wait for a student to make a disclosure."
+  ],
+  "headings": [
+    {
+      "heading": "Welfare and awareness",
+      "recall": "Notice changes in usual behaviour or mood and signs of abuse or neglect."
+    },
+    {
+      "heading": "Everyday prevention",
+      "recall": "Active supervision, professional boundaries, bullying and online safety."
+    },
+    {
+      "heading": "Training and procedures",
+      "recall": "Know the Child Safeguarding Statement, DLP and Deputy DLP."
+    },
+    {
+      "heading": "Trusted adult",
+      "recall": "Be approachable and act promptly on concerns."
+    }
+  ],
+  "highlightPhrases": [
+    "my students’ welfare is central to everything I do",
+    "child protection training",
+    "trusted adult",
+    "act on it promptly"
+  ],
+  "sourceLabel": "Department of Education: Child Protection Procedures for Schools",
+  "sourceHref": "https://assets.gov.ie/static/documents/09fe3ad4/Child_Protection_Procedures_for_Schools_2025.pdf",
+  "printHref": "./print/Safeguarding_Approach_Answer_V1.pdf",
+  "printVersion": "V1"
+}
