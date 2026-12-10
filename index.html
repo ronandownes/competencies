@@ -16,12 +16,13 @@ layout: null
     .subject-menu{position:relative;flex:none}
     .phrase-wall-link{flex:none;white-space:nowrap;color:var(--blue);background:white;border:1px solid var(--line);border-radius:7px;padding:5px 9px;font-size:14px;text-decoration:none}
     .phrase-wall-link:hover,.phrase-wall-link:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
-    .subject-menu>summary{cursor:pointer;white-space:nowrap;color:var(--blue);background:white;border:1px solid var(--line);border-radius:7px;padding:5px 9px;font-size:14px}
+    .subject-menu>summary{list-style:none;cursor:pointer;white-space:nowrap;color:var(--blue);background:white;border:1px solid var(--line);border-radius:7px;padding:5px 9px;font-size:14px}
+    .subject-menu>summary::-webkit-details-marker{display:none}
     .subject-menu>summary:focus-visible,.subject-links a:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
     .subject-links{position:absolute;z-index:5;top:calc(100% + 4px);left:0;min-width:140px;padding:5px;background:white;border:1px solid var(--line);border-radius:8px;box-shadow:var(--shadow)}
     .subject-links a{display:block;color:var(--blue);text-decoration:none;padding:8px 10px;border-radius:4px;white-space:nowrap}
     .subject-links a:hover,.subject-links a:focus-visible{background:#edf4f7}
-    @media(max-width:620px){.subject-links{left:auto;right:0}}
+    @media(max-width:620px){.subject-menu[open]{flex-basis:100%}.subject-links{position:static;margin-top:4px;box-shadow:none}.subject-links a{white-space:normal}}
   </style>
 </head>
 <body>
@@ -41,6 +42,7 @@ layout: null
           <a href="https://curriculumonline.ie/senior-cycle/senior-cycle-subjects/physics/">Physics</a>
           <a href="https://curriculumonline.ie/senior-cycle/senior-cycle-subjects/mathematics/">Leaving Cert Maths</a>
           <a href="https://www.curriculumonline.ie/senior-cycle/lca/mathematical-applications/">LCA Maths</a>
+          <a href="https://www.curriculumonline.ie/senior-cycle/senior-cycle-subjects/computer-science/">Leaving Cert Computer Science</a>
           <a href="/learning-outcomes/business.html">Business</a>
           <a href="/learning-outcomes/pe.html">PE</a>
         </nav>
@@ -94,6 +96,25 @@ layout: null
     <p>Practice progress and recordings are saved in this browser on this device.</p>
   </footer>
   <div class="audio-dock" id="audio-dock" role="group" aria-label="Audio player" hidden><span id="audio-caption" aria-live="polite"></span><select id="audio-speed" aria-label="Playback speed" title="Playback speed"><option value=".5">0.5×</option><option value=".75">0.75×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select><button type="button" data-action="pause-listening" aria-label="Pause playback" title="Pause playback">Pause</button><button type="button" data-action="continue-listening" aria-label="Resume playback" title="Resume playback">Play</button><button type="button" data-action="stop-listening" aria-label="Stop playback" title="Stop playback">Stop</button></div>
+  <script>
+    (() => {
+      const subjects = document.getElementById("subject-menu");
+      const summary = subjects.querySelector("summary");
+      document.addEventListener("click", event => {
+        if (subjects.open && !subjects.contains(event.target)) subjects.open = false;
+      });
+      document.addEventListener("keydown", event => {
+        if (subjects.open && event.key === "Escape") {
+          event.preventDefault();
+          subjects.open = false;
+          summary.focus();
+        }
+      });
+      subjects.querySelector("nav").addEventListener("click", event => {
+        if (event.target.closest("a")) subjects.open = false;
+      });
+    })();
+  </script>
   <script src="./question-bank.js?v={{ build_version }}"></script>
   <script src="./practice.js?v={{ build_version }}"></script>
   <script src="./catalogue.js?v={{ build_version }}"></script>
