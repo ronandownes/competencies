@@ -185,15 +185,31 @@ function renderPosts() {
     return;
   }
   const dates = new Intl.DateTimeFormat("en-IE", {dateStyle: "long", timeZone: "UTC"});
-  const ordered = [...postData].sort((a, b) => b.advertised.localeCompare(a.advertised));
+  const ordered = [...postData].sort((a, b) => (b.advertised || "").localeCompare(a.advertised || ""));
   for (const post of ordered) {
     const group = document.createElement("details");
     const summary = document.createElement("summary");
-    const date = document.createElement("time");
-    date.dateTime = post.advertised;
-    date.textContent = dates.format(new Date(post.advertised));
-    summary.append(post.title, " · ", date);
+    summary.textContent = post.title;
+    if (post.advertised) {
+      const date = document.createElement("time");
+      date.dateTime = post.advertised;
+      date.textContent = dates.format(new Date(post.advertised));
+      summary.append(" · ", date);
+    }
     group.append(summary);
+    if (Array.isArray(post.specification) && post.specification.length) {
+      const heading = document.createElement("h3");
+      heading.textContent = "Job specification";
+      const list = document.createElement("dl");
+      for (const {label, detail} of post.specification) {
+        const term = document.createElement("dt");
+        term.textContent = label;
+        const description = document.createElement("dd");
+        description.textContent = detail;
+        list.append(term, description);
+      }
+      group.append(heading, list);
+    }
     appendPostQuestions(group, "Preparation", post.preparation);
     appendPostQuestions(group, "Questions asked", post.asked);
     postsPanel.append(group);
