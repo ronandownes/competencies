@@ -57,11 +57,13 @@ function focusCard(card) {
 }
 
 function filterCues() {
+  const waitingForDomain = view === "domains" && !selectedDomain;
+  search.hidden = document.getElementById("search-label").hidden = view === "posts" || waitingForDomain;
   const prefix = cueKey(search.value);
   let count = 0;
   const visibleDomains = new Set();
   for (const {key, question, card} of entries) {
-    const show = key.startsWith(prefix) && (!selectedDomain || question.domain === selectedDomain);
+    const show = !waitingForDomain && key.startsWith(prefix) && (view !== "domains" || question.domain === selectedDomain);
     if (!show && !card.hidden) card.querySelector('.question-toggle[aria-expanded="true"]')?.click();
     card.hidden = !show;
     if (show) {
@@ -70,9 +72,9 @@ function filterCues() {
     }
   }
   for (const [domain, heading] of domainGroups) heading.hidden = !visibleDomains.has(domain);
-  document.getElementById("no-matches").hidden = view === "posts" || count > 0;
+  document.getElementById("no-matches").hidden = view === "posts" || waitingForDomain || count > 0;
   document.getElementById("empty-label").textContent = prefix ? "No matching cues." : "No cues in this selection yet.";
-  if (view !== "posts") document.getElementById("result-count").textContent = count + (count === 1 ? " cue" : " cues");
+  if (view !== "posts") document.getElementById("result-count").textContent = waitingForDomain ? "" : count + (count === 1 ? " cue" : " cues");
 }
 
 function arrangeCards() {
@@ -260,7 +262,7 @@ for (const letter of "ABCDEFGHIJKLMNOPQRSTUVWXYZ") {
 for (const question of questions) {
   if (question.domain && !domainNames.has(question.domain)) domainNames.set(question.domain, question.domain);
 }
-for (const [domain, label] of [["", "All domains"], ...domainNames]) {
+for (const [domain, label] of domainNames) {
   const button = document.createElement("button");
   button.type = "button";
   button.className = "domain";
@@ -281,7 +283,6 @@ sort.addEventListener("change", arrangeCards);
 search.addEventListener("input", applySearch);
 document.getElementById("clear-search").addEventListener("click", () => {
   search.value = "";
-  setDomain("");
   applySearch();
   search.focus();
 });
@@ -306,7 +307,7 @@ document.addEventListener("keydown", event => {
     toolsMenu.querySelector("summary").focus();
     return;
   }
-  if (view === "posts" || questionScreen || event.target.closest('input,textarea,select,dialog,[contenteditable="true"]')) return;
+  if (search.hidden || questionScreen || event.target.closest('input,textarea,select,dialog,[contenteditable="true"]')) return;
   if (event.key === "/" || /^\p{L}$/u.test(event.key)) {
     event.preventDefault();
     search.focus({preventScroll: true});
