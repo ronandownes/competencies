@@ -1,30 +1,109 @@
 [
   {
-    "title": "Job One",
+    "title": "Next Job",
     "specification": [
       {
-        "label": "Post",
-        "detail": "Post-primary teaching role. Specific-purpose maternity cover, 22 hours per week."
+        "label": "Required subject",
+        "detail": "Science."
       },
       {
-        "label": "Subjects",
-        "detail": "Science is the required subject; Mathematics is the additional subject."
+        "label": "Additional subject",
+        "detail": "Mathematics."
+      },
+      {
+        "label": "Contract",
+        "detail": "Specific Purpose – Maternity Leave."
+      },
+      {
+        "label": "Hours and vacancies",
+        "detail": "22 hours per week; one vacancy."
+      },
+      {
+        "label": "Commencement",
+        "detail": "Monday, 21 December 2026."
+      },
+      {
+        "label": "Closing date",
+        "detail": "Wednesday, 9 December 2026, 4 pm."
+      },
+      {
+        "label": "School type",
+        "detail": "Community School; approximately 750 students; Droichead school."
       },
       {
         "label": "Teaching remit",
-        "detail": "Science and Mathematics across Junior Cycle and Senior Cycle, including higher-level teaching, with some Transition Year and Leaving Certificate Applied hours. The advert does not name a particular senior-cycle science subject."
+        "detail": "Junior Cycle Science and Mathematics; Senior Cycle including Higher Level; Transition Year (TY); Leaving Certificate Applied (LCA). Exact teaching allocation is not specified."
       },
       {
-        "label": "Experience valued",
+        "label": "Experience expressly valued",
         "detail": "Teaching learning support and working with students in a special class."
       },
       {
         "label": "Application documents",
-        "detail": "Digital CV, evidence of qualifications, Teaching Council registration number and National Vetting Bureau vetting."
+        "detail": "Digital CV, evidence of qualifications (degrees and certificates), Teaching Council registration number and National Vetting Bureau disclosure."
       },
       {
         "label": "Appointment conditions",
-        "detail": "Medical fitness and National Vetting Bureau vetting apply. A valid Statutory Declaration and a completed Form of Undertaking are required on offer. The post is subject to redeployment and the hours may change."
+        "detail": "Medical fitness certificate; valid Statutory Declaration; completed Form of Undertaking on offer; vetting. Post subject to redeployment and hours may change."
+      },
+      {
+        "label": "Not specified",
+        "detail": "Maternity cover end date, precise timetable and particular Senior Cycle Science subject."
+      },
+      {
+        "label": "Source and privacy",
+        "detail": "EducationPosts advertisement; direct school identifiers are intentionally omitted. This is a summary, not a verbatim copy."
+      },
+      {
+        "label": "Suggested interview priorities — very high",
+        "detail": "Science pedagogy and practical investigations; Mathematics pedagogy; inclusion and AEN; differentiation and scaffolding; learning support; special-class provision."
+      },
+      {
+        "label": "Suggested interview priorities — high",
+        "detail": "Laboratory safety and risk assessment; classroom management; assessment and formative feedback; TY; LCA; collaboration with SETs and SNAs; child safeguarding; educational technology."
+      },
+      {
+        "label": "Preparation emphasis",
+        "detail": "Science is the primary subject. Prepare evidence of Science teaching and laboratory safety alongside Mathematics, learning support, inclusion and special-class provision. These priorities are preparation recommendations, not official selection criteria."
+      }
+    ],
+    "checklists": [
+      {
+        "id": "principal",
+        "title": "Principal — selection and professional feedback",
+        "items": [
+          "What do you listen for in a strong answer as an interviewer?",
+          "What separates a good candidate from an excellent candidate?",
+          "Which two examples of my teaching and contribution would you recommend I use?",
+          "What is the single most important improvement I should make in my interview answers?"
+        ]
+      },
+      {
+        "id": "classroom",
+        "title": "Teaching colleague — classroom practice and inclusion",
+        "items": [
+          "What have you observed that I do particularly well in the classroom?",
+          "Which example best demonstrates differentiation, learning support or classroom relationships?",
+          "What one aspect of my classroom practice could I improve?"
+        ]
+      },
+      {
+        "id": "curriculum",
+        "title": "Curriculum and wider school contribution",
+        "items": [
+          "Which examples show meaningful collaboration or contribution to the school?",
+          "How should I demonstrate effective TY provision, student voice and industry links?",
+          "How should I explain a discrepancy between classroom assessment and national expectations constructively?"
+        ]
+      },
+      {
+        "id": "review",
+        "title": "Professional reflection and spoken practice",
+        "items": [
+          "Can I give a clear two-minute answer to an unexpected competency question?",
+          "Does my example identify the action I took, the evidence of impact and what I learned?",
+          "Which questions should I practise again before the interview?"
+        ]
       }
     ]
   }
