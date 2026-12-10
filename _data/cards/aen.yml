@@ -1,0 +1,36 @@
+{
+  "cue": "AEN",
+  "cardTitle": "AEN",
+  "question": "How do you prepare to support a student with additional educational needs in your classroom?",
+  "domain": "Inclusion and Student Support",
+  "created_at": "2026-12-10",
+  "headingPrompts": true,
+  "answer": [
+    "I support according to need, not diagnosis. Before I meet the student, I check their support plan and find out which supports are already agreed. I speak to the SEN team and, where relevant, the SNA about what is working.",
+    "I listen to the student: what helps them take part, where do they get stuck, and what can they already do independently? I agree one practical support that removes the barrier and keeps the learning goal clear.",
+    "I check with the student whether the support helps them participate, make progress and work more independently. I keep it, adapt it or gradually reduce it according to what we find."
+  ],
+  "headings": [
+    {
+      "heading": "Prepare",
+      "recall": "Check the support plan and agreed strategies; consult the SEN team and, where relevant, the SNA."
+    },
+    {
+      "heading": "Listen",
+      "recall": "Ask the student what helps, what gets in the way and what they can already do independently."
+    },
+    {
+      "heading": "Agree",
+      "recall": "Choose a practical support while keeping the learning goal and the challenge clear."
+    },
+    {
+      "heading": "Review",
+      "recall": "Check what helps the student take part, make progress and become more independent."
+    }
+  ],
+  "mediumAnswer": [
+    "I support according to need, not diagnosis. Before the student joins the class, I check their support plan and find out what has already worked. I consult the SEN team and, if relevant, the SNA. I speak directly with the student about their strengths and what makes it easier or harder to take part.",
+    "I agree a practical support with the student. If symbolic notation is getting in the way of the maths, I might let them start with a diagram or explain their thinking aloud, then connect that reasoning to the symbols. The learning goal stays the same.",
+    "I check back discreetly: did it help the student get started, explain their reasoning or do more independently? I use what the student tells me and what their work shows to decide what to keep or change."
+  ]
+}
