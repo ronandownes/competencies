@@ -5,7 +5,7 @@ position: 1
 created_at: "2026-12-07"
 answer:
   - "If I see bullying behaviour or receive a report of it, I act straight away. I hear and reassure the student, establish the what, where, when and why, and ask how they would like the situation addressed."
-  - "Once I determine that bullying behaviour has occurred, I record it and address it under Bí Cineálta. At St Caimin’s, I’d complete and sign the school’s bullying incident form and pass it without delay to the relevant Year Head."
+  - "Once I determine that bullying behaviour has occurred, I record it and address it under Bí Cineálta."
   - "We’d involve parents early and support the student who experienced the bullying, the witnesses and the pupils whose behaviour was reported. I would check back with the student. The teacher responsible reviews progress with the students and parents within 20 school days of the initial discussion."
   - "To prevent bullying, I build regular check-ins into my classroom routine. On my twice-weekly supervision duty I arrive on time, stay visible in my assigned area, and remain vigilant and responsive. At changeover, I’m at my classroom door so I can see both the room and the corridor."
 headings:
@@ -32,7 +32,7 @@ star:
     recall: "The student wanted the bullying to stop, not for anyone to be shamed. The school needed to hear each pupil fairly and hold them responsible for their own behaviour, whoever started it. As tutor, my responsibility didn’t end when I handed on the report."
 mediumAnswer:
   - "Bullying affects a child’s right to learn and participate in safety. In maths, I challenge ridicule and watch for repeated exclusion in pair or group work. School avoidance or falling attainment can prompt me to ask a student privately what has changed."
-  - "If two boys were bullying a classmate, I’d stop the behaviour, make sure the student was safe and listen privately. I’d record what happened, where and when, distinguishing what I saw from what I was told. At St Caimin’s, I’d complete and sign the school’s bullying incident form and pass it to the relevant Year Head as soon as possible."
+  - "If two boys were bullying a classmate, I’d stop the behaviour, make sure the student was safe and listen privately. I’d record what happened, where and when, distinguishing what I saw from what I was told."
   - "We’d involve parents early. I’d support the student targeted, give witnesses a private opportunity to speak and hear each boy’s account separately. Once the facts were established, we’d agree with each boy what needed to change. I’d check back with the student the next school day. Within 20 school days of the initial discussion, the teacher responsible would review progress with the students and their parents. If the bullying continued, we’d revise the intervention."
   - "If what I saw or heard raised a child protection concern, I’d report it immediately to the designated liaison person, or to the deputy DLP in their absence. If the statutory threshold were met, I’d make a mandated report to Tusla."
 longAnswer:
@@ -44,7 +44,7 @@ longAnswer:
       - "I stop behaviour I see and check immediate safety. I hear and reassure the student in a confidential setting and ask how they would like it addressed. I establish what, where, when and why, and separate what I observed from what was reported. I look for targeted, repeated behaviour intended to cause harm, with an imbalance of power. I address a one-off incident under the Code of Behaviour where appropriate. A deliberately hurtful online post can be treated as repeated if it is highly likely to be shared repeatedly."
   - heading: "Record, report and address"
     paragraphs:
-      - "I record the facts objectively and use the school’s reporting route without delay. At St Caimin’s, I’d complete and sign the school’s incident form and pass it to the relevant Year Head. The teacher responsible hears pupils individually at first and involves parents early. The purpose is to establish what happened, stop it and support all involved, not to name and shame or force friendships."
+      - "I record the facts objectively and use the school’s reporting route without delay. The teacher responsible hears pupils individually at first and involves parents early. The purpose is to establish what happened, stop it and support all involved, not to name and shame or force friendships."
   - heading: "Follow through"
     paragraphs:
       - "I check back directly. The teacher responsible reviews progress with students and parents within 20 school days of the initial discussion and records the outcome. We ask whether it has stopped and whether the pupil feels safe. If it continues, we revise the response. A child-protection concern goes through the designated liaison person and the applicable reporting procedures."
@@ -86,7 +86,7 @@ documentSummary:
       - "Support students in school when bullying outside school or online affects their school experience."
   - heading: "Oversight"
     points:
-      - "Use the reporting route in the school’s Bí Cineálta policy. At St Caimin’s, the signed incident form goes to the relevant Year Head as soon as possible."
+      - "Use the reporting route in the school’s Bí Cineálta policy."
       - "Keep a confidential record of the incident, actions and outcome. Review with students and parents within 20 school days of the initial discussion. If bullying persists, revise the intervention and set a further review. The principal gives the board anonymised updates."
       - "Refer child protection concerns immediately to the DLP or, in their absence, the deputy. Make a mandated report to Tusla where the threshold is met."
   - heading: "Community"
