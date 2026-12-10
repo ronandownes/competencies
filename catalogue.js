@@ -176,6 +176,29 @@ function appendPostQuestions(group, title, references) {
   if (list.childElementCount) group.append(heading, list);
 }
 
+function appendPostChecklists(group, post) {
+  for (const section of post.checklists || []) {
+    const heading = document.createElement("h3");
+    heading.textContent = section.title;
+    const list = document.createElement("div");
+    for (const [index, wording] of section.items.entries()) {
+      const row = document.createElement("label");
+      row.style.cssText = "display:flex;align-items:flex-start;gap:.6rem;margin:.5rem 0";
+      const checkbox = document.createElement("input");
+      checkbox.type = "checkbox";
+      checkbox.style.cssText = "flex:none;margin-top:.25em";
+      const key = "competencies-post-check-v1:" + post.title + ":" + section.id + ":" + index;
+      try { checkbox.checked = localStorage.getItem(key) === "1"; } catch {}
+      checkbox.addEventListener("change", () => { try { localStorage.setItem(key, checkbox.checked ? "1" : "0"); } catch {} });
+      const text = document.createElement("span");
+      text.textContent = wording;
+      row.append(checkbox, text);
+      list.append(row);
+    }
+    group.append(heading, list);
+  }
+}
+
 function renderPosts() {
   if (!postData.length) {
     const empty = document.createElement("p");
@@ -210,6 +233,7 @@ function renderPosts() {
       }
       group.append(heading, list);
     }
+    appendPostChecklists(group, post);
     appendPostQuestions(group, "Preparation", post.preparation);
     appendPostQuestions(group, "Questions asked", post.asked);
     postsPanel.append(group);
