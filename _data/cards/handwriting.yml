@@ -1,0 +1,47 @@
+{
+  "cue": "Handwriting",
+  "question": "How do you support a student when handwriting gets in the way of showing what they know in maths?",
+  "domain": "Inclusion and Student Support",
+  "created_at": "2026-12-10",
+  "headingPrompts": true,
+  "answer": [
+    "I start with the goal of the lesson. If I’m assessing mathematical understanding, I don’t let handwriting become the barrier. I ask the student what helps them show what they know.",
+    "For interpreting graphs, I have worksheets with the graph already drawn and versions without it. I use the prepared graph where it helps the student get to the maths and remove the scaffold as they become more independent. If constructing a graph is the learning goal, I teach that skill explicitly.",
+    "Depending on the task, students can show their understanding by typing, drawing or explaining aloud. I ask whether the support helped and keep the mathematical expectation the same."
+  ],
+  "headings": [
+    {
+      "heading": "Goal",
+      "recall": "Am I assessing mathematical understanding or teaching a specific recording skill?"
+    },
+    {
+      "heading": "Student voice",
+      "recall": "Ask what makes written work easier and whether the support helped."
+    },
+    {
+      "heading": "Alternatives",
+      "recall": "Use a prepared graph, typing, drawing or an oral explanation where appropriate."
+    },
+    {
+      "heading": "Independence",
+      "recall": "Review and reduce the scaffold when the student is ready."
+    }
+  ],
+  "mediumAnswer": [
+    "I plan for variability from the start. In maths, handwriting usually isn’t the learning goal, but drawing, recording or using notation may be part of the mathematical skill I am teaching. I decide which is which before I choose a support.",
+    "If the goal is interpreting a graph, I can offer a worksheet with the graph already drawn. I also have versions without the graph for when students are ready to do more independently, or when constructing the graph is part of the task.",
+    "Where appropriate, students can type, draw, record an explanation or explain their thinking aloud. I ask what helped them and check the same mathematical understanding."
+  ],
+  "longAnswer": [
+    {
+      "heading": "Where this question fits",
+      "points": [
+        "Handwriting is a possible barrier for a student with dyspraxia, but difficulties with handwriting do not establish a diagnosis. Start with what the individual student can do and what the task is asking of them.",
+        "This is a Universal Design for Learning example: plan varied ways to engage with the maths, make ideas accessible and let students demonstrate what they know in a suitable way."
+      ]
+    }
+  ],
+  "sourceHref": "https://ncseproductionsa.blob.core.windows.net/assets/2026/09/08211-NCSE-Handwriting-Booklet-Proof16.pdf#page=30",
+  "sourceLabel": "NCSE handwriting guide · printed pages 28–29 (primary; transferable prompts)",
+  "showSourcesInPractice": true
+}
