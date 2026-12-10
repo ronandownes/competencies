@@ -1,1 +1,31 @@
-[]
+[
+  {
+    "title": "Job One",
+    "specification": [
+      {
+        "label": "Post",
+        "detail": "Post-primary teaching role. Specific-purpose maternity cover, 22 hours per week."
+      },
+      {
+        "label": "Subjects",
+        "detail": "Science is the required subject; Mathematics is the additional subject."
+      },
+      {
+        "label": "Teaching remit",
+        "detail": "Science and Mathematics across Junior Cycle and Senior Cycle, including higher-level teaching, with some Transition Year and Leaving Certificate Applied hours. The advert does not name a particular senior-cycle science subject."
+      },
+      {
+        "label": "Experience valued",
+        "detail": "Teaching learning support and working with students in a special class."
+      },
+      {
+        "label": "Application documents",
+        "detail": "Digital CV, evidence of qualifications, Teaching Council registration number and National Vetting Bureau vetting."
+      },
+      {
+        "label": "Appointment conditions",
+        "detail": "Medical fitness and National Vetting Bureau vetting apply. A valid Statutory Declaration and a completed Form of Undertaking are required on offer. The post is subject to redeployment and the hours may change."
+      }
+    ]
+  }
+]
