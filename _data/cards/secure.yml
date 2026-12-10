@@ -5,7 +5,7 @@ created_at: "2026-12-09"
 headingPrompts: true
 headings:
   - heading: Lock
-    recall: "Lock the screen. Lock paper records in the press."
+    recall: "Lock the screen.mLock the drawer, Lock the press. Lock the room."
   - heading: Project
     recall: "Close pupil records before projecting. Use a fresh example instead of showing a pupil’s script."
   - heading: Share
