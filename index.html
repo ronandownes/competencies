@@ -12,6 +12,15 @@ layout: null
   <title>Competencies · Well Connected</title>
   <link rel="icon" type="image/svg+xml" href="./well-connected-mark.svg">
   <link rel="stylesheet" href="./style.css?v={{ build_version }}">
+  <style>
+    .subject-menu{position:relative;flex:none}
+    .subject-menu>summary{cursor:pointer;white-space:nowrap;color:var(--blue);background:white;border:1px solid var(--line);border-radius:7px;padding:5px 9px;font-size:14px}
+    .subject-menu>summary:focus-visible,.subject-links a:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+    .subject-links{position:absolute;z-index:5;top:calc(100% + 4px);left:0;min-width:140px;padding:5px;background:white;border:1px solid var(--line);border-radius:8px;box-shadow:var(--shadow)}
+    .subject-links a{display:block;color:var(--blue);text-decoration:none;padding:8px 10px;border-radius:4px;white-space:nowrap}
+    .subject-links a:hover,.subject-links a:focus-visible{background:#edf4f7}
+    @media(max-width:620px){.subject-links{left:auto;right:0}}
+  </style>
 </head>
 <body>
   <header id="lookup-bar">
@@ -22,6 +31,13 @@ layout: null
         <button type="button" data-view="domains" aria-pressed="false">Domains</button>
         <button type="button" data-view="posts" aria-pressed="false">Posts</button>
       </div>
+      <details id="subject-menu" class="subject-menu">
+        <summary>Subjects</summary>
+        <nav class="subject-links" aria-label="Subject curriculum">
+          <a href="/learning-outcomes/business.html">Business</a>
+          <a href="/learning-outcomes/pe.html">PE</a>
+        </nav>
+      </details>
       <label id="search-label" for="practice-search" class="visually-hidden">Search by the start of a cue</label>
       <input id="practice-search" type="search" placeholder="Search cues…" autocomplete="off" spellcheck="false" aria-controls="question-area">
       <div id="quick-practice" class="quick-practice" hidden role="group" aria-label="Quick practice controls">
