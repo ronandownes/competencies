@@ -20,14 +20,12 @@ answer:
   - "When I returned my Sixth Years’ maths scripts, I handed back the originals and shared each student’s feedback privately. If I want to teach from a common mistake, I write a fresh example for the board. The class gets the maths lesson without seeing anyone’s marks or work."
   - "If a report went to the wrong parent, I’d notify the Principal or the school’s designated data protection contact immediately, record what was shared and help contain the breach. The school, as data controller, assesses the risk and decides whether it must notify the Data Protection Commission."
 headings:
-  - heading: "Data Protection Policy"
-    recall: "Follow the school’s policy and procedures; my duty of care extends to student data."
-  - heading: "Use the minimum; keep it secure"
-    recall: "School-approved systems, authorised access and retention rules."
-  - heading: "Return feedback privately"
-    recall: "Individual feedback; fresh examples for the board."
-  - heading: "Report and contain a breach"
-    recall: "Report to the school; the controller assesses risk and decides whether it must notify the DPC."
+  - heading: "Follow the policy"
+    recall: "Follow the school’s Data Protection Policy and its procedures."
+  - heading: "Protect the information"
+    recall: "Use only what you need, keep it secure, and return scripts and feedback privately."
+  - heading: "Report to the Principal"
+    recall: "At St Caimin’s, report even a suspected breach straight away and help contain it."
 recallPrompt: How would you protect a pupil’s information when marking, projecting and sending feedback?
 mediumAnswer:
   - Privacy by design means thinking ahead about what a lesson needs. Privacy by default means that individual feedback is visible only to the pupil and the staff who need it. I use school-approved systems and check the sharing settings.
