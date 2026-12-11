@@ -24,6 +24,7 @@ else wideSettings.addListener(arrangeHeaderSettings);
 arrangeHeaderSettings();
 
 const domainNames = new Map([
+  ["Teaching and Learning", "Teaching"],
   ["Inclusion and Student Support", "Inclusion"],
   ["Assessment and Feedback", "Assessment"],
   ["Classroom Management and Relationships", "Classroom"],
@@ -32,7 +33,6 @@ const domainNames = new Map([
   ["Ethos and School Community", "Ethos"],
   ["Professional Responsibilities and Reflective Practice", "Practice"],
   ["Safeguarding and Child Protection", "Safeguarding"],
-  ["Teaching and Learning", "Teaching"]
 ]);
 
 const cueKey = text => text.trim().normalize("NFD").replace(/\p{M}/gu, "").toLocaleLowerCase("en-IE");
