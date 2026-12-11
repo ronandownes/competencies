@@ -5,35 +5,42 @@
   "created_at": "2026-12-10",
   "headingPrompts": false,
   "answer": [
-    "Safeguarding is part of everyday practice. I supervise actively, maintain professional boundaries and take concerns about bullying or online safety seriously.",
-    "I care deeply about my students. I make time to listen, I take what they tell me seriously, and I act promptly if I’m concerned about their safety or welfare.",
-    "I keep my child protection training up to date and make sure I know the school’s Child Safeguarding Statement, its reporting procedures and who the DLP and Deputy DLP are.",
-    "I want students to know I’m a trusted adult they can come to. A deputy principal wrote in a 2026 reference that I “quickly established a very positive rapport with students.” I don’t wait for a student to make a disclosure before acting on a concern."
+    "Safeguarding doesn’t stop at my classroom door. At changeover, I step out into the corridor. I’m visible, I know the students, and I notice things I wouldn’t see from inside my room. It’s about being present between lessons, not just in the lessons I teach.",
+    "I care deeply about my students. I want them to know they can come to me, that I’ll listen and take them seriously.",
+    "I keep my training up to date. I know the school’s safeguarding procedures and who the DLP and Deputy DLP are.",
+    "If I’m concerned about a student’s safety or welfare, I act promptly. I don’t wait for a disclosure."
   ],
   "headings": [
     {
-      "heading": "Everyday practice",
-      "recall": "Supervise actively, maintain professional boundaries and take bullying and online safety seriously."
+      "heading": "Beyond the classroom door",
+      "recall": "Step into the corridor at changeover. Be visible and notice what’s happening."
     },
     {
-      "heading": "Care and act promptly",
-      "recall": "Make time to listen, take students seriously and act on safety or welfare concerns."
+      "heading": "Be a trusted adult",
+      "recall": "Make time to listen and take students seriously."
     },
     {
-      "heading": "Training and procedures",
-      "recall": "Know the Child Safeguarding Statement, DLP and Deputy DLP."
+      "heading": "Know what to do",
+      "recall": "Keep training current and know the school procedures and who to tell."
     },
     {
-      "heading": "Trusted adult",
-      "recall": "Be approachable; build rapport; don’t wait for a disclosure to act."
+      "heading": "Act on concerns",
+      "recall": "Don’t wait for a disclosure."
     }
   ],
   "highlightPhrases": [
-    "Safeguarding is part of everyday practice",
-    "I make time to listen",
-    "child protection training",
-    "trusted adult"
+    "Safeguarding doesn’t stop at my classroom door",
+    "I care deeply about my students",
+    "I don’t wait for a disclosure"
   ],
   "sourceLabel": "Department of Education: Child Protection Procedures for Schools",
-  "sourceHref": "https://assets.gov.ie/static/documents/09fe3ad4/Child_Protection_Procedures_for_Schools_2025.pdf"
+  "sourceHref": "https://assets.gov.ie/static/documents/09fe3ad4/Child_Protection_Procedures_for_Schools_2025.pdf",
+  "longAnswer": [
+    {
+      "heading": "What a referee noticed",
+      "paragraphs": [
+        "A deputy principal wrote in 2026 that I “quickly established a very positive rapport with students.”"
+      ]
+    }
+  ]
 }
