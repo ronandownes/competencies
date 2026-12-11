@@ -24,12 +24,12 @@ else wideSettings.addListener(arrangeHeaderSettings);
 arrangeHeaderSettings();
 
 const domainNames = new Map([
+  ["Inclusion and Student Support", "Inclusion"],
   ["Assessment and Feedback", "Assessment"],
   ["Classroom Management and Relationships", "Classroom"],
   ["Community and Wider School Contribution", "Contribution"],
   ["Curriculum and Planning", "Planning"],
   ["Ethos and School Community", "Ethos"],
-  ["Inclusion and Student Support", "Inclusion"],
   ["Professional Responsibilities and Reflective Practice", "Practice"],
   ["Safeguarding and Child Protection", "Safeguarding"],
   ["Teaching and Learning", "Teaching"]

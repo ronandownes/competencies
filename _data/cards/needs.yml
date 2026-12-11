@@ -1,0 +1,27 @@
+{
+  "cue": "Needs",
+  "cardTitle": "Identifying Learning Needs",
+  "question": "How do you identify the educational needs of your students and successfully develop a way to teach them?",
+  "domain": "Teaching and Learning",
+  "created_at": "2026-12-11",
+  "headingPrompts": false,
+  "headings": [
+    {
+      "heading": "Find out",
+      "recall": "Use a short starter, look at students’ work and listen to their reasoning."
+    },
+    {
+      "heading": "Adapt",
+      "recall": "Find the barrier, give a way in, and stretch students who are already ready."
+    },
+    {
+      "heading": "Check",
+      "recall": "Use a similar task to see what students can do independently. Review targeted supports with the student."
+    }
+  ],
+  "answer": [
+    "I start by finding out what students already understand. I use a short starter, look at their work and listen to their reasoning. That helps me see who needs a way in and who needs more challenge.",
+    "If a student can explain the maths aloud but gets stuck on a written question, I check whether it’s the wording or the maths. I might use a diagram to give them a way in, without changing the maths I’m asking them to do. For students who are ready, I might ask them to justify a method or compare two approaches.",
+    "Then I give them a similar question and see what they can do independently. Where a student has an agreed support plan, I follow it and check with the student and the SEN team that the support is working."
+  ]
+}
