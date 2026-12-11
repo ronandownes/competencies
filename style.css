@@ -373,3 +373,6 @@ body.audio-dock-open footer{padding-bottom:65px}
 .location-trail{display:flex;align-items:baseline;flex-wrap:wrap;gap:2px 7px;margin:5px 0 0;padding:2px 0;color:var(--blue);font-size:.82rem;line-height:1.35}.location-trail:empty{display:none}.location-trail [aria-current]{font-weight:650}.location-divider{opacity:.65}.location-trail button{border:0;background:transparent;color:inherit;padding:0;font:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:2px}.location-trail button:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}.location-current{overflow-wrap:anywhere;min-width:0}
 
 .lookup-row .view-switch{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.lookup-row .view-switch button{min-block-size:36px;width:100%;padding-inline:10px;text-align:center}
+
+.structured-answer section.answer-definition{border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:.5rem;padding:.7rem 1rem;margin-bottom:1em}
+.structured-answer section.answer-definition p{margin:0}

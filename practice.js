@@ -256,6 +256,7 @@ function renderAnswer(container, blocks, phrases = []) {
    const section = document.createElement("section");
    const heading = document.createElement("h3");
    heading.textContent = block.heading;
+   if (block.kind === "definition") section.classList.add("answer-definition");
    section.append(heading);
    container.append(section);
    parent = section;
