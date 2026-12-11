@@ -6,56 +6,88 @@
   "created_at": "2026-12-11",
   "headingPrompts": true,
   "answer": [
-    "I begin with student voice. I ask what helps the student learn and identify whether reading, writing or mathematical vocabulary is creating a barrier. I remove unnecessary literacy demands without reducing the mathematical challenge.",
-    "I use clean worksheets with generous white space, minimise copying, teach essential mathematical vocabulary explicitly and use visual representations, colour coding and short, sequential verbal instructions.",
-    "I provide brief, targeted one-to-one support, allow processing time and check understanding. I recognise effort and progress, then gradually withdraw scaffolding so the student can demonstrate independent learning."
+    "I begin with student voice. I identify the specific barriers and eliminate unnecessary reading, writing and copying without reducing the mathematical challenge. I use clean worksheets with generous white space.",
+    "I explicitly pre-teach mathematical vocabulary. Adding a word to our physical word wall is a participatory classroom event. I reinforce vocabulary through digital resources that allow students to read, listen, type and write.",
+    "I use graduated visual scaffolding, including diagrams, colour coding, auxiliary triangles and projection lines on graphs. I use our strategy wall to make learning strategies visible and explain why they help, developing metacognitive awareness.",
+    "I provide targeted one-to-one support, short sequential instructions and processing time. I recognise progress, gradually withdraw scaffolding and check independent understanding."
   ],
   "headings": [
     {
-      "heading": "Student voice",
-      "recall": "Ask what helps and identify the specific barriers to learning."
+      "heading": "Student voice and accessibility",
+      "recall": "Identify barriers; eliminate unnecessary reading, writing and copying; clean worksheets and white space."
     },
     {
-      "heading": "Remove unnecessary literacy",
-      "recall": "Reduce unnecessary reading, copying and writing; retain essential mathematical vocabulary."
+      "heading": "Pre-teach vocabulary",
+      "recall": "Explicit mathematical vocabulary instruction; make adding a word to the physical word wall a participatory classroom event."
     },
     {
-      "heading": "Visual accessibility",
-      "recall": "Clean worksheets, generous white space, colour coding and visual representations."
+      "heading": "Multimodal literacy",
+      "recall": "Digital tools: read, listen to pronunciation, type and write mathematical vocabulary."
     },
     {
-      "heading": "Explicit instruction",
-      "recall": "Break complex procedures into manageable steps; give one instruction at a time and allow processing time."
+      "heading": "Graduated visual scaffolding",
+      "recall": "Diagrams, colour coding, auxiliary triangles, horizontal and vertical projection lines; vary the level of visual prompts."
+    },
+    {
+      "heading": "Strategy wall and metacognition",
+      "recall": "Make strategies visible; explain what they do, why they help and when to use them."
     },
     {
       "heading": "Targeted support",
-      "recall": "Brief one-to-one interventions, diagnostic questioning and positive reinforcement."
+      "recall": "Diagnostic questioning, brief one-to-one instruction, task decomposition, processing time and encouragement."
     },
     {
       "heading": "Challenge and independence",
-      "recall": "Maintain mathematical challenge; gradually withdraw scaffolding and check independent understanding."
+      "recall": "Maintain mathematical challenge; fade scaffolding and check independent transfer."
     }
   ],
   "mediumAnswer": [
-    "I support according to need, not diagnosis. I consult the relevant support plan and staff where appropriate, and ask the student what helps them learn. I distinguish the literacy demands of a task from its mathematical demands, removing unnecessary reading and copying while explicitly teaching essential mathematical vocabulary.",
-    "I use clean, visually accessible worksheets, generous white space, colour-coded worked examples and short verbal instructions. When a procedure involves several steps, I isolate the particular step causing difficulty and use diagnostic questioning to address it. I allow adequate processing time and provide brief, targeted one-to-one support.",
-    "I recognise effort and progress, maintain high expectations and gradually withdraw the support. I check whether the student can transfer the learning to an equivalent task independently. My objective is equitable access to challenging mathematics alongside continued literacy development."
+    "I support according to need, not diagnosis. I consult the relevant support plan and staff where appropriate and listen to the student. I remove unnecessary reading, writing and copying without reducing the mathematical challenge. Clean worksheets and generous white space help students focus on the mathematics.",
+    "I explicitly pre-teach essential mathematical vocabulary. Adding a word to our physical word wall is a meaningful, participatory classroom event: students encounter the term, discuss its meaning and connect it to the mathematics. I reinforce this with multimodal digital resources that enable students to read, listen to pronunciation, type and write the words, and retrieve their meanings.",
+    "I use graduated visual scaffolding: diagrams, colour-coded worked examples, auxiliary triangles for gradient and distance, and horizontal and vertical projection lines for evaluating functions and solving equations graphically. The level of prompting varies according to need. Our strategy wall makes learning strategies visible, and I explain their purpose to develop metacognitive awareness.",
+    "I use diagnostic questioning and brief, targeted one-to-one support. I break complex procedures into manageable stages, allow processing time and recognise effort and progress. I gradually withdraw prompts and check whether the student can apply the learning independently. The objective is equitable access to challenging mathematics alongside continued literacy development."
   ],
   "longAnswer": [
     {
-      "heading": "Reduce the literacy demand, not the mathematical challenge",
+      "heading": "Literacy accessibility",
       "points": [
-        "Identify which reading, writing or vocabulary demands are essential to the learning goal.",
-        "Use plain language without removing the mathematical reasoning required by the task.",
-        "Explicitly teach and revisit essential mathematical vocabulary, including the language of word problems.",
-        "Use diagrams, colour coding and visual representations to connect language, symbols and reasoning."
+        "Identify reading, writing and vocabulary demands that are essential to the learning goal.",
+        "Eliminate unnecessary reading, transcription and visual clutter; use clean worksheets with generous white space.",
+        "Maintain mathematical reasoning and appropriate challenge, including the language needed to interpret word problems."
+      ]
+    },
+    {
+      "heading": "Explicit vocabulary instruction and the word wall",
+      "points": [
+        "Pre-teach mathematical terms before they become barriers to a task.",
+        "Make adding a word to the physical word wall a participatory, experiential classroom event.",
+        "Connect words to their meanings, symbols, diagrams and worked examples.",
+        "Use multimodal digital resources to read, listen to pronunciation, type and write; include active retrieval of meaning."
+      ]
+    },
+    {
+      "heading": "Graduated visual and representational scaffolding",
+      "points": [
+        "Use diagrams and colour coding, including rainbow FOIL, to make mathematical structure visible.",
+        "Use an auxiliary right-angled triangle in coordinate geometry to show horizontal and vertical changes for gradient and distance.",
+        "Use horizontal and vertical projection lines when evaluating f(a) from a graph or solving f(x)=k graphically; in the latter case identify every relevant intersection with y=k.",
+        "Provide full visual prompts, partial prompts, and then independent construction according to student need.",
+        "Fade prompts as the student demonstrates competence."
+      ]
+    },
+    {
+      "heading": "Strategy wall, metacognition and self-regulated learning",
+      "points": [
+        "Display reusable learning strategies, not just vocabulary: what to do, when to use it and why it helps.",
+        "Explicitly discuss the purpose of supports with students to develop metacognitive awareness.",
+        "Encourage students to select an appropriate strategy, monitor their progress and evaluate their understanding."
       ]
     },
     {
       "heading": "From supported success to independence",
       "points": [
-        "Use a short diagnostic question to identify the precise point of difficulty.",
-        "Model one step at a time and allow the student to respond before adding another instruction.",
+        "Use diagnostic questions to identify the precise point of difficulty.",
+        "Give one instruction at a time and allow the student to respond.",
         "Provide an equivalent independent task after guided practice.",
         "Review progress with the student and relevant learning support staff; adapt or reduce supports as appropriate."
       ]
