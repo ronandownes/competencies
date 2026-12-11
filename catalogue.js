@@ -43,8 +43,15 @@ const domainGroups = new Map();
 let view = "cues";
 let selectedDomain = "";
 
-function clearRoute() {
-  if (location.hash) history.replaceState(null, "", location.pathname + location.search);
+let readingRoute = false;
+const domainSlug = domain => cueKey(domainNames.get(domain) || domain).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+function syncRoute(question, domain) {
+  if (readingRoute) return;
+  const parts = question?.id
+    ? [domain ? domainSlug(domain) : "cues", question.id]
+    : domain ? [domainSlug(domain)] : view === "domains" ? [] : [view];
+  const hash = parts.length ? "#/" + parts.map(encodeURIComponent).join("/") : "";
+  if (location.hash !== hash) history.replaceState(history.state, "", location.pathname + location.search + hash);
 }
 
 function collapseCard() {
@@ -96,6 +103,7 @@ function updateLocationTrail() {
     trail.append(divider(), card);
   }
   document.title = (cardName ? cardName + " · " : "") + (domain ? sectionName + " · " : "") + "Competencies · Well Connected";
+  syncRoute(question, domain);
 }
 
 function filterCues() {
@@ -165,13 +173,12 @@ function showDomain(domain) {
   applySearch();
 }
 
-function selectView(next, resetHash = true) {
+function selectView(next) {
   collapseCard();
   view = next;
   search.value = "";
   setDomain("");
   alphabet.querySelector("[aria-current]")?.removeAttribute("aria-current");
-  if (resetHash) clearRoute();
   for (const button of document.getElementById("views").children) {
     button.setAttribute("aria-pressed", String(button.dataset.view === next));
   }
@@ -193,7 +200,6 @@ function selectView(next, resetHash = true) {
 }
 
 function applySearch() {
-  clearRoute();
   toolsMenu.open = false;
   alphabet.querySelector("[aria-current]")?.removeAttribute("aria-current");
   filterCues();
@@ -201,14 +207,30 @@ function applySearch() {
 }
 
 function openLinkedQuestion() {
-  const id = location.hash.slice(1);
-  if (!id) return;
+  const hash = location.hash;
+  const path = hash.startsWith("#/") ? hash.slice(2).split("/").filter(Boolean) : [];
+  let section = "", id = "";
+  try {
+    section = decodeURIComponent(path[0] || "");
+    id = decodeURIComponent(path.length ? path[1] || "" : hash.slice(1));
+  } catch {
+    return;
+  }
   const entry = entries.find(item => item.question.id === id);
-  if (!entry) return;
-  selectView("cues", false);
-  const toggle = entry.card.querySelector(".question-toggle");
-  toggle.click();
-  focusCard(entry.card);
+  const domain = entry?.question.domain || [...domainNames.keys()].find(name => domainSlug(name) === section);
+  if (!entry && !domain && hash && section !== "cues" && section !== "posts") return;
+  readingRoute = true;
+  try {
+    selectView(domain ? "domains" : ["cues", "posts"].includes(section) ? section : "domains");
+    if (domain) showDomain(domain);
+    if (entry) {
+      entry.card.querySelector(".question-toggle").click();
+      focusCard(entry.card);
+    }
+  } finally {
+    readingRoute = false;
+  }
+  updateLocationTrail();
 }
 
 function appendPostQuestions(group, title, references) {
@@ -379,7 +401,6 @@ new ResizeObserver(() => {
 bindAudioControls(document.getElementById("audio-dock"));
 renderPosts();
 for (const {card} of entries) card.querySelector(".question-toggle").addEventListener("click", updateLocationTrail);
-selectView("domains", false);
 openLinkedQuestion();
 window.addEventListener("hashchange", openLinkedQuestion);
 window.addEventListener("pagehide", () => {
