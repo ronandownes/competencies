@@ -399,6 +399,29 @@ function renderTypesetAnswer(container, question) {
   container.append(cues);
  }
  const body=document.createElement("div");body.className="sheet-body";renderAnswer(body,question.blocks.short);
+ if(question.answerContents){
+  const sections=[...body.children].filter(section=>section.tagName==="SECTION"&&section.firstElementChild?.tagName==="H3");
+  if(sections.length){
+   const nav=document.createElement("nav");
+   nav.setAttribute("aria-label","Contents");
+   const label=document.createElement("strong");label.textContent="Contents";
+   const list=document.createElement("ul");
+   sections.forEach((section,index)=>{
+    const target=section.firstElementChild;
+    target.id=question.id+"-section-"+(index+1);
+    target.tabIndex=-1;
+    const link=document.createElement("a");
+    link.href="#"+target.id;link.textContent=target.textContent;
+    link.addEventListener("click",event=>{
+     event.preventDefault();
+     target.focus({preventScroll:true});
+     target.scrollIntoView({block:"center"});
+    });
+    const item=document.createElement("li");item.append(link);list.append(item);
+   });
+   nav.append(label,list);container.append(nav);
+  }
+ }
  emphasisePhrases(body,question.highlightPhrases||question.phraseWall);
  container.append(body);
 }
