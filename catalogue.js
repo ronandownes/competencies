@@ -56,6 +56,48 @@ function focusCard(card) {
   card.scrollIntoView({block: "nearest"});
 }
 
+function updateLocationTrail() {
+  const trail = document.getElementById("location-trail");
+  const entry = entries.find(({card}) => !card.hidden && card.querySelector('.question-toggle[aria-expanded="true"]'));
+  const question = view === "posts" ? null : entry?.question;
+  const domain = question?.domain || (view === "domains" ? selectedDomain : "");
+  const sectionName = domainNames.get(domain) || domain || (view === "posts" ? "Posts" : view === "cues" ? "Cues" : "Domains");
+  const cardName = question?.cardTitle || question?.cue;
+  const text = (value, className = "") => {
+    const span = document.createElement("span");
+    span.textContent = value;
+    span.className = className;
+    return span;
+  };
+  const divider = () => {
+    const span = text("›", "location-divider");
+    span.setAttribute("aria-hidden", "true");
+    return span;
+  };
+  let section = text(sectionName);
+  if (domain && cardName) {
+    section = document.createElement("button");
+    section.type = "button";
+    section.textContent = sectionName;
+    section.title = "Return to the " + sectionName + " questions";
+    section.addEventListener("click", () => {
+      if (view !== "domains") selectView("domains");
+      showDomain(domain);
+      trail.lastElementChild?.focus({preventScroll:true});
+    });
+  } else {
+    section.setAttribute("aria-current", "location");
+    section.tabIndex = -1;
+  }
+  trail.replaceChildren(text("Competencies"), divider(), section);
+  if (cardName) {
+    const card = text(cardName, "location-current");
+    card.setAttribute("aria-current", "location");
+    trail.append(divider(), card);
+  }
+  document.title = (cardName ? cardName + " · " : "") + (domain ? sectionName + " · " : "") + "Competencies · Well Connected";
+}
+
 function filterCues() {
   const waitingForDomain = view === "domains" && !selectedDomain;
   search.hidden = document.getElementById("search-label").hidden = view === "posts" || waitingForDomain;
@@ -75,6 +117,7 @@ function filterCues() {
   document.getElementById("no-matches").hidden = view === "posts" || waitingForDomain || count > 0;
   document.getElementById("empty-label").textContent = prefix ? "No matching cues." : "No cues in this selection yet.";
   if (view !== "posts") document.getElementById("result-count").textContent = waitingForDomain ? "" : count + (count === 1 ? " cue" : " cues");
+  updateLocationTrail();
 }
 
 function arrangeCards() {
@@ -142,6 +185,7 @@ function selectView(next, resetHash = true) {
     document.getElementById("no-matches").hidden = true;
     const count = postData.length;
     document.getElementById("result-count").textContent = count + (count === 1 ? " post" : " posts");
+    updateLocationTrail();
   } else {
     arrangeCards();
   }
@@ -334,6 +378,7 @@ new ResizeObserver(() => {
 }).observe(header);
 bindAudioControls(document.getElementById("audio-dock"));
 renderPosts();
+for (const {card} of entries) card.querySelector(".question-toggle").addEventListener("click", updateLocationTrail);
 selectView("domains", false);
 openLinkedQuestion();
 window.addEventListener("hashchange", openLinkedQuestion);
