@@ -1,0 +1,30 @@
+{
+  "cue": "Referees",
+  "question": "What have your referees said about your professional practice?",
+  "domain": "Professional Responsibilities and Reflective Practice",
+  "created_at": "2026-12-11",
+  "headingPrompts": false,
+  "headings": [
+    {
+      "heading": "Rapport and classroom management",
+      "recall": "Good classroom management and quickly established positive rapport."
+    },
+    {
+      "heading": "Preparation and teaching",
+      "recall": "High preparation, digital learning, group work and formative assessment."
+    },
+    {
+      "heading": "Reliability and teamwork",
+      "recall": "Punctual, cooperative and willing to help with supervision and other duties."
+    }
+  ],
+  "answer": [
+    "A deputy principal wrote in 2026 that I demonstrated good classroom management skills and “quickly established a very positive rapport with students.”",
+    "The reference also highlighted consistent punctuality and a high level of lesson preparation, with examples including digital learning technologies, group work and formative assessment.",
+    "It described me as reliable, cooperative and willing to help with supervision and other additional duties."
+  ],
+  "sourceLabel": "Written teaching reference · Deputy Principal · 2026",
+  "highlightPhrases": [
+    "quickly established a very positive rapport with students"
+  ]
+}

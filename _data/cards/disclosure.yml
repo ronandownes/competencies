@@ -5,12 +5,16 @@
   "created_at": "2026-12-10",
   "headingPrompts": false,
   "answer": [
-    "I would respond calmly and sensitively. I would listen attentively and give the child time and space to speak at their own pace and in their own words. I would reassure them they were right to tell me and explain who I would have to tell and what would happen next. My role is to support, not investigate. I would clarify only if necessary, without asking leading questions.",
+    "I want students to know I’m a trusted adult they can come to. I would respond calmly and sensitively. I would listen attentively and give the child time and space to speak at their own pace and in their own words. I would reassure them they were right to tell me and explain who I would have to tell and what would happen next. My role is to support, not investigate. I would clarify only if necessary, without asking leading questions.",
     "I would tell the DLP without delay, or the Deputy DLP if the DLP is unavailable. As soon as possible, I would make a factual, signed and dated written record, using the child’s own words where possible.",
     "As a mandated person under the Children First Act 2015, I retain individual statutory responsibility for reporting to Tusla when the threshold is met, jointly with the DLP where agreed or independently if necessary.",
     "If the child is in immediate danger, I would call An Garda Síochána on 999 or 112. I would share information only with those who need to know and continue to provide pastoral care to the child."
   ],
   "headings": [
+    {
+      "heading": "Be a trusted adult",
+      "recall": "Make it clear students can come to me; take every concern seriously."
+    },
     {
       "heading": "Listen",
       "recall": "Time and space; the child’s own words."
@@ -177,7 +181,5 @@
     "telephone Tusla",
     "An Garda Síochána",
     "ongoing pastoral support"
-  ],
-  "printHref": "./print/Safeguarding_Disclosure_Answer_V6.pdf",
-  "printVersion": "V6"
+  ]
 }
