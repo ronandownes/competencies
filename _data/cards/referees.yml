@@ -6,25 +6,48 @@
   "headingPrompts": false,
   "headings": [
     {
-      "heading": "Rapport and classroom management",
-      "recall": "Good classroom management and quickly established positive rapport."
+      "heading": "Build rapport quickly",
+      "recall": "Glenstal: positive relationships and good classroom management."
     },
     {
-      "heading": "Preparation and teaching",
-      "recall": "High preparation, digital learning, group work and formative assessment."
+      "heading": "Work well with colleagues",
+      "recall": "Nenagh: respect of colleagues, reliability and contribution beyond lessons."
     },
     {
-      "heading": "Reliability and teamwork",
-      "recall": "Punctual, cooperative and willing to help with supervision and other duties."
+      "heading": "Prepare well and teach creatively",
+      "recall": "Thomond: curriculum knowledge, purposeful ICT and support for diverse learning needs."
     }
   ],
   "answer": [
-    "A deputy principal wrote in 2026 that I demonstrated good classroom management skills and “quickly established a very positive rapport with students.”",
-    "The reference also highlighted consistent punctuality and a high level of lesson preparation, with examples including digital learning technologies, group work and formative assessment.",
-    "It described me as reliable, cooperative and willing to help with supervision and other additional duties."
+    {
+      "heading": "Glenstal Abbey School · Deputy Principal · 2026",
+      "paragraphs": [
+        "The deputy principal wrote that I “quickly established a very positive rapport with students.” She also highlighted good classroom management, strong lesson preparation and the way I used digital tools, group work and formative assessment."
+      ]
+    },
+    {
+      "heading": "Nenagh College · Principal · 2024–25 appointment",
+      "paragraphs": [
+        "The principal wrote, “He works well with and has the respect of his colleagues.” He described me as diligent and punctual, noted my excellent attendance, and highlighted my contribution through rugby coaching and documenting school events."
+      ]
+    },
+    {
+      "heading": "Thomond Community College · Principal · 2024",
+      "paragraphs": [
+        "The principal called me “a creative educator with a strong understanding of ICT in the classroom and a commitment to supporting students with diverse learning needs.” She also highlighted curriculum knowledge, consistently strong preparation and contributions beyond my lessons."
+      ]
+    },
+    {
+      "heading": "What I take from the three references",
+      "paragraphs": [
+        "I build relationships quickly, I come prepared, and I contribute beyond my own classroom. That’s not just how I describe myself. It’s what school leaders in three different settings noticed."
+      ]
+    }
   ],
-  "sourceLabel": "Written teaching reference · Deputy Principal · 2026",
+  "sourceLabel": "Three written teaching references · original letters kept private",
   "highlightPhrases": [
-    "quickly established a very positive rapport with students"
+    "quickly established a very positive rapport with students",
+    "has the respect of his colleagues",
+    "a creative educator"
   ]
 }
