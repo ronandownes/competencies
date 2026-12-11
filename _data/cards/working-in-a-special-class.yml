@@ -1,0 +1,74 @@
+{
+  "cue": "Working in a Special Class",
+  "cardTitle": "Working in a Special Class",
+  "question": "How would you contribute to teaching and learning in a special class?",
+  "domain": "Inclusion and Student Support",
+  "created_at": "2026-12-11T22:48:00Z",
+  "headingPrompts": false,
+  "answer": [
+    {
+      "heading": "What I bring",
+      "paragraphs": [
+        "I’ve worked in Dún Chaoin. What I bring is the ability to adapt how I teach without making assumptions about what a student can learn. I’d agree a clear goal with the student and the team, find a way for the student to show what they know, and check whether they can do a little more independently next time."
+      ]
+    },
+    {
+      "heading": "How I would work with the team",
+      "paragraphs": [
+        "I’d start with the student’s support plan and ask the student, the special-class teacher, the SEN team and the SNA what’s working. I’d build on the routines already in place, agree who does what and plan meaningful opportunities for the student to take part in mainstream lessons and wider school life where appropriate."
+      ]
+    }
+  ],
+  "headings": [
+    {
+      "heading": "Know the student",
+      "recall": "Strengths, interests, communication and the barriers they face."
+    },
+    {
+      "heading": "Agree one goal",
+      "recall": "Read the plan, listen to the student, and coordinate with the class teacher, SEN team and SNA."
+    },
+    {
+      "heading": "Teach and review",
+      "recall": "Make the task accessible, keep an appropriate challenge and check for more independence."
+    },
+    {
+      "heading": "Belong in the school",
+      "recall": "Plan participation that works for the student, not just a timetable slot."
+    }
+  ],
+  "longAnswer": [
+    {
+      "heading": "What a special class is",
+      "paragraphs": [
+        "A special class is a smaller specialist teaching setting within a mainstream school. It may be a base for part or much of a student’s day. The student is still part of the wider school. A special school is a separate school, not another name for a special class. Learning support in a mainstream class or in a small group is also distinct from enrolment in a special class."
+      ]
+    },
+    {
+      "heading": "Who teaches and supports the student?",
+      "paragraphs": [
+        "Teachers plan, teach and assess learning. The SNA supports agreed care and access needs under school arrangements and can tell the team what helps a student participate. The student, family, special-class teacher, subject teachers and SEN team all bring different information. Agree routines for communication, transitions and regulation, and review them together."
+      ]
+    },
+    {
+      "heading": "What might students learn?",
+      "paragraphs": [
+        "Goals vary. They may include subject learning, communication, literacy, numeracy, independence, regulation and participation in school life. A placement or diagnosis does not decide which qualification a student takes. Some students follow mainstream subjects or a Leaving Certificate programme; some follow a Level 1 or Level 2 Learning Programme where appropriate and available. Leaving Certificate Applied is a distinct senior-cycle programme, not another name for special-class provision."
+      ]
+    },
+    {
+      "heading": "TL: fictional example only",
+      "paragraphs": [
+        "TL can explain a maths idea aloud but finds a noisy change of room and a page of written instructions hard to manage. I’d agree a predictable transition, one visual first step and a quiet check-in. I’d ask TL to show or explain the maths, then see whether TL can get started with less prompting on another day. If TL becomes distressed, record what happened, the context and what helped in the school’s system, without making assumptions about motive."
+      ]
+    },
+    {
+      "heading": "Support needs, not a label",
+      "paragraphs": [
+        "A diagnostic support level is not a teaching level, a measure of intelligence or a prediction of which exams a student can take. My starting point is the student’s strengths, the barrier in front of them and the next goal we can review."
+      ]
+    }
+  ],
+  "sourceLabel": "NCSE: Special Classes",
+  "sourceHref": "https://www.ncse.ie/school-leaders/special-classes/"
+}
