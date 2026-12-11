@@ -1,0 +1,46 @@
+{
+  "cue": "Independence",
+  "question": "How do you help students become independent learners?",
+  "domain": "Teaching and Learning",
+  "created_at": "2026-12-11T21:24:00Z",
+  "headingPrompts": false,
+  "answer": [
+    {
+      "heading": "Model",
+      "paragraphs": [
+        "I want students to get to the point where they can decide what to do without waiting for me to tell them. I start by modelling how I make that decision, not just how I write out the solution."
+      ]
+    },
+    {
+      "heading": "Fade",
+      "paragraphs": [
+        "Take gradient. I might start with a graph where I’ve drawn the helper triangle and talked through what the rise and run mean. On the next graph I leave the triangle out and ask students to draw it themselves. I give them time to practise before I take away the next prompt."
+      ]
+    },
+    {
+      "heading": "Check transfer",
+      "paragraphs": [
+        "Then I give them two points and ask how steep the line is, without saying ‘find the gradient’. Can they choose a method and explain why it works? If they can follow my example but can’t get started on that question, I’ve probably done too much of the thinking for them. I work out where they got stuck, give just enough help, and check again with a fresh question."
+      ]
+    }
+  ],
+  "headings": [
+    {
+      "heading": "Model the decision",
+      "recall": "Think aloud: why this method?"
+    },
+    {
+      "heading": "Fade the prompts",
+      "recall": "Draw the helper triangle first; then let students draw it."
+    },
+    {
+      "heading": "Check transfer",
+      "recall": "Change the question. Can they choose and explain a method on their own?"
+    }
+  ],
+  "highlightPhrases": [
+    "decide what to do",
+    "why it works",
+    "check again with a fresh question"
+  ]
+}
