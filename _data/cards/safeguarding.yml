@@ -5,19 +5,19 @@
   "created_at": "2026-12-10",
   "headingPrompts": false,
   "answer": [
-    "Student learning and student welfare are central to everything I do. I’m pastorally aware and alert to changes in their baseline behaviour and to indicators of abuse or neglect.",
-    "Safeguarding is part of my day-to-day practice. I supervise actively, maintain professional boundaries and act promptly when I’m concerned about a student’s safety or welfare.",
+    "Safeguarding is part of everyday practice. I supervise actively, maintain professional boundaries and take concerns about bullying or online safety seriously.",
+    "I care deeply about the students in my care. I make time to listen, I take what they tell me seriously, and I act promptly if I’m concerned about their safety or welfare.",
     "I keep my child protection training up to date and make sure I know the school’s Child Safeguarding Statement, its reporting procedures and who the DLP and Deputy DLP are.",
-    "I work to be a trusted adult students can come to. A deputy principal wrote in a 2026 reference that I “quickly established a very positive rapport with students.” If I have a concern, I act on it promptly. I don’t wait for a student to make a disclosure."
+    "I want students to know I’m a trusted adult they can come to. A deputy principal wrote in a 2026 reference that I “quickly established a very positive rapport with students.” I don’t wait for a student to make a disclosure before acting on a concern."
   ],
   "headings": [
     {
-      "heading": "Welfare and awareness",
-      "recall": "Notice changes in usual behaviour or mood and signs of abuse or neglect."
+      "heading": "Everyday practice",
+      "recall": "Supervise actively, maintain professional boundaries and take bullying and online safety seriously."
     },
     {
-      "heading": "Everyday prevention",
-      "recall": "Supervise actively, maintain professional boundaries and act promptly on safety or welfare concerns."
+      "heading": "Care and act promptly",
+      "recall": "Make time to listen, take students seriously and act on safety or welfare concerns."
     },
     {
       "heading": "Training and procedures",
@@ -25,14 +25,14 @@
     },
     {
       "heading": "Trusted adult",
-      "recall": "Build rapport, be approachable and act promptly on concerns."
+      "recall": "Be approachable; build rapport; don’t wait for a disclosure to act."
     }
   ],
   "highlightPhrases": [
-    "Student learning and student welfare are central to everything I do",
+    "Safeguarding is part of everyday practice",
+    "I make time to listen",
     "child protection training",
-    "trusted adult",
-    "act on it promptly"
+    "trusted adult"
   ],
   "sourceLabel": "Department of Education: Child Protection Procedures for Schools",
   "sourceHref": "https://assets.gov.ie/static/documents/09fe3ad4/Child_Protection_Procedures_for_Schools_2025.pdf"
