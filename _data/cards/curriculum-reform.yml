@@ -1,0 +1,43 @@
+{
+  "cue": "Curriculum reform",
+  "cardTitle": "Curriculum reform",
+  "question": "What is your opinion on the proposed Leaving Certificate Maths curriculum?",
+  "domain": "Assessment and Feedback",
+  "created_at": "2026-12-11T22:17:00Z",
+  "headingPrompts": false,
+  "answer": [
+    {
+      "heading": "What should assessment reward?",
+      "paragraphs": [
+        "I’m in favour of students investigating real problems. But in maths, I want to see whether a student can look at an unfamiliar problem, choose a method and explain why it works. If I have to tell them to use the cosine rule, I’ve already made the most important decision for them. I’d keep the two written papers for now and pilot the proposed investigation before giving it 40% of the grade."
+      ]
+    }
+  ],
+  "headings": [
+    {
+      "heading": "Independent reasoning",
+      "recall": "Can students choose a method without me naming it?"
+    },
+    {
+      "heading": "Keep breadth",
+      "recall": "Retain two papers for now. Pilot before changing the weighting."
+    },
+    {
+      "heading": "Agree when to stop",
+      "recall": "Decide what would trigger redesign before running a blind trial."
+    }
+  ],
+  "longAnswer": [
+    {
+      "heading": "Follow-up: What would a go/no-go pilot look like?",
+      "paragraphs": [
+        "I wouldn’t make 40% of a Leaving Cert grade depend on a process we haven’t stress-tested. Run a blind trial, publish what gets through and what gets wrongly flagged, and agree beforehand what would make us change course.",
+        "The University of Reading found that 94% of fully AI-written answers in its blind trial went undetected across five undergraduate psychology modules. That’s not a Leaving Cert detection rate. It does show why I wouldn’t ask examiners to judge authorship from the finished report alone.",
+        "Run an authorised mock exercise, separate from live exams, mixing anonymised authentic work, work with permitted and documented AI assistance, and fully synthetic work. Compare report-only review with the full authentication process. In Physics, that includes supervised data collection, original readings and whether students can explain their decisions. Test the proposed controlled Maths assessment on its own terms; it isn’t the same as a take-home Physics report.",
+        "Agree three reasons to stop or redesign: fabricated work repeatedly gets through and earns grade-changing marks; genuine work is wrongly challenged often enough to make it unfair; or the checks only work in well-resourced schools or require more staff time than schools can provide."
+      ]
+    }
+  ],
+  "sourceLabel": "University of Reading blind trial (PLOS ONE)",
+  "sourceHref": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0305354"
+}
