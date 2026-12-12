@@ -1,0 +1,48 @@
+{
+  "cue": "Scientific Literacy",
+  "cardTitle": "Scientific Literacy",
+  "question": "How do you develop scientific literacy in Science and Physics?",
+  "domain": "Teaching and Learning",
+  "created_at": "2026-12-12",
+  "headingPrompts": true,
+  "answer": [
+    "I ask students not just what they found, but what their evidence allows them to conclude. Evidence may come from observations, measurements, experiments, fieldwork or reliable datasets. In each case, students ask how the evidence was obtained, how reliable it is and what claim it can support.",
+    "In Junior Cycle Science, I might ask which material best slows the cooling of water. Students agree what to hold constant, measure temperature over time and justify a conclusion from their graph. They explain a limitation, then judge whether an insulation claim in an advert is supported by evidence.",
+    "In Leaving Cert Physics I extend that to modelling: compare measurements with the prediction, check the units and explain one assumption of the model. I check for independence with a fresh dataset rather than asking students to repeat a conclusion I’ve supplied."
+  ],
+  "headings": [
+    {
+      "heading": "Question",
+      "recall": "Turn an idea into a testable hypothesis."
+    },
+    {
+      "heading": "Evidence",
+      "recall": "Primary or secondary data; look at method and reliability."
+    },
+    {
+      "heading": "Justify",
+      "recall": "Use data to defend a conclusion and identify a limitation."
+    },
+    {
+      "heading": "Transfer",
+      "recall": "Evaluate a new claim or test a model against fresh data."
+    }
+  ],
+  "documentSummary": [
+    {
+      "heading": "JC Science · Nature of Science",
+      "points": [
+        "Outcomes 3–4 concern investigating, handling data and drawing justified conclusions. Outcomes 6–8 concern evaluating sources, communicating findings and examining media claims."
+      ]
+    },
+    {
+      "heading": "LC Physics · Nature of Science",
+      "points": [
+        "Connect a model’s predictions with experimental data. Ask about measurement quality, units, assumptions and whether the model fits the evidence."
+      ]
+    }
+  ],
+  "sourceLabel": "NCCA · Junior Cycle Science, Nature of Science",
+  "sourceHref": "https://curriculumonline.ie/getmedia/f668d804-6283-4d4a-84ab-c71e5b37d198/Specification-for-Junior-Cycle-Science.pdf#page=16",
+  "studyHref": "https://curriculumonline.ie/getmedia/aec702a9-4818-45f1-917e-497c3a9a2466/SC-PHYSICS-Spec-EN.pdf#page=13"
+}
