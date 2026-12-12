@@ -1,0 +1,29 @@
+{
+  "cue": "Complex Needs",
+  "cardTitle": "Complex Needs",
+  "question": "How do you support students with complex and severe special educational needs?",
+  "domain": "Inclusion and Student Support",
+  "created_at": "2026-12-12",
+  "headingPrompts": true,
+  "answer": [
+    "I’ve worked with students with complex and severe special educational needs. I start in the same place with every student: I listen to what helps them, identify what’s getting in the way and review the Student Support Plan. Sometimes one classroom adjustment is enough. When a student needs more intensive support, we need a more individualised, coordinated plan.",
+    "I agree a small, meaningful learning goal with the student and the team. We agree who does what, how the student will communicate what they need, and which supports and routines we’ll use consistently. For example, I might use a visual prompt and a familiar first move into a maths task, with an agreed way for the student to ask for a break.",
+    "I check whether the student is taking part and working more independently, and record what worked so the team can build on it. I change the support when the evidence tells me to, not because of a label."
+  ],
+  "headings": [
+    {
+      "heading": "Listen and review",
+      "recall": "Ask what helps and review the Student Support Plan. Don’t infer support needs from a diagnosis."
+    },
+    {
+      "heading": "Coordinate",
+      "recall": "Agree one goal and who does what. Use consistent communication and routines."
+    },
+    {
+      "heading": "Check and record",
+      "recall": "Look for participation and independence. Record what worked and review with the team."
+    }
+  ],
+  "sourceLabel": "NCSE · Special education teaching at post-primary",
+  "sourceHref": "https://www.ncse.ie/teachers/resources-for-teachers/special-education-teachers/special-education-teacher-set-model-post-primary-schools/"
+}
