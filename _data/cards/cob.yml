@@ -9,16 +9,16 @@
   "sourceLabel": "Developing a Code of Behaviour: Guidelines for Schools (NEWB, 2008) — original PDF",
   "studyHref": "https://www.tusla.ie/uploads/content/guidelines_school_codes_eng.pdf#page=32",
   "answer": [
-    "Establish a shared understanding of behaviour among teachers, students and parents: promote good behaviour, respond to inappropriate behaviour.",
+    "Shared understanding among staff, students and parents: promote good behaviour; respond to inappropriate behaviour. Build students’ capacity to take responsibility.",
     "Translate the school’s ethos into practice. Help students behave well and learn well.",
     "Set, model and reinforce high expectations.",
-    "Understand behaviour and balance individual needs with the learning of all.",
+    "Understand individual and group behaviour: age and stage, context, relationships and peer dynamics. Intervene early; do not worsen behaviour.",
     "Apply the code consistently. Involve parents, record and review."
   ],
   "headings": [
     {
       "heading": "Shared understanding",
-      "recall": "Promote good behaviour; respond to inappropriate behaviour."
+      "recall": "Promote good; respond to inappropriate. Build capacity for personal responsibility."
     },
     {
       "heading": "Ethos and purpose",
@@ -30,7 +30,7 @@
     },
     {
       "heading": "Understanding and balance",
-      "recall": "Balance individual needs with the learning of all."
+      "recall": "Age and stage; individual and group behaviour; relationships and context. Intervene early without escalating."
     },
     {
       "heading": "Whole-school implementation",
@@ -60,11 +60,57 @@
       ]
     },
     {
-      "heading": "4. Understanding behaviour — pp. 25–29 (start on p. 26)",
+      "heading": "4. Understanding behaviour — p. 26: shared understanding",
       "points": [
-        "Establish a common understanding among staff, students and parents of what influences behaviour. This is the foundation of a whole-school approach to promoting good behaviour and responding to inappropriate behaviour. Recognise and record positive behaviour as well as responding to inappropriate behaviour. Avoid taking student behaviour personally.",
-        "Learning, relationships and behaviour influence one another. Behaviour has meaning, is learned and can change. Understand the context and the effect of adult and peer responses.",
-        "Consider within-person factors and external or interpersonal influences. Avoid reducing the individual to a label. Motivation, goals, skills, past success, support and incentives can help behaviour change."
+        "Promote good behaviour; respond to inappropriate behaviour. A common understanding among staff, parents and students provides the foundation for a whole-school approach.",
+        "Staff: understand what shapes behaviour in children and young people, both as individuals and as groups. Plan and implement a team approach; use responses that work rather than worsen behaviour; avoid taking behaviour personally.",
+        "Parents: home values, parental attitudes and cultural norms can help or hinder behaviour and learning. Share insights, explain the rationale for the code and work collaboratively without blaming families.",
+        "Students: help them think about their own and others’ behaviour. Build their capacity to take responsibility for their behaviour and help each other to behave well."
+      ]
+    },
+    {
+      "heading": "My classroom practice — p. 26",
+      "points": [
+        "Individual → group behaviour: a single student calling out may quickly become a group pattern if peers join in or reinforce it. Nip it in the bud calmly and promptly. Act as a team if further intervention is needed.",
+        "Never worsen behaviour through my response. Avoid public admonishment and unnecessary confrontation; correct discreetly where possible. Focus on the behaviour, not the person.",
+        "Recognise good behaviour and explicitly acknowledge student agency: ‘Each and every one of you has behaved well today. You took responsibility for that yourselves. Well done.’",
+        "Work with parents as partners: understand home values, parental attitudes and cultural norms; reinforce shared expectations for learning and behaviour."
+      ]
+    },
+    {
+      "heading": "4.2 Principles and influences — p. 27",
+      "points": [
+        "Learning, relationships and behaviour are inextricably linked. Effective learning and good relationships support good behaviour; behaviour also affects learning.",
+        "Behaviour has meaning: it is not random; it serves a purpose and has goals that may be difficult to identify.",
+        "Behaviour can be learned and therefore can change.",
+        "Behaviour occurs in a particular context and in relation to others. Understand that context.",
+        "Adult and peer responses influence students’ behavioural choices. Positive acknowledgement and the quality of relationships matter."
+      ]
+    },
+    {
+      "heading": "Influences on behaviour — p. 27",
+      "points": [
+        "Within-person factors: age and stage of development; personality and temperament; personal history and experience; physical, sensory and medical characteristics; skills and ability to learn; beliefs about self and others; resilience and self-efficacy.",
+        "External and interpersonal factors: parental and family patterns and relationships; social networks, friends and peer groups; neighbourhood and community; status and standing of different groups in society; school factors; time, opportunity and support for personal and social development."
+      ]
+    },
+    {
+      "heading": "My classroom practice — p. 27: know the individual and the group",
+      "points": [
+        "Age and stage: adapt expectations, communication and support to developmental needs. Know every student’s personality, temperament, strengths, needs, difficulties and interests.",
+        "Learning barriers: check whether a lack of skills, difficulty accessing a task, sensory needs or low confidence is contributing to disengagement. Build competence, resilience and self-efficacy through achievable success.",
+        "The showman needs an audience: consider what attention, approval or status a behaviour may be obtaining. Avoid providing a public stage for disruption; offer appropriate alternative ways to gain recognition and belonging.",
+        "Respond sensitively to the timing and manner of an intervention. Be prompt, calm and proportionate; consider how my response and peer reactions may reinforce or reduce the behaviour.",
+        "If bullying is involved, challenge the behaviour and follow school anti-bullying procedures. Promote positive ways of earning peer respect without diminishing or harming others."
+      ]
+    },
+    {
+      "heading": "4.3 Groups, subgroups and changing behaviour — p. 28",
+      "points": [
+        "School life is social. Groups and subgroups, and the dynamics within and between them, strongly influence individual and collective behaviour. Observe peer dynamics, not just individual incidents.",
+        "Labels may alert teachers to learning needs but must not define the individual or distort interpretation of behaviour.",
+        "Behaviour can change through accurate observation and analysis, motivation, goals, skills, previous success, support from adults and peers, and appropriate incentives.",
+        "Build students’ capacity to take responsibility for their own behaviour and support positive behaviour in others."
       ]
     },
     {
