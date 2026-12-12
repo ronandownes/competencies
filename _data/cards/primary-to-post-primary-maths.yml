@@ -1,0 +1,38 @@
+{
+  "cue": "Primary to Post-Primary Maths",
+  "cardTitle": "Primary to Post-Primary Maths",
+  "question": "How do you build on what First Years learned in primary school?",
+  "domain": "Curriculum and Planning",
+  "created_at": "2026-12-12",
+  "headingPrompts": true,
+  "answer": [
+    "I start with what the students already know, not with what I assume they’ve covered. I use Oide’s First Year checkpoints and a short task to see how they reason. I ask them to show me their method, because a correct answer doesn’t tell me how they got there.",
+    "For example, if two notebooks cost six euro, I ask what five would cost and how they know. Some students draw groups, some find the cost of one, and some use a table. I connect their methods to unit rate, a ratio table and a graph. Then I ask what changes if there’s a fixed delivery charge. That tells me whether they understand when quantities are directly proportional.",
+    "I use what their work shows to plan the next lesson. I teach the missing idea where needed, give students who are ready a harder comparison, and check again with a fresh question."
+  ],
+  "headings": [
+    {
+      "heading": "Find the starting point",
+      "recall": "Use a short checkpoint and ask students to show how they thought."
+    },
+    {
+      "heading": "Connect the representations",
+      "recall": "Build from familiar groups and unit rate to a ratio table, graph and rule."
+    },
+    {
+      "heading": "Plan the next move",
+      "recall": "Teach the missing idea, extend the challenge, and check again."
+    }
+  ],
+  "longAnswer": [
+    {
+      "heading": "Read Oide in this order",
+      "paragraphs": [
+        "Start at page 8 for First Year checkpoints, then use the progression continua on page 9 and the strand-by-strand links from page 10 onward. Use the guide to connect primary and post-primary learning, rather than restarting the course from scratch.",
+        "Keep a classroom diagnostic short and purposeful. A calculation, a representation and an explanation can reveal different difficulties. Use a follow-up when you need to separate a mathematical misconception from the language or layout of the question. Treat the results as evidence for planning, not as standardised scores or diagnoses."
+      ]
+    }
+  ],
+  "sourceLabel": "Oide: Making Connections, First Year checkpoints (page 8)",
+  "sourceHref": "https://oide.ie/wp-content/uploads/2023/09/Making-Connections-Document.pdf#page=8"
+}
