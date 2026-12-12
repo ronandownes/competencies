@@ -1,0 +1,46 @@
+{
+  "cue": "Homework",
+  "cardTitle": "Homework",
+  "question": "What is your attitude to homework?",
+  "domain": "Teaching and Learning",
+  "created_at": "2026-12-12",
+  "headingPrompts": true,
+  "answer": [
+    "I follow the school’s homework policy. Homework should consolidate learning and develop fluency and independence.",
+    "I differentiate homework so that every student is challenged and supported. I am mindful of the time required. If a student regularly takes much longer than intended, I investigate the difficulty and adapt the support.",
+    "I ensure homework is clearly communicated, check it and give meaningful feedback. I follow up on difficulties and missed work in accordance with school policy."
+  ],
+  "headings": [
+    {
+      "heading": "Policy and purpose",
+      "recall": "Consolidate learning; develop fluency and independence."
+    },
+    {
+      "heading": "Challenge and support",
+      "recall": "Differentiate; monitor workload; respond to barriers."
+    },
+    {
+      "heading": "Check and follow up",
+      "recall": "Communicate, assess, give feedback and follow school procedures."
+    }
+  ],
+  "longAnswer": [
+    {
+      "heading": "St Caimin’s Code of Behaviour — p. 9",
+      "points": [
+        "Students record written and non-written homework in their journal; parents should be shown the journal each evening and sign it at least weekly.",
+        "Work is due on time; a parental explanation is expected if there is a valid reason for late submission. Students who miss class for school activities should find out what homework was assigned and make every effort to complete it."
+      ]
+    },
+    {
+      "heading": "My Mathematics practice",
+      "points": [
+        "Set purposeful practice aligned with the lesson. Adjust challenge, scaffolding or quantity according to need, rather than expecting identical workloads regardless of readiness.",
+        "If a task intended as short practice repeatedly takes 40 minutes, investigate the barrier rather than assuming a lack of effort. Check understanding and fluency, and adapt future tasks.",
+        "Make assignments accessible to students who miss a lesson; follow the school’s procedures for checking and communicating homework."
+      ]
+    }
+  ],
+  "sourceHref": "https://www.saintcaimins.ie/_files/ugd/7faa15_f7f91241024a4f68aae220a822745b2a.pdf#page=9",
+  "sourceLabel": "St Caimin’s Code of Behaviour — Schoolwork and Homework, p. 9"
+}
