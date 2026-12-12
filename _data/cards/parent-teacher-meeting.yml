@@ -6,14 +6,14 @@
   "created_at": "2026-12-12",
   "headingPrompts": true,
   "answer": [
-    "Before the meeting, I review the student’s recent work and progress. I pick one specific strength, one priority and a piece of work that shows why. I want to talk about what the student can do, not just read out a grade.",
+    "Before a parent–teacher meeting, I look for a pattern rather than relying on one score. I bring together classroom observations, recent work and feedback, and, where relevant, school reports, the Education Passport from primary school, CBAs and standardised assessments. If CAT4 is available, I use it as a reasoning profile, not a measure of what the student has learned in my subject. I choose one strength, one priority and a piece of the student’s own work that shows why.",
     "I start with the strength, explain the priority in plain language and ask what the parent is seeing at home. In maths, I might show that a student can read values from a graph but needs more practice choosing a method to find the gradient without a prompt.",
     "I agree one practical next step and how I’ll check it. I record anything we agreed through the school’s system and follow up when I said I would."
   ],
   "headings": [
     {
       "heading": "Prepare",
-      "recall": "Recent work: one strength, one priority, one piece of evidence."
+      "recall": "Compare evidence from more than one source; bring one strength, one priority and a piece of work."
     },
     {
       "heading": "Listen",
@@ -35,5 +35,16 @@
         "Listen and clarify the concern. Discuss only their own child. If I need to check facts or involve a colleague, I explain what I’ll do and when I’ll get back to them. I don’t guess or promise an outcome before checking."
       ]
     }
-  ]
+  ],
+  "documentSummary": [
+    {
+      "heading": "What each source can tell me",
+      "points": [
+        "Classwork and observations show what the student can do now and how independently. Previous reports and the Education Passport add context. CBAs and attainment tests give different kinds of evidence; CAT4 describes performance on reasoning tasks, not subject attainment.",
+        "If the sources disagree, use a short fresh classroom task to check. Bring the evidence that will help the parent understand the next step, not every score or document. Keep the discussion confidential."
+      ]
+    }
+  ],
+  "sourceLabel": "NCCA · Education Passport: transfer process",
+  "sourceHref": "https://ncca.ie/media/1368/educationpassporttransferprocess.pdf#page=1"
 }
