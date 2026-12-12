@@ -29,15 +29,10 @@
       "heading": "What the file looks like",
       "paragraphs": [
         "The National Educational Psychological Service model brings together a checklist, a log of actions, the Student Support Plan and a review record. Schools can adapt the format. Use the school’s own process and keep student information confidential."
-      ],
-      "links": [
-        {
-          "label": "Department example: blank cover and official template links",
-          "href": "https://assets.gov.ie/static/documents/integrated-model-of-in-school-services-document-2023-2024.pdf#page=16"
-        }
       ]
     }
   ],
   "sourceLabel": "National Educational Psychological Service: Student Support File guidelines",
-  "sourceHref": "https://ncse.ie/wp-content/uploads/2022/04/Student-Support-File-Guidelines.pdf"
+  "sourceHref": "https://ncse.ie/wp-content/uploads/2022/04/Student-Support-File-Guidelines.pdf",
+  "studyHref": "https://assets.gov.ie/static/documents/integrated-model-of-in-school-services-document-2023-2024.pdf#page=16"
 }
