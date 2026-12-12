@@ -641,6 +641,13 @@ function prepareAnswer(card, question) {
   paint();
   long.prepend(wall);
  }
+ if(question.id==="bi-cinealta-flowchart"){
+  const figure=document.createElement("figure");
+  figure.style.cssText="margin:1rem 0 1.25rem;max-width:500px";
+  const chart=new Image();chart.src="./bi-cinealta-flowchart.svg";chart.width=380;chart.height=676;chart.style.cssText="display:block;width:100%;height:auto";
+  chart.alt="Bí Cineálta decision flowchart, from initial report to review. A text equivalent follows.";
+  figure.append(chart);panel.querySelector(".short-answer").before(figure);
+ }
  if(question.sourceHref || question.studyHref){
   const sources=document.createElement("p");sources.className="sources policy-source";
   if(question.showSourcesInPractice) sources.dataset.showInPractice = "true";
