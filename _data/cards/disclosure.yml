@@ -5,15 +5,15 @@
   "created_at": "2026-12-10",
   "headingPrompts": false,
   "answer": [
-    "I want students to know I’m a trusted adult they can come to. I would respond calmly and sensitively. I would listen attentively and give the child time and space to speak at their own pace and in their own words. I would reassure them they were right to tell me and explain who I would have to tell and what would happen next. My role is to support, not investigate. I would clarify only if necessary, without asking leading questions.",
-    "I would tell the DLP without delay, or the Deputy DLP if the DLP is unavailable. As soon as possible, I would make a factual, signed and dated written record, using the child’s own words where possible.",
-    "As a mandated person under the Children First Act 2015, I retain individual statutory responsibility for reporting to Tusla when the threshold is met, jointly with the DLP where agreed or independently if necessary.",
-    "If the child is in immediate danger, I would call An Garda Síochána on 999 or 112. I would share information only with those who need to know and continue to provide pastoral care to the child."
+    "Even on a short cover, I establish clear, consistent routines so students can settle quickly. Trust is earned by listening and following through. I want students to know they can come to me and that I will take them seriously.",
+    "If a student discloses abuse or neglect, I would respond with composure and sensitivity: listen attentively, give them time to speak in their own words, and avoid leading questions. I would reassure them that they were right to come forward and explain who needs to know and what happens next. Information is shared only on a need-to-know basis, in the interests of the child. My role is to support, not investigate.",
+    "I would report the concern to the designated liaison person without delay, or to the deputy if the DLP is unavailable, and give them a factual, signed and dated record, using the student’s own words where possible.",
+    "As a mandated person under the Children First Act 2015, I retain individual statutory responsibility for reporting to Tusla. If the concern meets the threshold of harm, I must make a mandated report, jointly with the DLP where possible or independently if necessary."
   ],
   "headings": [
     {
-      "heading": "Be a trusted adult",
-      "recall": "Make it clear students can come to me; take every concern seriously."
+      "heading": "Earn trust",
+      "recall": "Set consistent routines early; listen, take concerns seriously and follow through."
     },
     {
       "heading": "Listen",
@@ -45,6 +45,15 @@
     }
   ],
   "longAnswer": [
+    {
+      "heading": "Previous answer (kept for comparison)",
+      "paragraphs": [
+        "I want students to know I’m a trusted adult they can come to. I would respond calmly and sensitively. I would listen attentively and give the child time and space to speak at their own pace and in their own words. I would reassure them they were right to tell me and explain who I would have to tell and what would happen next. My role is to support, not investigate. I would clarify only if necessary, without asking leading questions.",
+        "I would tell the DLP without delay, or the Deputy DLP if the DLP is unavailable. As soon as possible, I would make a factual, signed and dated written record, using the child’s own words where possible.",
+        "As a mandated person under the Children First Act 2015, I retain individual statutory responsibility for reporting to Tusla when the threshold is met, jointly with the DLP where agreed or independently if necessary.",
+        "If the child is in immediate danger, I would call An Garda Síochána on 999 or 112. I would share information only with those who need to know and continue to provide pastoral care to the child."
+      ]
+    },
     {
       "heading": "School statement — printed pp. 4–11",
       "paragraphs": [
@@ -180,6 +189,9 @@
     "individual statutory responsibility",
     "telephone Tusla",
     "An Garda Síochána",
-    "ongoing pastoral support"
+    "ongoing pastoral support",
+    "Trust is earned",
+    "need-to-know basis",
+    "threshold of harm"
   ]
 }
