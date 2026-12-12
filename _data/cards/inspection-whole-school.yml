@@ -1,0 +1,55 @@
+{
+  "cue": "Inspection – Subject inspection versus whole-school evaluation",
+  "cardTitle": "Subject inspection versus whole-school evaluation",
+  "question": "How does a subject inspection differ from a whole-school evaluation?",
+  "domain": "Curriculum and Planning",
+  "created_at": "2026-12-12",
+  "practice_order": 101,
+  "headingPrompts": true,
+  "answer": [
+    "A subject inspection evaluates provision for a particular subject. It examines classroom learning and assessment, how the school supports the subject, and the quality of departmental and individual planning. It can take place independently or as part of a whole-school evaluation.",
+    "A whole-school evaluation has a broader remit: it considers leadership and governance, school planning and self-evaluation, subject provision, teaching and learning, and student support. A WSE-MLL examines leadership, teaching and learning, and support for students’ wellbeing, including the school’s capacity for improvement.",
+    "As a teacher, my responsibility in either case is to cooperate professionally, demonstrate effective everyday practice and contribute to the implementation of agreed improvements."
+  ],
+  "headings": [
+    {
+      "heading": "Subject inspection",
+      "recall": "One subject: practice, provision, planning."
+    },
+    {
+      "heading": "WSE",
+      "recall": "School-wide leadership, planning, provision, learning and student support."
+    },
+    {
+      "heading": "WSE-MLL",
+      "recall": "Leadership, learning and wellbeing; capacity to improve."
+    },
+    {
+      "heading": "My role",
+      "recall": "Cooperate, contribute evidence and implement improvements."
+    }
+  ],
+  "documentSummary": [
+    {
+      "heading": "Subject inspection",
+      "points": [
+        "Pages 36–37 describe the subject-level model, ordinarily with five working days’ notice and one or two in-school days."
+      ]
+    },
+    {
+      "heading": "WSE-MLL",
+      "points": [
+        "Pages 38–41 outline the whole-school model, including wellbeing and school self-evaluation."
+      ]
+    },
+    {
+      "heading": "WSE",
+      "points": [
+        "Pages 42–46 set out the wider whole-school evaluation, with five areas of enquiry."
+      ]
+    }
+  ],
+  "sourceLabel": "Inspection Guide · August 2025 · p. 36",
+  "sourceHref": "https://ronandownes.github.io/policy/documents/department/inspection.pdf#page=36",
+  "studyHref": "https://assets.gov.ie/static/documents/a165d50c/A_Guide_to_Inspection_in_Post-Primary_Schools.pdf#page=36"
+}

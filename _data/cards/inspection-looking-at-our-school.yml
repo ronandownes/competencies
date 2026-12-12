@@ -1,0 +1,53 @@
+{
+  "cue": "Inspection – Looking at Our School 2022",
+  "cardTitle": "Looking at Our School 2022",
+  "question": "How does Looking at Our School 2022 inform your professional practice?",
+  "domain": "Curriculum and Planning",
+  "created_at": "2026-12-12",
+  "practice_order": 106,
+  "headingPrompts": true,
+  "answer": [
+    "Looking at Our School 2022 provides a shared quality framework for school self-evaluation and external inspection. It describes standards of effective and highly effective practice in learning and teaching, and in leadership and management.",
+    "As a classroom teacher, I focus particularly on the four learning and teaching domains: learner outcomes, learner experiences, teachers’ individual practice and teachers’ collective or collaborative practice.",
+    "I use those domains to reflect on what students are learning, how they experience lessons, how I assess and adapt my teaching, and how I work with colleagues. It gives me a common professional language for identifying strengths, setting priorities and reviewing improvement."
+  ],
+  "headings": [
+    {
+      "heading": "Quality framework",
+      "recall": "Two dimensions: learning and teaching; leadership and management."
+    },
+    {
+      "heading": "Learner outcomes",
+      "recall": "Knowledge, skills, understanding and progression."
+    },
+    {
+      "heading": "Learner experiences",
+      "recall": "Engagement, inclusion, challenge and responsibility."
+    },
+    {
+      "heading": "Individual practice",
+      "recall": "Planning, teaching, assessment and reflection."
+    },
+    {
+      "heading": "Collaborative practice",
+      "recall": "Shared planning, professional learning and improvement."
+    }
+  ],
+  "documentSummary": [
+    {
+      "heading": "Quality framework",
+      "points": [
+        "Pages 23–25 of the inspection guide explain how the framework informs both self-evaluation and inspection."
+      ]
+    },
+    {
+      "heading": "Standards",
+      "points": [
+        "Statements of effective and highly effective practice help teachers and schools reflect on strengths and improvement priorities."
+      ]
+    }
+  ],
+  "sourceLabel": "Inspection Guide · August 2025 · p. 23",
+  "sourceHref": "https://ronandownes.github.io/policy/documents/department/inspection.pdf#page=23",
+  "studyHref": "https://assets.gov.ie/static/documents/a165d50c/A_Guide_to_Inspection_in_Post-Primary_Schools.pdf#page=23"
+}

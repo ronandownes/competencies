@@ -1,0 +1,55 @@
+{
+  "cue": "Inspection – Subject inspection preparation",
+  "cardTitle": "Subject inspection preparation",
+  "question": "How would you help prepare your department for a subject inspection?",
+  "domain": "Curriculum and Planning",
+  "created_at": "2026-12-12",
+  "practice_order": 100,
+  "headingPrompts": true,
+  "answer": [
+    "Inspection readiness should be part of our everyday professional practice, not a last-minute paperwork exercise. I would work with the subject coordinator and colleagues to review our department plan, curricular learning outcomes, assessment arrangements and previous inspection recommendations.",
+    "I would have my termly and yearly planning available, alongside appropriate examples of student work, feedback and evidence of progression. I would check that our teaching responds to students’ differing needs and that departmental decisions are reflected in classroom practice.",
+    "I would welcome the opportunity for professional dialogue and use the recommendations to improve our collective practice. The real test is whether those improvements make a difference to student learning."
+  ],
+  "headings": [
+    {
+      "heading": "Continuous readiness",
+      "recall": "Maintain planning and evidence throughout the year."
+    },
+    {
+      "heading": "Collaborative planning",
+      "recall": "Review department plan, curriculum, assessment and previous recommendations."
+    },
+    {
+      "heading": "Individual practice",
+      "recall": "Termly and yearly plans; student work and progress."
+    },
+    {
+      "heading": "Improvement",
+      "recall": "Agree actions and evaluate their impact."
+    }
+  ],
+  "documentSummary": [
+    {
+      "heading": "Evaluation focus",
+      "points": [
+        "The inspection covers classroom learning and assessment, arrangements for subject provision and support, and individual and collective planning."
+      ]
+    },
+    {
+      "heading": "Documentation",
+      "points": [
+        "Page 37 clarifies that termly and annual plans should be available; bespoke written lesson plans are not required for this inspection."
+      ]
+    },
+    {
+      "heading": "Appendix 3",
+      "points": [
+        "Consult pages 73–75 for the applicable documentation checklist."
+      ]
+    }
+  ],
+  "sourceLabel": "Inspection Guide · August 2025 · p. 36",
+  "sourceHref": "https://ronandownes.github.io/policy/documents/department/inspection.pdf#page=36",
+  "studyHref": "https://assets.gov.ie/static/documents/a165d50c/A_Guide_to_Inspection_in_Post-Primary_Schools.pdf#page=36"
+}

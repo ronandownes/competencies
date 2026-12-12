@@ -1,0 +1,49 @@
+{
+  "cue": "Inspection – Evidence of effective practice",
+  "cardTitle": "Evidence of effective practice",
+  "question": "What evidence would you provide to demonstrate effective teaching and learning?",
+  "domain": "Curriculum and Planning",
+  "created_at": "2026-12-12",
+  "practice_order": 103,
+  "headingPrompts": true,
+  "answer": [
+    "I judge effective teaching by what students can understand, explain and do independently, not simply by the material I have covered. I would draw on a range of evidence: student work, questioning, classroom observations, formative and summative assessments and student feedback.",
+    "In Maths, I compare initial understanding with later independent performance, looking at misconceptions, progression and whether students can apply their knowledge in unfamiliar contexts. I use that evidence to adapt my teaching and check again.",
+    "I would make relevant records and examples available through the school’s authorised arrangements, respecting confidentiality and data protection. I would interpret attainment in context rather than relying on a single examination result."
+  ],
+  "headings": [
+    {
+      "heading": "Baseline",
+      "recall": "Establish prior knowledge and identify misconceptions."
+    },
+    {
+      "heading": "Multiple sources",
+      "recall": "Student work, observations, assessments and student voice."
+    },
+    {
+      "heading": "Progression",
+      "recall": "Compare performance over time and test independent transfer."
+    },
+    {
+      "heading": "Respond",
+      "recall": "Adapt teaching, assess again and protect confidential information."
+    }
+  ],
+  "documentSummary": [
+    {
+      "heading": "Evidence in inspection",
+      "points": [
+        "Lesson observations, conversations with students, review of student work and relevant records inform evaluative judgements."
+      ]
+    },
+    {
+      "heading": "Interpretation",
+      "points": [
+        "Consider progression, engagement and assessment alongside attainment in the school’s context."
+      ]
+    }
+  ],
+  "sourceLabel": "Inspection Guide · August 2025 · p. 36",
+  "sourceHref": "https://ronandownes.github.io/policy/documents/department/inspection.pdf#page=36",
+  "studyHref": "https://assets.gov.ie/static/documents/a165d50c/A_Guide_to_Inspection_in_Post-Primary_Schools.pdf#page=36"
+}

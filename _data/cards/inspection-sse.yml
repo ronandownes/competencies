@@ -1,0 +1,57 @@
+{
+  "cue": "Inspection – School self-evaluation (SSE)",
+  "cardTitle": "School self-evaluation (SSE)",
+  "question": "How do you contribute to school self-evaluation (SSE)?",
+  "domain": "Curriculum and Planning",
+  "created_at": "2026-12-12",
+  "practice_order": 105,
+  "headingPrompts": true,
+  "answer": [
+    "School self-evaluation is an evidence-informed, collaborative process of improvement. I would contribute to the school’s agreed priorities by gathering relevant evidence, discussing findings with colleagues and identifying realistic changes in practice.",
+    "For example, if independent problem-solving were a school or departmental priority, I would establish a baseline using suitable tasks, agree a measurable improvement target and introduce strategies to develop students’ reasoning and independence.",
+    "I would monitor progress using comparable tasks and student feedback, share the findings with colleagues and adapt the approach. For me, the important question is not whether we completed the action, but whether it improved students’ learning experiences and outcomes."
+  ],
+  "headings": [
+    {
+      "heading": "Identify",
+      "recall": "Agree a focus relevant to learner needs."
+    },
+    {
+      "heading": "Evidence",
+      "recall": "Establish a baseline using appropriate sources."
+    },
+    {
+      "heading": "Analyse",
+      "recall": "Make judgements and agree priorities."
+    },
+    {
+      "heading": "Plan",
+      "recall": "Set targets and identify actions."
+    },
+    {
+      "heading": "Implement",
+      "recall": "Put the agreed strategies into practice."
+    },
+    {
+      "heading": "Review",
+      "recall": "Monitor actions and evaluate their impact."
+    }
+  ],
+  "documentSummary": [
+    {
+      "heading": "SSE process",
+      "points": [
+        "The established six-step process supports an ongoing cycle of enquiry, action and review."
+      ]
+    },
+    {
+      "heading": "Current guidance",
+      "points": [
+        "Circular 0084/2026 retains the six-step process as a useful flexible framework for improvement."
+      ]
+    }
+  ],
+  "sourceLabel": "Inspection Guide · August 2025 · p. 5",
+  "sourceHref": "https://ronandownes.github.io/policy/documents/department/inspection.pdf#page=5",
+  "studyHref": "https://assets.gov.ie/static/documents/e013d269/Circular_School_Self_Evaluation_SSE_The_Next_Phase_0084_2026.pdf"
+}
