@@ -6,13 +6,13 @@ position: 5
 created_at: "2026-12-08"
 headingPrompts: true
 answer:
-  - "From day one, I set high standards and expectations for behaviour and engagement.  That’s how I give effect to the school’s mission: a safe, secure learning environment built on mutual respect."
+  - "I open the door twice. First, I open it to greet the students and make sure they feel welcome. Then I open the door to the joy of learning. I give them a way into the Maths and a reason to want to stay with it. That’s how I set the tone, alongside clear expectations and mutual respect."
   - "I teach and practise clear routines and explain why punctuality matters. I give precise instructions, model what to do and ask pupils to model it back. A short starter on the board gets everyone working promptly, and active learning keeps downtime to a minimum."
   - "I acknowledge effort, achievement and progress from each pupil’s starting point. Parents play a vital role, so I make a point of sharing positive progress with them, not just contacting home when something goes wrong."
   - "If disruption occurs, I address it early and use the school’s graduated sanctions where appropriate. That protects teaching and learning for everyone."
 headings:
-  - heading: "Set the tone"
-    recall: "From day one, I set high standards for behaviour and engagement. I set clear expectations for how students speak and listen to me and to one another."
+  - heading: "Open the door twice"
+    recall: "I open the door twice: first to welcome students, then to open the door to the joy of learning."
   - heading: "Teach the routines"
     recall: "I teach and practise clear routines and explain why punctuality matters."
   - heading: "Praise good behaviour"
@@ -20,9 +20,9 @@ headings:
   - heading: "Keep expectations high"
     recall: "If disruption occurs, I address it early and use the school’s graduated sanctions where appropriate."
 mediumAnswer:
-  - heading: "Set the tone"
+  - heading: "Open the door twice"
     paragraphs:
-      - "From day one, I set high standards for behaviour and engagement. I set clear expectations for how students speak and listen to me and to one another. Mutual respect gives effect to the school’s mission by creating a safe, secure learning environment for every pupil."
+      - "I open the door twice. First, I open it to greet the students and make sure they feel welcome. Then I open the door to the joy of learning. I give them a way into the Maths and a reason to want to stay with it. I set clear expectations for how we speak and listen to one another, and I notice what each student contributes."
   - heading: "Teach the routines"
     paragraphs:
       - "I teach and practise clear routines and explain why punctuality matters. I give precise instructions, model what to do and ask pupils to model it back. A starter on the board gives everyone a clear first task. I plan transitions and keep pupils actively engaged so there is little downtime."
