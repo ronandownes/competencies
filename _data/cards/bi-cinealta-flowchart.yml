@@ -1,0 +1,61 @@
+{
+  "cue": "Bí Cineálta Flowchart",
+  "cardTitle": "Bí Cineálta Flowchart",
+  "question": "What is the procedure for addressing a report of bullying?",
+  "domain": "Safeguarding and Child Protection",
+  "created_at": "2026-12-12",
+  "headingPrompts": true,
+  "answerContents": true,
+  "answer": [
+    {
+      "heading": "1. Determine",
+      "paragraphs": [
+        "The teacher with responsibility follows the school’s Bí Cineálta procedure to establish what happened. If it is not bullying, address the behaviour under the school’s Code of Behaviour."
+      ]
+    },
+    {
+      "heading": "2. Record and address",
+      "paragraphs": [
+        "Record the bullying behaviour, contact the parents of the students involved early, and agree actions and support. Monitor how those actions are working."
+      ]
+    },
+    {
+      "heading": "3. Review progress",
+      "paragraphs": [
+        "Meet or speak with students and parents within 20 school days of the initial engagement and record their views and the outcome."
+      ]
+    },
+    {
+      "heading": "4. Did the bullying stop?",
+      "paragraphs": [
+        "If it has stopped, continue to monitor. If it has not, review the strategies, seek support if appropriate, and set a further review date."
+      ]
+    },
+    {
+      "heading": "5. Update the board",
+      "paragraphs": [
+        "The principal includes incidents in the bullying behaviour update to the board."
+      ]
+    }
+  ],
+  "headings": [
+    {
+      "heading": "Determine",
+      "recall": "Bullying under Bí Cineálta, or other behaviour under the Code?"
+    },
+    {
+      "heading": "Record and address",
+      "recall": "Contact parents early; agree actions and support."
+    },
+    {
+      "heading": "Review",
+      "recall": "Within 20 school days. Has the bullying stopped?"
+    },
+    {
+      "heading": "Board update",
+      "recall": "The principal reports to the board."
+    }
+  ],
+  "sourceLabel": "Open Oide’s original one-page Bí Cineálta flowchart (PDF)",
+  "sourceHref": "https://oide.ie/wp-content/uploads/2024/11/Bi-Cinealta-Addressing-Bullying-Flowchart-.pdf"
+}
