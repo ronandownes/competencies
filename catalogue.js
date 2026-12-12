@@ -5,6 +5,17 @@ const search = document.getElementById("practice-search");
 const alphabet = document.getElementById("alphabet");
 const domains = document.getElementById("domain-picker");
 const postsPanel = document.getElementById("posts-panel");
+const applicationsPanel = document.createElement("section");
+applicationsPanel.id = "applications-panel";
+applicationsPanel.setAttribute("aria-label", "Applications");
+applicationsPanel.className = "card";
+applicationsPanel.hidden = true;
+applicationsPanel.innerHTML = `<div class="answer">
+  <h2>Science and Maths application</h2>
+  <p>An anonymised CV and letter written for the same post. Use them as a sample, not a template to copy word for word.</p>
+  <p><a href="./science-maths-application.html#cv">Read the sample CV</a> · <a href="./science-maths-application.html#cover-letter">Read the sample cover letter</a></p>
+</div>`;
+postsPanel.after(applicationsPanel);
 const toolsMenu = document.getElementById("lookup-tools");
 const sort = document.getElementById("sort-cues");
 // Show frequently used settings directly on wide screens; retain the compact More menu on smaller screens.
@@ -31,7 +42,8 @@ const domainNames = new Map([
   ["Community and Wider School Contribution", "Contribution"],
   ["Curriculum and Planning", "Planning"],
   ["Ethos and School Community", "Ethos"],
-  ["Professional Responsibilities and Reflective Practice", "Practice"],
+  ["Professional Responsibilities and Reflective Practice", "Experience"],
+  ["Applications", "Applications"],
   ["Safeguarding and Child Protection", "Safeguarding"],
 ]);
 
@@ -108,12 +120,15 @@ function updateLocationTrail() {
 
 function filterCues() {
   const waitingForDomain = view === "domains" && !selectedDomain;
-  search.hidden = document.getElementById("search-label").hidden = view === "posts" || waitingForDomain;
+  const showingApplications = view === "domains" && selectedDomain === "Applications";
+  applicationsPanel.hidden = !showingApplications;
+  area.hidden = view === "posts" || showingApplications;
+  search.hidden = document.getElementById("search-label").hidden = view === "posts" || waitingForDomain || showingApplications;
   const prefix = cueKey(search.value);
   let count = 0;
   const visibleDomains = new Set();
   for (const {key, question, card} of entries) {
-    const show = !waitingForDomain && key.startsWith(prefix) && (view !== "domains" || question.domain === selectedDomain);
+    const show = !waitingForDomain && !showingApplications && key.startsWith(prefix) && (view !== "domains" || question.domain === selectedDomain);
     if (!show && !card.hidden) card.querySelector('.question-toggle[aria-expanded="true"]')?.click();
     card.hidden = !show;
     if (show) {
@@ -122,9 +137,9 @@ function filterCues() {
     }
   }
   for (const [domain, heading] of domainGroups) heading.hidden = !visibleDomains.has(domain);
-  document.getElementById("no-matches").hidden = view === "posts" || waitingForDomain || count > 0;
+  document.getElementById("no-matches").hidden = view === "posts" || waitingForDomain || showingApplications || count > 0;
   document.getElementById("empty-label").textContent = prefix ? "No matching cues." : "No cues in this selection yet.";
-  if (view !== "posts") document.getElementById("result-count").textContent = waitingForDomain ? "" : count + (count === 1 ? " cue" : " cues");
+  if (view !== "posts") document.getElementById("result-count").textContent = showingApplications ? "1 sample application" : waitingForDomain ? "" : count + (count === 1 ? " cue" : " cues");
   updateLocationTrail();
 }
 
@@ -187,6 +202,7 @@ function selectView(next) {
   document.getElementById("sort-label").hidden = next !== "cues";
   area.hidden = search.hidden = document.getElementById("search-label").hidden = next === "posts";
   postsPanel.hidden = next !== "posts";
+  applicationsPanel.hidden = true;
   toolsMenu.open = false;
   if (next === "posts") {
     document.getElementById("no-matches").hidden = true;
@@ -212,6 +228,7 @@ function openLinkedQuestion() {
   let section = "", id = "";
   try {
     section = decodeURIComponent(path[0] || "");
+    if (section === "practice") section = "experience";
     id = decodeURIComponent(path.length ? path[1] || "" : hash.slice(1));
   } catch {
     return;
