@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our Classroom — Expectations</title>
+<style>
+:root{color-scheme:light;--ink:#172e35;--muted:#4e6267;--green:#146d60;--line:#cbded9;--pale:#f1f8f5}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font:clamp(17px,2vw,22px)/1.4 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{width:min(1160px,100%);margin:auto;padding:clamp(18px,3vw,42px)}
+nav{display:flex;justify-content:flex-end;align-items:center;font-size:.75em}
+button{font:inherit;color:var(--green);background:white;border:1px solid var(--line);border-radius:8px;padding:.5em .9em;cursor:pointer}
+button:focus-visible{outline:3px solid #d88c35;outline-offset:3px}
+header{text-align:center;margin:clamp(16px,3vw,32px) 0}
+.eyebrow{font-size:.7em;text-transform:uppercase;letter-spacing:.18em;color:var(--muted);font-weight:700}
+h1{font-size:clamp(2.1rem,5vw,4.2rem);line-height:1.04;letter-spacing:-.04em;color:var(--green);margin:.15em 0}
+header p{font-size:.92em;color:var(--muted);margin:.35em 0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2vw,26px)}
+section{border:1px solid var(--line);border-radius:20px;padding:clamp(16px,2.4vw,30px);background:#fff}
+section:last-child{background:var(--pale)}
+h2{font-size:1.15em;margin:0;color:var(--green);letter-spacing:-.02em}
+section p{font-size:.77em;color:var(--muted);margin:.25em 0 1em}
+ul{list-style:none;padding:0;margin:0}
+li{display:flex;align-items:center;gap:.8em;font-size:1.15em;font-weight:650;padding:.55em 0;border-top:1px solid var(--line)}
+li::before{content:"";width:.47em;height:.47em;flex:none;border:2px solid var(--green);border-radius:50%}
+footer{text-align:center;padding:clamp(18px,3vw,32px) 0 0}
+footer p{margin:0;color:var(--muted);font-weight:500}
+footer strong{display:block;color:var(--green);font-size:1.45em;margin-top:.25em}
+@media(max-width:680px){.grid{grid-template-columns:1fr}}
+@media print{nav{display:none}main{padding:10mm;max-width:none}.grid{grid-template-columns:1fr 1fr}section{break-inside:avoid}body{font-size:14pt}}
+:fullscreen{background:white}
+</style>
+</head>
+<body>
+<main>
+<nav><button id="present" type="button" hidden>Full screen</button></nav>
+<header><div class="eyebrow">Our classroom</div><h1>Expectations</h1><p>We will achieve high standards together.</p></header>
+<div class="grid">
+<section><h2>Our routines</h2><p>Ready to learn from the first minute.</p><ul>
+<li>Arrive on time</li><li>Say hello</li><li>Take your seat</li><li>Begin the starter</li><li>Keep good order</li><li>Leave it tidy</li>
+</ul></section>
+<section><h2>Our standards</h2><p>How we learn and grow together.</p><ul>
+<li>Know one another</li><li>Respect others</li><li>Take responsibility</li><li>Help each other</li><li>Think independently</li><li>Give your best</li>
+</ul></section>
+</div>
+<footer><p>Learn well. Feel good. Have fun.</p><strong>See you tomorrow!</strong></footer>
+</main>
+<script>
+const b=document.getElementById('present');
+if(document.fullscreenEnabled&&document.documentElement.requestFullscreen){b.hidden=false;b.addEventListener('click',async()=>{try{if(document.fullscreenElement){await document.exitFullscreen()}else{await document.documentElement.requestFullscreen()}}catch{}});document.addEventListener('fullscreenchange',()=>{b.textContent=document.fullscreenElement?'Exit full screen':'Full screen'});}
+</script>
+</body></html>
