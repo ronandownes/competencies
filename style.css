@@ -5,16 +5,16 @@ header{background:var(--paper);border-bottom:1px solid var(--line);padding:24px 
 main{max-width:1120px;margin:0 auto;padding:24px 20px 70px}
 .domain-nav{
  display:grid;
- grid-template-columns:repeat(10,minmax(0,1fr));
+ grid-template-columns:repeat(5,minmax(0,1fr));
  gap:5px;
  padding:5px 0;
 }
-@media(max-width:66rem){.domain-nav{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(max-width:55rem){.domain-nav{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:35rem){
- .domain-nav{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .domain-nav{grid-template-columns:repeat(2,minmax(0,1fr))}
  .domain-nav [data-domain=""]{grid-column:1/-1}
 }
-@media(max-width:24rem){.domain-nav .domain{font-size:13px;padding-inline:2px}}
+@media(max-width:24rem){.domain-nav .domain{font-size:13px;padding-inline:4px}}
 .domain{
  min-width:0;
  min-height:36px;
