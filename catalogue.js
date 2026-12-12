@@ -70,13 +70,46 @@ function collapseCard() {
 }
 
 function focusCard(card) {
-  card.querySelector(".question-toggle").focus({preventScroll: true});
-  card.scrollIntoView({block: "nearest"});
+  const toggle = card.querySelector(".question-toggle");
+  toggle.focus({preventScroll: true});
+  if (openCardPosition?.card === card) showCueList(openCardPosition.heading);
+  else card.scrollIntoView({block: "nearest"});
+}
+
+let openCardPosition = null;
+function restoreCardPosition() {
+  if (!openCardPosition) return;
+  const {card, marker} = openCardPosition;
+  const focused = card.contains(document.activeElement) ? document.activeElement : null;
+  if (marker.parentNode === area) marker.replaceWith(card);
+  focused?.focus({preventScroll: true});
+  openCardPosition = null;
+}
+function showCueList(heading) {
+  heading.style.scrollMarginTop = "var(--lookup-offset, 0px)";
+  heading.scrollIntoView({block: "start"});
+}
+function putOpenCardBelowCues(entry) {
+  if (openCardPosition && openCardPosition.card !== entry?.card) restoreCardPosition();
+  if (!entry || view !== "domains" || openCardPosition) return;
+  const {card, question} = entry;
+  const heading = domainGroups.get(question.domain);
+  if (!heading) return;
+  let last = heading;
+  while (last.nextElementSibling?.classList.contains("card")) last = last.nextElementSibling;
+  const marker = document.createComment("open card original position");
+  const focused = card.contains(document.activeElement) ? document.activeElement : null;
+  card.before(marker);
+  if (last !== card) last.after(card);
+  openCardPosition = {card, marker, heading};
+  focused?.focus({preventScroll: true});
+  if (focused && !readingRoute) showCueList(heading);
 }
 
 function updateLocationTrail() {
   const trail = document.getElementById("location-trail");
   const entry = entries.find(({card}) => !card.hidden && card.querySelector('.question-toggle[aria-expanded="true"]'));
+  putOpenCardBelowCues(entry);
   const question = view === "posts" ? null : entry?.question;
   const domain = question?.domain || (view === "domains" ? selectedDomain : "");
   const sectionName = domainNames.get(domain) || domain || (view === "posts" ? "Posts" : view === "cues" ? "Cues" : "Domains");
@@ -143,6 +176,7 @@ function filterCues() {
 }
 
 function arrangeCards() {
+  restoreCardPosition();
   for (const heading of domainGroups.values()) heading.remove();
   domainGroups.clear();
   if (view === "domains") {
