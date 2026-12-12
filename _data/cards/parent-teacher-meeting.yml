@@ -1,0 +1,39 @@
+{
+  "cue": "Parent–Teacher Meeting",
+  "cardTitle": "Parent–Teacher Meeting",
+  "question": "How do you prepare for and conduct a parent–teacher meeting?",
+  "domain": "Assessment and Feedback",
+  "created_at": "2026-12-12",
+  "headingPrompts": true,
+  "answer": [
+    "Before the meeting, I review the student’s recent work and progress. I pick one specific strength, one priority and a piece of work that shows why. I want to talk about what the student can do, not just read out a grade.",
+    "I start with the strength, explain the priority in plain language and ask what the parent is seeing at home. In maths, I might show that a student can read values from a graph but needs more practice choosing a method to find the gradient without a prompt.",
+    "I agree one practical next step and how I’ll check it. I record anything we agreed through the school’s system and follow up when I said I would."
+  ],
+  "headings": [
+    {
+      "heading": "Prepare",
+      "recall": "Recent work: one strength, one priority, one piece of evidence."
+    },
+    {
+      "heading": "Listen",
+      "recall": "Explain the evidence clearly and ask what the parent is seeing."
+    },
+    {
+      "heading": "Agree",
+      "recall": "One practical next step and how to check progress."
+    },
+    {
+      "heading": "Follow through",
+      "recall": "Record what was agreed and follow up when promised."
+    }
+  ],
+  "longAnswer": [
+    {
+      "heading": "If a parent raises a concern",
+      "paragraphs": [
+        "Listen and clarify the concern. Discuss only their own child. If I need to check facts or involve a colleague, I explain what I’ll do and when I’ll get back to them. I don’t guess or promise an outcome before checking."
+      ]
+    }
+  ]
+}
