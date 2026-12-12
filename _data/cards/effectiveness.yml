@@ -1,0 +1,36 @@
+{
+  "cue": "Effectiveness",
+  "question": "How do you judge your own teaching?",
+  "domain": "Professional Responsibilities and Reflective Practice",
+  "created_at": "2026-12-12",
+  "headingPrompts": false,
+  "headings": [
+    {
+      "heading": "Independence",
+      "recall": "My best indication is what students can do when I step away. Can they make a start, choose a method and explain why it makes sense?"
+    },
+    {
+      "heading": "Reasoning",
+      "recall": "A student might solve a quadratic correctly. I learn a lot more when they can tell me why one of the two answers makes no sense in the context of the problem."
+    },
+    {
+      "heading": "Confidence",
+      "recall": "I also look for changes over time. Is someone who used to wait for me now willing to try a first step, question an answer or explain an idea to a partner?"
+    },
+    {
+      "heading": "Review",
+      "recall": "If the same students still depend on me, I look again at how I’ve taught it. I might take away part of a worked example and see whether they can supply that step for themselves a week later."
+    }
+  ],
+  "answer": [
+    {
+      "heading": "Spoken answer",
+      "paragraphs": [
+        "My best indication is what students can do when I step away. Can they make a start, choose a method and explain why it makes sense?",
+        "A student might solve a quadratic correctly. I learn a lot more when they can tell me why one of the two answers makes no sense in the context of the problem.",
+        "I also look for changes over time. Is someone who used to wait for me now willing to try a first step, question an answer or explain an idea to a partner?",
+        "If the same students still depend on me, I look again at how I’ve taught it. I might take away part of a worked example and see whether they can supply that step for themselves a week later."
+      ]
+    }
+  ]
+}
