@@ -69,14 +69,18 @@ const entries = questions.map(question => ({
 const domainGroups = new Map();
 let view = "cues";
 let selectedDomain = "";
+let selectedTopic = "";
+const autismTopic = "autism";
+const inclusionDomain = "Inclusion and Student Support";
 
 let readingRoute = false;
 const domainSlug = domain => domainSlugs.get(domain) || cueKey(domainNames.get(domain) || domain).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 function syncRoute(question, domain) {
   if (readingRoute) return;
+  const topic = domain === inclusionDomain && (question?.topic === autismTopic || (!question && selectedTopic === autismTopic)) ? [autismTopic] : [];
   const parts = question?.id
-    ? [domain ? domainSlug(domain) : "cues", question.id]
-    : domain ? [domainSlug(domain)] : view === "domains" ? [] : [view];
+    ? [domain ? domainSlug(domain) : "cues", ...topic, question.id]
+    : domain ? [domainSlug(domain), ...topic] : view === "domains" ? [] : [view];
   const hash = parts.length ? "#/" + parts.map(encodeURIComponent).join("/") : "";
   if (location.hash !== hash) history.replaceState(history.state, "", location.pathname + location.search + hash);
 }
@@ -130,6 +134,7 @@ function updateLocationTrail() {
   const domain = question?.domain || (view === "domains" ? selectedDomain : "");
   const sectionName = domainNames.get(domain) || domain || (view === "posts" ? "Posts" : view === "cues" ? "Cues" : "Domains");
   const cardName = question?.cardTitle || question?.cue;
+  const inAutism = domain === inclusionDomain && (question?.topic === autismTopic || (!question && selectedTopic === autismTopic));
   const text = (value, className = "") => {
     const span = document.createElement("span");
     span.textContent = value;
@@ -142,7 +147,7 @@ function updateLocationTrail() {
     return span;
   };
   let section = text(sectionName);
-  if (domain && cardName) {
+  if (domain && (cardName || inAutism)) {
     section = document.createElement("button");
     section.type = "button";
     section.textContent = sectionName;
@@ -157,6 +162,15 @@ function updateLocationTrail() {
     section.tabIndex = -1;
   }
   trail.replaceChildren(text("Competencies"), divider(), section);
+  if (inAutism) {
+    const topic = cardName ? document.createElement("button") : text("Autism", "location-current");
+    if (cardName) {
+      topic.type = "button";
+      topic.textContent = "Autism";
+      topic.addEventListener("click", () => { if (view !== "domains") selectView("domains"); showDomain(inclusionDomain, autismTopic); });
+    } else topic.setAttribute("aria-current", "location");
+    trail.append(divider(), topic);
+  }
   if (cardName) {
     const card = text(cardName, "location-current");
     card.setAttribute("aria-current", "location");
@@ -173,10 +187,16 @@ function filterCues() {
   area.hidden = view === "posts" || showingApplications;
   search.hidden = document.getElementById("search-label").hidden = view === "posts" || waitingForDomain || showingApplications;
   const prefix = cueKey(search.value);
+  const showingAutism = view === "domains" && selectedDomain === inclusionDomain && selectedTopic === autismTopic;
+  const topicButton = document.getElementById("autism-topic-button");
+  if (topicButton) topicButton.hidden = showingAutism;
+  const topicTitle = document.getElementById("autism-topic-title");
+  if (topicTitle) topicTitle.hidden = !showingAutism;
   let count = 0;
   const visibleDomains = new Set();
   for (const {key, question, card} of entries) {
-    const show = !waitingForDomain && !showingApplications && key.startsWith(prefix) && (view !== "domains" || question.domain === selectedDomain);
+    const topicMatch = view !== "domains" || selectedDomain !== inclusionDomain || (showingAutism ? question.topic === autismTopic : question.topic !== autismTopic);
+    const show = !waitingForDomain && !showingApplications && key.startsWith(prefix) && (view !== "domains" || question.domain === selectedDomain) && topicMatch;
     if (!show && !card.hidden) card.querySelector('.question-toggle[aria-expanded="true"]')?.click();
     card.hidden = !show;
     if (show) {
@@ -184,7 +204,7 @@ function filterCues() {
       visibleDomains.add(question.domain);
     }
   }
-  for (const [domain, heading] of domainGroups) heading.hidden = !visibleDomains.has(domain);
+  for (const [domain, heading] of domainGroups) heading.hidden = !visibleDomains.has(domain) && !(view === "domains" && selectedDomain === inclusionDomain && domain === inclusionDomain);
   document.getElementById("no-matches").hidden = view === "posts" || waitingForDomain || showingApplications || count > 0;
   document.getElementById("empty-label").textContent = prefix ? "No matching cues." : "No cues in this selection yet.";
   if (view !== "posts") document.getElementById("result-count").textContent = showingApplications ? "2 documents" : waitingForDomain ? "" : count + (count === 1 ? " cue" : " cues");
@@ -212,6 +232,20 @@ function arrangeCards() {
       backToDomain.title = "Return to the " + label + " questions";
       backToDomain.addEventListener("click", () => showDomain(domain));
       heading.append(backToDomain);
+      if (domain === inclusionDomain) {
+        const topic = document.createElement("button");
+        topic.id = "autism-topic-button";
+        topic.type = "button";
+        topic.textContent = "Autism · " + members.filter(({question}) => question.topic === autismTopic).length + " questions";
+        topic.style.cssText = "display:block;margin:.5rem 0;padding:.6rem .9rem;border:1px solid var(--line);border-radius:7px;background:white;color:var(--blue);font:inherit;cursor:pointer";
+        topic.addEventListener("click", () => showDomain(inclusionDomain, autismTopic));
+        const title = document.createElement("span");
+        title.id = "autism-topic-title";
+        title.textContent = "Autism";
+        title.style.cssText = "display:block;font-size:.95rem;margin:.5rem 0";
+        title.hidden = true;
+        heading.append(topic, title);
+      }
       if (domain === "Assessment, Reporting and Feedback") {
         const library = document.createElement("a");
         library.href = "./assessment-resources.html";
@@ -232,14 +266,15 @@ function arrangeCards() {
   filterCues();
 }
 
-function setDomain(name) {
+function setDomain(name, topic = "") {
   selectedDomain = name;
+  selectedTopic = name === inclusionDomain && topic === autismTopic ? autismTopic : "";
   for (const button of domains.children) button.setAttribute("aria-current", String(button.dataset.domain === name));
 }
 
-function showDomain(domain) {
+function showDomain(domain, topic = "") {
   collapseCard();
-  setDomain(domain);
+  setDomain(domain, topic);
   search.value = "";
   applySearch();
 }
@@ -281,11 +316,12 @@ function applySearch() {
 function openLinkedQuestion() {
   const hash = location.hash;
   const path = hash.startsWith("#/") ? hash.slice(2).split("/").filter(Boolean) : [];
-  let section = "", id = "";
+  let section = "", id = "", topic = "";
   try {
     section = decodeURIComponent(path[0] || "");
     if (section === "practice") section = "experience";
-    id = decodeURIComponent(path.length ? path[1] || "" : hash.slice(1));
+    topic = section === "inclusion" && path[1] === autismTopic ? autismTopic : "";
+    id = decodeURIComponent(path.length ? path[topic ? 2 : 1] || "" : hash.slice(1));
   } catch {
     return;
   }
@@ -295,7 +331,7 @@ function openLinkedQuestion() {
   readingRoute = true;
   try {
     selectView(domain ? "domains" : ["cues", "posts"].includes(section) ? section : "domains");
-    if (domain) showDomain(domain);
+    if (domain) showDomain(domain, entry?.question.topic === autismTopic || topic === autismTopic ? autismTopic : "");
     if (entry) {
       entry.card.querySelector(".question-toggle").click();
       focusCard(entry.card);

@@ -1,43 +1,56 @@
 {
-  "cue": "Working in a Special Class",
-  "cardTitle": "Working in a Special Class",
-  "question": "How would you contribute to teaching and learning in a special class?",
+  "cue": "Purpose of a Special Class",
+  "cardTitle": "Purpose of a Special Class",
+  "question": "What is your understanding of the purpose of a special class?",
   "domain": "Inclusion and Student Support",
   "created_at": "2026-12-11T22:48:00Z",
-  "headingPrompts": false,
+  "headingPrompts": true,
   "answer": [
-    {
-      "heading": "What I bring",
-      "paragraphs": [
-        "I’ve worked in Dún Chaoin. What I bring is the ability to adapt how I teach without making assumptions about what a student can learn. I’d agree a clear goal with the student and the team, find a way for the student to show what they know, and check whether they can do a little more independently next time."
-      ]
-    },
-    {
-      "heading": "How I would work with the team",
-      "paragraphs": [
-        "I’d start with the student’s support plan and ask the student, the special-class teacher, the SEN team and the SNA what’s working. I’d build on the routines already in place, agree who does what and plan meaningful opportunities for the student to take part in mainstream lessons and wider school life where appropriate."
-      ]
-    }
+    "In my mainstream classes, differentiation is my principal strategy for enabling students with autism to access the curriculum.",
+    "In the special classes in which I have worked, I have had to deliver a highly individualised educational programme to each student, within a more extensively adapted learning environment.",
+    "There is also a broadening of the educational goals. Alongside academic development, the priorities may include communication, emotional and sensory regulation, social development, functional independence and activities of daily living.",
+    "The curriculum and learning pathways must be individually appropriate, including access to mainstream subjects where appropriate.",
+    "The smaller class, specialist staffing and more intensive support allow us to respond to individual strengths, difficulties and needs.",
+    "Ultimately, I want every student to experience learning, progress, independence and a genuine sense of belonging within the wider school community."
   ],
   "headings": [
     {
-      "heading": "Know the student",
-      "recall": "Strengths, interests, communication and the barriers they face."
+      "heading": "Differentiation",
+      "recall": "Mainstream curriculum access"
     },
     {
-      "heading": "Agree one goal",
-      "recall": "Read the plan, listen to the student, and coordinate with the class teacher, SEN team and SNA."
+      "heading": "Individualisation",
+      "recall": "Individual educational programme"
     },
     {
-      "heading": "Teach and review",
-      "recall": "Make the task accessible, keep an appropriate challenge and check for more independence."
+      "heading": "Environment",
+      "recall": "Extensively adapted"
     },
     {
-      "heading": "Belong in the school",
-      "recall": "Plan participation that works for the student, not just a timetable slot."
+      "heading": "Broader goals",
+      "recall": "Academic, social, emotional, functional"
+    },
+    {
+      "heading": "Curriculum",
+      "recall": "Individually appropriate pathways"
+    },
+    {
+      "heading": "Provision",
+      "recall": "Smaller class, specialist staffing"
+    },
+    {
+      "heading": "Inclusion",
+      "recall": "Progress, independence, belonging"
     }
   ],
   "longAnswer": [
+    {
+      "heading": "Earlier interview prompt: How would you contribute to teaching and learning in a special class?",
+      "paragraphs": [
+        "I’ve worked in Dún Chaoin. What I bring is the ability to adapt how I teach without making assumptions about what a student can learn. I’d agree a clear goal with the student and the team, find a way for the student to show what they know, and check whether they can do a little more independently next time.",
+        "I’d start with the student’s support plan and ask the student, the special-class teacher, the SEN team and the SNA what’s working. I’d build on the routines already in place, agree who does what and plan meaningful opportunities for the student to take part in mainstream lessons and wider school life where appropriate."
+      ]
+    },
     {
       "heading": "What a special class is",
       "paragraphs": [
@@ -69,6 +82,9 @@
       ]
     }
   ],
-  "sourceLabel": "NCSE: Special Classes",
-  "sourceHref": "https://www.ncse.ie/school-leaders/special-classes/"
+  "sourceLabel": "Department of Education · Autism Good Practice Guidance for Schools",
+  "sourceHref": "https://ncseproductionsa.blob.core.windows.net/assets/2026/01/Autism_Good_Practice_Guidance_for_Schools.pdf#page=1",
+  "topic": "autism",
+  "practice_order": 1,
+  "studyHref": "https://www.ncse.ie/school-leaders/special-classes/"
 }
