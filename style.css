@@ -5,7 +5,7 @@ header{background:var(--paper);border-bottom:1px solid var(--line);padding:24px 
 main{max-width:1120px;margin:0 auto;padding:24px 20px 70px}
 .domain-nav{
  display:grid;
- grid-template-columns:repeat(9,minmax(0,1fr));
+ grid-template-columns:repeat(10,minmax(0,1fr));
  gap:5px;
  padding:5px 0;
 }
