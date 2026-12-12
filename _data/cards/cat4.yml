@@ -1,0 +1,62 @@
+{
+  "cue": "CAT4",
+  "cardTitle": "CAT4",
+  "question": "How do you use CAT4 in Maths and Science?",
+  "domain": "Assessment and Feedback",
+  "created_at": "2026-12-12",
+  "headingPrompts": true,
+  "answer": [
+    "I use the Cognitive Abilities Test as one source of assessment evidence. It profiles four types of reasoning. I read the four scores separately and compare the profile with the student’s work, classroom observations and attainment evidence before deciding what to try.",
+    "In Maths, quantitative reasoning gives me a clue about how the student spots numerical relationships. Spatial ability gives me a clue about how they visualise or mentally transform shapes. A student might show strong reasoning with numbers and still need help visualising a net or interpreting a diagram. I check with an actual task, rather than assuming a test score tells me why they got stuck.",
+    "The Standard Age Score compares performance with pupils of the same age in the test’s reference group. It is not a percentage, a diagnosis or a limit on what the student can learn. I use it to ask a better question about teaching, not to decide a level or set on its own."
+  ],
+  "headings": [
+    {
+      "heading": "Read the profile",
+      "recall": "Verbal, non-verbal, quantitative and spatial scores."
+    },
+    {
+      "heading": "Check against work",
+      "recall": "Reasoning profile is not curriculum attainment."
+    },
+    {
+      "heading": "Try and review",
+      "recall": "Use a task to test the interpretation, then check whether support helps."
+    }
+  ],
+  "documentSummary": [
+    {
+      "heading": "Verbal reasoning",
+      "points": [
+        "Reasoning with words: classify ideas and identify relationships. In Maths, compare performance on a word problem and a version with less language. Consider English proficiency and access before interpreting a low score."
+      ]
+    },
+    {
+      "heading": "Non-verbal reasoning",
+      "points": [
+        "Reasoning with patterns and relationships in figures. In Maths or Science, ask the student to describe the rule connecting a sequence of diagrams."
+      ]
+    },
+    {
+      "heading": "Quantitative reasoning",
+      "points": [
+        "Reasoning with numerical relationships, for example number analogies and number series. Check how students explain a numerical pattern or compare ratios; don’t infer mastery of syllabus topics from the score."
+      ]
+    },
+    {
+      "heading": "Spatial ability",
+      "points": [
+        "Visualising and mentally manipulating shapes, for example figure analysis and recognition. Check in geometry, nets or interpreting a diagram alongside actual classroom performance."
+      ]
+    },
+    {
+      "heading": "Reading the scores",
+      "points": [
+        "SAS is age-standardised, with 100 as the reference mean. The four scores are not percentages; interpret differences cautiously and check against recent work."
+      ]
+    }
+  ],
+  "sourceLabel": "GL Assessment · What is in each CAT4 battery?",
+  "sourceHref": "https://support.gl-assessment.co.uk/knowledge-base/assessments/cat4-support/general-information/what-is-in-each-battery",
+  "studyHref": "https://support.gl-assessment.co.uk/knowledge-base/assessments/cat4-support/after-the-test/quick-data-guide"
+}
