@@ -8,12 +8,11 @@ const postsPanel = document.getElementById("posts-panel");
 const applicationsPanel = document.createElement("section");
 applicationsPanel.id = "applications-panel";
 applicationsPanel.setAttribute("aria-label", "Applications");
-applicationsPanel.className = "card";
+applicationsPanel.className = "application-documents";
 applicationsPanel.hidden = true;
-applicationsPanel.innerHTML = `<div class="answer">
-  <h2>Science and Maths application</h2>
-  <p>An anonymised CV and letter written for the same post. Use them as a sample, not a template to copy word for word.</p>
-  <p><a href="./science-maths-application.html#cv">Read the sample CV</a> · <a href="./science-maths-application.html#cover-letter">Read the sample cover letter</a></p>
+applicationsPanel.innerHTML = `<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:.8rem">
+  <article class="card"><div class="answer" style="padding:1rem"><h2><a href="./science-maths-cv.html">Science and Maths CV</a></h2><p>Teaching experience, subjects and qualifications.</p></div></article>
+  <article class="card"><div class="answer" style="padding:1rem"><h2><a href="./science-maths-cover-letter.html">Science and Maths Cover Letter</a></h2><p>A letter tailored to a Science and Maths teaching post.</p></div></article>
 </div>`;
 postsPanel.after(applicationsPanel);
 const toolsMenu = document.getElementById("lookup-tools");
@@ -139,7 +138,7 @@ function filterCues() {
   for (const [domain, heading] of domainGroups) heading.hidden = !visibleDomains.has(domain);
   document.getElementById("no-matches").hidden = view === "posts" || waitingForDomain || showingApplications || count > 0;
   document.getElementById("empty-label").textContent = prefix ? "No matching cues." : "No cues in this selection yet.";
-  if (view !== "posts") document.getElementById("result-count").textContent = showingApplications ? "1 sample application" : waitingForDomain ? "" : count + (count === 1 ? " cue" : " cues");
+  if (view !== "posts") document.getElementById("result-count").textContent = showingApplications ? "2 documents" : waitingForDomain ? "" : count + (count === 1 ? " cue" : " cues");
   updateLocationTrail();
 }
 
