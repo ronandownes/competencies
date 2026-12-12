@@ -7,34 +7,39 @@
   "headingPrompts": true,
   "sourceHref": "https://www.tusla.ie/uploads/content/guidelines_school_codes_eng.pdf",
   "sourceLabel": "Developing a Code of Behaviour: Guidelines for Schools (NEWB, 2008) — original PDF",
-  "studyHref": "https://www.tusla.ie/uploads/content/guidelines_school_codes_eng.pdf#page=32",
+  "studyHref": "https://www.tusla.ie/uploads/content/guidelines_school_codes_eng.pdf#page=38",
   "answer": [
-    "Shared understanding among staff, students and parents: promote good behaviour; respond to inappropriate behaviour. Build students’ capacity to take responsibility.",
-    "Translate the school’s ethos into practice. Help students behave well and learn well.",
-    "Set, model and reinforce high expectations.",
-    "Understand individual and group behaviour: age and stage, context, relationships and peer dynamics. Intervene early; do not worsen behaviour.",
-    "Apply the code consistently. Involve parents, record and review."
+    "Shared understanding: promote good behaviour; respond to inappropriate behaviour.",
+    "Know the individual and group: age and stage, context, relationships and peer dynamics. Intervene early; do not escalate.",
+    "Believe behaviour can change. Build responsibility, motivation, skills and success; agree goals and incentives.",
+    "Involve parents early. Share positive progress and concerns; agree support and follow up.",
+    "Set, model and reinforce high expectations through effective teaching, an inclusive and engaging curriculum, and clear routines.",
+    "Whole-school approach: consistent ethos, policies and practices; teamwork, recording and review."
   ],
   "headings": [
     {
       "heading": "Shared understanding",
-      "recall": "Promote good; respond to inappropriate. Build capacity for personal responsibility."
+      "recall": "Promote good; respond to inappropriate."
     },
     {
-      "heading": "Ethos and purpose",
-      "recall": "Help students behave well and learn well."
+      "heading": "Individual and group",
+      "recall": "Age and stage, context, relationships and peer dynamics. Intervene early."
     },
     {
-      "heading": "Standards and promotion",
-      "recall": "Set, model and reinforce high expectations."
+      "heading": "Behaviour can change",
+      "recall": "Motivation, goals, skills, success, support and incentives. Build responsibility."
     },
     {
-      "heading": "Understanding and balance",
-      "recall": "Age and stage; individual and group behaviour; relationships and context. Intervene early without escalating."
+      "heading": "Involve parents",
+      "recall": "Early contact, positive progress, concerns, agreed support and follow-up."
     },
     {
-      "heading": "Whole-school implementation",
-      "recall": "Be consistent. Involve parents, record and review."
+      "heading": "Effective teaching",
+      "recall": "Inclusive, engaging curriculum; high expectations and clear classroom routines."
+    },
+    {
+      "heading": "Whole-school approach",
+      "recall": "Ethos, policies and practices in harmony; teamwork; record and review."
     }
   ],
   "longAnswer": [
@@ -74,7 +79,8 @@
         "Individual → group behaviour: a single student calling out may quickly become a group pattern if peers join in or reinforce it. Nip it in the bud calmly and promptly. Act as a team if further intervention is needed.",
         "Never worsen behaviour through my response. Avoid public admonishment and unnecessary confrontation; correct discreetly where possible. Focus on the behaviour, not the person.",
         "Recognise good behaviour and explicitly acknowledge student agency: ‘Each and every one of you has behaved well today. You took responsibility for that yourselves. Well done.’",
-        "Work with parents as partners: understand home values, parental attitudes and cultural norms; reinforce shared expectations for learning and behaviour."
+        "Work with parents as partners: understand home values, parental attitudes and cultural norms; reinforce shared expectations for learning and behaviour.",
+        "Involve parents early, not only after escalation. Share specific observations and positive progress; listen to the parents’ insights, agree how home and school can reinforce expectations, and follow up."
       ]
     },
     {
@@ -112,13 +118,29 @@
         "Labels may alert teachers to learning needs but must not define the individual or distort interpretation of behaviour.",
         "Behaviour can change through accurate observation and analysis, motivation, goals, skills, previous success, support from adults and peers, and appropriate incentives.",
         "Build students’ capacity to take responsibility for their own behaviour and support positive behaviour in others.",
-        "SEN is an educational umbrella term; ADHD is a specific neurodevelopmental condition that may give rise to special educational needs. Its symptom domains are inattention and hyperactivity–impulsivity. Identify and support the individual’s actual educational needs rather than assuming behaviour is explained by a diagnosis."
+        "SEN is an educational umbrella term; ADHD is a specific neurodevelopmental condition that may give rise to special educational needs. Its symptom domains are inattention and hyperactivity–impulsivity. Identify and support the individual’s actual educational needs rather than assuming behaviour is explained by a diagnosis.",
+        "I believe students’ behaviour can change. Identify what motivates the student; agree realistic goals, teach the skills needed, recognise previous success, provide support and use appropriate incentives. Prevent recurrence by acting early and reviewing what works. Agree a specific commitment with the student and follow through."
       ]
     },
     {
       "heading": "5. A whole-school approach — pp. 31–34",
       "points": [
-        "Align ethos, policies and practices; teamwork; inclusive and engaging curriculum and classroom management; involvement of the school community; systematic planning and review."
+        "The code alone cannot create a positive learning environment. School climate, values, policies, practices and relationships must support it.",
+        "Five elements: ethos, policies and practices in harmony; teamwork; whole-school curriculum and classroom management; an inclusive and involved school community; a systematic process for planning and reviewing behaviour policy.",
+        "Consistent ethos, policies and practices: ensure school policies and everyday practice reinforce positive behaviour.",
+        "Teamwork: respond consistently across staff; seek support early through agreed school channels when a concern requires intervention beyond my classroom.",
+        "Effective teaching and an inclusive, engaging curriculum are the foundation of positive learning behaviour. Engage and motivate students to learn.",
+        "Classroom management and teaching methods: the classroom environment communicates clear expectations and consistent boundaries. Effective daily routines help prevent behaviour problems.",
+        "Involve parents and students in the life of the school and in understanding their responsibilities. Plan, monitor and review behaviour policy systematically."
+      ]
+    },
+    {
+      "heading": "My classroom practice — p. 32: prevention and teamwork",
+      "points": [
+        "I deliver effective teaching and an inclusive, engaging curriculum. Engagement and motivation are central to preventing inappropriate behaviour.",
+        "My classroom environment communicates expectations from the moment students enter: clean floor, chairs and tables neatly aligned, orderly layout and readiness to learn. I expect the room to be restored to that standard at the end of each class.",
+        "I deal with routine behaviour in my classroom; I seek support early when required. A timely phone call or brief conversation with an appropriate colleague can prevent escalation. Follow the agreed school procedure and preserve the student's dignity.",
+        "I am proud of managing routine behaviour effectively in my own room, but I recognise that a whole-school approach means working as a team rather than trying to solve everything alone."
       ]
     },
     {
@@ -165,10 +187,11 @@
     }
   ],
   "mediumAnswer": [
-    "My starting point is establishing a shared understanding of behaviour. Do we, as teachers, students and parents, have a common understanding of the factors that influence behaviour? That provides a sound foundation for a whole-school approach to promoting good behaviour and responding to inappropriate behaviour. In my classroom, I recognise and record good behaviour as well as responding to inappropriate behaviour.",
-    "The Code of Behaviour gives practical expression to the school’s ethos, mission and values. Its primary purpose is to help students behave well and learn well. I see it as a positive, whole-school approach, not simply a set of sanctions.",
-    "I set, explain, model and reinforce high expectations, including punctuality, readiness to learn and respect for others. I have a proactive plan for promoting good behaviour through positive relationships, effective teaching, clear routines and recognition of effort and progress.",
-    "I seek to understand the context of behaviour, including the student’s capacity and readiness to learn, while protecting the learning and welfare of everyone in the classroom. If inappropriate behaviour occurs, I intervene early and follow the school’s agreed procedures fairly and proportionately.",
-    "I work with colleagues, students and parents, record interventions and review their effectiveness. Serious sanctions such as suspension and expulsion require fair procedures and are matters for the authorised school authorities."
+    "I establish a shared understanding of behaviour among staff, students and parents: promote good behaviour and respond to inappropriate behaviour. The code translates the school’s ethos into practice and helps students behave well and learn well.",
+    "I understand individual and group behaviour: age and stage, personality and temperament, context and peer dynamics. I intervene early and discreetly without escalating behaviour, balancing individual needs with everyone’s learning.",
+    "I believe students’ behaviour can change. I build their capacity to take responsibility through motivation, agreed goals, teaching skills, experiences of success, support and appropriate incentives.",
+    "I involve parents early, share positive progress and concerns, listen to their insights and agree practical supports. I follow up to see whether behaviour improves.",
+    "I deliver effective teaching and an inclusive, engaging curriculum. I set, model and reinforce high expectations, including punctuality, readiness, respect and clear routines. The physical classroom environment communicates those expectations: I expect an orderly room at the beginning and end of every class.",
+    "The code alone is not enough. School climate, values, policies, practices and relationships must support it. I deal with routine behaviour myself and seek support early when needed. I work as part of the team, apply agreed procedures fairly and proportionately, record interventions and review their effectiveness. Serious sanctions require fair procedures and appropriate authority."
   ]
 }
