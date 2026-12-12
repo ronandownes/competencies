@@ -1,0 +1,113 @@
+{
+  "cue": "COB",
+  "cardTitle": "COB — Code of Behaviour",
+  "question": "What is the purpose of the school’s Code of Behaviour, and how does it inform your classroom management?",
+  "domain": "Classroom Management and Relationships",
+  "created_at": "2026-12-12",
+  "headingPrompts": true,
+  "sourceHref": "https://www.tusla.ie/uploads/content/guidelines_school_codes_eng.pdf",
+  "sourceLabel": "Developing a Code of Behaviour: Guidelines for Schools (NEWB, 2008) — original PDF",
+  "studyHref": "https://www.tusla.ie/uploads/content/guidelines_school_codes_eng.pdf#page=33",
+  "answer": [
+    "The Code of Behaviour gives practical expression to the school’s ethos, mission and values. Its primary purpose is to help students behave well and learn well. I see it as a positive, whole-school approach, not simply a set of sanctions.",
+    "I set, explain, model and reinforce high expectations, including punctuality, readiness to learn and respect for others. I have a proactive plan for promoting good behaviour through positive relationships, effective teaching, clear routines and recognition of effort and progress.",
+    "I seek to understand the context of behaviour, including the student’s capacity and readiness to learn, while protecting the learning and welfare of everyone in the classroom. If inappropriate behaviour occurs, I intervene early and follow the school’s agreed procedures fairly and proportionately.",
+    "I work with colleagues, students and parents, record interventions and review their effectiveness. Serious sanctions such as suspension and expulsion require fair procedures and are matters for the authorised school authorities."
+  ],
+  "headings": [
+    {
+      "heading": "Ethos and purpose",
+      "recall": "Translate the school’s mission and values into practical arrangements that help students behave well and learn well."
+    },
+    {
+      "heading": "Standards and promotion",
+      "recall": "Set, explain, model and reinforce high expectations; have a proactive plan for promoting good behaviour."
+    },
+    {
+      "heading": "Understanding and balance",
+      "recall": "Understand the context and readiness to learn; balance the individual’s needs with continuity of instruction and welfare for all."
+    },
+    {
+      "heading": "Whole-school implementation",
+      "recall": "Intervene early, follow agreed procedures, involve students, parents and staff, record and review; respect fair procedures."
+    }
+  ],
+  "longAnswer": [
+    {
+      "heading": "1. Introducing the Guidelines — pp. 1–9",
+      "points": [
+        "Section 23 of the Education (Welfare) Act 2000 requires a school code prepared in accordance with the guidelines. In this document, must denotes legal obligations; should denotes the expectations of the guidelines.",
+        "The code comprises programmes, practices and procedures that support good behaviour and learning. It translates the expectations of staff, parents and students into practical arrangements. Balance the individual student’s needs with the learning environment for all; recognise differences in readiness and capacity to learn.",
+        "Section 23(2) covers standards, measures for breaches, procedures before suspension or expulsion, grounds for removing a suspension, and procedures for notifying absences."
+      ]
+    },
+    {
+      "heading": "2. Auditing and reviewing — pp. 11–20",
+      "points": [
+        "Audit for completeness, compliance and good practice. Review current practice using evidence, evaluate effectiveness, identify improvements and plan implementation.",
+        "The Board of Management has overall responsibility. The Principal leads implementation. Consult teachers, parents and the Educational Welfare Officer; student involvement is also emphasised as good practice."
+      ]
+    },
+    {
+      "heading": "3. Principles underpinning an effective code — pp. 21–23",
+      "points": [
+        "Clarity; everyone’s behaviour matters; positive behaviour; balancing needs; relationships; personal responsibility; fairness and equity; equality; educational vulnerability; student and staff welfare; safety and freedom from threat."
+      ]
+    },
+    {
+      "heading": "4. Understanding behaviour — pp. 25–29 (read p. 27 first)",
+      "points": [
+        "Learning, relationships and behaviour influence one another. Behaviour has meaning, is learned and can change. Understand the context and the effect of adult and peer responses.",
+        "Consider within-person factors and external or interpersonal influences. Avoid reducing the individual to a label. Motivation, goals, skills, past success, support and incentives can help behaviour change."
+      ]
+    },
+    {
+      "heading": "5. A whole-school approach — pp. 31–34",
+      "points": [
+        "Align ethos, policies and practices; teamwork; inclusive and engaging curriculum and classroom management; involvement of the school community; systematic planning and review."
+      ]
+    },
+    {
+      "heading": "6. Setting standards of behaviour — pp. 35–39",
+      "points": [
+        "Set high expectations for regular attendance, punctuality, effort, responsibility, respect and safe participation. Translate standards into concise, positive and understandable classroom expectations.",
+        "Teach and model the standards; they are learning goals. Check understanding and adapt communication and support according to need."
+      ]
+    },
+    {
+      "heading": "7. Promoting good behaviour — pp. 41–44",
+      "points": [
+        "Positive everyday interactions, clear routines and boundaries, student involvement, fair and consistent expectations, parental support and positive feedback.",
+        "Recognise effort and progress as well as attainment. Rewards should be meaningful, timely and inclusive; avoid repeatedly rewarding the same students or making rewards the goal of learning."
+      ]
+    },
+    {
+      "heading": "8. Responding to inappropriate behaviour — pp. 45–55",
+      "points": [
+        "Problem-solving approach: gather information, consider possible solutions, agree strategies, implement consistently and review. Keep relationships positive; involve the student and parents early.",
+        "Ladder of intervention: support for all, additional support for some, specialised support for a small minority. Record behaviour objectively and track interventions and responses.",
+        "Sanctions should support learning and behavioural change; be timely, fair, consistent, proportionate, appropriate and respectful of dignity. Follow authorised school procedures and maintain supervision and duty of care."
+      ]
+    },
+    {
+      "heading": "9. Implementing the code — pp. 57–64",
+      "points": [
+        "Communicate the code, teach behavioural and learning skills, secure parental support, monitor and review. Record positive changes as well as concerns, interventions and reasons for sanctions."
+      ]
+    },
+    {
+      "heading": "10–12. Suspension, expulsion and fair procedures — pp. 65–87",
+      "points": [
+        "Natural justice: right to be heard and right to impartiality. Serious sanctions require appropriate authority, fair procedures and proportionality. Reintegrate students after suspension and support a fresh start. Consult current legislation and school procedures for operational detail."
+      ]
+    },
+    {
+      "heading": "Terminology and support services",
+      "points": [
+        "EWO: Educational Welfare Officer — now within Tusla’s Educational Welfare Service (TESS), supporting attendance, participation and retention; has statutory functions in relation to proposed expulsions.",
+        "NEPS: National Educational Psychological Service — educational psychologists support learning, behaviour and social and emotional development in partnership with schools and families.",
+        "NEWB: National Educational Welfare Board — the historical body that issued these guidelines in 2008. Educational welfare services now operate within Tusla."
+      ]
+    }
+  ]
+}
