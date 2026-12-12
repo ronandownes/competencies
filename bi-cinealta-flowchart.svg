@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="676" viewBox="0 0 380 676" role="img" aria-labelledby="title description">
+<title id="title">Bí Cineálta procedure flowchart</title><desc id="description">After a report, the teacher establishes whether the behaviour is bullying. If no, follow the Code of Behaviour. If yes, record it, contact parents early, agree actions and support, and review within 20 school days of initial engagement. If bullying stops, keep monitoring. Otherwise revise the response and set a further review. The principal includes the incident in the board update.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" viewBox="0 0 8 8" refX="7" refY="4" orient="auto-start-reverse"><path d="M0 0L8 4L0 8z" fill="#42667a"/></marker></defs>
+<style>text{font-family:system-ui,sans-serif;fill:#123447;font-size:15px}.bold{font-weight:700}.small{font-size:13px}.label{font-weight:750;font-size:13px}.step{fill:#edf5f9;stroke:#66899b;stroke-width:1.3}.decision{fill:#fff4d8;stroke:#9b6e14;stroke-width:1.3}.branch{fill:#f4f6f7;stroke:#82919a;stroke-width:1.3}.positive{fill:#eaf6ed;stroke:#548567;stroke-width:1.3}.note{fill:#fff;stroke:#82919a;stroke-width:1.3;stroke-dasharray:4 3}.arr{fill:none;stroke:#42667a;stroke-width:1.8}</style>
+<g><rect class="step" x="36" y="12" width="308" height="46" rx="10"/><text x="190" y="40" text-anchor="middle"><tspan x="190" dy="0" class="bold">A bullying concern is reported</tspan></text></g>
+<path class="arr" d="M190 58 V79" marker-end="url(#arrow)"/>
+<g><rect class="step" x="36" y="81" width="308" height="60" rx="10"/><text x="190" y="107" text-anchor="middle"><tspan x="190" dy="0" class="bold">Establish what happened</tspan><tspan x="190" dy="18" class="small">Follow the school’s Bí Cineálta procedure</tspan></text></g>
+<path class="arr" d="M190 141 V159" marker-end="url(#arrow)"/>
+<path class="decision" d="M190 159 L322 197 L190 235 L58 197Z"/><text class="bold" x="190" y="202" text-anchor="middle">Is it bullying?</text>
+<path class="arr" d="M58 197 H20 V254 H90 V267" marker-end="url(#arrow)"/><path class="arr" d="M322 197 H360 V254 H283 V267" marker-end="url(#arrow)"/>
+<text class="label" x="26" y="220">No</text><text class="label" x="321" y="220">Yes</text>
+<g><rect class="branch" x="11" y="269" width="158" height="78" rx="10"/><text x="90" y="304" text-anchor="middle"><tspan x="90" dy="0" class="bold">Use the school’s</tspan><tspan x="90" dy="18" class="small">Code of Behaviour</tspan></text></g>
+<g><rect class="step" x="190" y="269" width="179" height="78" rx="10"/><text x="279.5" y="295" text-anchor="middle"><tspan x="279.5" dy="0" class="bold">Record and address</tspan><tspan x="279.5" dy="18" class="small">Contact parents early</tspan><tspan x="279.5" dy="18" class="small">Agree actions and support</tspan></text></g>
+<path class="arr" d="M280 347 V370" marker-end="url(#arrow)"/>
+<g><rect class="step" x="29" y="372" width="322" height="67" rx="10"/><text x="190" y="392.5" text-anchor="middle"><tspan x="190" dy="0" class="bold">Review with students and parents</tspan><tspan x="190" dy="18" class="small">Within 20 school days of initial engagement</tspan><tspan x="190" dy="18" class="small">Record views and outcome</tspan></text></g>
+<path class="arr" d="M190 439 V456" marker-end="url(#arrow)"/>
+<path class="decision" d="M190 456 L322 493 L190 530 L58 493Z"/><text class="bold" x="190" y="498" text-anchor="middle">Has it stopped?</text>
+<path class="arr" d="M58 493 H20 V546 H93 V557" marker-end="url(#arrow)"/><path class="arr" d="M322 493 H360 V546 H282 V557" marker-end="url(#arrow)"/>
+<text class="label" x="26" y="516">Yes</text><text class="label" x="325" y="516">No</text>
+<g><rect class="positive" x="11" y="559" width="165" height="57" rx="10"/><text x="93.5" y="592.5" text-anchor="middle"><tspan x="93.5" dy="0" class="bold">Keep monitoring</tspan></text></g>
+<g><rect class="branch" x="192" y="559" width="177" height="57" rx="10"/><text x="280.5" y="583.5" text-anchor="middle"><tspan x="280.5" dy="0" class="bold">Revise the response</tspan><tspan x="280.5" dy="18" class="small">Set a further review</tspan></text></g>
+<g><rect class="note" x="11" y="634" width="358" height="37" rx="10"/><text x="190" y="657.5" text-anchor="middle"><tspan x="190" dy="0" class="bold">Principal includes incident in board update</tspan></text></g>
+</svg>
