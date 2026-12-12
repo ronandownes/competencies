@@ -794,7 +794,7 @@ function prepareAnswer(card, question) {
  if(question.sourceHref || question.studyHref){
   const sources=document.createElement("p");sources.className="sources policy-source";
   if(question.showSourcesInPractice) sources.dataset.showInPractice = "true";
-  for(const [url,label] of [[question.sourceHref,question.sourceLabel||"Official source"],[question.studyHref,"Further study"]]){
+  for(const [url,label] of [[question.sourceHref,question.sourceLabel||"Official source"],[question.studyHref,"Further study"],[question.resourceHref,question.resourceLabel||"Classroom resource"]]){
    if(!url)continue;
    try{const u=new URL(url);if(u.protocol!=="https:")continue;const link=document.createElement("a");link.href=u.href;link.target="_blank";link.rel="noopener";link.textContent=label;if(sources.childNodes.length)sources.append(" · ");sources.append(link);}catch{}
   }
