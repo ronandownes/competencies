@@ -12,7 +12,7 @@ const questions = Object.entries(cardData || {}).map(([id, fields]) => {
  const blocks = {short: fields.answer || [], medium: fields.mediumAnswer || [], long: fields.longAnswer || []};
  const answer = spokenParagraphs(blocks.short);
  return {
-  ...fields, id, blocks, answer, mediumAnswer: spokenParagraphs(blocks.medium),
+  ...fields, domain: fields.domain === "Assessment and Feedback" ? "Assessment, Reporting and Feedback" : fields.domain, id, blocks, answer, mediumAnswer: spokenParagraphs(blocks.medium),
   longAnswer: spokenParagraphs(blocks.long), promptOnly: answer.length === 0,
   rows: (fields.headings || []).map(({heading, recall}) => [heading, recall])
  };

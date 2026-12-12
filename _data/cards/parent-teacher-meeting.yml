@@ -1,13 +1,13 @@
 {
-  "cue": "Parent–Teacher Meeting",
-  "cardTitle": "Parent–Teacher Meeting",
-  "question": "How do you prepare for and conduct a parent–teacher meeting?",
-  "domain": "Assessment and Feedback",
+  "cue": "My Reporting Practice",
+  "cardTitle": "My Reporting Practice",
+  "question": "How do you approach reporting on student learning, particularly at parent–teacher meetings?",
+  "domain": "Assessment, Reporting and Feedback",
   "created_at": "2026-12-12",
   "headingPrompts": true,
   "answer": [
     "Before a parent–teacher meeting, I look for a pattern rather than relying on one score. I bring together classroom observations, recent work and feedback, and, where relevant, school reports, the Education Passport from primary school, CBAs and standardised assessments. If CAT4 is available, I use it as a reasoning profile, not a measure of what the student has learned in my subject. I choose one strength, one priority and a piece of the student’s own work that shows why.",
-    "I start with the strength, explain the priority in plain language and ask what the parent is seeing at home. In maths, I might show that a student can read values from a graph but needs more practice choosing a method to find the gradient without a prompt.",
+    "I start with the strength, explain the priority in plain language and ask what the parent is seeing at home, particularly how independently the student manages homework and where their confidence or understanding changes. I listen to their perspective and use it to inform my professional judgement and, where appropriate, my teaching. In maths, I might show that a student can read values from a graph but needs more practice choosing a method to find the gradient without a prompt.",
     "I agree one practical next step and how I’ll check it. I record anything we agreed through the school’s system and follow up when I said I would."
   ],
   "headings": [
@@ -17,7 +17,7 @@
     },
     {
       "heading": "Listen",
-      "recall": "Explain the evidence clearly and ask what the parent is seeing."
+      "recall": "Explain the evidence clearly; ask purposeful questions about learning at home; use the parent's perspective to inform professional judgement."
     },
     {
       "heading": "Agree",
@@ -34,6 +34,12 @@
       "paragraphs": [
         "Listen and clarify the concern. Discuss only their own child. If I need to check facts or involve a colleague, I explain what I’ll do and when I’ll get back to them. I don’t guess or promise an outcome before checking."
       ]
+    },
+    {
+      "heading": "Meaningful two-way communication",
+      "paragraphs": [
+        "Ask the parent what they observe at home: how independently the student approaches homework, how much time it takes, where they get stuck and how confident they feel. Listen to the response and clarify any difference between what is happening at home and in school. Use a short independent classroom task to check the interpretation if necessary. Agree a practical action, identify how progress will be checked and follow through."
+      ]
     }
   ],
   "documentSummary": [
@@ -43,8 +49,29 @@
         "Classwork and observations show what the student can do now and how independently. Previous reports and the Education Passport add context. CBAs and attainment tests give different kinds of evidence; CAT4 describes performance on reasoning tasks, not subject attainment.",
         "If the sources disagree, use a short fresh classroom task to check. Bring the evidence that will help the parent understand the next step, not every score or document. Keep the discussion confidential."
       ]
+    },
+    {
+      "heading": "Ongoing reporting for effective teaching and learning",
+      "points": [
+        "The NCCA's Focus on Learning reporting booklet identifies authentic parental engagement, teacher professional judgement, student reflection, the language of learning, progress, broader achievement, manageability and inclusion as guiding principles.",
+        "Education Act 1998, section 22(2)(b): regular evaluation and periodic reporting to students and parents. Teaching Council Code of Professional Conduct, section 4.1: high standards in learning, planning, monitoring, assessment, reporting and feedback."
+      ]
     }
   ],
-  "sourceLabel": "NCCA · Education Passport: transfer process",
-  "sourceHref": "https://ncca.ie/media/1368/educationpassporttransferprocess.pdf#page=1"
+  "sourceLabel": "NCCA · Ongoing Reporting for Effective Teaching and Learning",
+  "sourceHref": "https://ncca.ie/media/3465/reporting-booklet-1.pdf",
+  "studyHref": "https://ronandownes.github.io/competencies/assessment-resources.html",
+  "phraseWall": [
+    "Authentic parental engagement",
+    "Meaningful two-way communication",
+    "Evidence-informed professional judgement",
+    "Triangulation of assessment evidence",
+    "Ongoing assessment and reporting",
+    "Language of learning",
+    "Student progress and next steps",
+    "Independent performance",
+    "Constructive, actionable feedback",
+    "Agree a practical action and review its impact",
+    "Confidentiality and professional integrity"
+  ]
 }

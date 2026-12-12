@@ -37,7 +37,7 @@ arrangeHeaderSettings();
 const domainNames = new Map([
   ["Teaching and Learning", "Teaching"],
   ["Inclusion and Student Support", "Inclusion"],
-  ["Assessment and Feedback", "Assessment"],
+  ["Assessment, Reporting and Feedback", "Assessment, Reporting and Feedback"],
   ["Classroom Management and Relationships", "Classroom"],
   ["Community and Wider School Contribution", "Contribution"],
   ["Curriculum and Planning", "Planning"],
@@ -56,7 +56,7 @@ let view = "cues";
 let selectedDomain = "";
 
 let readingRoute = false;
-const domainSlug = domain => cueKey(domainNames.get(domain) || domain).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const domainSlug = domain => domain === "Assessment, Reporting and Feedback" ? "assessment" : cueKey(domainNames.get(domain) || domain).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 function syncRoute(question, domain) {
   if (readingRoute) return;
   const parts = question?.id
@@ -197,6 +197,13 @@ function arrangeCards() {
       backToDomain.title = "Return to the " + label + " questions";
       backToDomain.addEventListener("click", () => showDomain(domain));
       heading.append(backToDomain);
+      if (domain === "Assessment, Reporting and Feedback") {
+        const library = document.createElement("a");
+        library.href = "./assessment-resources.html";
+        library.textContent = "Official documents & resources";
+        library.style.cssText = "display:block;font-size:.8rem;margin:.5rem 0;text-decoration:underline";
+        heading.append(library);
+      }
       domainGroups.set(domain, heading);
       area.append(heading, ...members.map(entry => entry.card));
     }
