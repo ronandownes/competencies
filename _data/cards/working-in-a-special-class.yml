@@ -6,41 +6,27 @@
   "created_at": "2026-12-11T22:48:00Z",
   "headingPrompts": true,
   "answer": [
-    "In my mainstream classes, differentiation is my principal strategy for enabling students with autism to access the curriculum.",
-    "In the special classes in which I have worked, I have had to deliver a highly individualised educational programme to each student, within a more extensively adapted learning environment.",
-    "There is also a broadening of the educational goals. Alongside academic development, the priorities may include communication, emotional and sensory regulation, social development, functional independence and activities of daily living.",
-    "The curriculum and learning pathways must be individually appropriate, including access to mainstream subjects where appropriate.",
-    "The smaller class, specialist staffing and more intensive support allow us to respond to individual strengths, difficulties and needs.",
-    "Ultimately, I want every student to experience learning, progress, independence and a genuine sense of belonging within the wider school community."
+    "In a special class, there is a significant shift from differentiation towards highly individualised educational programmes, with targeted, intensive specialist support.",
+    "Our goals extend beyond academic achievement to include social and emotional development, communication and independent living skills.",
+    "We provide individually appropriate learning pathways, including access to mainstream subjects where appropriate.",
+    "Central to this is a multidisciplinary team, drawing on complementary specialist expertise to ensure a consistent, coordinated approach."
   ],
   "headings": [
     {
-      "heading": "Differentiation",
-      "recall": "Mainstream curriculum access"
+      "heading": "Strategy",
+      "recall": "Highly individualised educational programmes. Targeted, intensive specialist support."
     },
     {
-      "heading": "Individualisation",
-      "recall": "Individual educational programme"
+      "heading": "Goals",
+      "recall": "Academic, social, emotional, communication and independent living skills."
     },
     {
-      "heading": "Environment",
-      "recall": "Extensively adapted"
+      "heading": "Pathways",
+      "recall": "Individually appropriate curricula and learning pathways, including access to mainstream subjects."
     },
     {
-      "heading": "Broader goals",
-      "recall": "Academic, social, emotional, functional"
-    },
-    {
-      "heading": "Curriculum",
-      "recall": "Individually appropriate pathways"
-    },
-    {
-      "heading": "Provision",
-      "recall": "Smaller class, specialist staffing"
-    },
-    {
-      "heading": "Inclusion",
-      "recall": "Progress, independence, belonging"
+      "heading": "Multidisciplinary",
+      "recall": "Complementary specialist expertise. Collaborative planning. A coordinated approach."
     }
   ],
   "longAnswer": [
