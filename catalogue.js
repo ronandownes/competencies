@@ -7,7 +7,7 @@ const domains = document.getElementById("domain-picker");
 const postsPanel = document.getElementById("posts-panel");
 const applicationsPanel = document.createElement("section");
 applicationsPanel.id = "applications-panel";
-applicationsPanel.setAttribute("aria-label", "Applications");
+applicationsPanel.setAttribute("aria-label", "Applications, Qualifications and Teaching Council Registration");
 applicationsPanel.className = "application-documents";
 applicationsPanel.hidden = true;
 applicationsPanel.innerHTML = `<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:.8rem">
@@ -35,16 +35,31 @@ else wideSettings.addListener(arrangeHeaderSettings);
 arrangeHeaderSettings();
 
 const domainNames = new Map([
-  ["Teaching and Learning", "Teaching"],
-  ["Inclusion and Student Support", "Inclusion"],
+  ["Teaching and Learning", "Teaching and Learning"],
+  ["Inclusion and Student Support", "Inclusive Education and Additional Educational Needs"],
   ["Assessment, Reporting and Feedback", "Assessment, Reporting and Feedback"],
-  ["Classroom Management and Relationships", "Classroom"],
-  ["Community and Wider School Contribution", "Contribution"],
-  ["Curriculum and Planning", "Planning"],
-  ["Ethos and School Community", "Ethos"],
-  ["Professional Responsibilities and Reflective Practice", "Experience"],
-  ["Applications", "Applications"],
-  ["Safeguarding and Child Protection", "Safeguarding"],
+  ["Classroom Management and Relationships", "Classroom Management and Relationships"],
+  ["Community and Wider School Contribution", "Whole-School Contribution and Leadership"],
+  ["Curriculum and Planning", "Curriculum Development and Planning"],
+  ["Ethos and School Community", "School Ethos, Culture and Values"],
+  ["Professional Responsibilities and Reflective Practice", "Professional Experience and Reflective Practice"],
+  ["Applications", "Applications, Qualifications and Teaching Council Registration"],
+  ["Safeguarding and Child Protection", "Safeguarding, Anti-Bullying and Data Protection"],
+]);
+
+// Stable route identifiers: keep existing bookmarks and question links working
+// independently of the visible domain names.
+const domainSlugs = new Map([
+  ["Teaching and Learning", "teaching"],
+  ["Inclusion and Student Support", "inclusion"],
+  ["Assessment, Reporting and Feedback", "assessment"],
+  ["Classroom Management and Relationships", "classroom"],
+  ["Community and Wider School Contribution", "contribution"],
+  ["Curriculum and Planning", "planning"],
+  ["Ethos and School Community", "ethos"],
+  ["Professional Responsibilities and Reflective Practice", "experience"],
+  ["Applications", "applications"],
+  ["Safeguarding and Child Protection", "safeguarding"],
 ]);
 
 const cueKey = text => text.trim().normalize("NFD").replace(/\p{M}/gu, "").toLocaleLowerCase("en-IE");
@@ -56,7 +71,7 @@ let view = "cues";
 let selectedDomain = "";
 
 let readingRoute = false;
-const domainSlug = domain => domain === "Assessment, Reporting and Feedback" ? "assessment" : cueKey(domainNames.get(domain) || domain).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const domainSlug = domain => domainSlugs.get(domain) || cueKey(domainNames.get(domain) || domain).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 function syncRoute(question, domain) {
   if (readingRoute) return;
   const parts = question?.id
@@ -404,7 +419,7 @@ for (const [domain, label] of domainNames) {
   button.type = "button";
   button.className = "domain";
   button.textContent = label;
-  button.title = domain || label;
+  button.title = label;
   button.dataset.domain = domain;
   button.addEventListener("click", () => showDomain(domain));
   domains.append(button);
