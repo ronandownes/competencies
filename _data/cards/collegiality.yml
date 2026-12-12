@@ -1,0 +1,36 @@
+{
+  "cue": "Collegiality",
+  "question": "How would you involve a colleague in reviewing your teaching?",
+  "domain": "Professional Responsibilities and Reflective Practice",
+  "created_at": "2026-12-12",
+  "headingPrompts": false,
+  "headings": [
+    {
+      "heading": "Choose a focus",
+      "recall": "I’d start with a question I genuinely wanted answered. For example, when I ask a question in class, how long do I give students before I rephrase it or supply a hint?"
+    },
+    {
+      "heading": "Observe",
+      "recall": "I’d ask a colleague to sit in for ten minutes and note a few examples of what I asked, how long I waited and who responded."
+    },
+    {
+      "heading": "Compare",
+      "recall": "Afterwards I’d compare their observations with my own impression. A pause can feel much longer when you’re the person standing at the front of the room."
+    },
+    {
+      "heading": "Try again",
+      "recall": "If I was stepping in too quickly, I’d try giving everyone quiet thinking time before inviting an answer. I’d ask my colleague back to see whether a wider range of students were explaining their reasoning."
+    }
+  ],
+  "answer": [
+    {
+      "heading": "Spoken answer",
+      "paragraphs": [
+        "I’d start with a question I genuinely wanted answered. For example, when I ask a question in class, how long do I give students before I rephrase it or supply a hint?",
+        "I’d ask a colleague to sit in for ten minutes and note a few examples of what I asked, how long I waited and who responded.",
+        "Afterwards I’d compare their observations with my own impression. A pause can feel much longer when you’re the person standing at the front of the room.",
+        "If I was stepping in too quickly, I’d try giving everyone quiet thinking time before inviting an answer. I’d ask my colleague back to see whether a wider range of students were explaining their reasoning."
+      ]
+    }
+  ]
+}
