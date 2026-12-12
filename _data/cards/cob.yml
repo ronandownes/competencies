@@ -1,20 +1,25 @@
 {
   "cue": "COB",
-  "cardTitle": "COB — Code of Behaviour",
+  "cardTitle": "COB",
   "question": "What is the purpose of the school’s Code of Behaviour, and how does it inform your classroom management?",
   "domain": "Classroom Management and Relationships",
   "created_at": "2026-12-12",
   "headingPrompts": true,
   "sourceHref": "https://www.tusla.ie/uploads/content/guidelines_school_codes_eng.pdf",
   "sourceLabel": "Developing a Code of Behaviour: Guidelines for Schools (NEWB, 2008) — original PDF",
-  "studyHref": "https://www.tusla.ie/uploads/content/guidelines_school_codes_eng.pdf#page=33",
+  "studyHref": "https://www.tusla.ie/uploads/content/guidelines_school_codes_eng.pdf#page=32",
   "answer": [
+    "My starting point is establishing a shared understanding of behaviour. Do we, as teachers, students and parents, have a common understanding of the factors that influence behaviour? That provides a sound foundation for a whole-school approach to promoting good behaviour and responding to inappropriate behaviour. In my classroom, I recognise and record good behaviour as well as responding to inappropriate behaviour.",
     "The Code of Behaviour gives practical expression to the school’s ethos, mission and values. Its primary purpose is to help students behave well and learn well. I see it as a positive, whole-school approach, not simply a set of sanctions.",
     "I set, explain, model and reinforce high expectations, including punctuality, readiness to learn and respect for others. I have a proactive plan for promoting good behaviour through positive relationships, effective teaching, clear routines and recognition of effort and progress.",
     "I seek to understand the context of behaviour, including the student’s capacity and readiness to learn, while protecting the learning and welfare of everyone in the classroom. If inappropriate behaviour occurs, I intervene early and follow the school’s agreed procedures fairly and proportionately.",
     "I work with colleagues, students and parents, record interventions and review their effectiveness. Serious sanctions such as suspension and expulsion require fair procedures and are matters for the authorised school authorities."
   ],
   "headings": [
+    {
+      "heading": "Shared understanding",
+      "recall": "Establish a common understanding of the factors influencing behaviour; promote, recognise and record good behaviour, and respond to inappropriate behaviour."
+    },
     {
       "heading": "Ethos and purpose",
       "recall": "Translate the school’s mission and values into practical arrangements that help students behave well and learn well."
@@ -55,8 +60,9 @@
       ]
     },
     {
-      "heading": "4. Understanding behaviour — pp. 25–29 (read p. 27 first)",
+      "heading": "4. Understanding behaviour — pp. 25–29 (start on p. 26)",
       "points": [
+        "Establish a common understanding among staff, students and parents of what influences behaviour. This is the foundation of a whole-school approach to promoting good behaviour and responding to inappropriate behaviour. Recognise and record positive behaviour as well as responding to inappropriate behaviour. Avoid taking student behaviour personally.",
         "Learning, relationships and behaviour influence one another. Behaviour has meaning, is learned and can change. Understand the context and the effect of adult and peer responses.",
         "Consider within-person factors and external or interpersonal influences. Avoid reducing the individual to a label. Motivation, goals, skills, past success, support and incentives can help behaviour change."
       ]
