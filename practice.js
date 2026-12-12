@@ -467,6 +467,148 @@ function setupExtraReading(panel,question) {
  panel.querySelector(".audio-workbench").before(extras);
 }
 
+const competencyTakeaways = {
+  "disclosure": {
+    "p": [
+      "Listen and reassure. Give the student time and their own words; avoid leading questions. Explain who needs to know and what happens next. Support, don’t investigate.",
+      "Report to the DLP without delay, or to the deputy if unavailable. Make a factual, signed and dated record; use the child’s words where possible and give it to the DLP.",
+      "Share only on a need-to-know basis. At the statutory threshold of harm, make a mandated report to Tusla jointly with the DLP where possible, or independently if necessary."
+    ],
+    "s": [
+      [
+        "Confidentiality · §1.1.13",
+        "https://assets.gov.ie/static/documents/09fe3ad4/Child_Protection_Procedures_for_Schools_2025.pdf#page=15"
+      ],
+      [
+        "Reporting · §§5.1.1–5.1.6",
+        "https://assets.gov.ie/static/documents/09fe3ad4/Child_Protection_Procedures_for_Schools_2025.pdf#page=49"
+      ]
+    ]
+  },
+  "safeguarding": {
+    "p": [
+      "Safeguarding is broader than responding to abuse: stay visible, know your students and pay attention to changes in their usual behaviour.",
+      "Know the school’s Child Safeguarding Statement, risk assessment and who the DLP and deputy are.",
+      "Act on concerns without waiting for a disclosure. Follow the school procedure and preserve confidentiality."
+    ],
+    "s": [
+      [
+        "Safeguarding and child protection · §1.2",
+        "https://assets.gov.ie/static/documents/09fe3ad4/Child_Protection_Procedures_for_Schools_2025.pdf#page=16"
+      ]
+    ]
+  },
+  "positive": {
+    "p": [
+      "Classroom prevention: welcome students, practise routines and put a starter on the board with more than one way in. Match scaffolding to the needs in the room without lowering the challenge.",
+      "The subject teacher handles routine incidents. Record concerns factually and use the school’s referral ladder when behaviour persists or escalates.",
+      "On report: agree clear targets and coordinate across lessons. Keep the student’s dignity and give them a fresh chance in each class."
+    ],
+    "s": [
+      [
+        "National guidelines · §8.3",
+        "https://www.tusla.ie/uploads/content/guidelines_school_codes_eng.pdf#page=55"
+      ],
+      [
+        "NEPS · Blank Student Target Sheet",
+        "https://oide.ie/wp-content/uploads/2024/01/COS-PP-Resource-pack.pdf#page=57"
+      ]
+    ]
+  },
+  "bullying": {
+    "p": [
+      "Know who receives concerns under the school’s Bí Cineálta policy. Respond promptly and record facts; use the school’s agreed process.",
+      "Involve parents early, agree actions and support for the students involved, and review whether the behaviour has stopped.",
+      "Use the Code of Behaviour for behaviour that does not meet the bullying definition. Escalate child protection concerns through the safeguarding procedure."
+    ]
+  },
+  "student-support-file": {
+    "p": [
+      "File = confidential record over time. Plan = the agreed goals and supports.",
+      "Review the student’s goals and what has already been tried. Agree a practical target with the student and support team, and check it in an ordinary lesson.",
+      "Record the support used, what changed, and the next step so colleagues can build on what worked."
+    ],
+    "s": [
+      [
+        "Literacy and numeracy target examples",
+        "https://ronandownes.github.io/aen/#learning-support-targets"
+      ],
+      [
+        "Department · Student Support File Guidelines",
+        "https://assets.gov.ie/static/documents/student-support-file-guidelines.pdf"
+      ]
+    ]
+  },
+  "aen": {
+    "p": [
+      "Start with difficulty and need, not diagnosis. Ask the student what gets in the way and review the plan.",
+      "Keep the learning goal. Offer a familiar first move, a clearer layout or a different way to show understanding, depending on the barrier.",
+      "Check what the student can do on a fresh task and record what worked."
+    ],
+    "s": [
+      [
+        "Learning support targets",
+        "https://ronandownes.github.io/aen/#learning-support-targets"
+      ]
+    ]
+  },
+  "learning-support": {
+    "p": [
+      "Agree a target for one skill, not a broad label. Use a short task to see what the student already does with their usual supports.",
+      "Separate subject understanding from the barrier. A student can explain historical evidence orally while working separately on decoding or writing.",
+      "Check the target on fresh work in class and review with the student and the team."
+    ],
+    "s": [
+      [
+        "Maths, History and Geography target examples",
+        "https://ronandownes.github.io/aen/#learning-support-targets"
+      ]
+    ]
+  },
+  "parent-teacher-meeting": {
+    "p": [
+      "Prepare one strength, one priority and a piece of student work that shows why.",
+      "Ask for the parent’s perspective before agreeing a practical next step.",
+      "Agree how you’ll check progress, record the agreement through the school’s system and follow up."
+    ]
+  },
+  "primary-to-post-primary-maths": {
+    "p": [
+      "Start by finding out what First Years already know instead of assuming they all had the same experience.",
+      "Use a short task with space to explain or draw. Listen for their reasoning, not just the answer.",
+      "Build from familiar representations into the new notation, then check transfer on a fresh question."
+    ]
+  }
+};
+function addStudyTakeaways(panel, question) {
+ const brief = Object.hasOwn(competencyTakeaways,question.id)?competencyTakeaways[question.id]:null;
+ const sourceSummary = !brief && question.documentSummary?.length;
+ const notes = brief?.p || (sourceSummary
+  ? question.documentSummary.slice(0,4).flatMap(entry=>(entry.points||[]).slice(0,1))
+  : question.rows.slice(0,4).map(([heading,recall])=>heading+": "+recall));
+ if (!notes.length) return;
+ const detail=document.createElement("details");
+ detail.className="answer-takeaways";
+ detail.style.cssText="margin:.65rem 0 1rem;padding:.65rem .85rem;border:1px solid var(--line,#ccd9d0);border-radius:8px";
+ const title=document.createElement("summary");
+ title.textContent="What I need to know";title.style.cssText="cursor:pointer;font-weight:650";
+ const label=document.createElement("p");label.className="sources";
+ label.textContent=brief||sourceSummary?"Study brief · not the official text":"Practice cues · not a policy summary";
+ const list=document.createElement("ul");
+ for(const note of notes){ const li=document.createElement("li");li.textContent=note;list.append(li); }
+ detail.append(title,label,list);
+ const seen=new Set(), links=document.createElement("p");links.className="sources";
+ for(const [text,href] of [...(brief?.s||[]),[question.sourceLabel||"Source",question.sourceHref]]){
+  if(!href||seen.has(href))continue;
+  try{const u=new URL(href);if(u.protocol!=="https:")continue;seen.add(href);
+   const a=document.createElement("a");a.href=u.href;a.target="_blank";a.rel="noopener";a.textContent=text;
+   if(links.childNodes.length)links.append(" · ");links.append(a);
+  }catch{}
+ }
+ if(links.childNodes.length)detail.append(links);
+ panel.querySelector(".practice-modes").before(detail);
+}
+
 function prepareAnswer(card, question) {
  const panel = card.querySelector(".answer");
  const recordId = question.id + "-record";
@@ -511,6 +653,7 @@ function prepareAnswer(card, question) {
    </div>
    </div>
   `;
+ addStudyTakeaways(panel, question);
  const modes = panel.querySelector(".practice-modes");
  if (question.caseStudies?.length) {
   const reading = document.createElement("details");
