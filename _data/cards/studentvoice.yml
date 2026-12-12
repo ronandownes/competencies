@@ -1,0 +1,36 @@
+{
+  "cue": "Voice",
+  "question": "Apart from formative assessment, how do you use student feedback to reflect on your teaching?",
+  "domain": "Professional Responsibilities and Reflective Practice",
+  "created_at": "2026-12-12",
+  "headingPrompts": false,
+  "headings": [
+    {
+      "heading": "Ask privately",
+      "recall": "I want to hear from students who might never put a hand up to tell me that something isn’t working. A short anonymous question can help with that."
+    },
+    {
+      "heading": "Be specific",
+      "recall": "For example, I use a frame to help students organise their algebra. I’d ask, ‘When you were working on your own, which part of the frame helped you get started? Was there anything you’d leave out?’"
+    },
+    {
+      "heading": "Act",
+      "recall": "If some students found the frame useful and others found it restrictive, I’d make it optional and show them how to draw just the part they need."
+    },
+    {
+      "heading": "Check back",
+      "recall": "I’d tell the class what I’d changed in response to their comments. Then I’d ask them again after they’d tried it independently."
+    }
+  ],
+  "answer": [
+    {
+      "heading": "Spoken answer",
+      "paragraphs": [
+        "I want to hear from students who might never put a hand up to tell me that something isn’t working. A short anonymous question can help with that.",
+        "For example, I use a frame to help students organise their algebra. I’d ask, ‘When you were working on your own, which part of the frame helped you get started? Was there anything you’d leave out?’",
+        "If some students found the frame useful and others found it restrictive, I’d make it optional and show them how to draw just the part they need.",
+        "I’d tell the class what I’d changed in response to their comments. Then I’d ask them again after they’d tried it independently."
+      ]
+    }
+  ]
+}
