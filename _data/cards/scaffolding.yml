@@ -1,0 +1,77 @@
+{
+  "cue": "Scaffolding",
+  "cardTitle": "Task initiation and visual scaffolding",
+  "question": "How do you scaffold mathematical learning and help students become independent?",
+  "domain": "Teaching and Learning",
+  "created_at": "2026-12-12",
+  "headingPrompts": true,
+  "answer": [
+    "I differentiate the level of support without unnecessarily reducing the mathematical challenge.",
+    "I place particular emphasis on task initiation. I provide accessible entry points through familiar geometric constructions and visual representations, helping students organise their written work and sequence their actions.",
+    "For example, in coordinate geometry I use an auxiliary triangle; in algebra I use familiar visual constructions to support expansion and factorisation. These supports reduce unnecessary cognitive load and help students develop procedural fluency and automaticity.",
+    "I vary the level of scaffolding according to individual need, gradually withdrawing prompts and checking whether students can select and apply an appropriate method independently."
+  ],
+  "headings": [
+    {
+      "heading": "Task initiation",
+      "recall": "Provide an accessible entry point through a familiar construction."
+    },
+    {
+      "heading": "Visual scaffolding",
+      "recall": "Auxiliary triangles, rainbow FOIL, bracket structures and projection lines."
+    },
+    {
+      "heading": "Spatial organisation",
+      "recall": "Organise symbols, lines, values and calculations on the page; make procedural sequencing visible."
+    },
+    {
+      "heading": "Cognitive load",
+      "recall": "Reduce unnecessary demands on working memory; develop procedural fluency and automaticity."
+    },
+    {
+      "heading": "Independence",
+      "recall": "Model, partially prompt, fade and check independent transfer; retain necessary accommodations."
+    }
+  ],
+  "mediumAnswer": [
+    "I differentiate the level of support without unnecessarily reducing the mathematical challenge. I emphasise task initiation: a student should have an accessible entry point through a familiar geometric construction or visual representation.",
+    "I use an auxiliary triangle to organise horizontal and vertical differences in coordinate geometry. In algebra, I use visual FOIL cues or an initial bracket structure to support sequencing. These external cognitive supports help students organise written work and reduce unnecessary demands on working memory.",
+    "I model a routine, provide partial prompts, and gradually withdraw them as students develop procedural fluency and automaticity. I check whether students can select and apply the method in an unfamiliar problem. I maintain necessary accommodations where they remain appropriate."
+  ],
+  "longAnswer": [
+    {
+      "heading": "Accessible entry points",
+      "points": [
+        "Task initiation: establish a meaningful first action that allows the learner to start without waiting for individual prompting.",
+        "Spatial organisation: arrange information on a page or diagram so relationships, symbols and intermediate steps are easier to track.",
+        "Procedural sequencing: make the order of steps explicit; procedural automaticity refers to familiar steps that require less conscious effort."
+      ]
+    },
+    {
+      "heading": "Classroom examples",
+      "points": [
+        "Coordinate geometry: draw an auxiliary right-angled triangle to make horizontal and vertical differences visible before selecting the gradient or distance calculation.",
+        "Expansion: visually connect the terms in two brackets; use FOIL for binomials and explain the distributive law behind the procedure.",
+        "Factorisation: establish the initial bracket and x-term structure for a factorable monic quadratic; then reason about the constants and check by expansion.",
+        "Graphs of functions: use horizontal and vertical projection lines to track inputs, outputs and intersections."
+      ]
+    },
+    {
+      "heading": "Differentiate support, maintain challenge",
+      "points": [
+        "Provide full models, partial prompts, blank layouts or independent tasks according to need.",
+        "Separate barriers in task initiation, motor planning, fine motor coordination and spatial organisation from conceptual understanding; do not infer a diagnosis from a difficulty.",
+        "Fade teaching prompts as learners become independent; retain necessary ongoing accommodations.",
+        "Check transfer using a fresh problem in which the student must decide which strategy to use."
+      ]
+    }
+  ],
+  "highlightPhrases": [
+    "task initiation",
+    "accessible entry points",
+    "familiar geometric constructions",
+    "spatial organisation",
+    "procedural fluency and automaticity",
+    "gradually withdrawing prompts"
+  ]
+}
