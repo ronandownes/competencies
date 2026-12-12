@@ -1,0 +1,31 @@
+{
+  "created_at": "2026-12-12",
+  "headingPrompts": true,
+  "cue": "Authentic Examination Modelling",
+  "question": "How do you prepare students to present mathematical solutions effectively in examinations?",
+  "domain": "Assessment, Reporting and Feedback",
+  "answer": [
+    "I use my own HoverCam Solo 8 visualiser to model handwritten mathematical solutions directly onto the examination paper identical to the one in front of each student. This allows me to demonstrate mathematical reasoning, notation, spatial organisation and presentation within the actual context and constraints of the examination paper. Students see precisely what to write, where to write it, how and in what sequence. I then ask them to apply that learning to a fresh question independently, so I can assess their understanding rather than their ability to copy my solution."
+  ],
+  "headings": [
+    {
+      "heading": "Authentic context",
+      "recall": "Same examination question, layout and answer space."
+    },
+    {
+      "heading": "Explicit mathematical working",
+      "recall": "Reasoning, notation, spatial organisation and presentation."
+    },
+    {
+      "heading": "Independent application",
+      "recall": "Check understanding through a fresh question, not copying."
+    }
+  ],
+  "studyHref": "https://ronandownes.github.io/competencies/#/contribution/education-care-facilities",
+  "phraseWall": [
+    "Authentic modelling of examination responses",
+    "Authentic representation of examination responses",
+    "Within the actual context and constraints of the examination paper",
+    "Independent examination performance"
+  ]
+}
