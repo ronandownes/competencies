@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-12-12",
+  "headingPrompts": true,
+  "cue": "Live Mathematical Working",
+  "cardTitle": "Live Mathematical Working",
+  "question": "How do you use educational technology to enhance teaching and learning in Mathematics?",
+  "domain": "Teaching and Learning",
+  "answer": [
+    "I use my own HoverCam Solo 8 visualiser to model handwritten mathematical solutions live, directly on an examination paper identical to the one in front of each student. Rather than relying on board-based instruction alone, I model the reasoning, notation, spatial organisation and sequence of the solution within the actual context of the question. The technology serves the pedagogy: students see how to construct their own mathematical working."
+  ],
+  "headings": [
+    {
+      "heading": "Purposeful technology",
+      "recall": "Personal HoverCam Solo 8 visualiser; the technology serves the pedagogy."
+    },
+    {
+      "heading": "Identical exam paper",
+      "recall": "Live handwriting on the same question and page layout."
+    },
+    {
+      "heading": "Explicit modelling",
+      "recall": "Reasoning, notation, spatial organisation and sequential working."
+    },
+    {
+      "heading": "Independence",
+      "recall": "Model the process, then give students the opportunity to apply it independently."
+    }
+  ],
+  "studyHref": "https://ronandownes.github.io/competencies/#/contribution/education-care-facilities",
+  "phraseWall": [
+    "Purposeful integration of educational technology",
+    "Live modelling of mathematical working",
+    "Explicit modelling of mathematical solutions",
+    "Sequential presentation of mathematical reasoning",
+    "Authentic modelling of examination responses"
+  ]
+}
