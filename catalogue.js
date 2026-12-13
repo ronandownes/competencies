@@ -46,6 +46,7 @@ const domainNames = new Map([
   ["Classroom Management and Relationships", "Classroom Management and Relationships"],
   ["Community and Wider School Contribution", "Whole-School Contribution and Leadership"],
   ["Curriculum and Planning", "Curriculum and Planning"],
+  ["Inspection", "Inspection"],
   ["Ethos and School Community", "School Ethos, Culture and Values"],
   ["Professional Responsibilities and Reflective Practice", "Professional Experience and Reflective Practice"],
   ["Safeguarding and Child Protection", "Safeguarding, Anti-Bullying and Data Protection"],
@@ -63,6 +64,7 @@ const domainShortNames = new Map([
   ["Classroom Management and Relationships", "CM"],
   ["Community and Wider School Contribution", "WS"],
   ["Curriculum and Planning", "CP"],
+  ["Inspection", "INSP"],
   ["Ethos and School Community", "ECV"],
   ["Professional Responsibilities and Reflective Practice", "PERP"],
   ["Safeguarding and Child Protection", "SG"],
@@ -78,6 +80,7 @@ const domainNavNames = new Map([
   ["Classroom Management and Relationships", "Classroom"],
   ["Community and Wider School Contribution", "Whole School"],
   ["Curriculum and Planning", "Curriculum and Planning"],
+  ["Inspection", "Inspection"],
   ["Ethos and School Community", "Ethos"],
   ["Professional Responsibilities and Reflective Practice", "Reflection"],
   ["Safeguarding and Child Protection", "Safeguarding"],
@@ -95,6 +98,7 @@ const domainSlugs = new Map([
   ["Classroom Management and Relationships", "classroom"],
   ["Community and Wider School Contribution", "contribution"],
   ["Curriculum and Planning", "planning"],
+  ["Inspection", "inspection"],
   ["Ethos and School Community", "ethos"],
   ["Professional Responsibilities and Reflective Practice", "experience"],
   ["Applications", "applications"],
@@ -282,6 +286,7 @@ function showStudyMaterial(domain, entry){
     }
     return;
   }
+  if (topic === "inspection") return;
   const matches=[
     [/reluctant/,[16,13,6,7]],
     [/voice/,[15,0,3,13,9,10]],
@@ -406,6 +411,7 @@ function updateLocationTrail() {
   putAnswerFirst(entry);
   const question = entry?.question;
   const domain = question?.domain || (view === "domains" ? selectedDomain : "");
+  inspectionReading.show(domainSlug(domain), question);
   showWordWall(domain, question);
   resources.show(domainSlug(domain), domainNavNames.get(domain) || domain, question);
   showStudyMaterial(domain,entry);
@@ -505,7 +511,11 @@ function arrangeCards() {
         ty.textContent = "TY";
         ty.title = "Transition Year · highlighted portfolio guidance";
         ty.onclick = () => { if (location.hash === ty.hash) focusTY(); };
-        heading.append(ty);
+        const inspection = document.createElement("a");
+        inspection.className = "ty-jump";
+        inspection.href = "#/inspection";
+        inspection.textContent = "Inspection";
+        heading.append(ty, inspection);
       }
 
       domainGroups.set(domain, heading);

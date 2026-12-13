@@ -6,31 +6,79 @@
   "created_at": "2026-12-10",
   "headingPrompts": true,
   "answer": [
-    "I support according to difficulty and need, not diagnosis. I review the Student Support Plan to understand the student’s goals, what’s already been tried, and what I can build on in my classroom. I speak to the SEN team and, where relevant, the SNA about what is working. I’ve worked with students with complex and severe special educational needs.",
-    "I listen to the student: what helps them take part, where do they get stuck, and what can they already do independently? I agree one practical support that removes the barrier and keeps the learning goal clear. Familiar visual constructions can provide an accessible entry point and help students get started, spatial organisation and procedural sequencing.",
-    "I check with the student whether the support helps them participate, make progress and work more independently. I keep it, adapt it or gradually reduce it according to what we find."
+    "As the Maths teacher, I’m responsible for every student’s learning. I don’t wait for specialist support to start adapting my teaching.",
+    "Before the first lesson, I review any Student Support Plan and consult the special education team. I ask the student what helps them learn and what gets in the way.",
+    "I bring my subject expertise to that planning. A student might understand slope but struggle to read the graph. I’d show them how to draw a right-angled triangle to see the rise and the run. I’d then ask them to find and explain the slope independently on a new graph.",
+    "I use that evidence to tailor interventions to the student’s needs. Where specialist support is needed, I work with the team to access it. If we’re team teaching, we agree in advance what we’ll each do and how we’ll check progress with the student."
   ],
   "headings": [
     {
       "heading": "Prepare",
-      "recall": "Review the Student Support Plan: goals, what’s been tried and what to build on; consult the SEN team and, where relevant, the SNA."
+      "recall": "Check the plan and speak to the team before the first lesson. Ask the student what helps."
     },
     {
-      "heading": "Listen",
-      "recall": "Ask the student what helps, what gets in the way and what they can already do independently."
+      "heading": "Identify",
+      "recall": "What can the student do independently? Is the difficulty with slope or with reading the graph?"
     },
     {
-      "heading": "Agree",
-      "recall": "Agree a practical support: a clear first move, familiar visual constructions, clear layout or reduced transcription; maintain the learning goal."
+      "heading": "Tailor",
+      "recall": "Model the triangle, then use a new graph to check independent reasoning."
     },
     {
       "heading": "Review",
-      "recall": "Check what helps the student take part, make progress and become more independent."
+      "recall": "Use the student’s work to agree a target and, when team teaching, plan each teacher’s role in advance."
     }
   ],
   "mediumAnswer": [
-    "I support according to difficulty and need, not diagnosis. I review the Student Support Plan to understand the student’s goals, what’s already been tried, and what I can build on in my classroom. I consult the SEN team and, if relevant, the SNA. I speak directly with the student about their strengths and what makes it easier or harder to take part. I’ve worked with students with complex and severe special educational needs.",
-    "I agree a practical support with the student. If symbolic notation is getting in the way of the maths, I might let them start with a diagram or explain their thinking aloud, then connect that reasoning to the symbols. The learning goal stays the same. I vary the visual scaffolding according to need and check independent application.",
-    "I check back discreetly: did it help the student get started, explain their reasoning or do more independently? I use what the student tells me and what their work shows to decide what to keep or change."
+    "I take responsibility for the learning and participation of every student in my Maths class. I prepare in advance, using the student’s own account, any Student Support Plan and the advice of the special education team.",
+    "I tailor interventions to the student’s strengths and priority learning needs. For instance, I might use a right-angled triangle to help a student read the rise and run on a graph. I check whether they can choose and use that strategy independently on a new graph.",
+    "I contribute my assessment of their mathematical understanding to the support plan. Where necessary, I work with the team to access specialist support and review its impact with the student."
+  ],
+  "phraseWall": [
+    "I don’t wait for specialist support to start adapting my teaching.",
+    "I bring my subject expertise and evidence from the student’s work to the planning process.",
+    "I tailor interventions to the student’s priority learning needs so they can access the curriculum and make progress.",
+    "If we’re team teaching, we agree in advance what we’ll each do and how we’ll check progress with the student.",
+    "What can the student now do independently on a new problem?"
+  ],
+  "highlightedReading": [
+    {
+      "document": "Inclusive-Education",
+      "page": 9,
+      "printed": 1,
+      "source": "NCSE · An Inclusive Education for an Inclusive Society",
+      "heading": "Foreword",
+      "shortLabel": "NCSE · p. 1 (PDF 9)",
+      "focus": "Read the third paragraph. How do you adapt your teaching now and draw on specialist support when needed?"
+    },
+    {
+      "document": "Mainstream-Support",
+      "page": 25,
+      "source": "Post-primary guidelines",
+      "heading": "Role of the Subject Teacher",
+      "focus": "Start with your responsibility for teaching, learning and assessment. What can you contribute to planning as the Maths teacher?"
+    },
+    {
+      "document": "Mainstream-Support",
+      "page": 37,
+      "source": "Post-primary guidelines",
+      "heading": "Subject Classroom Support",
+      "focus": "Look at the first response when a concern emerges and how to monitor it."
+    },
+    {
+      "document": "Continuum-of-Support",
+      "page": 9,
+      "printed": 4,
+      "source": "NEPS · Continuum of Support",
+      "heading": "Matching support to need",
+      "focus": "Consider how the extent and duration of the difficulty affect your choice of support."
+    },
+    {
+      "document": "Continuum-Resource-Pack",
+      "page": 36,
+      "source": "NEPS · Resource Pack",
+      "heading": "Interview with student",
+      "focus": "Ask what the student does well, what they find difficult and what might help."
+    }
   ]
 }

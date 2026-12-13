@@ -226,6 +226,7 @@ function makeQuestionCard(question) {
   if (opening && !question.promptOnly) displayRecallMode(panel, question.starOnly ? "star" : defaultRecallMode);
   syncQuickPractice();
   if (!opening) {
+   panel.querySelector(".cue-notes[open]")?.close();
    if (activePlayback?.questionId === question.id) pauseListening();
    closeQuestionScreen(card);
   }
@@ -276,41 +277,97 @@ function renderAnswer(container, blocks, phrases = []) {
 function setupCueNotes(panel, question) {
  const button = panel.querySelector(".notes-toggle");
  const box = panel.querySelector(".cue-notes");
- const editor = box.querySelector("textarea");
+ const editor = box.querySelector(".note-text");
  const status = box.querySelector("[role=status]");
+ const copy = box.querySelector(".copy-rewrite");
+ const fallback = box.querySelector(".manual-copy");
+ const source = box.querySelector(".note-source");
+ // Keep the original text key and format, including any notes saved before the popup.
  const key = "competencies-note-" + question.id;
- const unavailable = "Browser storage is unavailable. These notes are only available in this tab.";
+ const unavailable = "Not saved. Copy this note before leaving the page.";
+ let unsaved = false;
 
- function showStatus(message) {
-  if (status.textContent !== message) status.textContent = message;
+ function refresh() {
+  const hasText = !!editor.value.trim();
+  button.classList.toggle("has-note", hasText);
+  button.title = hasText ? "Open saved notes for this question" : "Paste a quotation or dictate a note";
+  copy.disabled = !hasText;
+  fallback.hidden = true;
+  fallback.value = "";
+  status.textContent = unsaved ? unavailable : hasText ? "Saved in this browser on this device." : "Notes save in this browser on this device.";
  }
  function loadNote() {
   try {
    const value = localStorage.getItem(key) || "";
    if (editor.value !== value) editor.value = value;
-   showStatus(value ? "Saved in this browser." : "Notes save in this browser.");
-  } catch {
-   showStatus(unavailable);
-  }
+  } catch { unsaved = true; }
+  refresh();
  }
- loadNote();
- button.addEventListener("click", () => {
-  box.hidden = !box.hidden;
-  button.setAttribute("aria-expanded", String(!box.hidden));
-  if (!box.hidden) editor.focus();
- });
- editor.addEventListener("input", () => {
+ function saveNote() {
   try {
    if (editor.value) localStorage.setItem(key, editor.value);
    else localStorage.removeItem(key);
-   showStatus(editor.value ? "Saved in this browser." : "Notes save in this browser.");
-  } catch {
-   showStatus(unavailable);
-  }
- });
+   unsaved = false;
+  } catch { unsaved = true; }
+  refresh();
+ }
+ const sources = questionReadings(question).map(ref =>
+  ref.source + " · " + ref.heading + (ref.printed ? " · p. " + ref.printed : "") + " · PDF p. " + ref.page
+ );
+ sources.push(...inspectionReading.forQuestion(question).map(ref => ref.title + " · p. " + ref.page));
+ if (!sources.length && question.sourceLabel) sources.push(question.sourceLabel);
+ for (const label of new Set(sources)) source.add(new Option(label, label));
+ source.hidden = !sources.length;
+ source.onchange = () => {
+  if (!source.value) return;
+  const pos = editor.selectionEnd;
+  const before = pos && editor.value[pos-1] !== "\n" ? "\n" : "";
+  editor.setRangeText(before + source.value + "\n", pos, pos, "end");
+  source.selectedIndex = 0;
+  editor.focus();
+  saveNote();
+ };
+ loadNote();
+ button.onclick = () => {
+  if (!unsaved) loadNote();
+  box.showModal();
+  button.setAttribute("aria-expanded", "true");
+  editor.focus();
+  editor.setSelectionRange(editor.value.length, editor.value.length);
+  editor.scrollTop = editor.scrollHeight;
+ };
+ box.querySelector(".close-notes").onclick = () => box.close();
+ box.onclose = () => {
+  button.setAttribute("aria-expanded", "false");
+  refresh();
+  if (button.isConnected && !panel.hidden) button.focus({preventScroll:true});
+ };
+ editor.oninput = saveNote;
  window.addEventListener("storage", event => {
-  if (event.key === key || event.key === null) loadNote();
+  if (event.key !== key && event.key !== null) return;
+  if (!unsaved && (!box.open || document.activeElement !== editor)) loadNote();
+  else status.textContent = "Storage changed in another tab. Copy this draft before editing further.";
  });
+ copy.onclick = async () => {
+  const brief = [
+   "Rewrite my answer for an Irish post-primary teaching interview. Integrate the relevant points from my notes in natural, concise, first-person language I can say aloud. Use Irish Inspectorate terminology where it fits. Check the original source and page before attributing a quotation. Distinguish guidance from my own experience. Keep examples anonymous. Never invent experience or results.",
+   "Give the spoken answer first, then four short recall prompts.",
+   "Competencies card · " + question.id,
+   "Question\n" + question.question,
+   "Current answer\n" + question.answer.join("\n\n"),
+   "My notes and quotations\n" + editor.value.trim()
+  ].join("\n\n");
+  try {
+   await navigator.clipboard.writeText(brief);
+   status.textContent = "Copied. Paste into ChatGPT for a rewrite." + (unsaved ? " " + unavailable : "");
+  } catch {
+   fallback.value = brief;
+   fallback.hidden = false;
+   fallback.focus();
+   fallback.select();
+   status.textContent = "Copy the selected text and paste it into ChatGPT.";
+  }
+ };
 }
 
 function emphasisePhrases(container, phrases) {
@@ -415,7 +472,7 @@ function setupExtraReading(panel,question) {
    return link;
   };
   const main=readings[0];
-  const shortcut=linkTo(main,"Read "+main.heading+" · PDF p. "+main.page);
+  const shortcut=linkTo(main,main.shortLabel || "Read "+main.heading+" · PDF p. "+main.page);
   shortcut.className="highlighted-source";
   shortcut.title=main.source+" · "+main.focus;
   panel.querySelector(".practice-modes").append(shortcut);
@@ -430,8 +487,7 @@ function setupExtraReading(panel,question) {
   references.unshift(list);
  }
  details("Further reading",references);
- const notesButton=panel.querySelector(".notes-toggle"),notes=panel.querySelector(".cue-notes");
- if(notesButton&&notes){const block=document.createElement("details");const label=document.createElement("summary");label.textContent="My notes";block.append(label,notesButton,notes);block.addEventListener("toggle",()=>{const isOpen=notesButton.getAttribute("aria-expanded")==="true";if(block.open!==isOpen)notesButton.click();});extras.append(block);}
+ inspectionReading.addShortcuts(panel.querySelector(".practice-modes"), question);
  panel.querySelector(".audio-workbench").before(extras);
 }
 
@@ -586,7 +642,7 @@ function prepareAnswer(card, question) {
    <div class="toolbar practice-modes" role="group" aria-label="Answer practice">
     <div class="mode-group step-modes" role="group" aria-label="Step-by-step practice"></div>
     <div class="mode-group reading-modes" role="group" aria-label="Reading and recall"></div>
-    <button type="button" class="notes-toggle" aria-expanded="false" aria-controls="${question.id}-notes">My notes</button>
+    <button type="button" class="notes-toggle" aria-haspopup="dialog" aria-expanded="false" aria-controls="${question.id}-notes">Notes</button>
    </div>
    <div class="blank-cue" hidden><div class="toolbar"><button type="button" class="blank-next">Show first signpost</button><button type="button" class="blank-reset" hidden>Start over</button></div><p class="blank-current" role="status" aria-live="polite" aria-atomic="true"></p></div>
    <section class="step-recall" aria-label="Step-by-step recall" hidden>
@@ -603,10 +659,22 @@ function prepareAnswer(card, question) {
     <ol class="step-list"></ol>
    </section>
    <div class="short-answer answer-text" hidden></div><div class="long-answer answer-text" hidden></div><div class="summary-answer answer-text" hidden></div>
-   <div class="cue-notes" id="${question.id}-notes" hidden>
-    <div class="notes-heading"><label for="${question.id}-note-text">My notes on <span></span></label><small role="status"></small></div>
-    <textarea id="${question.id}-note-text" rows="3" spellcheck="true"></textarea>
-   </div>
+   <dialog class="cue-notes" id="${question.id}-notes" aria-labelledby="${question.id}-notes-heading">
+    <div class="notes-heading">
+     <label id="${question.id}-notes-heading" for="${question.id}-note-text">Notes · <span></span></label>
+     <button type="button" class="close-notes">Close</button>
+    </div>
+    <p class="note-question"></p>
+    <textarea class="note-text" id="${question.id}-note-text" rows="6" autofocus spellcheck="true" placeholder="Paste a quote, type or dictate. Include the document and page."></textarea>
+    <div class="note-hint">To dictate on Windows, press <kbd>Win</kbd> + <kbd>H</kbd> in the box. Voice typing uses an online service. Leave out personal details.</div>
+    <div class="note-actions">
+     <select class="note-source" aria-label="Insert a source and page into notes"><option value="">Insert source and page…</option></select>
+     <button type="button" class="copy-rewrite">Copy for ChatGPT</button>
+    </div>
+    <textarea class="manual-copy" readonly rows="3" hidden aria-label="Rewrite request to copy"></textarea>
+    <small role="status"></small>
+    <small>Copy includes this question, answer and notes. Nothing is sent automatically.</small>
+   </dialog>
    <div class="audio-workbench" role="group" aria-label="Playback, recording and downloads" tabindex="0">
    <div class="toolbar practice-actions" role="group" aria-label="Audio and recording">
     <span class="audio-row" data-audio-kind="speech"><button type="button" data-action="listen" aria-label="Play answer" title="Play answer">Play</button><button type="button" data-action="listen-headings" aria-label="Play headings" title="Play headings">▶ ≡</button><button type="button" data-action="pause-listening" hidden>Pause</button><button type="button" data-action="continue-listening" hidden>Play</button><button type="button" data-action="stop-listening" disabled>Stop</button></span>
@@ -662,6 +730,7 @@ function prepareAnswer(card, question) {
  card.querySelector('[data-action="question-fullscreen"]').addEventListener("click", event => toggleQuestionScreen(card, event.currentTarget));
  panel.querySelector(".full-question").textContent = question.question;
  panel.querySelector(".notes-heading label span").textContent = question.cue;
+ panel.querySelector(".note-question").textContent = question.question;
  setupCueNotes(panel, question);
  const domain=document.createElement("p");domain.className="sources";domain.style.margin="0 0 12px";domain.textContent="Domain: "+(domainNames.get(question.domain)||question.domain);panel.querySelector(".question-heading").after(domain);
  const edit = panel.querySelector(".edit-card");
