@@ -203,6 +203,13 @@ layout: null
         subjects.open = false;
       });
       loadSubjects();
+      // A shared link can open Subjects above the current interview domain.
+      const here = new URL(location.href);
+      if (here.searchParams.get("subjects") === "1") {
+        subjects.open = true;
+        here.searchParams.delete("subjects");
+        history.replaceState(history.state, "", here);
+      }
     })();
   </script>
   <script src="./question-bank.js?v={{ build_version }}"></script>
