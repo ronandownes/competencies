@@ -31,9 +31,11 @@ view.querySelectorAll('.step').forEach((button,i)=>{
 });
 view.addEventListener('keydown',event=>{
   if(event.altKey||event.ctrlKey||event.metaKey) return;
-  if(event.key==='ArrowLeft'||event.key==='ArrowRight'){
+  const next=['PageDown','ArrowRight','ArrowDown'].includes(event.key);
+  const previous=['PageUp','ArrowLeft','ArrowUp'].includes(event.key);
+  if(next||previous){
     event.preventDefault();
-    showPhrase(current+(event.key==='ArrowRight'?1:-1));
+    showPhrase(current+(next?1:-1));
   }
 });
 view.addEventListener('close',()=>cards[current].focus());
