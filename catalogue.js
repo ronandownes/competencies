@@ -36,7 +36,7 @@ arrangeHeaderSettings();
 
 const domainNames = new Map([
   ["Teaching and Learning", "Teaching and Learning"],
-  ["Inclusion and Student Support", "Inclusive Education and Additional Educational Needs"],
+  ["Inclusion and Student Support", "Special Education and Additional Educational Needs"],
   ["Assessment, Reporting and Feedback", "Assessment, Reporting and Feedback"],
   ["Classroom Management and Relationships", "Classroom Management and Relationships"],
   ["Community and Wider School Contribution", "Whole-School Contribution and Leadership"],
@@ -50,7 +50,7 @@ const domainNames = new Map([
 // Compact question-card labels; retain full names for headings and breadcrumbs.
 const domainShortNames = new Map([
   ["Teaching and Learning", "TL"],
-  ["Inclusion and Student Support", "INC"],
+  ["Inclusion and Student Support", "SE"],
   ["Assessment, Reporting and Feedback", "ASS"],
   ["Classroom Management and Relationships", "CM"],
   ["Community and Wider School Contribution", "WS"],
@@ -64,7 +64,7 @@ const domainShortNames = new Map([
 // Navigation labels are independent of the question-card abbreviations.
 const domainNavNames = new Map([
   ["Teaching and Learning", "Teaching"],
-  ["Inclusion and Student Support", "Inclusion"],
+  ["Inclusion and Student Support", "Special"],
   ["Assessment, Reporting and Feedback", "Assessment"],
   ["Classroom Management and Relationships", "Classroom"],
   ["Community and Wider School Contribution", "Whole School"],
