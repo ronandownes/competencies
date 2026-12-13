@@ -350,7 +350,7 @@ function setupCueNotes(panel, question) {
  });
  copy.onclick = async () => {
   const brief = [
-   "Rewrite my answer for an Irish post-primary teaching interview. Integrate the relevant points from my notes in natural, concise, first-person language I can say aloud. Use Irish Inspectorate terminology where it fits. Check the original source and page before attributing a quotation. Distinguish guidance from my own experience. Keep examples anonymous. Never invent experience or results.",
+   "Rewrite my answer in the first person for an Irish post-primary interview panel. Use the concise professional register of an experienced teacher speaking to principals. Lead with my professional judgement. Use precise educational terms, including Inspectorate terminology where relevant, and omit explanations the panel already understands. Integrate my notes naturally. Retain one concrete example and its observed outcome where available. Check the original source and page before attributing a quotation. Distinguish guidance from my own experience. Keep examples anonymous. Never invent experience or results.",
    "Give the spoken answer first, then four short recall prompts.",
    "Competencies card · " + question.id,
    "Question\n" + question.question,
