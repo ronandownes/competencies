@@ -379,3 +379,20 @@ body.audio-dock-open footer{padding-bottom:65px}
 
 .structured-answer section.answer-definition{border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:.5rem;padding:.7rem 1rem;margin-bottom:1em}
 .structured-answer section.answer-definition p{margin:0}
+
+@media screen {
+  #question-area > .answer-takeaways {grid-column:1/-1;background:var(--paper);min-width:0;overflow-wrap:anywhere}
+  #question-area .question-toggle[aria-expanded=false] .question-title {font-size:15px;font-weight:600}
+  #question-area .question-toggle[aria-expanded=false] .chevron,
+  #question-area .answer-sheet .sheet-kicker,
+  #question-area .answer-sheet .sheet-title {display:none}
+  #question-area .answer-sheet {padding-block:6px;margin-block:6px}
+  #question-area .answer-sheet .sheet-cues {margin-bottom:10px}
+  #question-area .question-toggle[aria-expanded=true] .question-title {font:700 1.55rem/1.15 Georgia,serif}
+  #question-area .answer {padding-block:8px}
+  #question-area .practice-modes {margin-block:6px}
+}
+@media screen and (max-width:760px), screen and (max-height:540px) {
+  html:has(#question-area .question-toggle[aria-expanded=true]) {scroll-padding-top:6px}
+  body:has(#question-area .question-toggle[aria-expanded=true]) #lookup-bar {position:static}
+}
