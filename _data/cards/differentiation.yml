@@ -7,7 +7,7 @@ answer:
   - "I vary the task, the level of support, the pace and the questions I ask, guided by formative assessment. I plan for different learning styles by giving students opportunities to visualise, discuss and express the same idea algebraically."
   - "I plan for the use of higher-order learning skills in my teaching. In coordinate geometry, I might model how to draw a triangle to show rise and run, then ask why two different triangles on the same straight line give the same gradient."
   - "I set high expectations for exceptionally able students. Once they demonstrate mastery, I compact routine practice and ask them to justify the result for any non-vertical line using similar triangles."
-  - "I set challenging homework for exceptionally able students. For example, can two distinct lines have the same gradient and share a point? Justify your answer."
+  - "I differentiate homework by varying the support and the level of challenge. I want every student to experience success and enjoy the satisfaction of solving a problem that stretches them."
 headings:
   - heading: "Learning intentions"
     recall: "Translate curriculum outcomes into accessible language."
@@ -22,14 +22,15 @@ headings:
   - heading: "High expectations for exceptionally able students"
     recall: "Compact routine practice and ask for a general proof."
   - heading: "Differentiated homework"
-    recall: "Set challenging homework that requires independent reasoning and justification."
+    recall: "One learning intention. Vary support and challenge so every student can succeed."
   - heading: "Transfer"
     recall: "Assess independent application in an unfamiliar context."
 mediumAnswer:
   - "I regard a learning intention as a commitment to students about what they will be able to do. I explain it in accessible language and revisit it during the lesson. My tone conveys high expectations and confidence in their ability."
   - "I vary the scaffolding. An auxiliary triangle clarifies gradient. Arcs make distribution visible in algebra. I explicitly teach the visual cues for classroom routines and adjust the balance of symbols and text."
   - "I plan for higher-order learning by asking students to compare two gradient triangles on the same line and explain why the ratios agree. Where exceptionally able students have demonstrated mastery, I compact routine work and move directly to generalisation and proof."
-  - "I assign differentiated homework discreetly through digital platforms. For exceptionally able students, I set unfamiliar problems that require a proof or a counterexample. Formative assessment indicates when to withdraw a prompt, retain an accommodation or extend the challenge. Many strategies that support students with dyslexia benefit the whole class."
+  - "I use formative assessment to differentiate homework discreetly through the school’s digital platform. The learning intention is common. I vary the scaffolding and the level of mathematical challenge."
+  - "For example, students who need support use a diagram with the gradient triangle already drawn, then construct one independently. Students ready for greater challenge choose two points of their own on the line and prove why their choice makes no difference to the gradient. I want each student to experience success and take pleasure in working something out independently."
 longAnswer:
   - heading: "Planning for differentiation"
     points:
@@ -38,6 +39,14 @@ longAnswer:
       - "Teachers consider and plan for different learning styles."
       - "Teachers set high expectations for the exceptionally able students."
       - "Teachers set homework which is challenging for the exceptionally able student."
+
+  - heading: "How do you differentiate homework?"
+    points:
+      - "I use a brief end-of-lesson task to decide who needs a prompt and who is ready for an unfamiliar problem. I assign the work discreetly and review those decisions as students progress."
+      - "The common learning intention is to explain gradient as a constant rate of change. Everyone works from the same graph of a sloping straight line."
+      - "For students who need support, I draw the first gradient triangle and label the rise and run. They calculate the gradient, then draw a second triangle independently and compare their results."
+      - "For students ready for greater challenge, I ask them to try to find two pairs of points that give different gradients. Can they convince a sceptical classmate that the search is impossible? They choose how to present their proof."
+      - "The next day, I ask everyone to explain why a larger triangle gives the same gradient. Their explanations tell me which prompts I can withdraw and where further challenge is appropriate."
 
   - heading: "Follow-up: differentiation in mathematics"
     points:
