@@ -36,7 +36,7 @@ arrangeHeaderSettings();
 
 const domainNames = new Map([
   ["Teaching and Learning", "Teaching and Learning"],
-  ["Inclusion and Student Support", "Special Education and Additional Educational Needs"],
+  ["Inclusion and Student Support", "Support"],
   ["Autism", "Autism"],
   ["Assessment, Reporting and Feedback", "Assessment, Reporting and Feedback"],
   ["Classroom Management and Relationships", "Classroom Management and Relationships"],
@@ -51,7 +51,7 @@ const domainNames = new Map([
 // Compact question-card labels; retain full names for headings and breadcrumbs.
 const domainShortNames = new Map([
   ["Teaching and Learning", "TL"],
-  ["Inclusion and Student Support", "SE"],
+  ["Inclusion and Student Support", "SUP"],
   ["Autism", "AUT"],
   ["Assessment, Reporting and Feedback", "ASS"],
   ["Classroom Management and Relationships", "CM"],
@@ -66,7 +66,7 @@ const domainShortNames = new Map([
 // Navigation labels are independent of the question-card abbreviations.
 const domainNavNames = new Map([
   ["Teaching and Learning", "Teaching"],
-  ["Inclusion and Student Support", "Special"],
+  ["Inclusion and Student Support", "Support"],
   ["Autism", "Autism"],
   ["Assessment, Reporting and Feedback", "Assessment"],
   ["Classroom Management and Relationships", "Classroom"],
@@ -200,9 +200,39 @@ function putAnswerFirst(entry) {
   revealAnswer(card);
 }
 
+const wordWall = document.getElementById("domain-word-wall");
+function showWordWall(domain) {
+  const topic = domainSlug(domain);
+  if (wordWall.dataset.topic === topic) return;
+  wordWall.dataset.topic = topic;
+  const terms = domainWordWalls[topic];
+  wordWall.hidden = !terms;
+  if (!terms) return;
+
+  wordWall.querySelector("#wall-heading span").textContent = domainNavNames.get(domain) || domain;
+  wordWall.querySelector("#support-quote").hidden = topic !== "inclusion";
+  const group = wordWall.querySelector(".wall-terms");
+  const prompt = wordWall.querySelector(".wall-prompt");
+  group.replaceChildren();
+  function selectTerm(button, phrase) {
+    for (const term of group.children) term.setAttribute("aria-pressed", String(term === button));
+    prompt.textContent = phrase;
+  }
+  for (const [term, phrase] of Object.entries(terms)) {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.textContent = term;
+    button.setAttribute("aria-controls", prompt.id);
+    button.addEventListener("click", () => selectTerm(button, phrase));
+    group.append(button);
+    if (group.childElementCount === 1) selectTerm(button, phrase);
+    else button.setAttribute("aria-pressed", "false");
+  }
+}
+
 const study = document.createElement("section");
 study.className="domain-study";
-area.after(study);
+wordWall.after(study);
 const documentsByTopic = {
  inclusion:[0,9,3,1,6,10,2,12,16,13],
  autism:[11,2,13], assessment:[14,8,0,9], teaching:[16,15,7,12,5,10],
@@ -231,7 +261,8 @@ function showStudyMaterial(domain, entry){
   const link=(parent,url,name)=>{
     const a=document.createElement("a");a.href=url;a.textContent=name;parent.append(a);
   };
-  link(links,"./phrase-wall.html"+(["inclusion","assessment"].includes(topic)?"#assessment":""),"Phrase Wall");
+  const phraseSection = {inclusion: "#support", assessment: "#assessment"}[topic] || "";
+  link(links,"./phrase-wall.html"+phraseSection,"Phrase Wall");
   link(links,"./cpd.html","CPD notes");
   link(links,"./cpd.html#glossary","Glossary");
   if(topic==="assessment")link(links,"./assessment-resources.html","Official assessment resources");
@@ -351,6 +382,7 @@ function updateLocationTrail() {
   putAnswerFirst(entry);
   const question = view === "posts" ? null : entry?.question;
   const domain = question?.domain || (view === "domains" ? selectedDomain : "");
+  showWordWall(domain);
   showStudyMaterial(domain,entry);
   const sectionName = domainNames.get(domain) || domain || (view === "posts" ? "Posts" : view === "cues" ? "Cues" : "Domains");
   const cardName = question?.cardTitle || question?.cue;
@@ -503,6 +535,7 @@ function openLinkedQuestion() {
   try {
     section = decodeURIComponent(path[0] || "");
     if (section === "practice") section = "experience";
+    if (section === "support") section = "inclusion";
     if (section === "inclusion" && path[1] === "autism") { section = "autism"; path.shift(); }
     id = decodeURIComponent(path.length ? path[1] || "" : hash.slice(1));
   } catch {

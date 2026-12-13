@@ -1,0 +1,89 @@
+# Keys match the permanent domain routes in catalogue.js. The first term opens by default.
+teaching:
+  First move: "With a graph, I might ask, ‘Which two points can you read accurately?’ That gives everyone a way in."
+  Modelling: "I work on the same exam paper the students have and talk through what I write, where I put it and why."
+  Visual scaffolding: "I draw a right-angled triangle on the line so students can see the rise and the run."
+  Fading the scaffold: "Next time, I leave the triangle out and see who can draw it independently."
+  Mathematical reasoning: "I ask, ‘How do you know?’ Then I give the student time to explain."
+  Transfer: "Can the student use the same idea when the question looks different?"
+
+inclusion:
+  Continuum of Support: "I match the support to the student’s needs and review it as those needs change."
+  Severity: "From mild to severe. How much does the difficulty affect this student’s learning or participation?"
+  Duration: "From transient to long term. A difficulty can be temporary and still have a considerable impact."
+  AEN: "Additional educational needs. I ask the student what helps them learn and what gets in the way."
+  Support for All: "Clear instructions and a worked example can help the whole class get started."
+  School Support: "For some students, I agree a specific target with the student and the support team and check progress against it."
+  School Support Plus: "A few students need more intensive, individualised support, planned and reviewed with the people involved."
+  Student Support File: "I check the agreed targets, use the strategies in my lessons and bring examples of the student’s work to the review."
+
+autism:
+  Predictability: "I make the sequence of the lesson clear and give advance notice of a change where I can."
+  Sensory environment: "I ask the student whether noise, lighting or where they sit makes it harder to concentrate."
+  Processing time: "I give a clear instruction and allow time for a response before I rephrase it."
+  Student preference: "I ask the student privately how they prefer to ask for help."
+  Transitions: "Before group work ends, I explain what to finish, what to put away and what comes next."
+  Strengths: "I find out what the student enjoys and where they already feel confident."
+
+assessment:
+  Diagnostic assessment: "Before adding fractions, I check whether students can recognise equivalent fractions."
+  Hinge question: "I ask everyone to choose the fraction equivalent to two thirds. Their answers tell me whether to move on."
+  Success criteria: "For a straight-line graph, students check the scale, the labels and the plotted points."
+  Formative feedback: "I point to the first step that needs attention and give the student time to try it again."
+  Independent application: "I change the numbers and check whether the student can solve the problem without a prompt."
+  Reporting: "I give one specific example of progress and identify the next step."
+
+classroom:
+  Positive atmosphere: "I learn students’ names and start with a task that gives everyone a chance to succeed."
+  Routines: "I teach the entry routine and practise it until students can settle and start independently."
+  Expectations: "I describe what I want to see and hear during paired work."
+  Low-key intervention: "A quiet word beside the desk can help a student refocus while the class keeps working."
+  Co-regulation: "I keep my voice calm and give the student time and space to settle."
+  Follow-through: "I follow the school’s code of behaviour and check in with the student afterwards."
+
+contribution:
+  Collaboration: "I bring a sample of student work to a department meeting so we can compare approaches."
+  Shared resources: "A worked solution is more useful to colleagues when it also flags where students tend to get stuck."
+  Student voice: "I ask students what would make it easier for them to take part in an activity."
+  Leadership: "What did I organise, who did I involve and what changed for students?"
+  Community links: "A visit to a university can help students see where the mathematics they study is used."
+  Evaluation: "I ask who took part, who missed out and what we could change next time."
+
+planning:
+  Learning outcome: "I start with what students should be able to do and decide what evidence I’ll look for."
+  Prior knowledge: "Before teaching gradient, I check that students can read coordinates and work with negative numbers."
+  Learning intention: "Today we’re learning to find the gradient of a line from two points."
+  Sequencing: "I start with a line on a grid, draw the triangle and then connect it to the formula."
+  Differentiation: "Some students use a partly drawn triangle. Others explain why different triangles give the same gradient."
+  Review: "I use the final question to decide where the next lesson should begin."
+
+ethos:
+  Belonging: "I notice who has yet to contribute and offer a way to take part without putting them on the spot."
+  Respect: "I listen to the reasoning behind an incorrect answer and build on the part that makes sense."
+  Fairness: "I keep expectations clear and consider what support each student needs to meet them."
+  Care: "If I notice a change in a student’s participation, I find a quiet opportunity to check in."
+  Partnership: "I ask parents what they have noticed and agree a practical next step with them."
+  School values: "Which school value can I illustrate with a decision I made in the classroom?"
+
+experience:
+  Evidence of learning: "I judge my teaching by what students can explain and do independently."
+  Student voice: "I ask, ‘At what point did you get stuck?’ That often tells me where my explanation needs work."
+  Reflection: "What did I expect students to learn, and what did their work actually show?"
+  Adaptation: "If students can calculate a gradient but cannot explain its sign, I go back to the graph."
+  Collegiality: "I ask a colleague how they teach the same idea and compare examples of student work."
+  Impact: "I give a fresh question later to see whether the change helped and the learning lasted."
+
+safeguarding:
+  Duty of care: "What change did I notice in the student, and how did I respond?"
+  Listening: "How would I give the student time to speak in their own words?"
+  Factual record: "Can I distinguish what I observed, what was said to me and my own interpretation?"
+  Reporting: "Which school procedure applies, and who needs to know?"
+  Confidentiality: "What information is necessary, and who needs it to support the student?"
+  Follow-up: "How would I check discreetly whether the student feels safe and supported?"
+
+applications:
+  Suitability: "Which requirement in the advert can I match to a specific example from my teaching?"
+  Experience: "Which class did I teach, what did I do and what changed for the students?"
+  Contribution: "What could I contribute to this school beyond my own timetable?"
+  Evidence: "Which piece of student work or feedback would support the point I’m making?"
+  Reflection: "What did I learn from that experience, and what would I do differently now?"
