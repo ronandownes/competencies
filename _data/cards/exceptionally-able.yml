@@ -1,0 +1,128 @@
+{
+  "cue": "Exceptionality",
+  "cardTitle": "Exceptionally Able",
+  "question": "How do you identify and support exceptionally able students in mathematics?",
+  "domain": "Inclusion and Student Support",
+  "created_at": "2026-12-13",
+  "headingPrompts": true,
+  "answer": [
+    "Intellectual challenge is a form of support. I use diagnostic assessment to establish prior knowledge and to identify exceptional mathematical reasoning. A mark of 98% tells me how well a student met the demands of that test. How much further could they go?",
+    "I give the whole class a problem with a high ceiling. I look for the student who spots a pattern, challenges a conjecture or proves a general result. Speed of completion is a poor proxy for mathematical ability.",
+    "I compare individual work with classroom observations and the perspectives of the student, parents and colleagues. I use that evidence to plan enrichment and extension, then review how independently the student can apply the idea in an unfamiliar context."
+  ],
+  "headings": [
+    {
+      "heading": "Diagnostic assessment",
+      "recall": "What does this assessment leave unexplored?"
+    },
+    {
+      "heading": "Mathematical reasoning",
+      "recall": "Who conjectures, generalises or proves?"
+    },
+    {
+      "heading": "Individual evidence",
+      "recall": "What can each student explain independently?"
+    },
+    {
+      "heading": "Plan and review",
+      "recall": "What challenge should follow, and how will I know it worked?"
+    }
+  ],
+  "star": [
+    {
+      "heading": "Situation",
+      "recall": "At Presentation Secondary School, Thurles, I worked with mathematics colleagues across several year groups."
+    },
+    {
+      "heading": "Task",
+      "recall": "Our task was to organise rich mathematical investigations for students at different stages of their learning."
+    },
+    {
+      "heading": "Action",
+      "recall": "We organised group investigations. Students explored which rectangle with a perimeter of 24 cm has the greatest area and which lockers remain open after successive rounds of opening and closing."
+    },
+    {
+      "heading": "Result",
+      "recall": "The same two investigations gave students across year groups a common starting point. A group solution, however, tells me only so much about each student’s reasoning."
+    },
+    {
+      "heading": "Reflection",
+      "recall": "I would give everyone individual thinking time before discussion and finish with an individual question. For example, why does locker 36 stay open while locker 35 closes? That would help me identify whose reasoning needs further challenge."
+    }
+  ],
+  "mediumAnswer": [
+    "Inclusion requires appropriate intellectual challenge across the full range of ability. I make rich tasks available from the outset. If I reserve them for early finishers, whose mathematical ability might I overlook?",
+    "At Presentation Secondary School, Thurles, I worked with colleagues to organise group investigations across year groups. The rectangle and locker problems allow a student to move from trying examples to constructing a proof.",
+    "My next step would be to ask every student to record a conjecture privately, compare approaches in groups and justify a fresh case independently. I would compare that evidence with the student’s previous work and consult the student, family and colleagues.",
+    "As a department, I would start by auditing one unit per year group for access to enrichment, extension and higher-order thinking. We could then review samples of individual reasoning and agree the next change to our schemes of work."
+  ],
+  "longAnswer": [
+    {
+      "heading": "Two tasks that reveal mathematical thinking",
+      "points": [
+        "With a perimeter of 24 cm, the sides can be written as 6 + x and 6 − x, where |x| < 6. The area is (36 − x²) cm². Why must the square maximise the area? Can you prove it for any fixed perimeter?",
+        "Start with 100 closed lockers. On pass n, reverse the state of every nth locker. Each locker changes state once per positive divisor. Factor pairs account for an even number of changes except for a square, where the square root is counted once. Ten lockers stay open. How many would remain open out of 250?"
+      ]
+    },
+    {
+      "heading": "Who is doing the thinking?",
+      "points": [
+        "Invite each student to sketch a first idea. Listen for who proposes a conjecture, tests it, finds a counterexample or revises an argument. Ask a different student to explain the group’s reasoning.",
+        "Check individual transfer. Locker 35 has four positive divisors and locker 36 has nine. Ask for an explanation without simulating the passes. Then ask for the general rule."
+      ]
+    },
+    {
+      "heading": "Identification is ongoing",
+      "points": [
+        "Use a dated record of the task, the student’s actual reasoning and the next question. The Nebraska Starry Night sheet illustrates observation over time. For post-primary mathematics, focus on the subject-specific criteria on printed page 24.",
+        "Ask privately which contribution changed a student’s thinking and why. A prediction about the highest mark is weak evidence of exceptional reasoning.",
+        "Ask the student what they would like to explore. In a boarding school, invite families to draw on conversations, weekends and holidays. Discuss evidence with colleagues and the student support team, and agree when to review provision."
+      ]
+    }
+  ],
+  "phraseWall": [
+    "Intellectual challenge is a form of support.",
+    "Speed of completion is a poor proxy for mathematical ability.",
+    "If I reserve the most challenging tasks for early finishers, whose ability might I overlook?",
+    "What can each student justify independently?",
+    "Identification is ongoing and informs the next learning opportunity."
+  ],
+  "highlightedReading": [
+    {
+      "document": "Exceptionally-Able",
+      "page": 25,
+      "printed": 23,
+      "source": "NCCA / CCEA",
+      "heading": "Subject-specific identification",
+      "focus": "Read the two highlights, then turn the page for the mathematics checklist."
+    },
+    {
+      "document": "Exceptionally-Able",
+      "page": 19,
+      "printed": 17,
+      "source": "NCCA / CCEA",
+      "heading": "Teacher observation",
+      "focus": "The next two pages show the Nebraska Starry Night record sheet."
+    },
+    {
+      "document": "Exceptionally-Able",
+      "page": 40,
+      "printed": 38,
+      "source": "NCCA / CCEA",
+      "heading": "Planning provision",
+      "focus": "How will the next task change in light of what you observed?"
+    },
+    {
+      "document": "Exceptionally-Able",
+      "page": 65,
+      "printed": 63,
+      "source": "NCCA / CCEA",
+      "heading": "Differentiation by support",
+      "focus": "Consider how a question can extend a student’s reasoning."
+    }
+  ],
+  "sourceHref": "https://ronandownes.github.io/competencies/reading/Exceptionally-Able-Highlighted-V2.pdf#page=26",
+  "sourceLabel": "Mathematics checklist · p. 24",
+  "resourceHref": "https://ronandownes.github.io/competencies/reading/Exceptionally-Able-Highlighted-V2.pdf#page=20",
+  "resourceLabel": "Nebraska Starry Night · pp. 18–19"
+}
