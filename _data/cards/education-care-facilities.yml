@@ -27,7 +27,7 @@
     },
     {
       "heading": "Independent performance",
-      "recall": "Support a clear first move and independence by modelling within the constraints of the actual answer space."
+      "recall": "Model a clear first move in the actual answer space so students can start independently."
     }
   ],
   "mediumAnswer": [
@@ -47,7 +47,7 @@
       "heading": "Authentic modelling of examination responses",
       "paragraphs": [
         "The visualiser lets me model the physical process of producing a well-structured handwritten mathematical solution on a horizontal page, directly on the same examination paper as the students have. It is not simply a way of projecting mathematics onto a screen. Students see what to write, where to write it, how to write it and in what sequence, within the actual space provided. Unlike board-based instruction alone, the model preserves the examination question, page layout and constraints.",
-        "The pedagogical purpose is to help students get started, visual scaffolding, spatial organisation, procedural sequencing, correct notation and independent examination performance. These are intended benefits, not claims of measured improvement."
+        "The visual scaffolding is designed to help students get started, organise their work, sequence their steps and use correct notation so they can work independently in examinations. These are intended benefits, not claims of measured improvement."
       ]
     },
     {
