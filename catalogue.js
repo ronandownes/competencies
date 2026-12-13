@@ -172,6 +172,8 @@ const documentsByTopic = {
  autism:[11,2,13], assessment:[14,8,0,9], teaching:[7,12,5,10],
  classroom:[13,3], planning:[4,7,5], contribution:[10,3], experience:[13,9], ethos:[10], safeguarding:[]
 };
+let coverSize=112;
+const markedPages=[[1, 2, 3, 4, 5], [2, 4, 5, 6, 7, 9, 10, 12, 13, 15, 22, 23, 34, 35, 36, 39, 40, 41, 42, 43, 45, 46, 47, 56, 58, 60, 61, 62, 64, 65], [4, 5, 6, 7, 8, 10, 11, 12, 14, 15, 16, 17, 18, 19], [6, 9, 11, 12, 13, 14, 15, 16, 17, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 32, 33, 34, 37, 38, 39, 40, 45, 46, 47, 48, 49, 50, 51, 57, 58, 59, 60, 62, 64, 65, 66, 72, 76, 79, 80], [6, 7, 8, 9, 12, 13, 15, 26, 30, 32, 33, 35, 37, 38, 40, 42, 43, 44, 46, 48, 50, 51, 53, 56, 57, 58, 60, 61, 62, 64, 68, 72, 73, 79, 80, 83, 87, 89, 91], [7, 8, 9, 10, 11, 13, 14, 15, 17, 18, 19, 25, 40, 42, 43, 48, 54, 57, 59, 61, 62, 64, 65, 66, 68, 69, 70, 71, 75, 80, 82, 85, 86, 93, 94, 96, 99, 101, 105, 113, 114, 115, 117, 118, 124, 127, 128, 134], [4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 50, 51, 56, 57, 58, 59], [4, 7, 12, 13, 15, 16, 17, 18, 19, 20, 21, 22, 24, 25, 26, 28, 30, 31, 35, 36, 38, 39, 40, 42, 43, 45, 46, 47, 48, 49, 52, 55, 56, 57, 58, 59, 60, 62, 64, 65, 66, 69, 70, 75], [2, 5, 8, 20, 21, 24, 26, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 40, 41, 44, 47, 50, 51, 52, 53, 54, 55, 57, 59, 60, 61, 62, 63, 64, 65, 66, 70, 73, 74, 80, 86, 88, 89, 90], [2, 3, 4, 5, 6, 7, 8], [9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 28, 29, 30, 31, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 72, 73, 74, 75, 78, 79, 80, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 97, 98, 99, 100, 101, 102, 103, 106, 107, 108, 109, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 141, 142], [3, 4, 5, 6, 11, 12, 13, 15, 16, 17, 19, 20, 21, 22, 23, 24, 26, 28, 29, 30, 31, 32, 33, 34, 35, 39, 40, 41, 42, 43, 44, 45, 46, 47, 49, 50, 52, 53, 54, 55, 56, 57, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 76, 77, 78, 79, 81, 82, 84, 85, 86, 87, 88, 89, 90, 91, 94, 95, 96, 98, 99, 101, 102, 103, 104, 105, 106, 107, 109, 110, 112, 113, 114, 115, 116, 117, 118, 119, 120, 122, 125, 126, 127, 128, 129, 130, 132, 133, 135, 136, 137, 138, 140, 141, 142, 143, 144, 146, 147, 148, 149, 150, 151, 152, 154, 155, 156, 159, 160, 161, 162, 163, 164, 165, 167, 172, 173, 174, 175, 179, 180, 181, 182, 183, 187, 188, 190, 191, 192, 193, 194, 195, 197, 198, 199, 200, 201, 203, 204, 205, 206, 207, 208, 209, 211, 212, 213, 216, 217, 218, 220, 223, 224, 225, 228, 232, 233, 234, 236, 238, 242, 243, 246, 248], [2, 4, 5, 7, 11, 14, 16, 17, 18, 20, 21, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 36, 37, 38, 39, 40, 41, 42, 45, 46, 48, 49, 50, 51, 54, 55, 59, 61, 62, 63, 66, 67, 68, 69, 70, 71, 72, 73, 74, 79, 80, 81, 82, 86, 95, 98, 104, 105, 106, 107, 109, 111, 114, 115, 116, 117, 118, 119, 120, 121, 124, 127, 128, 129, 131, 134, 135, 137, 138, 140, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 156], [4, 9, 10, 11, 12, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 29, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41, 42, 43, 44, 46, 47, 48, 56, 58, 60, 61, 62, 63, 64, 65, 67, 68, 69, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 84, 85, 86, 87, 88, 90, 91], [7, 9, 10, 14, 20, 23, 30, 32, 33, 35, 38, 54, 60, 63, 68, 70, 73, 75, 79, 80, 82, 83, 84, 85, 95, 101, 103, 104, 105, 107, 108, 112, 114, 115, 117, 118, 119, 120, 121, 125, 126, 127, 128, 129, 130, 135, 136, 137, 138, 140, 147, 148, 149, 150, 151, 152, 153, 154, 155, 157, 158, 159, 160]];
 const studyFiles=["Student-Support-File-Highlighted-V2.pdf","Continuum-Resource-Pack-Highlighted-V2.pdf","Special-Classes-Highlighted-V2.pdf","Continuum-of-Support-Highlighted-V2.pdf","L2LP-Highlighted-V2.pdf","Exceptionally-Able-Highlighted-V2.pdf","Mainstream-Support-Highlighted-V2.pdf","Numeracy-Highlighted-V2.pdf","PPAD-E-Highlighted-V2.pdf","Support-File-Review-Highlighted-V2.pdf","Inclusive-Education-Highlighted-V2.pdf","Autism-Highlighted-V2.pdf","Struggling-Readers-Highlighted-V2.pdf","Relate-Highlighted-V2.pdf","CAT4-Highlighted-V2.pdf"];
 function showStudyMaterial(domain, entry){
   study.replaceChildren();
@@ -194,16 +196,51 @@ function showStudyMaterial(domain, entry){
   link(links,"./cpd.html#glossary","Glossary");
   if(topic==="assessment")link(links,"./assessment-resources.html","Official assessment resources");
   study.append(links);
-  const ids=documentsByTopic[topic] || studyFiles.map((_,i)=>i);
-  if(ids.length){
-    const h=document.createElement("h3");h.textContent="Highlighted PDFs";
-    const grid=document.createElement("div");grid.className="study-files";
-    for(const i of ids){
-      const f=studyFiles[i];
-      link(grid,"./reading/"+f,f.replace("-Highlighted-V2.pdf","").replace("PPAD-E","PPAD‑E").replaceAll("-"," "));
-    }
-    study.append(h,grid);
+  const first=documentsByTopic[topic] || [];
+  const ids=[...new Set([...first,3,1,6,0,9,10,2,11,4,5,12,7,8,14,13])];
+  const bar=document.createElement("div");
+  bar.className="cover-tools";
+  bar.innerHTML='<strong>Highlighted PDFs</strong><button type="button" aria-label="Smaller covers">−</button><button type="button" aria-label="Larger covers">+</button>';
+  const grid=document.createElement("div");
+  grid.className="cover-grid";
+  const size=delta=>{
+    coverSize=Math.min(240,Math.max(64,coverSize+delta));
+    grid.style.setProperty("--cover",coverSize+"px");
+    bar.children[1].disabled=coverSize===64;
+    bar.children[2].disabled=coverSize===240;
+  };
+  bar.children[1].onclick=()=>size(-16);
+  bar.children[2].onclick=()=>size(16);
+  size(0);
+  const picker=document.createElement("details");
+  picker.innerHTML='<summary>Jump to a highlighted page</summary><select aria-label="Document"></select> <select aria-label="Highlighted page"></select> <a target="_blank" rel="noopener">Open PDF ↗</a>';
+  const [book,page]=picker.querySelectorAll("select");
+  const url=(i,p)=>"./reading/"+studyFiles[i]+"#page="+p;
+  for(const i of ids){
+    const name=studyFiles[i].split("-Highlighted")[0].replace("PPAD-E","PPAD‑E").replaceAll("-"," ");
+    book.add(new Option(name,i));
+    const a=document.createElement("a");
+    a.href=url(i,markedPages[i][0]);
+    a.target="_blank";a.rel="noopener";
+    a.title=name;
+    a.setAttribute("aria-label",name+" — first highlight, page "+markedPages[i][0]);
+    const cover=document.createElement("span");
+    cover.style.backgroundPosition=(i%5*25)+"% "+Math.floor(i/5)*50+"%";
+    a.append(cover);
+    const align=()=>{
+      const r=a.getBoundingClientRect();
+      cover.style.transformOrigin=(r.left<r.width?"left":innerWidth-r.right<r.width?"right":"center")+" "+(innerHeight-r.bottom<r.height?"bottom":"center");
+    };
+    a.onmouseenter=a.onfocus=align;
+    grid.append(a);
   }
+  page.onchange=()=>picker.querySelector("a").href=url(book.value,page.value);
+  book.onchange=()=>{
+    page.replaceChildren(...markedPages[book.value].map(p=>new Option("Page "+p,p)));
+    page.onchange();
+  };
+  book.onchange();
+  study.append(bar,grid,picker);
 }
 function updateLocationTrail() {
   const trail = document.getElementById("location-trail");
