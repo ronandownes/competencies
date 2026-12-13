@@ -128,7 +128,7 @@ let openCardPosition = null;
 function restoreCardPosition() {
   if (!openCardPosition) return;
   const {card, marker, notes} = openCardPosition;
-  if (notes) card.querySelector(".answer").append(notes);
+  for(const [node,place] of openCardPosition.reading) place.replaceWith(node);
   const focused = card.contains(document.activeElement) ? document.activeElement : null;
   if (marker.parentNode === area) marker.replaceWith(card);
   focused?.focus({preventScroll: true});
@@ -154,19 +154,64 @@ function putAnswerFirst(entry) {
   card.before(marker);
   if (heading) heading.after(card);
   else area.prepend(card);
-  const notes = card.querySelector(".answer-takeaways");
-  if (notes) area.append(notes);
-  openCardPosition = {card, marker, notes};
+  const reading = [...card.querySelectorAll(".answer-takeaways,.extra-reading")].map(node=>{
+    const place=document.createComment("study material");
+    node.before(place);
+    return [node,place];
+  });
+  openCardPosition = {card,marker,reading};
   focused?.focus({preventScroll: true});
   revealAnswer(card);
 }
 
+const study = document.createElement("section");
+study.className="domain-study";
+area.after(study);
+const documentsByTopic = {
+ inclusion:[3,1,6,0,9,10,2,12,8,5,4,7,13,14,11],
+ autism:[11,2,13], assessment:[14,8,0,9], teaching:[7,12,5,10],
+ classroom:[13,3], planning:[4,7,5], contribution:[10,3], experience:[13,9], ethos:[10], safeguarding:[]
+};
+const studyFiles=["Student-Support-File-Highlighted-V2.pdf","Continuum-Resource-Pack-Highlighted-V2.pdf","Special-Classes-Highlighted-V2.pdf","Continuum-of-Support-Highlighted-V2.pdf","L2LP-Highlighted-V2.pdf","Exceptionally-Able-Highlighted-V2.pdf","Mainstream-Support-Highlighted-V2.pdf","Numeracy-Highlighted-V2.pdf","PPAD-E-Highlighted-V2.pdf","Support-File-Review-Highlighted-V2.pdf","Inclusive-Education-Highlighted-V2.pdf","Autism-Highlighted-V2.pdf","Struggling-Readers-Highlighted-V2.pdf","Relate-Highlighted-V2.pdf","CAT4-Highlighted-V2.pdf"];
+function showStudyMaterial(domain, entry){
+  study.replaceChildren();
+  study.hidden=area.hidden || (!domain && view!=="cues");
+  if(study.hidden)return;
+  const topic=domainSlug(domain);
+  const title=document.createElement("h2");
+  title.textContent="Continuing professional development";
+  study.append(title);
+  if(entry && openCardPosition){
+    for(const [node] of openCardPosition.reading){node.hidden=false;study.append(node);}
+  }
+  const links=document.createElement("nav");
+  links.setAttribute("aria-label","Study resources");
+  const link=(parent,url,name)=>{
+    const a=document.createElement("a");a.href=url;a.textContent=name;parent.append(a);
+  };
+  link(links,"./phrase-wall.html"+(["inclusion","assessment"].includes(topic)?"#assessment":""),"Phrase Wall");
+  link(links,"./cpd.html","CPD notes");
+  link(links,"./cpd.html#glossary","Glossary");
+  if(topic==="assessment")link(links,"./assessment-resources.html","Official assessment resources");
+  study.append(links);
+  const ids=documentsByTopic[topic] || studyFiles.map((_,i)=>i);
+  if(ids.length){
+    const h=document.createElement("h3");h.textContent="Highlighted PDFs";
+    const grid=document.createElement("div");grid.className="study-files";
+    for(const i of ids){
+      const f=studyFiles[i];
+      link(grid,"./reading/"+f,f.replace("-Highlighted-V2.pdf","").replace("PPAD-E","PPAD‑E").replaceAll("-"," "));
+    }
+    study.append(h,grid);
+  }
+}
 function updateLocationTrail() {
   const trail = document.getElementById("location-trail");
   const entry = entries.find(({card}) => !card.hidden && card.querySelector('.question-toggle[aria-expanded="true"]'));
   putAnswerFirst(entry);
   const question = view === "posts" ? null : entry?.question;
   const domain = question?.domain || (view === "domains" ? selectedDomain : "");
+  showStudyMaterial(domain,entry);
   const sectionName = domainNames.get(domain) || domain || (view === "posts" ? "Posts" : view === "cues" ? "Cues" : "Domains");
   const cardName = question?.cardTitle || question?.cue;
   const text = (value, className = "") => {
@@ -251,13 +296,7 @@ function arrangeCards() {
       backToDomain.title = "Return to the " + label + " questions";
       backToDomain.addEventListener("click", () => showDomain(domain));
       heading.append(backToDomain);
-      if (domain === "Assessment, Reporting and Feedback") {
-        const library = document.createElement("a");
-        library.href = "./assessment-resources.html";
-        library.textContent = "Official documents & resources";
-        library.style.cssText = "display:block;font-size:.8rem;margin:.5rem 0;text-decoration:underline";
-        heading.append(library);
-      }
+
       domainGroups.set(domain, heading);
       area.append(heading, ...members.map(entry => entry.card));
     }

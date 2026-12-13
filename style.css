@@ -396,3 +396,12 @@ body.audio-dock-open footer{padding-bottom:65px}
   html:has(#question-area .question-toggle[aria-expanded=true]) {scroll-padding-top:6px}
   body:has(#question-area .question-toggle[aria-expanded=true]) #lookup-bar {position:static}
 }
+
+.domain-study{margin:2rem 0;padding-top:1rem;border-top:1px solid #ccd9d0}
+.domain-study h2{font-size:1.2rem}
+.domain-study nav{display:flex;flex-wrap:wrap;gap:1rem;margin:1rem 0}
+.domain-study a{color:var(--blue,#183a50)}
+.study-files{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:.6rem}
+.study-files a{background:white;border:1px solid #ccd9d0;padding:.85rem;border-radius:8px;font-weight:600}
+.domain-study summary{cursor:pointer;padding:.5rem 0}
+@media print{.domain-study{display:none}}
