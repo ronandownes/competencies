@@ -1,0 +1,111 @@
+{
+  "cue": "Reasons",
+  "cardTitle": "Reasons",
+  "question": "What might be driving a student's behaviour, and how do you help them return to learning?",
+  "domain": "Classroom Management and Relationships",
+  "created_at": "2026-12-13T09:12:00Z",
+  "headingPrompts": false,
+  "answer": [
+    {
+      "heading": "Not starting work",
+      "paragraphs": [
+        "Unclear instructions; a gap in prior knowledge; literacy or language barriers; fear of failure."
+      ]
+    },
+    {
+      "heading": "Off-task behaviour",
+      "paragraphs": [
+        "Boredom; insufficient challenge; difficulty sustaining attention; fatigue; competing distractions."
+      ]
+    },
+    {
+      "heading": "Calling out",
+      "paragraphs": [
+        "Enthusiasm; impulsivity; difficulty waiting for a turn; seeking attention."
+      ]
+    },
+    {
+      "heading": "Distracting others",
+      "paragraphs": [
+        "Seeking peer approval or connection; avoiding difficult work; difficulty engaging with the task."
+      ]
+    },
+    {
+      "heading": "Refusing to engage",
+      "paragraphs": [
+        "Frustration; low confidence; anxiety; an inaccessible task; perceived lack of relevance."
+      ]
+    },
+    {
+      "heading": "Arguing or non-compliance",
+      "paragraphs": [
+        "Perceived unfairness; damaged rapport; a desire for autonomy; unclear expectations."
+      ]
+    },
+    {
+      "heading": "Withdrawal",
+      "paragraphs": [
+        "Emotional distress; isolation; anxiety; tiredness; difficulty communicating needs."
+      ]
+    },
+    {
+      "heading": "Aggression",
+      "paragraphs": [
+        "Conflict; distress; difficulties with emotional regulation; feeling threatened."
+      ]
+    },
+    {
+      "heading": "Persistent disruption",
+      "paragraphs": [
+        "An unresolved barrier; peer reinforcement; inconsistent boundaries; an unmet need."
+      ]
+    }
+  ],
+  "headings": [
+    {
+      "heading": "Not starting work",
+      "recall": "Unclear instructions; a gap in prior knowledge; literacy or language barriers; fear of failure."
+    },
+    {
+      "heading": "Off-task behaviour",
+      "recall": "Boredom; insufficient challenge; difficulty sustaining attention; fatigue; competing distractions."
+    },
+    {
+      "heading": "Calling out",
+      "recall": "Enthusiasm; impulsivity; difficulty waiting for a turn; seeking attention."
+    },
+    {
+      "heading": "Distracting others",
+      "recall": "Seeking peer approval or connection; avoiding difficult work; difficulty engaging with the task."
+    },
+    {
+      "heading": "Refusing to engage",
+      "recall": "Frustration; low confidence; anxiety; an inaccessible task; perceived lack of relevance."
+    },
+    {
+      "heading": "Arguing or non-compliance",
+      "recall": "Perceived unfairness; damaged rapport; a desire for autonomy; unclear expectations."
+    },
+    {
+      "heading": "Withdrawal",
+      "recall": "Emotional distress; isolation; anxiety; tiredness; difficulty communicating needs."
+    },
+    {
+      "heading": "Aggression",
+      "recall": "Conflict; distress; difficulties with emotional regulation; feeling threatened."
+    },
+    {
+      "heading": "Persistent disruption",
+      "recall": "An unresolved barrier; peer reinforcement; inconsistent boundaries; an unmet need."
+    }
+  ],
+  "longAnswer": [
+    {
+      "heading": "Return to learning",
+      "paragraphs": [
+        "I check what is driving the behaviour rather than assume a motive. I listen discreetly, identify any barrier, provide appropriate support and maintain clear expectations. My aim is to help the student get back on track while protecting everyone else's learning.",
+        "Understanding the reason does not excuse the behaviour. I follow through proportionately under the Code of Behaviour, record and refer if needed, and act immediately when safety is at risk."
+      ]
+    }
+  ]
+}
