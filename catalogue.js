@@ -205,6 +205,14 @@ function showWordWall(domain, question) {
     prompt.textContent = phrase;
     resources.linkTerms(prompt, question);
     if (clicked) resources.explainWallTerm(prompt, button.textContent, phrase);
+    if (topic === "inclusion" && ["Gifted and Talented Students", "Appropriate challenge", "Enrichment", "Extension"].includes(button.textContent)) {
+      const reading = document.createElement("a");
+      reading.href = "./reading/" + studyFiles[5] + "#page=80";
+      reading.textContent = "Exceptionally Able Students · PDF p. 80 ↗";
+      reading.target = "_blank";
+      reading.rel = "noopener";
+      prompt.append(" ", reading);
+    }
   }
   for (const [term, phrase] of Object.entries(terms)) {
     const button = document.createElement("button");
@@ -227,7 +235,7 @@ const study = document.createElement("section");
 study.className="domain-study";
 document.getElementById("domain-phrases").after(study);
 const documentsByTopic = {
- inclusion:[0,9,3,1,6,10,2,12,16,13],
+ inclusion:[0,9,3,1,6,10,2,12,5,16,13],
  autism:[11,2,13], assessment:[14,8,0,9], teaching:[16,15,7,12,5,10],
  classroom:[16,13,3], planning:[4,7,5], contribution:[10,3], experience:[15,9,13,0,3,1,6,10], ethos:[10], safeguarding:[]
 };
@@ -270,7 +278,7 @@ function showStudyMaterial(domain, entry){
     [/referral/,[3,0,1]],
     [/sen policy/,[6,3,10]],
     [/^aen$/,[3,6,1]],
-    [/gifted|exceptionally able/,[5]],
+    [/gifted|talented|exceptionally able|enrichment|extension|appropriate challenge/,[5]],
     [/numeracy/,[7]],
     [/cat4/,[14]],
     [/l2lp|level 2/,[4]]
@@ -297,7 +305,10 @@ function showStudyMaterial(domain, entry){
   picker.innerHTML='<summary>Jump to a highlighted page</summary><select aria-label="Document"></select> <select aria-label="Highlighted page"></select> <a target="_blank" rel="noopener">Open PDF ↗</a>';
   const [book,page]=picker.querySelectorAll("select");
   const voicePages={0:3,3:21,13:11,10:79};
-  const first=i=>(cue.includes("voice") && voicePages[i]) || markedPages[i][0];
+  const first = i => {
+    if (Number(i) === 5 && topic === "inclusion" && !cue.includes("differentiation")) return 80;
+    return (cue.includes("voice") && voicePages[i]) || markedPages[i][0];
+  };
   const url=(i,p)=>"./reading/"+studyFiles[i]+"#page="+p;
   for(const i of ids){
     const name=studyFiles[i].split("-Highlighted")[0].replace("PPAD-E","PPAD‑E").replaceAll("-"," ");
