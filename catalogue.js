@@ -271,6 +271,17 @@ function showStudyMaterial(domain, entry){
     study.append(link);
   }
   resources.linkTerms(study, entry?.question);
+  if (entry?.question.id === "dimensions") {
+    // Use the TY resource in Curriculum and Planning, including in the answer toolbar.
+    const modes = entry.card.querySelector(".practice-modes");
+    if (modes && !modes.querySelector(".highlighted-source")) {
+      const shortcut = document.querySelector(".ty-start").cloneNode(false);
+      shortcut.className = "highlighted-source";
+      shortcut.textContent = "Read the four Student Dimensions · PDF p. 6";
+      modes.append(shortcut);
+    }
+    return;
+  }
   const matches=[
     [/reluctant/,[16,13,6,7]],
     [/voice/,[15,0,3,13,9,10]],
@@ -487,6 +498,15 @@ function arrangeCards() {
       backToDomain.title = "Return to the " + label + " questions";
       backToDomain.addEventListener("click", () => showDomain(domain));
       heading.append(backToDomain);
+      if (domainSlug(domain) === "planning") {
+        const ty = document.createElement("a");
+        ty.className = "ty-jump";
+        ty.href = "#/planning/ty";
+        ty.textContent = "TY";
+        ty.title = "Transition Year · highlighted portfolio guidance";
+        ty.onclick = () => { if (location.hash === ty.hash) focusTY(); };
+        heading.append(ty);
+      }
 
       domainGroups.set(domain, heading);
       area.append(heading, ...members.map(entry => entry.card));
@@ -539,6 +559,12 @@ function applySearch() {
   window.scrollTo(0, 0);
 }
 
+function focusTY() {
+  const title = document.getElementById("ty-title");
+  title.focus({preventScroll:true});
+  document.getElementById("ty-reading").scrollIntoView({block:"start"});
+}
+
 function openLinkedQuestion() {
   // Legacy ?subjects=1 links now lead straight to the curriculum links.
   const here = new URL(location.href);
@@ -574,6 +600,10 @@ function openLinkedQuestion() {
     readingRoute = false;
   }
   updateLocationTrail();
+  if (section === "planning" && id === "ty" && !entry) {
+    history.replaceState(history.state, "", hash);
+    focusTY();
+  }
   if (wantsSubjects) document.querySelector("#subjects-panel a").focus();
 }
 

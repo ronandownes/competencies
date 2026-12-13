@@ -6,6 +6,40 @@ const resources = (() => {
   const catalogue = new URL(subjects.querySelector("a").href);
   let loading = false;
 
+  // The TY catalogue derives these page links from the one annotated PDF.
+  const portfolio = document.querySelector("#ty-reading .ty-portfolio");
+  let fetchingPortfolio = false;
+  async function loadPortfolio() {
+    const pages = portfolio.querySelector(".ty-pages");
+    if (fetchingPortfolio || pages.childElementCount) return;
+    fetchingPortfolio = true;
+    try {
+      const response = await fetch("/ty/documents/manifest.json", {cache: "no-cache"});
+      if (!response.ok) return;
+      const item = (await response.json()).portfolio;
+      if (!item?.highlights) return;
+      const {start, version, quick} = item.highlights;
+      const url = new URL("/ty/" + item.path, location.href);
+      url.searchParams.set("v", version);
+      url.hash = "page=" + start;
+      const first = portfolio.querySelector(".ty-start");
+      first.href = portfolio.querySelector(".ty-cover").href = url.href;
+      first.textContent = item.title + " · " + version;
+      for (const [page, prompt] of Object.entries(quick)) {
+        const link = document.createElement("a");
+        url.hash = "page=" + page;
+        link.href = url.href;
+        link.target = "_blank";
+        link.rel = "noopener";
+        const number = document.createElement("span");
+        number.textContent = "PDF p. " + page;
+        link.append(number, prompt);
+        pages.append(link);
+      }
+    } catch { /* The cover and title work even if the manifest is unavailable. */ }
+    finally { fetchingPortfolio = false; }
+  }
+
   function markSubject() {
     let active;
     try { active = sessionStorage.getItem("wc.subject"); } catch {}
@@ -44,6 +78,9 @@ const resources = (() => {
       }
       links.replaceChildren(...groups.values());
       markSubject();
+      if (document.activeElement === document.getElementById("ty-title")) {
+        document.getElementById("ty-reading").scrollIntoView({block:"start"});
+      }
     } catch { /* The direct learning outcomes link is always available. */ }
     finally { loading = false; }
   }
@@ -192,7 +229,7 @@ const resources = (() => {
 
   function show(topic, label, question) {
     subjects.hidden = topic !== "planning";
-    if (!subjects.hidden) { loadSubjects(); markSubject(); }
+    if (!subjects.hidden) { loadSubjects(); markSubject(); loadPortfolio(); }
     if (topic === lastTopic && question === lastQuestion) return;
     if (topic !== lastTopic) details.open = false;
     if (slide.open) slide.close();
