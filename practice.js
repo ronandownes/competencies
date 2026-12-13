@@ -829,6 +829,25 @@ function prepareAnswer(card, question) {
   });
  }
  card.querySelector('[data-action="listen"]').addEventListener("click", event => listenAnswer(question, speechModeForPanel(panel), event.currentTarget));
+ if(question.id==="dyslexia"){
+  const controls=document.createElement("div");
+  controls.className="toolbar";
+  controls.innerHTML='<button type="button" aria-pressed="false">Larger text</button><button type="button">Read aloud</button><button type="button">Stop reading</button>';
+  const [size,read,stop]=controls.children;
+  size.onclick=()=>{
+   const large=size.getAttribute("aria-pressed")!=="true";
+   size.setAttribute("aria-pressed",String(large));
+   size.textContent=large?"Standard text":"Larger text";
+   for(const el of panel.querySelectorAll(".answer-text,.answer-text p,.answer-text li,.step-current,.blank-current"))
+    el.style.fontSize=large?"1.45rem":"";
+  };
+  read.onclick=()=>{
+   if(!panel.querySelector(".answer-text:not([hidden])")) displayRecallMode(panel,"paragraphs");
+   panel.querySelector('[data-action="listen"]').click();
+  };
+  stop.onclick=()=>panel.querySelector('[data-action="stop-listening"]').click();
+  panel.prepend(controls);
+ }
  const cardSpeed=panel.querySelector(".card-audio-speed");cardSpeed.value=String(playbackSpeed).replace(/^0\./,".");cardSpeed.addEventListener("change",()=>setPlaybackSpeed(cardSpeed.value));
  card.querySelector('[data-action="listen-headings"]').addEventListener("click", event => listenAnswer(question, "headings", event.currentTarget));
  bindAudioControls(card.querySelector('[data-audio-kind="speech"]'));
