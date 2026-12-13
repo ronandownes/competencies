@@ -10,7 +10,7 @@ applicationsPanel.id = "applications-panel";
 applicationsPanel.setAttribute("aria-label", "Applications, Qualifications and Teaching Council Registration");
 applicationsPanel.className = "application-documents";
 applicationsPanel.hidden = true;
-applicationsPanel.innerHTML = `<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:.8rem">
+applicationsPanel.innerHTML = `<h2 class="domain-heading">Applications, Qualifications and Teaching Council Registration</h2><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:.8rem">
   <article class="card"><div class="answer" style="padding:1rem"><h2><a href="./science-maths-cv.html">Science and Maths CV</a></h2><p>Teaching experience, subjects and qualifications.</p></div></article>
   <article class="card"><div class="answer" style="padding:1rem"><h2><a href="./science-maths-cover-letter.html">Science and Maths Cover Letter</a></h2><p>A letter tailored to a Science and Maths teaching post.</p></div></article>
   <article class="card"><div class="answer" style="padding:1rem"><h2><a href="./science-maths-cv.html#qualifications">Qualifications and Registration</a></h2><p>What each qualification brings to teaching and what Teaching Council registration confirms.</p></div></article>
@@ -43,8 +43,22 @@ const domainNames = new Map([
   ["Curriculum and Planning", "Curriculum Development and Planning"],
   ["Ethos and School Community", "School Ethos, Culture and Values"],
   ["Professional Responsibilities and Reflective Practice", "Professional Experience and Reflective Practice"],
-  ["Applications", "Applications, Qualifications and Teaching Council Registration"],
   ["Safeguarding and Child Protection", "Safeguarding, Anti-Bullying and Data Protection"],
+  ["Applications", "Applications, Qualifications and Teaching Council Registration"],
+]);
+
+// Compact navigation labels; retain the full names for headings and breadcrumbs.
+const domainShortNames = new Map([
+  ["Teaching and Learning", "Teaching"],
+  ["Inclusion and Student Support", "Inclusion"],
+  ["Assessment, Reporting and Feedback", "Assessment"],
+  ["Classroom Management and Relationships", "Classroom"],
+  ["Community and Wider School Contribution", "Whole School"],
+  ["Curriculum and Planning", "Curriculum"],
+  ["Ethos and School Community", "Ethos"],
+  ["Professional Responsibilities and Reflective Practice", "Reflection"],
+  ["Safeguarding and Child Protection", "Safeguarding"],
+  ["Applications", "Applications"],
 ]);
 
 // Stable route identifiers: keep existing bookmarks and question links working
@@ -454,8 +468,9 @@ for (const [domain, label] of domainNames) {
   const button = document.createElement("button");
   button.type = "button";
   button.className = "domain";
-  button.textContent = label;
+  button.textContent = domainShortNames.get(domain) || label;
   button.title = label;
+  button.setAttribute("aria-label", label);
   button.dataset.domain = domain;
   button.addEventListener("click", () => showDomain(domain));
   domains.append(button);

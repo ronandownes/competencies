@@ -7,21 +7,30 @@
   "headingPrompts": true,
   "answer": [
     "I follow the school’s homework policy. Homework should consolidate learning and develop fluency and independence.",
-    "I differentiate homework so that every student is challenged and supported. I am mindful of the time required. If a student regularly takes much longer than intended, I investigate the difficulty and adapt the support.",
-    "I ensure homework is clearly communicated, check it and give meaningful feedback. I follow up on difficulties and missed work in accordance with school policy."
+    "I differentiate homework to ensure appropriate challenge and support, while being mindful of the time required. If a student regularly takes much longer than intended, I investigate the difficulty and adapt the support.",
+    "I check homework regularly, particularly when establishing classroom routines. I try to make checking a natural part of classroom activity rather than a coercive exercise. I circulate, look at students’ mathematical working, encourage collaborative checking, give feedback and celebrate success. I follow up on difficulties and missed work in accordance with school policy.",
+    "I also make classwork, homework and supporting resources available digitally. This promotes independent learning, maintains continuity during absences and facilitates participation in curricular, co-curricular and extracurricular activities, minimising the educational impact of missed lessons."
   ],
   "headings": [
     {
-      "heading": "Policy and purpose",
-      "recall": "Consolidate learning; develop fluency and independence."
+      "heading": "Purpose",
+      "recall": "School policy; consolidate learning; fluency and independence."
     },
     {
-      "heading": "Challenge and support",
-      "recall": "Differentiate; monitor workload; respond to barriers."
+      "heading": "Differentiation",
+      "recall": "Appropriate challenge and support; manageable workload; investigate barriers."
     },
     {
-      "heading": "Check and follow up",
-      "recall": "Communicate, assess, give feedback and follow school procedures."
+      "heading": "Checking",
+      "recall": "Establish routines; circulate; observe working; collaborative checking; follow up."
+    },
+    {
+      "heading": "Positive reinforcement",
+      "recall": "Natural, non-coercive checking; meaningful feedback; celebrate success."
+    },
+    {
+      "heading": "Digital accessibility",
+      "recall": "Post classwork, homework and resources; continuity of learning; participation in wider school life."
     }
   ],
   "longAnswer": [
@@ -37,7 +46,9 @@
       "points": [
         "Set purposeful practice aligned with the lesson. Adjust challenge, scaffolding or quantity according to need, rather than expecting identical workloads regardless of readiness.",
         "If a task intended as short practice repeatedly takes 40 minutes, investigate the barrier rather than assuming a lack of effort. Check understanding and fluency, and adapt future tasks.",
-        "Make assignments accessible to students who miss a lesson; follow the school’s procedures for checking and communicating homework."
+        "Make assignments accessible to students who miss a lesson; follow the school’s procedures for checking and communicating homework.",
+        "Check homework regularly, especially when establishing routines. Circulate, observe reasoning, encourage learning partners to compare mathematical working, give feedback and celebrate success.",
+        "Post classwork, homework and supporting resources digitally to maintain continuity for students who miss lessons, including those participating in curricular, co-curricular and extracurricular activities."
       ]
     }
   ],
