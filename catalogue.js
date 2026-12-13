@@ -98,6 +98,41 @@ const cueKey = text => text.trim().normalize("NFD").replace(/\p{M}/gu, "").toLoc
 const entries = questions.map(question => ({
   question, key: cueKey(question.cue), card: makeQuestionCard(question)
 })).sort((a, b) => a.key.localeCompare(b.key, "en-IE") || a.question.question.localeCompare(b.question.question, "en-IE"));
+function shortCue(question){
+  const label=question.cardTitle || question.cue;
+  if(/^student support file$/i.test(label))return "Support File";
+  if(/^visual scaffolding|^visuali[sz]er$/i.test(label))return "Visualiser";
+  return label;
+}
+for(const {card,question} of entries){
+  const title=card.querySelector(".question-title");
+  title.title=title.textContent;
+  title.textContent=shortCue(question);
+}
+const subjectLinks=document.querySelector("#subject-menu nav");
+if(subjectLinks){
+  subjectLinks.setAttribute("aria-label","Interview topics and learning outcomes");
+  const section=document.createDocumentFragment();
+  function menuLink(label,route){
+    const a=document.createElement("a");
+    a.href="#/"+route;
+    a.textContent=label;
+    section.append(a);
+  }
+  function menuHeading(label){
+    const heading=document.createElement("strong");
+    heading.textContent=label;
+    section.append(heading);
+  }
+  menuHeading("Interview topics");
+  menuLink("Autism","autism");
+  for(const {question} of entries){
+    if(["Dyslexia","Support File","Visualiser"].includes(shortCue(question)))
+      menuLink(shortCue(question),domainSlugs.get(question.domain)+"/"+encodeURIComponent(question.id));
+  }
+  menuHeading("Learning outcomes");
+  subjectLinks.prepend(section);
+}
 const domainGroups = new Map();
 let view = "cues";
 let selectedDomain = "";
@@ -168,7 +203,7 @@ const study = document.createElement("section");
 study.className="domain-study";
 area.after(study);
 const documentsByTopic = {
- inclusion:[3,1,6,0,9,10,2,12,8,5,4,7,13,14,11],
+ inclusion:[3,1,6,0,9,10,2,12,11],
  autism:[11,2,13], assessment:[14,8,0,9], teaching:[7,12,5,10],
  classroom:[13,3], planning:[4,7,5], contribution:[10,3], experience:[13,9], ethos:[10], safeguarding:[]
 };
@@ -196,8 +231,26 @@ function showStudyMaterial(domain, entry){
   link(links,"./cpd.html#glossary","Glossary");
   if(topic==="assessment")link(links,"./assessment-resources.html","Official assessment resources");
   study.append(links);
-  const first=documentsByTopic[topic] || [];
-  const ids=[...new Set([...first,3,1,6,0,9,10,2,11,4,5,12,7,8,14,13])];
+  const matches=[
+    [/dyslexia|literacy|reading difficulty/,[12,8,6]],
+    [/support file/,[0,9,1]],
+    [/visual scaffolding|visuali[sz]er/,[7,6]],
+    [/adhd/,[6,13,3]],
+    [/dyspraxia|handwriting/,[6,1]],
+    [/complex needs/,[2,4,6]],
+    [/differentiation/,[6,5,7]],
+    [/referral/,[3,0,1]],
+    [/sen policy/,[6,3,10]],
+    [/^aen$/,[3,6,1]],
+    [/gifted|exceptionally able/,[5]],
+    [/numeracy/,[7]],
+    [/cat4/,[14]],
+    [/l2lp|level 2/,[4]]
+  ];
+  const cue=entry ? cueKey(shortCue(entry.question)) : cueKey(search.value);
+  const ids=matches.find(([pattern])=>pattern.test(cue))?.[1] ??
+    (topic ? documentsByTopic[topic] : (!search.value.trim() ? studyFiles.map((_,i)=>i) : []));
+  if(!ids?.length)return;
   const bar=document.createElement("div");
   bar.className="cover-tools";
   bar.innerHTML='<strong>Highlighted PDFs</strong><button type="button" aria-label="Smaller covers">−</button><button type="button" aria-label="Larger covers">+</button>';
@@ -297,7 +350,7 @@ function filterCues() {
   let count = 0;
   const visibleDomains = new Set();
   for (const {key, question, card} of entries) {
-    const show = !waitingForDomain && !showingApplications && key.startsWith(prefix) && (view !== "domains" || question.domain === selectedDomain);
+    const show = !waitingForDomain && !showingApplications && (key.startsWith(prefix) || cueKey(shortCue(question)).startsWith(prefix.replace("visualiz","visualis")) || cueKey(question.cardTitle||question.cue).startsWith(prefix)) && (view !== "domains" || question.domain === selectedDomain);
     if (!show && !card.hidden) card.querySelector('.question-toggle[aria-expanded="true"]')?.click();
     card.hidden = !show;
     if (show) {
@@ -309,6 +362,16 @@ function filterCues() {
   document.getElementById("no-matches").hidden = view === "posts" || waitingForDomain || showingApplications || count > 0;
   document.getElementById("empty-label").textContent = prefix ? "No matching cues." : "No cues in this selection yet.";
   if (view !== "posts") document.getElementById("result-count").textContent = showingApplications ? "2 documents" : waitingForDomain ? "" : count + (count === 1 ? " cue" : " cues");
+  area.querySelector(".autism-shortcut")?.remove();
+  if(view==="domains" && domainSlug(selectedDomain)==="inclusion" && "autism".startsWith(prefix)){
+    const shortcut=document.createElement("a");
+    shortcut.className="card autism-shortcut";
+    shortcut.href="#/autism";
+    shortcut.textContent="Autism ↗";
+    shortcut.style.cssText="display:flex;align-items:center;padding:0.65rem;color:var(--blue);font-weight:600;text-decoration:none";
+    area.append(shortcut);
+    document.getElementById("no-matches").hidden=true;
+  }
   updateLocationTrail();
 }
 
