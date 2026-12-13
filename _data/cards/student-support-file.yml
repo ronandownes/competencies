@@ -6,22 +6,21 @@
   "created_at": "2026-12-12",
   "headingPrompts": true,
   "answer": [
-    "The Student Support File is the confidential record of the student’s support over time. The Student Support Plan inside it sets out the agreed goals and strategies.",
-    "I review the Student Support Plan to understand the student’s goals, what’s already been tried, and what I can build on in my classroom. I check in with the student and use the agreed supports.",
-    "I note what I tried and whether it helped the student take part and work more independently. I record that through the school’s process so the team can build on what works."
+    "The Student Support File records provision and progress over time. The Student Support Plan within it specifies agreed targets and strategies.",
+    "As a subject teacher, I review those targets, consult the student and implement the agreed supports. I document their impact on participation and independent learning through the school’s confidential procedures."
   ],
   "headings": [
     {
       "heading": "File and plan",
-      "recall": "File: confidential record over time. Plan: agreed goals and supports."
+      "recall": "Distinguish the cumulative record from the current targets."
+    },
+    {
+      "heading": "Implementation",
+      "recall": "Consult the student and apply agreed strategies."
     },
     {
       "heading": "Review",
-      "recall": "Goals, what’s already been tried, and what I can build on."
-    },
-    {
-      "heading": "Record",
-      "recall": "What I tried, what helped, and what the team should know."
+      "recall": "Record evidence of participation and independence securely."
     }
   ],
   "longAnswer": [

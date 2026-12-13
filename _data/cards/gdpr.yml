@@ -16,9 +16,9 @@ glossary:
   ICT: Information and Communication Technology
   SAR: Subject Access Request
 answer:
-  - "I follow the school’s Data Protection Policy and its procedures for handling student information and reporting breaches. My duty of care extends to student data. When I ring a parent, I use the school phone, not my personal mobile."
-  - "I hand each student their own maths script and give feedback privately. If the class needs to go over a common mistake, I write a fresh example for the board instead of showing anyone’s marked work."
-  - "If I suspect a data breach, for example if a report goes to the wrong parent, I tell the Principal straight away, explain what happened and help contain it. The school decides whether it needs to notify the Data Protection Commission."
+  - "My duty of care extends to student data. I limit access to those who need it, use school-approved systems and contact parents through the school phone."
+  - "I return scripts privately. To address a common misconception, I construct a fresh example for the class."
+  - "I report any suspected breach immediately to the principal under school procedures and assist with containment. The data controller assesses risk and notification obligations."
 headings:
   - heading: "Follow the policy"
     recall: "Ring parents from the school phone, not my personal mobile."
@@ -28,26 +28,26 @@ headings:
     recall: "Report a suspected breach straight away and help contain it."
 recallPrompt: How would you protect a pupil’s information when marking, projecting and sending feedback?
 longAnswer:
-  - heading: Using a digital tool
+  - heading: "Digital resources"
     paragraphs:
-      - I start with the maths I want pupils to learn. If the task works with fictional data, that is what I use. Before using a new tool with identifiable work, I check which tools the school has approved and who can see what I upload.
-  - heading: A parent asks for records
+      - "I use fictional data where possible. Before processing identifiable work, I verify school approval and access permissions."
+  - heading: "Parental access requests"
     paragraphs:
-      - I pass the request promptly to the school’s named data protection contact. The records concern the pupil, so the school checks the requester’s authority, takes account of the pupil’s capacity to exercise their own rights and protects information about other people.
-  - heading: A report goes to the wrong parent
+      - "I refer requests promptly to the school’s data protection contact. The school considers the requester’s authority, the student’s capacity to exercise their rights and third-party privacy."
+  - heading: "Misdirected report"
     paragraphs:
-      - I report it immediately, record what was disclosed and to whom, and follow the school’s instructions to contain it. That may include contacting the recipient and asking them to confirm deletion. The data controller assesses the risk and decides whom it must notify.
+      - "I report the incident immediately, document the disclosure and assist with containment under school procedures. The data controller assesses risk and determines the required notifications."
 star:
-  - heading: Situation
-    recall: I had corrected my Sixth Years’ scripts and wanted each pupil to have individual feedback.
-  - heading: Task
-    recall: Return the originals and give each pupil private access to their own feedback.
-  - heading: Action
-    recall: I scanned the scripts, handed back the originals and returned each pupil’s digital feedback through the school-approved system.
-  - heading: Result
-    recall: Each pupil had their paper script back and could revisit their own feedback privately.
-  - heading: Reflection
-    recall: I can use a common error as the starting point for a new worked example. That lets the whole class discuss the maths while the pupil’s script stays private.
+  - heading: "Situation"
+    recall: "I had marked a set of sixth-year examination scripts."
+  - heading: "Task"
+    recall: "I needed to provide individual feedback securely."
+  - heading: "Action"
+    recall: "I scanned the scripts, returned the originals and shared individual feedback through the school-approved system."
+  - heading: "Result"
+    recall: "Each student could revisit their feedback privately."
+  - heading: "Reflection"
+    recall: "I use a fresh example to address common errors while preserving confidentiality."
 documentSummary:
   - heading: Principles and lawful use · p. 14
     points:

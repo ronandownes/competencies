@@ -6,9 +6,9 @@
   "created_at": "2026-12-12",
   "headingPrompts": true,
   "answer": [
-    "Before a parent–teacher meeting, I look for a pattern rather than relying on one score. I bring together classroom observations, recent work and feedback, and, where relevant, school reports, the Education Passport from primary school, CBAs and standardised assessments. If CAT4 is available, I use it as a reasoning profile, not a measure of what the student has learned in my subject. I choose one strength, one priority and a piece of the student’s own work that shows why.",
-    "I start with the strength, explain the priority in plain language and ask what the parent is seeing at home, particularly how independently the student manages homework and where their confidence or understanding changes. I listen to their perspective and use it to inform my professional judgement and, where appropriate, my teaching. In maths, I might show that a student can read values from a graph but needs more practice choosing a method to find the gradient without a prompt.",
-    "I agree one practical next step and how I’ll check it. I record anything we agreed through the school’s system and follow up when I said I would."
+    "I prepare one demonstrated strength, one priority for development and a sample of the student’s work. I draw on classroom observations and assessment evidence over time.",
+    "A student may read coordinates accurately yet need prompting to determine gradient. I would show the parent that distinction and ask how independently the student approaches similar work at home.",
+    "We agree a practical next step and a review date. I record the agreement securely and follow up."
   ],
   "headings": [
     {
@@ -30,15 +30,21 @@
   ],
   "longAnswer": [
     {
-      "heading": "If a parent raises a concern",
+      "heading": "Evidence for reporting",
       "paragraphs": [
-        "Listen and clarify the concern. Discuss only their own child. If I need to check facts or involve a colleague, I explain what I’ll do and when I’ll get back to them. I don’t guess or promise an outcome before checking."
+        "I consider recent work, reports, classroom-based assessments and relevant transition information. CAT4 provides a reasoning profile. Attainment in Mathematics requires subject-specific evidence."
       ]
     },
     {
-      "heading": "Meaningful two-way communication",
+      "heading": "Parental concerns",
       "paragraphs": [
-        "Ask the parent what they observe at home: how independently the student approaches homework, how much time it takes, where they get stuck and how confident they feel. Listen to the response and clarify any difference between what is happening at home and in school. Use a short independent classroom task to check the interpretation if necessary. Agree a practical action, identify how progress will be checked and follow through."
+        "I listen, clarify the issue and discuss only the parent’s own child. Where further consultation is necessary, I agree a response date."
+      ]
+    },
+    {
+      "heading": "Follow-up",
+      "paragraphs": [
+        "I compare the parent’s observations on homework, time and confidence with evidence from class. We agree an action and how to assess its impact."
       ]
     }
   ],

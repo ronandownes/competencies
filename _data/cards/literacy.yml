@@ -6,46 +6,36 @@
   "created_at": "2026-12-11",
   "headingPrompts": true,
   "answer": [
-    "I begin with student voice. I identify the specific barriers and eliminate unnecessary reading, writing and copying without reducing the mathematical challenge. I use clean worksheets with generous white space.",
-    "I explicitly pre-teach mathematical vocabulary. Adding a word to our physical word wall is a participatory classroom event. I reinforce vocabulary through digital resources that allow students to read, listen, type and write.",
-    "I use graduated visual scaffolding, including diagrams, colour coding, auxiliary triangles and projection lines on graphs. Familiar constructions give students an accessible entry point and help students get started and organise their work. Our strategy wall makes learning strategies visible and supports metacognitive awareness.",
-    "I provide targeted one-to-one support, short sequential instructions and processing time. I recognise progress, gradually withdraw scaffolding and check independent understanding."
+    "I identify the literacy demands of the task with the student. I reduce unnecessary transcription and retain the mathematical challenge.",
+    "I pre-teach key vocabulary. Students contribute to our word wall, use digital audio to rehearse terms and consult our strategy wall to select a method.",
+    "On graphs, projection lines help students track coordinates. I allow processing time, withdraw prompts gradually and assess independent interpretation."
   ],
   "headings": [
     {
-      "heading": "Student voice and accessibility",
-      "recall": "Identify barriers; eliminate unnecessary reading, writing and copying; clean worksheets and white space."
+      "heading": "Student voice",
+      "recall": "Identify the specific literacy demand."
     },
     {
-      "heading": "Pre-teach vocabulary",
-      "recall": "Explicit mathematical vocabulary instruction; make adding a word to the physical word wall a participatory classroom event."
+      "heading": "Vocabulary",
+      "recall": "Pre-teach terminology through the word wall and audio resources."
     },
     {
-      "heading": "Multimodal literacy",
-      "recall": "Digital tools: read, listen to pronunciation, type and write mathematical vocabulary."
+      "heading": "Visual scaffolding",
+      "recall": "Model projection lines and auxiliary triangles."
     },
     {
-      "heading": "Graduated visual scaffolding",
-      "recall": "First move; accessible entry points; diagrams, colour coding, auxiliary triangles and projection lines; vary and fade visual prompts."
+      "heading": "Strategy selection",
+      "recall": "Ask students to justify their approach."
     },
     {
-      "heading": "Strategy wall and metacognition",
-      "recall": "Make strategies visible; explain what they do, why they help and when to use them."
-    },
-    {
-      "heading": "Targeted support",
-      "recall": "Diagnostic questioning, brief one-to-one instruction, task decomposition, processing time and encouragement."
-    },
-    {
-      "heading": "Challenge and independence",
-      "recall": "Maintain mathematical challenge; fade scaffolding and check independent transfer."
+      "heading": "Independent application",
+      "recall": "Assess interpretation as prompts are withdrawn."
     }
   ],
   "mediumAnswer": [
-    "I support according to need, not diagnosis. I consult the relevant support plan and staff where appropriate and listen to the student. I remove unnecessary reading, writing and copying without reducing the mathematical challenge. Clean worksheets and generous white space help students focus on the mathematics.",
-    "I explicitly pre-teach essential mathematical vocabulary. Adding a word to our physical word wall is a meaningful, participatory classroom event: students encounter the term, discuss its meaning and connect it to the mathematics. I reinforce this with multimodal digital resources that enable students to read, listen to pronunciation, type and write the words, and retrieve their meanings.",
-    "I use graduated visual scaffolding: diagrams, colour-coded worked examples, auxiliary triangles for gradient and distance, and horizontal and vertical projection lines for evaluating functions and solving equations graphically. The level of prompting varies according to need. Our strategy wall makes learning strategies visible, and I explain their purpose to develop metacognitive awareness. These familiar visual representations help students get started and organise their work without replacing the mathematical reasoning.",
-    "I use diagnostic questioning and brief, targeted one-to-one support. I break complex procedures into manageable stages, allow processing time and recognise effort and progress. I gradually withdraw prompts and check whether the student can apply the learning independently. The objective is equitable access to challenging mathematics alongside continued literacy development."
+    "I consult the student, the support plan and relevant colleagues to distinguish literacy needs from mathematical difficulty. I use uncluttered worksheets, concise instructions and adequate processing time.",
+    "Students discuss new mathematical terms before adding them to our word wall. Digital resources reinforce pronunciation, meaning and written recall. Our strategy wall prompts students to select and justify a method.",
+    "I model auxiliary triangles for gradient and projection lines for reading graphs. I use individual questioning to identify where further support is needed, then assess independent application on a comparable task."
   ],
   "longAnswer": [
     {

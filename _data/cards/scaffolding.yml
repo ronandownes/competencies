@@ -6,37 +6,30 @@
   "created_at": "2026-12-12",
   "headingPrompts": true,
   "answer": [
-    "I differentiate the level of support without unnecessarily reducing the mathematical challenge.",
-    "I use visual scaffolds to give students a clear first move. They can draw the frame for a calculation or mark the arcs when expanding two brackets before they work anything out.",
-    "Each arc gets a multiplication sign: multiply the two terms it connects, then add the products. In coordinate geometry, an auxiliary triangle makes the rise and run visible.",
-    "I vary the level of scaffolding according to individual need, gradually withdrawing prompts and checking whether students can select and apply an appropriate method independently."
+    "I use graduated visual scaffolding to make mathematical structure explicit. When expanding two binomials, students draw four arcs to identify the products before combining like terms. In coordinate geometry, an auxiliary triangle makes rise and run visible.",
+    "I withdraw prompts progressively and assess whether students can select and justify a method independently."
   ],
   "headings": [
     {
-      "heading": "First move",
-      "recall": "‘What’s your first move?’ Draw the frame or mark the multiplication arcs before calculating."
+      "heading": "Explicit modelling",
+      "recall": "Demonstrate the structure of the calculation."
     },
     {
       "heading": "Visual scaffolding",
-      "recall": "Use the layout to make the maths visible: multiplication arcs, bracket structures, auxiliary triangles and projection lines."
-    },
-    {
-      "heading": "Spatial organisation",
-      "recall": "Organise symbols, lines, values and calculations on the page; make procedural sequencing visible."
+      "recall": "Use arcs, brackets, triangles or projection lines."
     },
     {
       "heading": "Cognitive load",
-      "recall": "Reduce unnecessary demands on working memory; develop procedural fluency and automaticity."
+      "recall": "Organise intermediate steps to reduce demands on working memory."
     },
     {
-      "heading": "Independence",
-      "recall": "Model, partially prompt, fade and check independent transfer; retain necessary accommodations."
+      "heading": "Transfer",
+      "recall": "Withdraw instructional prompts and assess independent application."
     }
   ],
   "mediumAnswer": [
-    "I differentiate the level of support without unnecessarily reducing the mathematical challenge. I give students a clear first move through a familiar geometric construction or visual representation.",
-    "I use an auxiliary triangle to organise horizontal and vertical differences in coordinate geometry. In algebra, I use visual FOIL cues or an initial bracket structure to support sequencing. These external cognitive supports help students organise written work and reduce unnecessary demands on working memory.",
-    "I model a routine, provide partial prompts, and gradually withdraw them as students develop procedural fluency and automaticity. I check whether students can select and apply the method in an unfamiliar problem. I maintain necessary accommodations where they remain appropriate."
+    "I select a visual scaffold according to the student’s needs. An auxiliary triangle clarifies horizontal and vertical displacement. Multiplication arcs make the distributive property explicit. A partial bracket structure can support factorisation.",
+    "I model the sequence, reduce prompts as procedural fluency develops and retain necessary accommodations. An unfamiliar problem allows me to assess independent strategy selection and transfer."
   ],
   "longAnswer": [
     {
@@ -67,11 +60,9 @@
     }
   ],
   "highlightPhrases": [
-    "first move",
-    "accessible entry points",
-    "familiar geometric constructions",
-    "spatial organisation",
-    "procedural fluency and automaticity",
-    "gradually withdrawing prompts"
+    "graduated visual scaffolding",
+    "auxiliary triangle",
+    "withdraw prompts progressively",
+    "select and justify a method independently"
   ]
 }

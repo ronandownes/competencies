@@ -6,30 +6,29 @@
   "headingPrompts": false,
   "headings": [
     {
-      "heading": "What did I intend?",
-      "recall": "After a lesson I ask myself what I wanted the students to understand and where the lesson took a different turn from the one I’d planned."
+      "heading": "Learning intention",
+      "recall": "Compare intended and demonstrated understanding."
     },
     {
-      "heading": "Who did I miss?",
-      "recall": "I think back to who did the talking. Did I hear a range of students, or did I let two or three confident voices set the pace for everybody?"
+      "heading": "Participation",
+      "recall": "Whose reasoning did I hear?"
     },
     {
-      "heading": "What was my part?",
-      "recall": "I also think about my own timing. If a student was slow to start, did I give them time to think, or did I step in and do the thinking for them?"
+      "heading": "Teacher intervention",
+      "recall": "Did my timing restrict independent thought?"
     },
     {
-      "heading": "What will I change?",
-      "recall": "I pick one thing to change. Next time I might give everyone a minute to sketch a first step before we discuss it. Then I look at whose ideas I’m hearing now."
+      "heading": "Review",
+      "recall": "Change one aspect of practice and evaluate its impact."
     }
   ],
   "answer": [
     {
       "heading": "Spoken answer",
       "paragraphs": [
-        "After a lesson I ask myself what I wanted the students to understand and where the lesson took a different turn from the one I’d planned.",
-        "I think back to who did the talking. Did I hear a range of students, or did I let two or three confident voices set the pace for everybody?",
-        "I also think about my own timing. If a student was slow to start, did I give them time to think, or did I step in and do the thinking for them?",
-        "I pick one thing to change. Next time I might give everyone a minute to sketch a first step before we discuss it. Then I look at whose ideas I’m hearing now."
+        "I compare the intended learning with what students actually understood. I also examine how my own decisions shaped participation.",
+        "For example, whose reasoning did I hear? Did I intervene before students had time to think?",
+        "I might give everyone a minute to sketch an approach before discussion. I then review whether a wider range of students contributed and justified their reasoning."
       ]
     }
   ]

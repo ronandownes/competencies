@@ -6,40 +6,39 @@
   "created_at": "2026-12-10",
   "headingPrompts": true,
   "answer": [
-    "As the Maths teacher, I’m responsible for every student’s learning. I don’t wait for specialist support to start adapting my teaching.",
-    "Before the first lesson, I review any Student Support Plan and consult the special education team. I ask the student what helps them learn and what gets in the way.",
-    "I bring my subject expertise to that planning. A student might understand slope but struggle to read the graph. I’d show them how to draw a right-angled triangle to see the rise and the run. I’d then ask them to find and explain the slope independently on a new graph.",
-    "I use that evidence to tailor interventions to the student’s needs. Where specialist support is needed, I work with the team to access it. If we’re team teaching, we agree in advance what we’ll each do and how we’ll check progress with the student."
+    "As the subject teacher, I take responsibility for every student’s learning from the outset. Before the first lesson, I review any Student Support Plan and consult the student and the special education team.",
+    "My subject expertise helps identify the precise barrier. A student may understand gradient yet misread a graph. I model rise and run with an auxiliary triangle. The student then determines and explains the gradient independently on a new graph.",
+    "We use that evidence to agree targeted support and define our respective roles in team teaching."
   ],
   "headings": [
     {
-      "heading": "Prepare",
-      "recall": "Check the plan and speak to the team before the first lesson. Ask the student what helps."
+      "heading": "Advance planning",
+      "recall": "Review the plan and consult the student and team."
     },
     {
-      "heading": "Identify",
-      "recall": "What can the student do independently? Is the difficulty with slope or with reading the graph?"
+      "heading": "Subject expertise",
+      "recall": "Distinguish conceptual understanding from difficulty interpreting a graph."
     },
     {
-      "heading": "Tailor",
-      "recall": "Model the triangle, then use a new graph to check independent reasoning."
+      "heading": "Targeted support",
+      "recall": "Model an auxiliary triangle and assess transfer."
     },
     {
-      "heading": "Review",
-      "recall": "Use the student’s work to agree a target and, when team teaching, plan each teacher’s role in advance."
+      "heading": "Joint review",
+      "recall": "Agree teaching roles and evaluate independent performance."
     }
   ],
   "mediumAnswer": [
-    "I take responsibility for the learning and participation of every student in my Maths class. I prepare in advance, using the student’s own account, any Student Support Plan and the advice of the special education team.",
-    "I tailor interventions to the student’s strengths and priority learning needs. For instance, I might use a right-angled triangle to help a student read the rise and run on a graph. I check whether they can choose and use that strategy independently on a new graph.",
-    "I contribute my assessment of their mathematical understanding to the support plan. Where necessary, I work with the team to access specialist support and review its impact with the student."
+    "I anticipate barriers to participation and adapt my teaching from the outset. I review any Student Support Plan, consult the student and liaise with the special education team before the first lesson.",
+    "My contribution is a precise assessment of mathematical understanding. If a student can explain gradient but struggles to read a graph, I model an auxiliary triangle. I then assess independent application on an unfamiliar graph.",
+    "We use that evidence to agree priority learning needs, plan team teaching and review the impact of any specialist support."
   ],
   "phraseWall": [
-    "I don’t wait for specialist support to start adapting my teaching.",
-    "I bring my subject expertise and evidence from the student’s work to the planning process.",
-    "I tailor interventions to the student’s priority learning needs so they can access the curriculum and make progress.",
-    "If we’re team teaching, we agree in advance what we’ll each do and how we’ll check progress with the student.",
-    "What can the student now do independently on a new problem?"
+    "Responsibility from the outset",
+    "Subject-specific assessment",
+    "Priority learning needs",
+    "Collaborative planning",
+    "Independent application"
   ],
   "highlightedReading": [
     {

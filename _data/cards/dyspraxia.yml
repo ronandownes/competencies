@@ -5,9 +5,9 @@
   "created_at": "2026-12-10",
   "headingPrompts": true,
   "answer": [
-    "I check the support plan and ask the student what gets in the way in maths: fine motor coordination, motor planning, the execution of learned movements, or spatial organisation of written work. I distinguish these barriers from mathematical understanding.",
-    "If the learning goal is interpreting a graph, I can give the student prepared axes so they can focus on the mathematical thinking. If drawing axes is the goal, I teach that explicitly and break it into manageable steps. Familiar visual constructions, such as an auxiliary triangle, can help students get started and organise information on the page.",
-    "I agree the support with the student, check whether it helps them show what they know and adjust it with the SEN team where needed."
+    "I distinguish mathematical understanding from difficulties with motor planning, fine motor coordination or spatial organisation. I review the support plan and consult the student.",
+    "If the objective is graph interpretation, I can supply the graph. If it is construction, I explicitly model scale selection, axes and plotting.",
+    "I review the student’s independent performance with them and adjust provision with the special education team."
   ],
   "headings": [
     {
@@ -28,9 +28,9 @@
     }
   ],
   "mediumAnswer": [
-    "Dyspraxia is often discussed as developmental coordination disorder, or DCD. I start with the student’s strengths and the specific task they find difficult. I check their agreed supports and ask what helps. I consider fine motor coordination, motor planning and the execution of learned movements without assuming the same difficulties for every student.",
-    "I keep the maths demanding. If my goal is interpreting a graph, I can provide prepared axes or the graph itself. If constructing a graph is the learning goal, I model how to set up the scale and plot points and scaffold that work rather than remove it.",
-    "Depending on the student and the learning goal, I might provide a clean worksheet instead of requiring a lot of board copying, or let them explain a solution aloud. I review with the student whether the support helps and liaise with the SEN team."
+    "I identify the specific demands of the task with the student. Difficulties with fine motor coordination, motor planning or spatial organisation can obscure sound mathematical reasoning.",
+    "For graph interpretation, I may provide a completed graph. For construction, I model scale selection, axis labelling and plotting in sequence. An auxiliary triangle can clarify horizontal and vertical displacement.",
+    "Where transcription is incidental, I reduce copying or accept an oral explanation. I review the impact with the student and special education team."
   ],
   "longAnswer": [
     {

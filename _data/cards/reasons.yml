@@ -7,57 +7,57 @@
   "headingPrompts": false,
   "answer": [
     {
-      "heading": "Not starting work",
+      "heading": "Task initiation",
       "paragraphs": [
-        "Unclear instructions; a gap in prior knowledge; literacy or language barriers; fear of failure."
+        "I check instructions, prior knowledge and literacy demands."
       ]
     },
     {
-      "heading": "Off-task behaviour",
+      "heading": "Disengagement",
       "paragraphs": [
-        "Boredom; insufficient challenge; difficulty sustaining attention; fatigue; competing distractions."
+        "I review challenge, pace and distractions."
       ]
     },
     {
       "heading": "Calling out",
       "paragraphs": [
-        "Enthusiasm; impulsivity; difficulty waiting for a turn; seeking attention."
+        "I reinforce turn-taking and allow thinking time."
       ]
     },
     {
-      "heading": "Distracting others",
+      "heading": "Peer distraction",
       "paragraphs": [
-        "Seeking peer approval or connection; avoiding difficult work; difficulty engaging with the task."
+        "I review grouping and clarify individual responsibilities."
       ]
     },
     {
-      "heading": "Refusing to engage",
+      "heading": "Refusal",
       "paragraphs": [
-        "Frustration; low confidence; anxiety; an inaccessible task; perceived lack of relevance."
+        "I explore frustration or anxiety privately and agree a manageable first step."
       ]
     },
     {
-      "heading": "Arguing or non-compliance",
+      "heading": "Non-compliance",
       "paragraphs": [
-        "Perceived unfairness; damaged rapport; a desire for autonomy; unclear expectations."
+        "I listen, clarify expectations and address perceived unfairness."
       ]
     },
     {
       "heading": "Withdrawal",
       "paragraphs": [
-        "Emotional distress; isolation; anxiety; tiredness; difficulty communicating needs."
+        "I check wellbeing discreetly and seek support where appropriate."
       ]
     },
     {
       "heading": "Aggression",
       "paragraphs": [
-        "Conflict; distress; difficulties with emotional regulation; feeling threatened."
+        "I prioritise safety and request immediate assistance."
       ]
     },
     {
       "heading": "Persistent disruption",
       "paragraphs": [
-        "An unresolved barrier; peer reinforcement; inconsistent boundaries; an unmet need."
+        "I document patterns, coordinate support and follow the Code of Behaviour."
       ]
     }
   ],
@@ -101,10 +101,9 @@
   ],
   "longAnswer": [
     {
-      "heading": "Return to learning",
+      "heading": "Professional judgement",
       "paragraphs": [
-        "I check what is driving the behaviour rather than assume a motive. I listen discreetly, identify any barrier, provide appropriate support and maintain clear expectations. My aim is to help the student get back on track while protecting everyone else's learning.",
-        "Understanding the reason does not excuse the behaviour. I follow through proportionately under the Code of Behaviour, record and refer if needed, and act immediately when safety is at risk."
+        "I distinguish observed behaviour from possible causes. I listen privately, address barriers and maintain clear expectations. I record recurring concerns, follow agreed referral procedures and respond immediately to risk."
       ]
     }
   ]

@@ -7,22 +7,21 @@
   "headingPrompts": false,
   "answer": [
     {
-      "heading": "Low-level: correct it early",
+      "heading": "Low-level disruption",
       "paragraphs": [
-        "An isolated interruption or calling out is usually something I can deal with calmly in the room. I give a brief reminder or redirection, privately where possible, and get the student back to learning without making it a public confrontation."
+        "I redirect the student discreetly and maintain the learning routine."
       ]
     },
     {
-      "heading": "Persistent: address the pattern",
+      "heading": "Persistent disruption",
       "paragraphs": [
-        "If a student continues to disrupt learning despite clear reminders and support, I deal with the pattern. I check the cause, provide appropriate support, restate the expectation and follow through promptly and proportionately under the school’s Code of Behaviour. I record and refer if needed.",
-        "A consequence is there to protect learning and make the boundary clear. It should fit the behaviour and be close enough in time that the student can see the connection. When I use a consequence, I also give the student a clear way to put things right and rejoin the learning."
+        "I establish the pattern, hear the student’s account and address any barrier to participation. I apply a timely, proportionate consequence under the Code of Behaviour, agree how the student can re-engage and record the intervention. I refer persistent concerns through the agreed procedure."
       ]
     },
     {
-      "heading": "Serious or unsafe: act straight away",
+      "heading": "Immediate risk",
       "paragraphs": [
-        "A threat or a fight can require an immediate response even the first time. I put safety first, get help and follow the school’s procedure. I don’t wait for repeated incidents."
+        "A single serious incident may require urgent intervention. I prioritise safety, summon assistance and follow school procedures."
       ]
     }
   ],
@@ -42,15 +41,15 @@
   ],
   "longAnswer": [
     {
-      "heading": "Use language that describes what happened",
+      "heading": "Frequency, severity and risk",
       "paragraphs": [
-        "Persistent disruption describes frequency. Serious misconduct describes severity if the school’s code uses that term. Escalating behaviour describes a pattern getting worse. Unsafe behaviour describes risk. ‘Challenging behaviour’ can be useful as an umbrella, but it does not tell a colleague what the student did or what action is needed."
+        "Persistence concerns frequency. Seriousness concerns severity. Escalation describes deterioration over time. I record observable conduct and risk so that colleagues can respond appropriately."
       ]
     },
     {
-      "heading": "HC: fictional interview example",
+      "heading": "Illustrative scenario",
       "paragraphs": [
-        "HC calls out during independent work. I give a quiet reminder and make sure HC knows the first step of the task. If the calling out resumes and keeps interrupting others after those supports, I name the behaviour, follow the school’s next step and record the pattern. When we speak privately, I explain what needs to change and how HC can get back on track. The consequence is linked to what happened, not to a label I’ve put on the student."
+        "If a student repeatedly calls out, I redirect discreetly and check that the task is accessible. Continued disruption warrants a private discussion, a proportionate consequence and a record of the intervention. I clarify how the student can resume work."
       ]
     }
   ]

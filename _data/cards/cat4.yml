@@ -6,22 +6,22 @@
   "created_at": "2026-12-12",
   "headingPrompts": true,
   "answer": [
-    "I use the Cognitive Abilities Test as one source of assessment evidence. It profiles four types of reasoning. I read the four scores separately and compare the profile with the student’s work, classroom observations and attainment evidence before deciding what to try.",
-    "In Maths, quantitative reasoning gives me a clue about how the student spots numerical relationships. Spatial ability gives me a clue about how they visualise or mentally transform shapes. A student might show strong reasoning with numbers and still need help visualising a net or interpreting a diagram. I check with an actual task, rather than assuming a test score tells me why they got stuck.",
-    "The Standard Age Score compares performance with pupils of the same age in the test’s reference group. It is not a percentage, a diagnosis or a limit on what the student can learn. I use it to ask a better question about teaching, not to decide a level or set on its own."
+    "I interpret the four CAT4 reasoning scores alongside attainment, classroom observation and student work. The Standard Age Score indicates performance relative to pupils of the same age in the reference group.",
+    "A difference between quantitative and spatial scores suggests a question. Does the student reason equally well with numbers, geometric nets and scientific diagrams?",
+    "I test this through classroom tasks. A score alone cannot determine placement or define potential."
   ],
   "headings": [
     {
-      "heading": "Read the profile",
-      "recall": "Verbal, non-verbal, quantitative and spatial scores."
+      "heading": "Reasoning profile",
+      "recall": "Consider verbal, non-verbal, quantitative and spatial reasoning."
     },
     {
-      "heading": "Check against work",
-      "recall": "Reasoning profile is not curriculum attainment."
+      "heading": "Triangulation",
+      "recall": "Compare the profile with attainment, observation and classwork."
     },
     {
-      "heading": "Try and review",
-      "recall": "Use a task to test the interpretation, then check whether support helps."
+      "heading": "Professional judgement",
+      "recall": "Test a specific hypothesis through a subject task."
     }
   ],
   "documentSummary": [

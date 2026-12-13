@@ -6,30 +6,29 @@
   "headingPrompts": false,
   "headings": [
     {
-      "heading": "Independence",
-      "recall": "My best indication is what students can do when I step away. Can they make a start, choose a method and explain why it makes sense?"
+      "heading": "Independent performance",
+      "recall": "Can students select a method unaided?"
     },
     {
-      "heading": "Reasoning",
-      "recall": "A student might solve a quadratic correctly. I learn a lot more when they can tell me why one of the two answers makes no sense in the context of the problem."
+      "heading": "Mathematical reasoning",
+      "recall": "Can they justify rejecting a root?"
     },
     {
-      "heading": "Confidence",
-      "recall": "I also look for changes over time. Is someone who used to wait for me now willing to try a first step, question an answer or explain an idea to a partner?"
+      "heading": "Progression",
+      "recall": "Whose reliance on prompts has diminished?"
     },
     {
-      "heading": "Review",
-      "recall": "If the same students still depend on me, I look again at how I’ve taught it. I might take away part of a worked example and see whether they can supply that step for themselves a week later."
+      "heading": "Retention and transfer",
+      "recall": "Reassess the concept in a different context."
     }
   ],
   "answer": [
     {
       "heading": "Spoken answer",
       "paragraphs": [
-        "My best indication is what students can do when I step away. Can they make a start, choose a method and explain why it makes sense?",
-        "A student might solve a quadratic correctly. I learn a lot more when they can tell me why one of the two answers makes no sense in the context of the problem.",
-        "I also look for changes over time. Is someone who used to wait for me now willing to try a first step, question an answer or explain an idea to a partner?",
-        "If the same students still depend on me, I look again at how I’ve taught it. I might take away part of a worked example and see whether they can supply that step for themselves a week later."
+        "I judge my teaching by students’ independent performance. Can they select a method, justify it and apply it in an unfamiliar context?",
+        "For example, a student may solve a quadratic correctly. Can they justify rejecting one root in the context of the problem?",
+        "I monitor whose independence is developing and who still relies on prompts. I adjust my teaching and revisit the concept a week later to assess retention and transfer."
       ]
     }
   ]

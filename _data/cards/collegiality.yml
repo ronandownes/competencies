@@ -6,30 +6,29 @@
   "headingPrompts": false,
   "headings": [
     {
-      "heading": "Choose a focus",
-      "recall": "I’d start with a question I genuinely wanted answered. For example, when I ask a question in class, how long do I give students before I rephrase it or supply a hint?"
+      "heading": "Peer observation",
+      "recall": "Agree a precise focus for observation."
     },
     {
-      "heading": "Observe",
-      "recall": "I’d ask a colleague to sit in for ten minutes and note a few examples of what I asked, how long I waited and who responded."
+      "heading": "Wait time",
+      "recall": "Record pauses, prompts and participation."
     },
     {
-      "heading": "Compare",
-      "recall": "Afterwards I’d compare their observations with my own impression. A pause can feel much longer when you’re the person standing at the front of the room."
+      "heading": "Professional dialogue",
+      "recall": "Compare observations with my own judgement."
     },
     {
-      "heading": "Try again",
-      "recall": "If I was stepping in too quickly, I’d try giving everyone quiet thinking time before inviting an answer. I’d ask my colleague back to see whether a wider range of students were explaining their reasoning."
+      "heading": "Review",
+      "recall": "Repeat the observation after adjusting questioning."
     }
   ],
   "answer": [
     {
       "heading": "Spoken answer",
       "paragraphs": [
-        "I’d start with a question I genuinely wanted answered. For example, when I ask a question in class, how long do I give students before I rephrase it or supply a hint?",
-        "I’d ask a colleague to sit in for ten minutes and note a few examples of what I asked, how long I waited and who responded.",
-        "Afterwards I’d compare their observations with my own impression. A pause can feel much longer when you’re the person standing at the front of the room.",
-        "If I was stepping in too quickly, I’d try giving everyone quiet thinking time before inviting an answer. I’d ask my colleague back to see whether a wider range of students were explaining their reasoning."
+        "I would invite a colleague to observe one aspect of my questioning, particularly wait time.",
+        "Over ten minutes, I would ask them to record how long I allow before prompting and which students respond. I would compare their evidence with my own perception.",
+        "If I intervene prematurely, I would introduce silent thinking time. A second observation would establish whether a wider range of students now explain their reasoning."
       ]
     }
   ]

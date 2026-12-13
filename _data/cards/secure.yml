@@ -4,18 +4,19 @@ domain: Safeguarding and Child Protection
 created_at: "2026-12-09"
 headingPrompts: true
 headings:
-  - heading: Lock
-    recall: "Lock the screen.mLock the drawer, Lock the press. Lock the room."
-  - heading: Project
-    recall: "Close pupil records before projecting. Use a fresh example instead of showing a pupil’s script."
-  - heading: Share
-    recall: "Approved systems. Authorised people only. Check recipient and attachment."
-  - heading: Retain
-    recall: "Follow the school’s retention schedule. Dispose securely."
-  - heading: Report
-    recall: "Report suspected breaches straight away."
+  - heading: "Physical security"
+    recall: "Lock screens and secure paper records."
+  - heading: "Projection"
+    recall: "Close confidential files before screen sharing."
+  - heading: "Access control"
+    recall: "Verify recipients, permissions and attachments."
+  - heading: "Retention"
+    recall: "Follow the retention schedule and dispose of records securely."
+  - heading: "Breach reporting"
+    recall: "Report suspected breaches immediately under school procedures."
 answer:
-  - "Lock. Project carefully. Share securely. Follow retention policy. Report breaches."
-  - "Taking the name off a script doesn’t make it anonymous. If the pupil can still be identified from handwriting or context, it’s still personal data."
+  - "I secure devices and paper records, close confidential files before projection and verify recipients and attachments before sharing through approved systems."
+  - "A script remains personal data if the student is identifiable from handwriting or context. I use a fresh example for whole-class feedback."
+  - "I follow the school’s retention schedule, dispose of records securely and report suspected breaches immediately."
 sourceLabel: "DPC Toolkit for Schools · pp. 32–34"
 sourceHref: "https://www.dataprotection.ie/sites/default/files/uploads/2024-12/DataProtection-ToolkitforSchools_EN_0.pdf#page=32"

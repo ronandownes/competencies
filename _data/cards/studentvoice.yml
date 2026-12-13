@@ -6,30 +6,29 @@
   "headingPrompts": false,
   "headings": [
     {
-      "heading": "Ask privately",
-      "recall": "I want to hear from students who might never put a hand up to tell me that something isn’t working. A short anonymous question can help with that."
+      "heading": "Student voice",
+      "recall": "Invite anonymous feedback."
     },
     {
-      "heading": "Be specific",
-      "recall": "For example, I use a frame to help students organise their algebra. I’d ask, ‘When you were working on your own, which part of the frame helped you get started? Was there anything you’d leave out?’"
+      "heading": "Specific focus",
+      "recall": "Evaluate the usefulness of the algebra frame."
     },
     {
-      "heading": "Act",
-      "recall": "If some students found the frame useful and others found it restrictive, I’d make it optional and show them how to draw just the part they need."
+      "heading": "Adaptation",
+      "recall": "Offer a partial or optional scaffold."
     },
     {
-      "heading": "Check back",
-      "recall": "I’d tell the class what I’d changed in response to their comments. Then I’d ask them again after they’d tried it independently."
+      "heading": "Follow-up",
+      "recall": "Explain the change and seek further feedback."
     }
   ],
   "answer": [
     {
       "heading": "Spoken answer",
       "paragraphs": [
-        "I want to hear from students who might never put a hand up to tell me that something isn’t working. A short anonymous question can help with that.",
-        "For example, I use a frame to help students organise their algebra. I’d ask, ‘When you were working on your own, which part of the frame helped you get started? Was there anything you’d leave out?’",
-        "If some students found the frame useful and others found it restrictive, I’d make it optional and show them how to draw just the part they need.",
-        "I’d tell the class what I’d changed in response to their comments. Then I’d ask them again after they’d tried it independently."
+        "I seek brief, anonymous feedback on specific teaching decisions. This gives quieter students a voice in lesson design.",
+        "For example, I might ask which features of an algebra frame support independent work and which restrict it. If students’ needs differ, I would make the frame optional and model how to reproduce the relevant section.",
+        "I explain what I have changed and invite students to evaluate the adjustment after using it independently."
       ]
     }
   ]

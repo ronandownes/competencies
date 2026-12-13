@@ -5,43 +5,34 @@
   "created_at": "2026-12-10",
   "headingPrompts": false,
   "answer": [
-    "Even on a short cover, I establish clear, consistent routines so students can settle quickly. Trust is earned by listening and following through. I want students to know they can come to me and that I will take them seriously.",
-    "If a student discloses abuse or neglect, I would respond with composure and sensitivity: listen attentively, give them time to speak in their own words, and avoid leading questions. I would reassure them that they were right to come forward and explain who needs to know and what happens next. Information is shared only on a need-to-know basis, in the interests of the child. My role is to support, not investigate.",
-    "I would report the concern to the designated liaison person without delay, or to the deputy if the DLP is unavailable, and give them a factual, signed and dated record, using the student’s own words where possible.",
-    "As a mandated person under the Children First Act 2015, I retain individual statutory responsibility for reporting to Tusla. If the concern meets the threshold of harm, I must make a mandated report, jointly with the DLP where possible or independently if necessary."
+    "I would ensure the student’s immediate safety, listen calmly and reassure them that they were right to tell me. I would explain the limits of confidentiality and clarify only what was necessary, without investigation or leading questions.",
+    "I would report without delay to the Designated Liaison Person or, in their absence, the Deputy DLP. I would provide a factual, signed and dated record in the student’s own words wherever possible.",
+    "Under the Children First Act 2015, I retain individual statutory responsibility. I must report a disclosure of harm to Tusla as soon as practicable, jointly with the DLP where possible or independently if necessary. I would maintain ongoing pastoral support."
   ],
   "headings": [
     {
-      "heading": "Earn trust",
-      "recall": "Set consistent routines early; listen, take concerns seriously and follow through."
+      "heading": "Listen and reassure",
+      "recall": "Allow the student to speak freely. Clarify only where necessary."
     },
     {
-      "heading": "Listen",
-      "recall": "Time and space; the child’s own words."
+      "heading": "Confidentiality",
+      "recall": "Explain who needs to know and why. Never promise secrecy."
     },
     {
-      "heading": "Reassure and explain",
-      "recall": "They were right to tell me; who I need to tell and what happens next."
+      "heading": "Immediate referral",
+      "recall": "Inform the DLP without delay, or the Deputy DLP in their absence."
     },
     {
-      "heading": "Support, don’t investigate",
-      "recall": "Clarify only if needed; no leading questions."
+      "heading": "Factual record",
+      "recall": "Preserve the student’s words. Sign and date the record."
     },
     {
-      "heading": "Tell the DLP",
-      "recall": "Without delay; Deputy DLP if unavailable."
+      "heading": "Mandated reporting",
+      "recall": "Discharge my personal reporting duty to Tusla."
     },
     {
-      "heading": "Record, sign and date",
-      "recall": "Factual written record, promptly, using the child’s own words."
-    },
-    {
-      "heading": "Report to Tusla",
-      "recall": "My statutory responsibility; jointly if possible, independently if necessary."
-    },
-    {
-      "heading": "Safety and pastoral care",
-      "recall": "If immediate danger, call Gardaí on 999 or 112; continue pastoral care."
+      "heading": "Pastoral care",
+      "recall": "Ensure immediate safety and ongoing support."
     }
   ],
   "longAnswer": [
@@ -173,25 +164,11 @@
   "sourceHref": "https://assets.gov.ie/static/documents/09fe3ad4/Child_Protection_Procedures_for_Schools_2025.pdf#page=29",
   "studyHref": "https://www.saintcaimins.ie/child-protection",
   "highlightPhrases": [
-    "my students' welfare",
-    "pastorally aware",
-    "baseline behaviour",
-    "indicators of abuse or neglect",
-    "composure and sensitivity",
-    "own pace and in their own language",
+    "immediate safety",
     "limits of confidentiality",
-    "supportive, not investigative",
     "report without delay",
-    "factual, signed and dated written record",
-    "child's own words",
-    "reasonable grounds for concern",
-    "statutory threshold of harm",
+    "factual, signed and dated record",
     "individual statutory responsibility",
-    "telephone Tusla",
-    "An Garda Síochána",
-    "ongoing pastoral support",
-    "Trust is earned",
-    "need-to-know basis",
-    "threshold of harm"
+    "ongoing pastoral support"
   ]
 }

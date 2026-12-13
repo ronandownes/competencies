@@ -5,22 +5,19 @@ domain: Curriculum and Planning
 position: 2
 created_at: "2026-12-07"
 answer:
-  - The Student Dimensions describe four ways a young person can develop during TY. I’d use them to choose experiences and recognise progress.
-  - heading: The four dimensions
+  - heading: "The four TY Student Dimensions"
     points:
-      - lead: Personal Growth
-        text: means growing in confidence and taking responsibility for decisions.
-      - lead: Being a Learner
-        text: means choosing a strategy, using feedback and working more independently.
-      - lead: Civic and Community Engagement
-        text: means working with others to improve something in the school or community.
-      - lead: Career Exploration
-        text: connects students’ interests with possible pathways through first-hand experience of work.
-  - heading: Student voice in TY Maths
+      - lead: "Personal Growth"
+        text: "involves confidence and responsibility."
+      - lead: "Being a Learner"
+        text: "emphasises autonomy and reflection."
+      - lead: "Civic and Community Engagement"
+        text: "connects learning with community participation."
+      - lead: "Career Exploration"
+        text: "links interests to experience of working life."
+  - heading: "Student voice in Mathematics"
     paragraphs:
-      - I’d ask, “What school issue would you like to investigate with data?”
-      - If students chose food waste, they could compare grams of leftovers per meal and recommend a change to the canteen team.
-      - Afterwards I’d ask, “What can you now do independently?” If they could draw the graph but struggled to explain it, we’d work on interpreting it next.
+      - "I would invite students to select a school issue for statistical investigation. If they chose food waste, they could compare waste per meal and present recommendations to the canteen team. Their portfolio reflections would inform the next module."
 recallPrompt: Name the four dimensions from memory. What would you ask your TY Maths class, and how could their answers change your plan?
 headings:
   - heading: Personal Growth
@@ -32,38 +29,33 @@ headings:
   - heading: Career Exploration
     recall: Explore how your interests and strengths fit different pathways and learn from first-hand experience of work.
 mediumAnswer:
-  - Before planning a maths project, I’d ask students what they’d like to get better at and which school issue they’d like to investigate. Suppose they chose food waste.
-  - heading: Where the dimensions show up
+  - "I would ask students which local issue they want to investigate and which skills they want to develop. A project on food waste could address all four dimensions."
+  - heading: "Evidence of development"
     points:
-      - lead: Personal Growth
-        text: might show in a student who volunteers to present the group’s findings.
-      - lead: Being a Learner
-        text: might show when a student uses feedback to improve a graph independently.
-      - lead: Civic and Community Engagement
-        text: comes through making a recommendation the canteen team can use.
-      - lead: Career Exploration
-        text: comes through asking the canteen manager how the figures influence food orders.
-  - heading: Evidence for the next module
+      - lead: "Personal Growth"
+        text: "could involve presenting findings to peers."
+      - lead: "Being a Learner"
+        text: "might involve revising a graph independently after feedback."
+      - lead: "Civic and Community Engagement"
+        text: "could lead to a recommendation for the school canteen."
+      - lead: "Career Exploration"
+        text: "could involve interviewing the canteen manager about purchasing decisions."
+  - heading: "Portfolio evidence"
     paragraphs:
-      - I’d ask each student to choose a graph for their TY portfolio and explain one decision they made for themselves.
-      - If students could construct the graph but needed help interpreting it, I’d start the next module by asking them to explain what a graph tells its audience.
+      - "Students could justify their choice of graph and evaluate their contribution. If interpretation proved difficult, I would prioritise that skill in the next module."
 longAnswer:
-  - heading: Student experience and developmental indicator
-    points:
-      - An experience is an opportunity I can plan. Here, students would present a recommendation to the canteen team.
-      - A developmental indicator helps me recognise growth. A student who previously needed prompts might now explain their graph and justify a recommendation independently.
-  - heading: Listening before planning
+  - heading: "Experience and developmental indicator"
     paragraphs:
-      - I’d ask what students want to feel more confident doing, how they tackle unfamiliar maths, which local issue they want to investigate and whose work they are curious about.
-      - I’d bring their suggestions back to the class and agree a project and an audience with them.
-  - heading: Comparing days fairly
+      - "A planned presentation is a learning experience. A student’s increased independence in interpreting a graph is evidence of development."
+  - heading: "Student consultation"
     paragraphs:
-      - Suppose Monday has the most leftovers. Does it also have the most waste per meal? More students may simply have eaten in the canteen that day.
-      - Students could divide the mass of leftovers by the number of meals served, graph the daily figures and ask the canteen manager how that evidence might affect food orders.
-  - heading: Portfolio and follow-up
+      - "I would agree the investigation, intended audience and personal learning goals with the class."
+  - heading: "A fair comparison"
     paragraphs:
-      - Each student could keep the graph and explain what they did independently, where feedback helped and what they would try next.
-      - I’d review those reflections with the TY team, then tell the class which suggestion we were taking into the next module.
+      - "A higher daily total may reflect more meals served. Dividing the mass of waste by the number of meals allows a fairer comparison. Students could discuss the implications for ordering with the canteen manager."
+  - heading: "Portfolio review"
+    paragraphs:
+      - "Students could identify an independent decision, the influence of feedback and a priority for further learning. I would review their reflections with the TY team and explain the resulting changes."
 documentSummary:
   - heading: Personal Growth
     points:

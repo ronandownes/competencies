@@ -6,43 +6,36 @@
   "created_at": "2026-12-10",
   "headingPrompts": true,
   "answer": [
-    "In my class, every student is valued equally. I create a positive learning environment that supports students’ academic, social and emotional development so they can realise their individual potential.",
-    "I give pupils consistent opportunities to experience success through clear learning intentions, appropriate support and meaningful challenge. I protect and enhance the self-esteem of the learner by giving feedback discreetly and making progress visible.",
-    "If the symbols are out of reach, I let the pupil start with a diagram or explain their reasoning aloud. Then I connect that same reasoning to the symbols.",
-    "I implement the whole-school policy by working with the student, parents and colleagues to agree supports and review how well they work."
+    "A whole-school SEN policy promotes equitable access, participation and progress. I translate those aims into clear learning intentions, targeted support and appropriate challenge.",
+    "For example, I might ask a student to explain a relationship diagrammatically before expressing it algebraically. I give specific feedback discreetly to protect self-esteem.",
+    "I review progress with the student, parents and colleagues and adapt provision accordingly."
   ],
   "headings": [
     {
-      "heading": "Equal value",
-      "recall": "In my class, every student is valued equally."
+      "heading": "Equity",
+      "recall": "Ensure access, participation and progress."
     },
     {
-      "heading": "Potential",
-      "recall": "A positive learning environment helps students realise their individual potential."
+      "heading": "Targeted support",
+      "recall": "Match the representation to the learning need."
     },
     {
-      "heading": "Success",
-      "recall": "Give every pupil consistent opportunities to experience success."
-    },
-    {
-      "heading": "Access",
-      "recall": "Start with a diagram or an explanation aloud, then connect that same reasoning to the symbols."
+      "heading": "Challenge",
+      "recall": "Extend reasoning through justification and generalisation."
     },
     {
       "heading": "Self-esteem",
-      "recall": "Protect and enhance the self-esteem of the learner."
+      "recall": "Recognise progress discreetly."
     },
     {
-      "heading": "Collaboration",
-      "recall": "Implement the whole-school policy with students, parents and colleagues."
+      "heading": "Collaborative review",
+      "recall": "Evaluate provision with the student, family and team."
     }
   ],
   "mediumAnswer": [
-    "In my class, every student is valued equally. I aim to create a positive learning environment where students develop academically, socially and emotionally and realise their individual potential.",
-    "That means giving consistent opportunities to experience success. I make the learning goal clear, change the route into the task where needed and provide real challenge for pupils who are ready for it.",
-    "If the symbols are out of reach, I let the pupil start with a diagram or explain their reasoning aloud. Then I connect that same reasoning to the symbols.",
-    "I protect and enhance the self-esteem of the learner. I give specific, discreet feedback that shows the pupil what they have achieved and what to work on next.",
-    "I implement the whole-school policy alongside the student, parents, the SEN team and other relevant staff. We agree supports and review whether they are helping the pupil participate and learn."
+    "A whole-school SEN policy coordinates provision for students’ academic, social and emotional development. I identify strengths and priority needs with the student, parents and special education team.",
+    "In Mathematics, I might move from a diagram to an oral explanation and then to symbolic notation. For extension, I ask students to generalise or justify a result.",
+    "I maintain high expectations, recognise individual progress through discreet feedback and review participation and attainment against agreed goals."
   ],
   "longAnswer": [
     {

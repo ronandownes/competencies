@@ -6,7 +6,8 @@
   "question": "How do you contribute to the quality of education, care and facilities provided by the school?",
   "domain": "Community and Wider School Contribution",
   "answer": [
-    "I actively contribute to the quality of education, care and facilities available to students. For example, I have invested in my own HoverCam Solo 8 visualiser, which allows me to model handwritten mathematical solutions in real time, directly onto an examination paper identical to the one in front of each student, explicitly demonstrating mathematical reasoning, notation, spatial organisation and the presentation of solutions within the actual context and constraints of the examination paper."
+    "I develop teaching materials and digital applications and have invested in my own HoverCam Solo 8 visualiser.",
+    "I use it to model a handwritten solution on the same examination paper students have in front of them. They see how I organise the reasoning within the available space. That supports students who find transcription difficult while preserving the mathematical challenge."
   ],
   "headings": [
     {
@@ -31,30 +32,29 @@
     }
   ],
   "mediumAnswer": [
-    "I actively contribute to the quality of education, care and facilities available to students. For example, I have invested in my own HoverCam Solo 8 visualiser, which allows me to model handwritten mathematical solutions in real time, directly onto an examination paper identical to the one in front of each student, explicitly demonstrating mathematical reasoning, notation, spatial organisation and the presentation of solutions within the actual context and constraints of the examination paper.",
-    "My contribution to education includes subject expertise, pedagogy, differentiation and assessment. Care includes pastoral awareness, safeguarding, inclusion and student wellbeing. I enhance the school's existing provision through my own visualiser, laptop and equipment, digital learning applications and independently developed teaching materials."
+    "I contribute through subject expertise, inclusive teaching and practical investment in classroom resources. I develop digital applications and teaching materials, and use my own laptop and HoverCam Solo 8 visualiser.",
+    "I model mathematical reasoning, notation and layout directly on an examination paper. This reduces unnecessary transcription and helps students organise their own solutions.",
+    "I monitor participation discreetly and use a fresh question to assess independent performance. That connects the equipment to both learning and pastoral care."
   ],
   "longAnswer": [
     {
       "heading": "Education, care and facilities",
       "points": [
-        "Education: subject expertise, effective pedagogy, differentiation and assessment.",
-        "Care: pastoral awareness, safeguarding, inclusion and student wellbeing.",
-        "Facilities and resources: personal investment in a HoverCam Solo 8 visualiser, laptop and specialist equipment, digital learning applications and independently developed materials. This enhances the school's existing provision; it is not a claim to provide the school's infrastructure."
+        "Subject expertise, differentiation and formative assessment.",
+        "Pastoral awareness, inclusion and safeguarding.",
+        "Personal investment in a visualiser, laptop, applications and teaching materials."
       ]
     },
     {
-      "heading": "Authentic modelling of examination responses",
+      "heading": "Examination technique",
       "paragraphs": [
-        "The visualiser lets me model the physical process of producing a well-structured handwritten mathematical solution on a horizontal page, directly on the same examination paper as the students have. It is not simply a way of projecting mathematics onto a screen. Students see what to write, where to write it, how to write it and in what sequence, within the actual space provided. Unlike board-based instruction alone, the model preserves the examination question, page layout and constraints.",
-        "The visual scaffolding is designed to help students get started, organise their work, sequence their steps and use correct notation so they can work independently in examinations. These are intended benefits, not claims of measured improvement."
+        "I demonstrate the sequence of a handwritten solution on the same examination paper students use. This makes the reasoning, notation and layout visible within the available space. Students then attempt a new question independently."
       ]
     },
     {
-      "heading": "Alternative opening phrases",
-      "points": [
-        "I contribute to the quality of education, pastoral care and learning resources available to students.",
-        "I actively contribute to the quality of education and care provided to students, while enhancing the learning facilities and resources available to them."
+      "heading": "Opening statement",
+      "paragraphs": [
+        "I extend the school’s teaching resources and use them to support participation and independent learning."
       ]
     },
     {
@@ -68,21 +68,10 @@
     }
   ],
   "phraseWall": [
-    "I actively contribute to the quality of education, care and facilities available to students.",
-    "Enhancing the school’s existing provision",
-    "Personal investment in educational technology",
-    "Enhancing existing classroom facilities",
-    "Live modelling of mathematical working",
-    "Explicit modelling of mathematical solutions",
-    "Authentic modelling of examination responses",
-    "Authentic representation of examination responses",
-    "Spatial organisation of mathematical solutions",
-    "Visual scaffolding",
-    "Sequential presentation of mathematical reasoning",
-    "Reducing the cognitive demands of transcription",
-    "Exactly the same examination paper as the one in front of each student",
-    "What to write, where to write it, how to write it and in what sequence",
-    "Within the actual context and constraints of the examination paper",
-    "Helping students get started and work independently in exams"
+    "Personal investment in teaching resources",
+    "Inclusive classroom practice",
+    "Live mathematical modelling",
+    "Examination technique",
+    "Independent application"
   ]
 }

@@ -4,10 +4,9 @@ domain: Inclusion and Student Support
 created_at: "2026-12-13"
 headingPrompts: true
 answer:
-  - "I check in with all my students. When I know a student has dyslexia, I’ll usually bring it up privately and quite naturally. I might say, “I know reading a long question can be hard going at times. What helps you? Is there anything I do that makes it harder?”"
-  - "I listen and point out a strength I’ve actually seen. For example, “You spotted the pattern and explained why it worked. That’s good mathematical thinking. I’m in your corner.”"
-  - "I’m passionate about making Maths accessible and enjoyable. I look at the student’s support plan and we agree on something to try. If the wording is getting in the way, we might listen to the question and sketch it together."
-  - "I then give them a similar problem to try independently, with the same support available. At our next check-in I ask, “What helped you get started? What would you keep?”"
+  - "I distinguish literacy demands from mathematical understanding. I consult the student privately, review their support plan and acknowledge specific strengths in their reasoning."
+  - "For a text-heavy problem, I might offer audio access and ask the student to represent the information diagrammatically."
+  - "I then assess independent reasoning on a comparable task, retaining the agreed supports. I ask the student which adjustment was most useful."
 headings:
   - heading: "Check in privately"
     recall: "What helps? Is anything I do making it harder?"
@@ -18,9 +17,9 @@ headings:
   - heading: "Review independence"
     recall: "Try a similar problem. Ask what to keep."
 mediumAnswer:
-  - "I check in with everyone, so a private conversation feels routine. I ask the student where the difficulty arises and what already works. I want them to know I’m in their corner, and I give specific feedback about the mathematical thinking I’ve seen."
-  - "I use their support plan and work with the student and the special education team. I put the mathematics centre stage, with short instructions alongside a graph or diagram. I reduce unnecessary copying and offer larger text or read-aloud support where helpful."
-  - "I check whether the student can start a similar problem independently and explain their reasoning. I ask which supports made the difference and adjust accordingly."
+  - "I ask the student privately which aspects of reading, vocabulary or recording impede their work. I review their support plan with the special education team and identify a mathematical strength to build on."
+  - "I might pre-teach key vocabulary, place concise instructions beside a diagram, reduce copying or offer text-to-speech. The student still selects and justifies the method."
+  - "A comparable problem shows whether the student can apply the reasoning independently. We review the support together."
 longAnswer:
   - heading: "How would you adapt a worksheet?"
     points:

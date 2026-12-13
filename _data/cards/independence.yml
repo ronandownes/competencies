@@ -6,41 +6,41 @@
   "headingPrompts": false,
   "answer": [
     {
-      "heading": "Model",
+      "heading": "Explicit modelling",
       "paragraphs": [
-        "I want students to get to the point where they can decide what to do without waiting for me to tell them. I start by modelling how I make that decision, not just how I write out the solution."
+        "I model the decision behind a method. For gradient, I explain why an auxiliary triangle reveals the rise and run."
       ]
     },
     {
-      "heading": "Fade",
+      "heading": "Gradual withdrawal",
       "paragraphs": [
-        "Take gradient. I might start with a graph where I’ve drawn the helper triangle and talked through what the rise and run mean. On the next graph I leave the triangle out and ask students to draw it themselves. I give them time to practise before I take away the next prompt. That familiar geometric construction provides an accessible entry point and supports spatial organisation. Repeated practice develops procedural fluency and automaticity."
+        "On the next graph, students construct the triangle independently. I withdraw prompts as fluency develops."
       ]
     },
     {
-      "heading": "Check transfer",
+      "heading": "Transfer",
       "paragraphs": [
-        "Then I give them two points and ask how steep the line is, without saying ‘find the gradient’. Can they choose a method and explain why it works? If they can follow my example but can’t get started on that question, I’ve probably done too much of the thinking for them. I work out where they got stuck, give just enough help, and check again with a fresh question."
+        "I then supply two points and ask students to quantify the steepness of the line. Can they select and justify a method without a cue? Their reasoning determines my next intervention."
       ]
     }
   ],
   "headings": [
     {
-      "heading": "Model the decision",
-      "recall": "Think aloud: why this method?"
+      "heading": "Explicit modelling",
+      "recall": "Explain the choice of strategy."
     },
     {
-      "heading": "Fade the prompts",
-      "recall": "Model the familiar auxiliary triangle; fade the visual scaffold; develop procedural fluency and automaticity."
+      "heading": "Gradual withdrawal",
+      "recall": "Reduce prompts as fluency develops."
     },
     {
-      "heading": "Check transfer",
-      "recall": "Change the question. Can they choose and explain a method on their own?"
+      "heading": "Independent transfer",
+      "recall": "Assess method selection in an unfamiliar task."
     }
   ],
   "highlightPhrases": [
-    "decide what to do",
-    "why it works",
-    "check again with a fresh question"
+    "decision behind a method",
+    "withdraw prompts",
+    "select and justify a method"
   ]
 }

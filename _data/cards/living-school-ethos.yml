@@ -6,21 +6,21 @@
   "created_at": "2026-12-12",
   "headingPrompts": true,
   "answer": [
-    "I live out a school’s ethos in how students experience my classroom. If the school values care, respect and community, I make those visible: I greet students at the door, set fair and consistent expectations, and give everyone a way into demanding work.",
-    "For example, if reading is getting in the way of a Maths problem, I can make the wording more accessible or offer a diagram without giving away the reasoning. The student still has something worth contributing to the group. That’s what care and respect look like to me: being known, being included and being expected to learn."
+    "I express the school’s ethos through daily practice. I greet students individually, apply expectations fairly and ensure everyone can contribute to demanding work.",
+    "If the language of a problem limits participation, I might offer a diagram and invite the student to explain the reasoning to the group. That gives practical expression to care, respect and inclusion."
   ],
   "headings": [
     {
-      "heading": "Start with their values",
-      "recall": "Use the school’s own language, not a slogan."
+      "heading": "Ethos",
+      "recall": "Identify the school’s stated values."
     },
     {
-      "heading": "Show what students experience",
-      "recall": "Welcome, fair expectations, meaningful access."
+      "heading": "Daily practice",
+      "recall": "Demonstrate care and consistency."
     },
     {
-      "heading": "Give one real example",
-      "recall": "Remove the access barrier without lowering the challenge."
+      "heading": "Participation",
+      "recall": "Enable each student to contribute mathematical reasoning."
     }
   ]
 }

@@ -6,9 +6,9 @@
   "created_at": "2026-12-12",
   "headingPrompts": true,
   "answer": [
-    "I ask students not just what they found, but what their evidence allows them to conclude. Evidence may come from observations, measurements, experiments, fieldwork or reliable datasets. In each case, students ask how the evidence was obtained, how reliable it is and what claim it can support.",
-    "In Junior Cycle Science, I might ask which material best slows the cooling of water. Students agree what to hold constant, measure temperature over time and justify a conclusion from their graph. They explain a limitation, then judge whether an insulation claim in an advert is supported by evidence.",
-    "In Leaving Cert Physics I extend that to modelling: compare measurements with the prediction, check the units and explain one assumption of the model. I check for independence with a fresh dataset rather than asking students to repeat a conclusion I’ve supplied."
+    "I ask students to distinguish a claim from the evidence that supports it.",
+    "In Junior Cycle Science, students might compare insulating materials by controlling variables, plotting cooling curves and justifying a conclusion. I ask them to identify a limitation and evaluate an advertising claim.",
+    "In Leaving Certificate Physics, students compare measurements with model predictions, check units and examine assumptions. I assess transfer using unfamiliar data."
   ],
   "headings": [
     {

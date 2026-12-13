@@ -7,39 +7,39 @@
   "headingPrompts": false,
   "answer": [
     {
-      "heading": "Not ready to learn",
+      "heading": "Readiness to learn",
       "paragraphs": [
-        "Arriving late; forgetting materials; not starting work; being inattentive or off task."
+        "I distinguish lateness, missing materials and delayed task initiation from deliberate refusal."
       ]
     },
     {
       "heading": "Low-level disruption",
       "paragraphs": [
-        "Talking out of turn; calling out; distracting others; interrupting; moving around unnecessarily; inappropriate device use."
+        "Examples include calling out, interrupting peers and inappropriate device use."
       ]
     },
     {
       "heading": "Non-compliance",
       "paragraphs": [
-        "Ignoring a clear instruction; refusing to engage; arguing back; refusing to follow an established routine."
+        "A student may refuse a clear instruction or an established routine."
       ]
     },
     {
       "heading": "Persistent disruption",
       "paragraphs": [
-        "Repeated interruptions, distraction, non-compliance or other disruption to learning despite clear reminders and support."
+        "I consider recurrence despite explicit reminders and support."
       ]
     },
     {
       "heading": "Serious misconduct",
       "paragraphs": [
-        "Abusive or discriminatory language; intimidation; harassment; bullying; deliberate damage to property."
+        "Intimidation, discriminatory abuse, bullying and deliberate damage warrant prompt intervention."
       ]
     },
     {
-      "heading": "Unsafe behaviour",
+      "heading": "Immediate risk",
       "paragraphs": [
-        "Threats; physical aggression; fighting; dangerous conduct in the classroom or laboratory."
+        "Threats, physical aggression or unsafe laboratory practice require an immediate safety response."
       ]
     }
   ],
