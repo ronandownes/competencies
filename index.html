@@ -20,7 +20,7 @@ layout: null
     .subject-menu>summary::-webkit-details-marker{display:none}
     .subject-menu>summary:focus-visible,.subject-links a:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
     .subject-links{position:absolute;z-index:5;top:calc(100% + 4px);left:0;min-width:140px;padding:5px;background:white;border:1px solid var(--line);border-radius:8px;box-shadow:var(--shadow)}
-    .subject-links a{display:block;color:var(--blue);text-decoration:none;padding:8px 10px;border-radius:4px;white-space:nowrap}
+    .subject-links{max-height:min(65vh,600px);overflow-y:auto}.subject-links a{display:block;color:var(--blue);text-decoration:none;padding:8px 10px;border-radius:4px;white-space:nowrap}
     .subject-links a:hover,.subject-links a:focus-visible{background:#edf4f7}
     @media(max-width:620px){.subject-menu[open]{flex-basis:100%}.subject-links{position:static;margin-top:4px;box-shadow:none}.subject-links a{white-space:normal}}
   </style>
@@ -36,15 +36,26 @@ layout: null
       </div>
       <details id="subject-menu" class="subject-menu">
         <summary>Subjects</summary>
-        <nav class="subject-links" aria-label="Subject curriculum">
-          <a href="https://www.curriculumonline.ie/junior-cycle/junior-cycle-subjects/mathematics/expectations-for-students/">Maths</a>
-          <a href="https://www.curriculumonline.ie/junior-cycle/junior-cycle-subjects/science/expectations-for-students-learning-outcomes/">Science</a>
-          <a href="https://curriculumonline.ie/senior-cycle/senior-cycle-subjects/physics/">Physics</a>
-          <a href="https://curriculumonline.ie/senior-cycle/senior-cycle-subjects/mathematics/">Leaving Cert Maths</a>
-          <a href="https://www.curriculumonline.ie/senior-cycle/lca/mathematical-applications/">LCA Maths</a>
-          <a href="https://www.curriculumonline.ie/senior-cycle/senior-cycle-subjects/computer-science/">Leaving Cert Computer Science</a>
-          <a href="/learning-outcomes/business.html">Business</a>
-          <a href="/learning-outcomes/pe.html">PE</a>
+        <nav class="subject-links" aria-label="Subject learning outcomes">
+          <a href="/learning-outcomes/">All learning outcomes</a>
+          <a href="/learning-outcomes/?subject=jc-maths">JC Mathematics</a>
+          <a href="/learning-outcomes/?subject=jc-science">JC Science</a>
+          <a href="/learning-outcomes/?subject=dml">Digital Media Literacy</a>
+          <a href="/learning-outcomes/?subject=coding">Coding</a>
+          <a href="/learning-outcomes/?subject=jc-history">JC History</a>
+          <a href="/learning-outcomes/?subject=jc-business">JC Business</a>
+          <a href="/learning-outcomes/?subject=ty-maths">TY Mathematics</a>
+          <a href="/learning-outcomes/?subject=lc-ordinary">LC Maths · Ordinary</a>
+          <a href="/learning-outcomes/?subject=lc-higher">LC Maths · Higher</a>
+          <a href="/learning-outcomes/?subject=lc-foundation">LC Maths · Foundation</a>
+          <a href="/learning-outcomes/?subject=lca-maths">LCA Mathematical Applications</a>
+          <a href="/learning-outcomes/?subject=physics">LC Physics</a>
+          <a href="/learning-outcomes/?subject=applied-maths">LC Applied Mathematics</a>
+          <a href="/learning-outcomes/?subject=computer-science">LC Computer Science</a>
+          <a href="/learning-outcomes/?subject=computer-science-2027">LC Computer Science · 2027</a>
+          <a href="/learning-outcomes/?subject=lc-business">LC Business</a>
+          <a href="/learning-outcomes/?subject=jc-pe">JC PE</a>
+          <a href="/learning-outcomes/?subject=lc-pe">LC PE</a>
         </nav>
       </details>
       <a class="phrase-wall-link" href="./phrase-wall.html">Phrase Wall</a>
