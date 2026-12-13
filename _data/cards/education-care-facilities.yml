@@ -27,7 +27,7 @@
     },
     {
       "heading": "Independent performance",
-      "recall": "Support task initiation and independence by modelling within the constraints of the actual answer space."
+      "recall": "Support a clear first move and independence by modelling within the constraints of the actual answer space."
     }
   ],
   "mediumAnswer": [
@@ -47,7 +47,7 @@
       "heading": "Authentic modelling of examination responses",
       "paragraphs": [
         "The visualiser lets me model the physical process of producing a well-structured handwritten mathematical solution on a horizontal page, directly on the same examination paper as the students have. It is not simply a way of projecting mathematics onto a screen. Students see what to write, where to write it, how to write it and in what sequence, within the actual space provided. Unlike board-based instruction alone, the model preserves the examination question, page layout and constraints.",
-        "The pedagogical purpose is to support task initiation, visual scaffolding, spatial organisation, procedural sequencing, correct notation and independent examination performance. These are intended benefits, not claims of measured improvement."
+        "The pedagogical purpose is to help students get started, visual scaffolding, spatial organisation, procedural sequencing, correct notation and independent examination performance. These are intended benefits, not claims of measured improvement."
       ]
     },
     {
@@ -62,7 +62,7 @@
       "points": [
         "Whole-School Contribution and Leadership: initiative, resourcefulness, personal investment and enhancement of existing provision.",
         "Teaching and Learning: explicit modelling of mathematical reasoning and written solutions; purposeful integration of educational technology.",
-        "Inclusive Education and Additional Educational Needs: visual scaffolding, task initiation, spatial organisation and reduced unnecessary transcription demands.",
+        "Inclusive Education and Additional Educational Needs: visual scaffolding, a clear first move, spatial organisation and reduced unnecessary transcription demands.",
         "Assessment, Reporting and Feedback: authentic modelling of examination responses within the actual question and answer space, followed by independent application."
       ]
     }
@@ -83,6 +83,6 @@
     "Exactly the same examination paper as the one in front of each student",
     "What to write, where to write it, how to write it and in what sequence",
     "Within the actual context and constraints of the examination paper",
-    "Supporting task initiation and independent examination performance"
+    "Helping students get started and work independently in exams"
   ]
 }

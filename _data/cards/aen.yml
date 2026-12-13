@@ -7,7 +7,7 @@
   "headingPrompts": true,
   "answer": [
     "I support according to difficulty and need, not diagnosis. I review the Student Support Plan to understand the student’s goals, what’s already been tried, and what I can build on in my classroom. I speak to the SEN team and, where relevant, the SNA about what is working. I’ve worked with students with complex and severe special educational needs.",
-    "I listen to the student: what helps them take part, where do they get stuck, and what can they already do independently? I agree one practical support that removes the barrier and keeps the learning goal clear. Familiar visual constructions can provide an accessible entry point and support task initiation, spatial organisation and procedural sequencing.",
+    "I listen to the student: what helps them take part, where do they get stuck, and what can they already do independently? I agree one practical support that removes the barrier and keeps the learning goal clear. Familiar visual constructions can provide an accessible entry point and help students get started, spatial organisation and procedural sequencing.",
     "I check with the student whether the support helps them participate, make progress and work more independently. I keep it, adapt it or gradually reduce it according to what we find."
   ],
   "headings": [
@@ -21,7 +21,7 @@
     },
     {
       "heading": "Agree",
-      "recall": "Agree a practical support: task initiation, familiar visual constructions, clear layout or reduced transcription; maintain the learning goal."
+      "recall": "Agree a practical support: a clear first move, familiar visual constructions, clear layout or reduced transcription; maintain the learning goal."
     },
     {
       "heading": "Review",
