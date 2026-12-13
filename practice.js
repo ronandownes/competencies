@@ -220,7 +220,6 @@ function makeQuestionCard(question) {
    const previous = document.querySelector('.question-toggle[aria-expanded="true"]');
    if (previous && previous !== toggle) previous.click();
    if (!panel.hasChildNodes()) prepareAnswer(card, question);
-   panel.querySelector(".full-question").textContent = question.question;
   }
   panel.hidden = !opening;
   toggle.setAttribute("aria-expanded", String(opening));
@@ -314,60 +313,6 @@ function setupCueNotes(panel, question) {
  });
 }
 
-function makeGlossary(question) {
- const glossary = document.createElement("fieldset");
- glossary.className = "cue-glossary";
- glossary.innerHTML = `
-  <legend>Glossary</legend>
-  <div class="toolbar glossary-terms"></div>
-  <div class="glossary-result">
-   <span role="status" aria-atomic="true"></span>
-   <button type="button" class="hear-term" hidden>Hear term</button>
-  </div>`;
- const terms = glossary.querySelector(".glossary-terms");
- const definition = glossary.querySelector('[role="status"]');
- const hear = glossary.querySelector(".hear-term");
- definition.id = question.id + "-definition";
- const synth = window.speechSynthesis;
- let selected;
- let voice;
-
- function updateVoice() {
-  const voices = synth?.getVoices().filter(v => v.localService && /^en(?:[-_]|$)/i.test(v.lang)) || [];
-  voice = voices.find(v => v.lang === "en-IE") || voices[0];
-  hear.hidden = !voice || !selected;
- }
- updateVoice();
- synth?.addEventListener("voiceschanged", updateVoice);
- hear.addEventListener("click", () => {
-  if (!voice || !selected) return;
-  pauseListening();
-  synth.cancel();
-  const speech = new SpeechSynthesisUtterance(question.glossary[selected.textContent]);
-  speech.voice = voice;
-  speech.lang = voice.lang;
-  speech.rate = .88 * playbackSpeed;
-  synth.speak(speech);
- });
- for (const [term, meaning] of Object.entries(question.glossary)) {
-  const button = document.createElement("button");
-  button.type = "button";
-  button.textContent = term;
-  button.setAttribute("aria-controls", definition.id);
-  button.setAttribute("aria-pressed", "false");
-  button.addEventListener("click", () => {
-   selected?.setAttribute("aria-pressed", "false");
-   selected = selected === button ? null : button;
-   selected?.setAttribute("aria-pressed", "true");
-   definition.textContent = selected ? meaning : "";
-   updateVoice();
-  });
-  terms.append(button);
- }
- return glossary;
-}
-
-
 function emphasisePhrases(container, phrases) {
  const selected=(phrases||[]).filter(p=>typeof p==="string"&&p.length>3&&p.length<=100).sort((a,b)=>b.length-a.length);
  if(!selected.length)return;
@@ -452,7 +397,7 @@ function setupExtraReading(panel,question) {
  };
  const summary=panel.querySelector(".summary-answer"),long=panel.querySelector(".long-answer");
  if(question.id==="disclosure"&&question.documentSummary?.length){summary.querySelector(".summary-kicker")?.remove();details("Follow-up questions",[summary]);}
- const references=[question.documentSummary?.length&&question.id!=="disclosure"?summary:null,question.longAnswer.length?long:null,panel.querySelector(".policy-source"),panel.querySelector(".cue-glossary"),panel.querySelector(".case-studies")];
+ const references=[question.documentSummary?.length&&question.id!=="disclosure"?summary:null,question.longAnswer.length?long:null,panel.querySelector(".policy-source"),panel.querySelector(".case-studies")];
  if(question.star?.length&&!question.starOnly){
   const story=document.createElement("div");story.className="research-star";
   const label=document.createElement("h3");label.textContent="STAR/R example";story.append(label);
@@ -695,7 +640,6 @@ function prepareAnswer(card, question) {
  panel.querySelector(".notes-heading label span").textContent = question.cue;
  setupCueNotes(panel, question);
  const domain=document.createElement("p");domain.className="sources";domain.style.margin="0 0 12px";domain.textContent="Domain: "+(domainNames.get(question.domain)||question.domain);panel.querySelector(".question-heading").after(domain);
- if (question.glossary) domain.after(makeGlossary(question));
  const edit = panel.querySelector(".edit-card");
  edit.href = "https://github.com/ronandownes/competencies/edit/main/_data/cards/" + encodeURIComponent(question.id) + ".yml";
  edit.setAttribute("aria-label", "Edit " + question.cue + " in GitHub");
@@ -886,6 +830,7 @@ function prepareAnswer(card, question) {
   }
   modes.append(actions);
  }
+ resources.linkTerms(panel, question);
  if(question.promptOnly)for(const x of panel.querySelectorAll(".mode-group,[data-mode],.audio-row"))x.hidden=true;
 }
 function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}

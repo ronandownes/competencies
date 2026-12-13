@@ -12,43 +12,6 @@ layout: null
   <title>Competencies · Well Connected</title>
   <link rel="icon" type="image/svg+xml" href="./well-connected-mark.svg">
   <link rel="stylesheet" href="./style.css?v={{ build_version }}">
-  <style>
-    .subject-menu{position:relative;flex:none}
-    .phrase-wall-link{flex:none;white-space:nowrap;color:var(--blue);background:white;border:1px solid var(--line);border-radius:7px;padding:5px 9px;font-size:14px;text-decoration:none}
-    .phrase-wall-link:hover,.phrase-wall-link:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
-    .subject-menu>summary{list-style:none;cursor:pointer;white-space:nowrap;color:var(--blue);background:white;border:1px solid var(--line);border-radius:7px;padding:5px 9px;font-size:14px}
-    .subject-menu>summary::-webkit-details-marker{display:none}
-    .subject-menu>summary:focus-visible,.subject-links a:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
-    .subject-menu[open]>summary,.subject-links a[aria-current=true]{
-      text-decoration:underline solid #ffdc15 4px;text-underline-offset:3px;text-decoration-skip-ink:none;font-weight:650
-    }
-    .subject-menu[open]>summary{color:white;background:var(--blue)}
-    .subject-links{
-      position:absolute;z-index:5;top:calc(100% + 5px);left:50%;transform:translateX(-50%);
-      width:min(660px,calc(100vw - 24px));display:grid;grid-template-columns:1.16fr 1fr 1.15fr;
-      background:white;border:1px solid var(--line);border-radius:9px;box-shadow:0 6px 24px #102e431f;
-      padding:10px;overflow:auto;max-height:min(65vh,480px);overscroll-behavior:contain
-    }
-    .subject-links>div{padding-inline:6px;min-width:0}
-    .subject-links>div+div{border-left:1px solid var(--line)}
-    .subject-links strong{display:block;color:var(--muted,#526571);padding:4px 8px;font-size:13px}
-    .subject-links a{display:block;color:var(--blue);text-decoration:none;padding:9px 8px;line-height:1.35;border-radius:5px;font-size:14px}
-    .subject-links a:hover,.subject-links a:focus-visible,.subject-links a[aria-current=true]{background:#edf4f7}
-    .subject-links>a:only-child{grid-column:1/-1}
-    @media(max-width:980px){
-      .subject-links{left:var(--subject-centre,50%);max-height:min(65dvh,calc(100dvh - var(--subject-bottom,160px) - 14px))}
-    }
-    @media(max-width:660px){
-      .subject-links{grid-template-columns:1fr 1fr;gap:6px;padding:7px}
-      .subject-links>div{padding-inline:0}.subject-links>div+div{border:0}
-      .subject-links>div:last-child{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr}
-      .subject-links>div:last-child strong{grid-column:1/-1}
-      .subject-links a{padding:9px 6px;overflow-wrap:anywhere}
-    }
-    @media(max-height:500px){
-      .subject-links{position:fixed;top:6px;left:50%;max-height:calc(100dvh - 12px);width:min(660px,calc(100vw - 60px))}
-    }
-  </style>
 </head>
 <body>
   <header id="lookup-bar">
@@ -56,16 +19,9 @@ layout: null
       <h1 class="site-title"><img src="./well-connected-mark.svg" width="26" height="26" alt="">Competencies</h1>
       <div id="views" class="view-switch" role="group" aria-label="Catalogue view">
         <button type="button" data-view="domains" aria-pressed="true">Domains</button>
-        <button type="button" data-view="posts" aria-pressed="false">Posts</button>
         <button type="button" data-view="cues" aria-pressed="false">Cues</button>
       </div>
-      <details id="subject-menu" class="subject-menu">
-        <summary>Subjects</summary>
-        <nav class="subject-links" aria-label="My subjects">
-          <a href="/learning-outcomes/?from=competencies">Open subjects ↗</a>
-        </nav>
-      </details>
-      <a class="phrase-wall-link" href="./phrase-wall.html">Phrase Wall</a><a class="phrase-wall-link" href="./cpd.html">CPD</a><a class="phrase-wall-link" href="./cpd.html#glossary">Glossary</a><a class="phrase-wall-link" href="/">Home</a>
+      <a class="site-home" href="/">Home</a>
       <label id="search-label" for="practice-search" class="visually-hidden">Search by the start of a cue</label>
       <input id="practice-search" type="search" placeholder="Search cues…" autocomplete="off" spellcheck="false" aria-controls="question-area">
       <div id="quick-practice" class="quick-practice" hidden role="group" aria-label="Quick practice controls">
@@ -105,6 +61,20 @@ layout: null
     <div id="question-area"></div>
     <p id="no-matches" hidden><span id="empty-label"></span> <button type="button" id="clear-search">Clear filter</button></p>
     <section id="posts-panel" aria-label="Teaching posts" hidden></section>
+    <section id="subjects-panel" hidden aria-labelledby="subjects-title">
+      <div class="resource-heading">
+        <h2 id="subjects-title">Subjects</h2>
+        <a href="/learning-outcomes/?from=competencies">Learning outcomes</a>
+      </div>
+      <nav class="subject-links" aria-label="Subject learning outcomes"></nav>
+    </section>
+    <section id="cpd-panel" hidden aria-labelledby="cpd-title">
+      <h2 class="domain-heading" id="cpd-title">Continuing professional development</h2>
+      <details id="cpd-notes">
+        <summary>Reading notes and classroom practice</summary>
+        {% include cpd-notes.html prefix="cpd-" %}
+      </details>
+    </section>
     <section id="domain-word-wall" aria-labelledby="wall-heading" hidden>
       <h2 id="wall-heading">Word wall <span></span></h2>
       <div class="wall-terms" role="group" aria-labelledby="wall-heading"></div>
@@ -113,107 +83,42 @@ layout: null
         <blockquote cite="./reading/Continuum-of-Support-Highlighted-V2.pdf#page=9">“The model of assessment and intervention outlined here is underpinned by a recognition that special educational needs occur along a continuum, <strong>from mild to severe</strong> and <strong>from transient to long term</strong>.”</blockquote>
         <figcaption>
           <a href="./reading/Continuum-of-Support-Highlighted-V2.pdf#page=9" target="_blank" rel="noopener">NEPS · A Continuum of Support for Post-Primary Schools · p. 4 (PDF p. 9) ↗</a>
-          <a href="./phrase-wall.html#support">Practise the phrase</a>
+          <button type="button" id="practise-support" aria-haspopup="dialog">Practise the phrase</button>
         </figcaption>
       </figure>
     </section>
+    <section id="domain-phrases" aria-label="Phrase Wall" hidden>
+      <details>
+        <summary>Phrase Wall <span></span></summary>
+        <div class="phrase-list"></div>
+      </details>
+      <button class="start-phrases" type="button" aria-haspopup="dialog">Practise</button>
+    </section>
   </main>
+  <template id="phrase-bank">{% include practice-phrases.html %}</template>
+  <template id="term-bank">{% include definitions.html %}</template>
+  <dialog id="practice-slide" aria-labelledby="slide-text">
+    <div class="slide-heading"><span></span><button type="button" autofocus>Close</button></div>
+    <div id="slide-text" aria-live="polite"></div>
+    <div class="slide-controls">
+      <button type="button" aria-label="Previous phrase">←</button>
+      <span></span>
+      <button type="button" aria-label="Next phrase">→</button>
+    </div>
+  </dialog>
+  <dialog id="term-view" aria-labelledby="term-name" aria-describedby="term-meaning">
+    <h2 id="term-name"></h2>
+    <p id="term-meaning"></p>
+    <div class="term-actions"><button class="hear-term" type="button" hidden>Hear term</button><button type="button" autofocus>Close</button></div>
+  </dialog>
   <footer>
     <div class="footer-brand"><img src="./well-connected-mark.svg" width="22" height="22" alt="">Well Connected · Ronan Downes</div>
     <p>Practice progress and recordings are saved in this browser on this device.</p>
   </footer>
   <div class="audio-dock" id="audio-dock" role="group" aria-label="Audio player" hidden><span id="audio-caption" aria-live="polite"></span><select id="audio-speed" aria-label="Playback speed" title="Playback speed"><option value=".5">0.5×</option><option value=".75">0.75×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select><button type="button" data-action="pause-listening" aria-label="Pause playback" title="Pause playback">Pause</button><button type="button" data-action="continue-listening" aria-label="Resume playback" title="Resume playback">Play</button><button type="button" data-action="stop-listening" aria-label="Stop playback" title="Stop playback">Stop</button></div>
-  <script>
-    (() => {
-      const subjects = document.getElementById("subject-menu");
-      const summary = subjects.querySelector("summary");
-      document.addEventListener("click", event => {
-        if (subjects.open && !subjects.contains(event.target)) subjects.open = false;
-      });
-      document.addEventListener("keydown", event => {
-        if (subjects.open && event.key === "Escape") {
-          event.preventDefault();
-          subjects.open = false;
-          summary.focus();
-        }
-      });
-      const links = subjects.querySelector("nav");
-      const catalogue = new URL(links.querySelector("a").href);
-      let loading = false;
-      function markSubject() {
-        let active;
-        try { active = sessionStorage.getItem("wc.subject"); } catch {}
-        for (const link of links.querySelectorAll("a[data-key]")) {
-          if (link.dataset.key === active) link.setAttribute("aria-current", "true");
-          else link.removeAttribute("aria-current");
-        }
-      }
-      async function loadSubjects() {
-        if (loading || links.querySelector("[data-key]")) return;
-        loading = true;
-        try {
-          // Read the same course records as the Learning Outcomes switcher.
-          const response = await fetch(catalogue.pathname, {cache: "no-cache"});
-          if (!response.ok) return;
-          const doc = new DOMParser().parseFromString(await response.text(), "text/html");
-          const groups = new Map();
-          for (const entry of doc.querySelectorAll("#courses [data-key][data-menu]")) {
-            const {key, menu, quick, label} = entry.dataset;
-            if (!groups.has(menu)) {
-              const group = document.createElement("div");
-              const heading = document.createElement("strong");
-              heading.textContent = menu;
-              group.append(heading);
-              groups.set(menu, group);
-            }
-            const link = document.createElement("a");
-            const url = new URL(catalogue);
-            url.searchParams.set("subject", key);
-            link.href = url.href;
-            link.dataset.key = key;
-            link.textContent = quick;
-            link.title = label;
-            groups.get(menu).append(link);
-          }
-          if (groups.size) {
-            links.replaceChildren(...groups.values());
-            markSubject();
-          }
-        } catch { /* The direct Subjects link remains usable if the request fails. */ }
-        finally { loading = false; }
-      }
-      function positionMenu() {
-        if (!subjects.open) return;
-        const box = summary.getBoundingClientRect();
-        links.style.setProperty("--subject-centre", (document.documentElement.clientWidth / 2 - box.left) + "px");
-        links.style.setProperty("--subject-bottom", box.bottom + "px");
-      }
-      window.addEventListener("resize", positionMenu);
-      subjects.addEventListener("toggle", () => {
-        if (subjects.open) { positionMenu(); markSubject(); loadSubjects(); }
-      });
-      window.addEventListener("pageshow", markSubject);
-      links.addEventListener("click", event => {
-        const link = event.target.closest("a");
-        if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-        try {
-          sessionStorage.setItem("wc.competencies.route", location.hash);
-          if (link.dataset.key) sessionStorage.setItem("wc.subject", link.dataset.key);
-        } catch {}
-        subjects.open = false;
-      });
-      loadSubjects();
-      // A shared link can open Subjects above the current interview domain.
-      const here = new URL(location.href);
-      if (here.searchParams.get("subjects") === "1") {
-        subjects.open = true;
-        here.searchParams.delete("subjects");
-        history.replaceState(history.state, "", here);
-      }
-    })();
-  </script>
   <script src="./question-bank.js?v={{ build_version }}"></script>
   <script src="./practice.js?v={{ build_version }}"></script>
+  <script src="./domain-resources.js?v={{ build_version }}"></script>
   <script src="./catalogue.js?v={{ build_version }}"></script>
 </body>
 </html>

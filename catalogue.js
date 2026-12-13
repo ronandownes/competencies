@@ -16,6 +16,10 @@ applicationsPanel.innerHTML = `<h2 class="domain-heading">Jobs</h2><div style="d
   <article class="card"><div class="answer" style="padding:1rem"><h2><a href="./science-maths-cv.html#qualifications">Qualifications and Registration</a></h2><p>What each qualification brings to teaching and what Teaching Council registration confirms.</p></div></article>
 </div>`;
 postsPanel.after(applicationsPanel);
+const cpdPanel = document.getElementById("cpd-panel");
+const contentPanels = new Map([
+  ["Applications", applicationsPanel], ["Posts", postsPanel], ["CPD", cpdPanel]
+]);
 const toolsMenu = document.getElementById("lookup-tools");
 const sort = document.getElementById("sort-cues");
 // Show frequently used settings directly on wide screens; retain the compact More menu on smaller screens.
@@ -41,11 +45,13 @@ const domainNames = new Map([
   ["Assessment, Reporting and Feedback", "Assessment, Reporting and Feedback"],
   ["Classroom Management and Relationships", "Classroom Management and Relationships"],
   ["Community and Wider School Contribution", "Whole-School Contribution and Leadership"],
-  ["Curriculum and Planning", "Curriculum Development and Planning"],
+  ["Curriculum and Planning", "Curriculum and Planning"],
   ["Ethos and School Community", "School Ethos, Culture and Values"],
   ["Professional Responsibilities and Reflective Practice", "Professional Experience and Reflective Practice"],
   ["Safeguarding and Child Protection", "Safeguarding, Anti-Bullying and Data Protection"],
   ["Applications", "Jobs"],
+  ["Posts", "Posts"],
+  ["CPD", "Continuing professional development"],
 ]);
 
 // Compact question-card labels; retain full names for headings and breadcrumbs.
@@ -71,11 +77,12 @@ const domainNavNames = new Map([
   ["Assessment, Reporting and Feedback", "Assessment"],
   ["Classroom Management and Relationships", "Classroom"],
   ["Community and Wider School Contribution", "Whole School"],
-  ["Curriculum and Planning", "Curriculum"],
+  ["Curriculum and Planning", "Curriculum and Planning"],
   ["Ethos and School Community", "Ethos"],
   ["Professional Responsibilities and Reflective Practice", "Reflection"],
   ["Safeguarding and Child Protection", "Safeguarding"],
   ["Applications", "Jobs"],
+  ["CPD", "CPD"],
 ]);
 
 // Stable route identifiers: keep existing bookmarks and question links working
@@ -91,6 +98,8 @@ const domainSlugs = new Map([
   ["Ethos and School Community", "ethos"],
   ["Professional Responsibilities and Reflective Practice", "experience"],
   ["Applications", "applications"],
+  ["Posts", "posts"],
+  ["CPD", "cpd"],
   ["Safeguarding and Child Protection", "safeguarding"],
 ]);
 
@@ -158,7 +167,7 @@ function putAnswerFirst(entry) {
     restoreCardPosition();
     if (!entry) window.scrollTo(0, 0);
   }
-  if (!entry || openCardPosition || view === "posts") return;
+  if (!entry || openCardPosition) return;
   const {card, question} = entry;
   const heading = view === "domains" && domainGroups.get(question.domain);
   const marker = document.createComment("original cue position");
@@ -177,9 +186,10 @@ function putAnswerFirst(entry) {
 }
 
 const wordWall = document.getElementById("domain-word-wall");
-function showWordWall(domain) {
+function showWordWall(domain, question) {
   const topic = domainSlug(domain);
-  if (wordWall.dataset.topic === topic) return;
+  if (wordWall.dataset.topic === topic && wordWall.dataset.card === (question?.id || "")) return;
+  wordWall.dataset.card = question?.id || "";
   wordWall.dataset.topic = topic;
   const terms = domainWordWalls[topic];
   wordWall.hidden = !terms;
@@ -190,25 +200,32 @@ function showWordWall(domain) {
   const group = wordWall.querySelector(".wall-terms");
   const prompt = wordWall.querySelector(".wall-prompt");
   group.replaceChildren();
-  function selectTerm(button, phrase) {
+  function selectTerm(button, phrase, clicked = false) {
     for (const term of group.children) term.setAttribute("aria-pressed", String(term === button));
     prompt.textContent = phrase;
+    resources.linkTerms(prompt, question);
+    if (clicked) resources.explainWallTerm(prompt, button.textContent, phrase);
   }
   for (const [term, phrase] of Object.entries(terms)) {
     const button = document.createElement("button");
     button.type = "button";
     button.textContent = term;
     button.setAttribute("aria-controls", prompt.id);
-    button.addEventListener("click", () => selectTerm(button, phrase));
+    button.addEventListener("click", () => selectTerm(button, phrase, true));
     group.append(button);
     if (group.childElementCount === 1) selectTerm(button, phrase);
     else button.setAttribute("aria-pressed", "false");
+  }
+  // Terms without an occurrence in the answer are still available on request.
+  for (const term of Object.keys(question?.glossary || {})) {
+    if (Object.hasOwn(terms, term)) continue;
+    group.append(resources.termButton(term, question));
   }
 }
 
 const study = document.createElement("section");
 study.className="domain-study";
-wordWall.after(study);
+document.getElementById("domain-phrases").after(study);
 const documentsByTopic = {
  inclusion:[0,9,3,1,6,10,2,12,16,13],
  autism:[11,2,13], assessment:[14,8,0,9], teaching:[16,15,7,12,5,10],
@@ -223,26 +240,19 @@ for(const slug of ["Student-Voice","Reluctant-Learner"]){
 }
 function showStudyMaterial(domain, entry){
   study.replaceChildren();
-  study.hidden=area.hidden || (!domain && view!=="cues");
+  study.hidden=(area.hidden && domain!=="CPD") || (!domain && view!=="cues");
   if(study.hidden)return;
   const topic=domainSlug(domain);
-  const title=document.createElement("h2");
-  title.textContent="Continuing professional development";
-  study.append(title);
   if(entry && openCardPosition){
     for(const [node] of openCardPosition.reading){node.hidden=false;study.append(node);}
   }
-  const links=document.createElement("nav");
-  links.setAttribute("aria-label","Study resources");
-  const link=(parent,url,name)=>{
-    const a=document.createElement("a");a.href=url;a.textContent=name;parent.append(a);
-  };
-  const phraseSection = {inclusion: "#support", assessment: "#assessment"}[topic] || "";
-  link(links,"./phrase-wall.html"+phraseSection,"Phrase Wall");
-  link(links,"./cpd.html","CPD notes");
-  link(links,"./cpd.html#glossary","Glossary");
-  if(topic==="assessment")link(links,"./assessment-resources.html","Official assessment resources");
-  study.append(links);
+  if(topic==="assessment"){
+    const link=document.createElement("a");
+    link.href="./assessment-resources.html";
+    link.textContent="Official assessment resources";
+    study.append(link);
+  }
+  resources.linkTerms(study, entry?.question);
   const matches=[
     [/reluctant/,[16,13,6,7]],
     [/voice/,[15,0,3,13,9,10]],
@@ -267,7 +277,7 @@ function showStudyMaterial(domain, entry){
   ];
   const cue=entry ? cueKey(shortCue(entry.question)) : cueKey(search.value);
   const ids=matches.find(([pattern])=>pattern.test(cue))?.[1] ??
-    (topic ? documentsByTopic[topic] : (!search.value.trim() ? studyFiles.map((_,i)=>i) : []));
+    (topic && topic !== "cpd" ? documentsByTopic[topic] : (!search.value.trim() ? studyFiles.map((_,i)=>i) : []));
   if(!ids?.length)return;
   const bar=document.createElement("div");
   bar.className="cover-tools";
@@ -356,11 +366,12 @@ function updateLocationTrail() {
   const trail = document.getElementById("location-trail");
   const entry = entries.find(({card}) => !card.hidden && card.querySelector('.question-toggle[aria-expanded="true"]'));
   putAnswerFirst(entry);
-  const question = view === "posts" ? null : entry?.question;
+  const question = entry?.question;
   const domain = question?.domain || (view === "domains" ? selectedDomain : "");
-  showWordWall(domain);
+  showWordWall(domain, question);
+  resources.show(domainSlug(domain), domainNavNames.get(domain) || domain, question);
   showStudyMaterial(domain,entry);
-  const sectionName = domainNames.get(domain) || domain || (view === "posts" ? "Posts" : view === "cues" ? "Cues" : "Domains");
+  const sectionName = domainNames.get(domain) || domain || (view === "cues" ? "Cues" : "Domains");
   const cardName = question?.cardTitle || question?.cue;
   const text = (value, className = "") => {
     const span = document.createElement("span");
@@ -380,8 +391,8 @@ function updateLocationTrail() {
     section.textContent = sectionName;
     section.title = "Return to the " + sectionName + " questions";
     section.addEventListener("click", () => {
-      if (view !== "domains") selectView("domains");
-      showDomain(domain);
+      if (view !== "domains") selectView("domains", domain);
+      else showDomain(domain);
       trail.lastElementChild?.focus({preventScroll:true});
     });
   } else {
@@ -400,15 +411,15 @@ function updateLocationTrail() {
 
 function filterCues() {
   const waitingForDomain = view === "domains" && !selectedDomain;
-  const showingApplications = view === "domains" && selectedDomain === "Applications";
-  applicationsPanel.hidden = !showingApplications;
-  area.hidden = view === "posts" || showingApplications;
-  search.hidden = document.getElementById("search-label").hidden = view === "posts" || waitingForDomain || showingApplications;
+  const selectedPanel = view === "domains" && contentPanels.get(selectedDomain);
+  for (const panel of contentPanels.values()) panel.hidden = panel !== selectedPanel;
+  area.hidden = Boolean(selectedPanel);
+  search.hidden = document.getElementById("search-label").hidden = waitingForDomain || area.hidden;
   const prefix = cueKey(search.value);
   let count = 0;
   const visibleDomains = new Set();
   for (const {key, question, card} of entries) {
-    const show = !waitingForDomain && !showingApplications && (key.startsWith(prefix) || (key==="student support file" && "support file".startsWith(prefix)) || cueKey(shortCue(question)).startsWith(prefix.replace("visualiz","visualis")) || cueKey(question.cardTitle||question.cue).startsWith(prefix)) && (view !== "domains" || question.domain === selectedDomain);
+    const show = !waitingForDomain && !area.hidden && (key.startsWith(prefix) || (key==="student support file" && "support file".startsWith(prefix)) || cueKey(shortCue(question)).startsWith(prefix.replace("visualiz","visualis")) || cueKey(question.cardTitle||question.cue).startsWith(prefix)) && (view !== "domains" || question.domain === selectedDomain);
     if (!show && !card.hidden) card.querySelector('.question-toggle[aria-expanded="true"]')?.click();
     card.hidden = !show;
     if (show) {
@@ -417,9 +428,14 @@ function filterCues() {
     }
   }
   for (const [domain, heading] of domainGroups) heading.hidden = !visibleDomains.has(domain);
-  document.getElementById("no-matches").hidden = view === "posts" || waitingForDomain || showingApplications || count > 0;
+  document.getElementById("no-matches").hidden = waitingForDomain || area.hidden || count > 0;
   document.getElementById("empty-label").textContent = prefix ? "No matching cues." : "No cues in this selection yet.";
-  if (view !== "posts") document.getElementById("result-count").textContent = showingApplications ? "2 documents" : waitingForDomain ? "" : count + (count === 1 ? " cue" : " cues");
+  const tally = (n, item) => n + " " + item + (n === 1 ? "" : "s");
+  document.getElementById("result-count").textContent =
+    selectedPanel === postsPanel ? tally(postData.length, "post") :
+    selectedPanel === applicationsPanel ? tally(applicationsPanel.querySelectorAll("article").length, "resource") :
+    selectedPanel === cpdPanel ? tally(studyFiles.length, "document") :
+    waitingForDomain ? "" : tally(count, "cue");
   updateLocationTrail();
 }
 
@@ -470,11 +486,13 @@ function showDomain(domain) {
   applySearch();
 }
 
-function selectView(next) {
+function selectView(next, destination) {
+  const active = openCardPosition?.card.id;
+  const domain = destination || questionById.get(active)?.domain || selectedDomain || "Teaching and Learning";
   collapseCard();
   view = next;
   search.value = "";
-  setDomain("");
+  setDomain(next === "domains" ? domain : "");
   alphabet.querySelector("[aria-current]")?.removeAttribute("aria-current");
   for (const button of document.getElementById("views").children) {
     button.setAttribute("aria-pressed", String(button.dataset.view === next));
@@ -482,18 +500,8 @@ function selectView(next) {
   alphabet.hidden = next !== "cues";
   domains.hidden = next !== "domains";
   document.getElementById("sort-label").hidden = next !== "cues";
-  area.hidden = search.hidden = document.getElementById("search-label").hidden = next === "posts";
-  postsPanel.hidden = next !== "posts";
-  applicationsPanel.hidden = true;
   toolsMenu.open = false;
-  if (next === "posts") {
-    document.getElementById("no-matches").hidden = true;
-    const count = postData.length;
-    document.getElementById("result-count").textContent = count + (count === 1 ? " post" : " posts");
-    updateLocationTrail();
-  } else {
-    arrangeCards();
-  }
+  arrangeCards();
   window.scrollTo(0, 0);
 }
 
@@ -505,6 +513,14 @@ function applySearch() {
 }
 
 function openLinkedQuestion() {
+  // Legacy ?subjects=1 links now lead straight to the curriculum links.
+  const here = new URL(location.href);
+  const wantsSubjects = here.searchParams.get("subjects") === "1";
+  if (wantsSubjects) {
+    here.searchParams.delete("subjects");
+    here.hash = "#/planning";
+    history.replaceState(history.state, "", here);
+  }
   const hash = location.hash;
   const path = hash.startsWith("#/") ? hash.slice(2).split("/").filter(Boolean) : [];
   let section = "", id = "";
@@ -519,11 +535,10 @@ function openLinkedQuestion() {
   }
   const entry = entries.find(item => item.question.id === id);
   const domain = entry?.question.domain || [...domainNames.keys()].find(name => domainSlug(name) === section);
-  if (!entry && !domain && hash && section !== "cues" && section !== "posts") return;
+  if (!entry && !domain && hash && section !== "cues") return;
   readingRoute = true;
   try {
-    selectView(domain ? "domains" : ["cues", "posts"].includes(section) ? section : "domains");
-    if (domain) showDomain(domain);
+    selectView(!domain && section === "cues" ? "cues" : "domains", domain);
     if (entry) {
       entry.card.querySelector(".question-toggle").click();
       focusCard(entry.card);
@@ -532,6 +547,7 @@ function openLinkedQuestion() {
     readingRoute = false;
   }
   updateLocationTrail();
+  if (wantsSubjects) document.querySelector("#subjects-panel a").focus();
 }
 
 function appendPostQuestions(group, title, references) {
@@ -648,7 +664,7 @@ for (const [domain, label] of domainNames) {
   button.className = "domain";
   button.textContent = domainNavNames.get(domain) || label;
   button.title = label;
-  button.setAttribute("aria-label", label);
+  button.setAttribute("aria-label", domain === "CPD" ? "CPD · " + label : label);
   button.dataset.domain = domain;
   button.addEventListener("click", () => showDomain(domain));
   domains.append(button);
@@ -678,7 +694,7 @@ search.addEventListener("keydown", event => {
   }
 });
 document.addEventListener("keydown", event => {
-  if (event.defaultPrevented || event.isComposing || event.ctrlKey || event.altKey || event.metaKey) return;
+  if (document.querySelector("dialog[open]") || event.defaultPrevented || event.isComposing || event.ctrlKey || event.altKey || event.metaKey) return;
   if (event.key === "Escape" && toolsMenu.open) {
     toolsMenu.open = false;
     toolsMenu.querySelector("summary").focus();
@@ -702,6 +718,7 @@ new ResizeObserver(() => {
 }).observe(header);
 bindAudioControls(document.getElementById("audio-dock"));
 renderPosts();
+resources.linkTerms(postsPanel);
 for (const {card} of entries) card.querySelector(".question-toggle").addEventListener("click", updateLocationTrail);
 openLinkedQuestion();
 window.addEventListener("hashchange", openLinkedQuestion);

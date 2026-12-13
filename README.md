@@ -1,6 +1,6 @@
 # Competencies
 
-Interview practice grows one chosen cue at a time. Open **Cues** to find a card by its first letter, **Domains** to browse the teaching domains, or **Posts** to revisit a particular teaching post.
+Interview practice grows one chosen cue at a time. Open **Cues** to find a card by its first letter, **Domains** to browse the teaching domains, or **Domains → Posts** to revisit a particular teaching post.
 
 The first card is [How do you avoid bullying?](_data/cards/bullying.yml), under **Safeguarding**.
 
@@ -11,3 +11,10 @@ Keep one YAML file per chosen question in `_data/cards/`. The filename is its pe
 ## Adding a teaching post
 
 Each entry in `_data/posts.yml` takes a `title`, a quoted ISO `advertised` date, and optional `preparation` and `asked` lists. Reference existing card IDs. An item in `asked` can also give an `id` and the panel’s `wording`. Posts appear newest advertised first, and questions asked retain their interview order.
+
+## Domain resources
+
+- **Curriculum and Planning** reads the selected courses from the Learning Outcomes catalogue. Manage the courses there. The direct link remains available when the catalogue cannot be loaded.
+- **Posts**, **Jobs** and **CPD** use dedicated panels. CPD uses the same highlighted documents and saved notes as the question pages. Edit the shared reading notes in `_includes/cpd-notes.html`.
+- **Phrase Wall** brings together the current card’s phrases, the prompts in `_data/word_walls.yml`, shared phrases tagged by domain in `_includes/practice-phrases.html` and the other cards in that domain. A shared phrase can use several space-separated route names in `data-domains`. The original Phrase Wall page uses the same list.
+- **Definitions** come from `_includes/definitions.html`, the CPD notes and each card’s `glossary` entries. Select a dotted term to see its meaning. Escape returns to the answer.
