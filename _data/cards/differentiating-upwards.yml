@@ -1,0 +1,28 @@
+cue: Differentiating
+cardTitle: Differentiating Upwards
+question: "How do you challenge exceptionally able students in a mixed-ability mathematics class?"
+domain: Teaching and Learning
+created_at: "2026-12-13"
+headingPrompts: true
+answer:
+  - "I use curriculum compacting to move exceptionally able students into problem-solving sooner. A brief diagnostic task establishes what they have already mastered. I then omit unnecessary practice and introduce an unfamiliar problem."
+  - "For example, once students can factorise x² + 7x + 12, I might ask, ‘If we keep the 7 and vary the constant term, which positive whole numbers give us two brackets with integer coefficients? How do you know you’ve found them all?’"
+  - "I invite students to compare approaches. An exceptionally able student might open the debate with a conjecture. I then ask, ‘Which idea from someone else helped you refine your argument?’"
+headings:
+  - heading: "Curriculum compacting"
+    recall: "Assess prior learning, omit repetition and move directly to problem-solving."
+  - heading: "Generalisation"
+    recall: "Keep the sum fixed. Which products are possible?"
+  - heading: "Discussion"
+    recall: "Whose reasoning helped you refine your argument?"
+longAnswer:
+  - heading: "Why the list is complete"
+    points:
+      - "Expanding (x + a)(x + b) gives x² + (a + b)x + ab. We need a + b = 7 and ab > 0, so both integers must be positive."
+      - "The unordered pairs are (1, 6), (2, 5) and (3, 4). The possible constants are 6, 10 and 12."
+      - "One student might list the pairs systematically. Another might explain why reversing the brackets gives no new product. Ask the class how the two contributions establish completeness."
+  - heading: "Mixed Ability Classes or Groups · NCCA / CCEA, p. 59"
+    points:
+      - "“Exceptionally able students can contribute ideas to stimulate debate and discussion, but they can also learn that other students have valuable ideas to contribute. However, if learning is not differentiated, the exceptionally able students may coast, feel frustrated and repeat work they have already mastered.”"
+sourceHref: "https://ronandownes.github.io/competencies/reading/Exceptionally-Able-Highlighted-V2.pdf#page=61"
+sourceLabel: "Mixed ability and compacting · p. 59"
