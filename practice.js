@@ -901,7 +901,11 @@ function prepareAnswer(card, question) {
   for(const button of modes.querySelectorAll('[data-mode]:not([data-mode="star"])'))button.hidden=true;
   panel.querySelector('[data-action="listen-headings"]').hidden=true;
  } else {
-  for(const button of modes.querySelectorAll("[data-mode]")) if(!mainModes.has(button.dataset.mode))button.hidden=true;
+  const practiseStar = question.id === "exceptionally-able" && question.star?.length;
+  for(const button of modes.querySelectorAll("[data-mode]")) {
+   if (practiseStar && button.dataset.mode === "star") continue;
+   if (!mainModes.has(button.dataset.mode)) button.hidden = true;
+  }
  }
  modes.querySelector(".reading-modes").hidden=true;
  if(!question.promptOnly&&!question.starOnly) {
