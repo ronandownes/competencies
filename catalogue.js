@@ -40,14 +40,14 @@ const domainNames = new Map([
   ["Assessment, Reporting and Feedback", "Assessment, Reporting and Feedback"],
   ["Classroom Management and Relationships", "Classroom Management and Relationships"],
   ["Community and Wider School Contribution", "Whole-School Contribution and Leadership"],
-  ["Curriculum and Planning", "Curriculum and Planning"],
-  ["Ethos and School Community", "Ethos, Culture and Values"],
+  ["Curriculum and Planning", "Curriculum Development and Planning"],
+  ["Ethos and School Community", "School Ethos, Culture and Values"],
   ["Professional Responsibilities and Reflective Practice", "Professional Experience and Reflective Practice"],
   ["Safeguarding and Child Protection", "Safeguarding, Anti-Bullying and Data Protection"],
   ["Applications", "Jobs"],
 ]);
 
-// Compact navigation labels; retain the full names for headings and breadcrumbs.
+// Compact question-card labels; retain full names for headings and breadcrumbs.
 const domainShortNames = new Map([
   ["Teaching and Learning", "TL"],
   ["Inclusion and Student Support", "INC"],
@@ -58,6 +58,20 @@ const domainShortNames = new Map([
   ["Ethos and School Community", "ECV"],
   ["Professional Responsibilities and Reflective Practice", "PERP"],
   ["Safeguarding and Child Protection", "SG"],
+  ["Applications", "Jobs"],
+]);
+
+// Navigation labels are independent of the question-card abbreviations.
+const domainNavNames = new Map([
+  ["Teaching and Learning", "Teaching"],
+  ["Inclusion and Student Support", "Inclusion"],
+  ["Assessment, Reporting and Feedback", "Assessment"],
+  ["Classroom Management and Relationships", "Classroom"],
+  ["Community and Wider School Contribution", "Whole School"],
+  ["Curriculum and Planning", "Curriculum"],
+  ["Ethos and School Community", "Ethos"],
+  ["Professional Responsibilities and Reflective Practice", "Reflection"],
+  ["Safeguarding and Child Protection", "Safeguarding"],
   ["Applications", "Jobs"],
 ]);
 
@@ -468,7 +482,7 @@ for (const [domain, label] of domainNames) {
   const button = document.createElement("button");
   button.type = "button";
   button.className = "domain";
-  button.textContent = domainShortNames.get(domain) || label;
+  button.textContent = domainNavNames.get(domain) || label;
   button.title = label;
   button.setAttribute("aria-label", label);
   button.dataset.domain = domain;
