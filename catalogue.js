@@ -120,44 +120,51 @@ function collapseCard() {
 function focusCard(card) {
   const toggle = card.querySelector(".question-toggle");
   toggle.focus({preventScroll: true});
-  if (openCardPosition?.card === card) showCueList(openCardPosition.heading);
+  if (openCardPosition?.card === card) revealAnswer(card);
   else card.scrollIntoView({block: "nearest"});
 }
 
 let openCardPosition = null;
 function restoreCardPosition() {
   if (!openCardPosition) return;
-  const {card, marker} = openCardPosition;
+  const {card, marker, notes} = openCardPosition;
+  if (notes) card.querySelector(".answer").append(notes);
   const focused = card.contains(document.activeElement) ? document.activeElement : null;
   if (marker.parentNode === area) marker.replaceWith(card);
   focused?.focus({preventScroll: true});
   openCardPosition = null;
 }
-function showCueList(heading) {
-  heading.style.scrollMarginTop = "var(--lookup-offset, 0px)";
-  heading.scrollIntoView({block: "start"});
+function revealAnswer(card) {
+  requestAnimationFrame(() => {
+    if (openCardPosition?.card !== card) return;
+    document.documentElement.style.setProperty("--lookup-offset", (header.offsetHeight + 6) + "px");
+    card.scrollIntoView({block: "start", behavior: "instant"});
+  });
 }
-function putOpenCardBelowCues(entry) {
-  if (openCardPosition && openCardPosition.card !== entry?.card) restoreCardPosition();
-  if (!entry || view !== "domains" || openCardPosition) return;
+function putAnswerFirst(entry) {
+  if (openCardPosition && openCardPosition.card !== entry?.card) {
+    restoreCardPosition();
+    if (!entry) window.scrollTo(0, 0);
+  }
+  if (!entry || openCardPosition || view === "posts") return;
   const {card, question} = entry;
-  const heading = domainGroups.get(question.domain);
-  if (!heading) return;
-  let last = heading;
-  while (last.nextElementSibling?.classList.contains("card")) last = last.nextElementSibling;
-  const marker = document.createComment("open card original position");
+  const heading = view === "domains" && domainGroups.get(question.domain);
+  const marker = document.createComment("original cue position");
   const focused = card.contains(document.activeElement) ? document.activeElement : null;
   card.before(marker);
-  if (last !== card) last.after(card);
-  openCardPosition = {card, marker, heading};
+  if (heading) heading.after(card);
+  else area.prepend(card);
+  const notes = card.querySelector(".answer-takeaways");
+  if (notes) area.append(notes);
+  openCardPosition = {card, marker, notes};
   focused?.focus({preventScroll: true});
-  if (focused && !readingRoute) showCueList(heading);
+  revealAnswer(card);
 }
 
 function updateLocationTrail() {
   const trail = document.getElementById("location-trail");
   const entry = entries.find(({card}) => !card.hidden && card.querySelector('.question-toggle[aria-expanded="true"]'));
-  putOpenCardBelowCues(entry);
+  putAnswerFirst(entry);
   const question = view === "posts" ? null : entry?.question;
   const domain = question?.domain || (view === "domains" ? selectedDomain : "");
   const sectionName = domainNames.get(domain) || domain || (view === "posts" ? "Posts" : view === "cues" ? "Cues" : "Domains");
