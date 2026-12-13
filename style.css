@@ -413,3 +413,9 @@ body.audio-dock-open footer{padding-bottom:65px}
 @media(hover:hover){.cover-grid a:hover span{transform:scale(1.7);z-index:6;box-shadow:0 6px 20px #183a5044}}
 @media(prefers-reduced-motion:no-preference){.cover-grid span{transition:transform .14s}}
 .domain-study select{max-width:100%}
+.reading-actions{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;font-size:12px;gap:2px;margin:4px 0}
+.reading-actions label{display:flex;align-items:center;cursor:pointer}
+.reading-actions button{font:inherit;color:var(--blue);background:white;border:1px solid var(--line);border-radius:4px;padding:3px}
+.reading-note{width:min(90vw,28rem);border:1px solid var(--line);border-radius:10px;color:var(--blue)}
+.reading-note textarea{display:block;width:100%;font:inherit;margin-bottom:1rem}
+.reading-note::backdrop{background:#102f4266}
