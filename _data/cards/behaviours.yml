@@ -1,0 +1,80 @@
+{
+  "cue": "Behaviours",
+  "cardTitle": "Behaviours",
+  "question": "What behaviours might you encounter in the classroom, from minor to serious?",
+  "domain": "Classroom Management and Relationships",
+  "created_at": "2026-12-13T09:12:00Z",
+  "headingPrompts": false,
+  "answer": [
+    {
+      "heading": "Not ready to learn",
+      "paragraphs": [
+        "Arriving late; forgetting materials; not starting work; being inattentive or off task."
+      ]
+    },
+    {
+      "heading": "Low-level disruption",
+      "paragraphs": [
+        "Talking out of turn; calling out; distracting others; interrupting; moving around unnecessarily; inappropriate device use."
+      ]
+    },
+    {
+      "heading": "Non-compliance",
+      "paragraphs": [
+        "Ignoring a clear instruction; refusing to engage; arguing back; refusing to follow an established routine."
+      ]
+    },
+    {
+      "heading": "Persistent disruption",
+      "paragraphs": [
+        "Repeated interruptions, distraction, non-compliance or other disruption to learning despite clear reminders and support."
+      ]
+    },
+    {
+      "heading": "Serious misconduct",
+      "paragraphs": [
+        "Abusive or discriminatory language; intimidation; harassment; bullying; deliberate damage to property."
+      ]
+    },
+    {
+      "heading": "Unsafe behaviour",
+      "paragraphs": [
+        "Threats; physical aggression; fighting; dangerous conduct in the classroom or laboratory."
+      ]
+    }
+  ],
+  "headings": [
+    {
+      "heading": "Not ready to learn",
+      "recall": "Arriving late; forgetting materials; not starting work; being inattentive or off task."
+    },
+    {
+      "heading": "Low-level disruption",
+      "recall": "Talking out of turn; calling out; distracting others; interrupting; moving around unnecessarily; inappropriate device use."
+    },
+    {
+      "heading": "Non-compliance",
+      "recall": "Ignoring a clear instruction; refusing to engage; arguing back; refusing to follow an established routine."
+    },
+    {
+      "heading": "Persistent disruption",
+      "recall": "Repeated interruptions, distraction, non-compliance or other disruption to learning despite clear reminders and support."
+    },
+    {
+      "heading": "Serious misconduct",
+      "recall": "Abusive or discriminatory language; intimidation; harassment; bullying; deliberate damage to property."
+    },
+    {
+      "heading": "Unsafe behaviour",
+      "recall": "Threats; physical aggression; fighting; dangerous conduct in the classroom or laboratory."
+    }
+  ],
+  "longAnswer": [
+    {
+      "heading": "Describe behaviour, not the person",
+      "paragraphs": [
+        "Not being ready to learn is not necessarily misconduct. Context matters. Persistence describes recurrence, not severity; a single serious or unsafe incident may require immediate intervention."
+      ]
+    }
+  ]
+}
