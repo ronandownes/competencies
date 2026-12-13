@@ -6,8 +6,57 @@
   "practice_order": 12,
   "created_at": "2026-12-12",
   "headingPrompts": true,
-  "answer": [],
-  "headings": [],
+  "answer": [
+    "Situation: I taught fifth-year mathematics to a student who had transitioned from a special centre and attended my room with an SNA. He experienced significant anxiety, which could make it difficult for his mathematical strengths to emerge.",
+    "Task: I took a significant role in his learning. When I met his mother, she said that above all she wanted him to grow into an independent young man. Together, we also recognised that the confidence to take part in everyday experiences with his peers, and the possibility of passing Leaving Certificate mathematics, would be ambitious and enormously meaningful goals.",
+    "Action: I tried to understand how each situation might feel from his perspective. When stress was rising, I paused the mathematics and focused on co-regulation. We might walk along the corridors while I told him stories he loved, or take time to have lunch and enjoy it. I built trust through those everyday moments, noticed how he was responding, and returned to mathematics when he was settled and ready.",
+    "Result: He became very comfortable in my company, and his stress and anxiety reduced markedly. As he became more settled, his mathematical strengths began to come through. The clearest progress I observed was that he felt safer and more at ease with me, which gave him greater access to his mathematics."
+  ],
+  "headings": [
+    {
+      "heading": "Situation",
+      "recall": "Fifth-year maths; transitioned from a special centre; SNA support; anxiety could hide his mathematical strengths."
+    },
+    {
+      "heading": "Task",
+      "recall": "Mother's priority: independence. Shared aspirations: confidence with peers and the possibility of passing Leaving Certificate maths."
+    },
+    {
+      "heading": "Action",
+      "recall": "Take his perspective; pause maths when stress rises; co-regulate through stories, corridor walks and relaxed lunch; rebuild trust; return to maths when ready."
+    },
+    {
+      "heading": "Result",
+      "recall": "He became comfortable with me; stress and anxiety reduced; his mathematical strengths came through. Do not claim a Leaving Certificate result that has not been confirmed."
+    }
+  ],
+  "longAnswer": [
+    {
+      "heading": "Reviewing the goals",
+      "paragraphs": [
+        "I start by checking the current Student Support File and the goals in the student’s support plan. I monitor progress against those goals through classroom work, observation, the student’s views and information shared by the family and relevant staff.",
+        "If a goal has been achieved, is no longer relevant or is out of date, I bring that to the special education teacher or SEN coordinator with specific evidence from my classroom. I contribute to a review with the student, parents or guardians and relevant teachers. I do not leave outdated goals unchallenged or change formally agreed targets in isolation; I follow the school’s review process and make sure my observations are recorded and shared."
+      ]
+    },
+    {
+      "heading": "Why I sometimes pause the maths",
+      "paragraphs": [
+        "I learned to notice when continuing with a maths task would add to the student’s stress. A calm conversation, a story or a relaxed lunch could help him feel comfortable and ready to re-engage. Building that relationship made it possible for his mathematical ability to show."
+      ]
+    }
+  ],
   "sourceLabel": "Department of Education · Autism Good Practice Guidance for Schools",
-  "sourceHref": "https://ncseproductionsa.blob.core.windows.net/assets/2026/01/Autism_Good_Practice_Guidance_for_Schools.pdf#page=1"
+  "sourceHref": "https://ncseproductionsa.blob.core.windows.net/assets/2026/01/Autism_Good_Practice_Guidance_for_Schools.pdf#page=1",
+  "studyHref": "https://assets.gov.ie/static/documents/56226e31/20260513_Strengthenin_Student_Support_Files.pdf#page=4",
+  "phraseWall": [
+    "Student Support File",
+    "Agreed goals",
+    "Student voice",
+    "Co-regulation",
+    "Trust",
+    "Independence",
+    "Mathematical strengths",
+    "Review progress",
+    "Collaborative target review"
+  ]
 }
