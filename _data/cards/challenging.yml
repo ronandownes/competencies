@@ -6,18 +6,18 @@ position: 4
 created_at: "2026-12-08"
 # Code of Behaviour wording for reference: acting in loco parentis.
 answer:
-  - "I use the Code of Behaviour to distinguish between a pupil who is not ready to learn, behaviour that disrupts the learning environment, and dangerous or damaging behaviour. I consider the seriousness and impact of the incident, as well as whether it is part of a pattern."
-  - "I intervene calmly and proportionately to restore the conditions for learning. Where appropriate, I speak to the pupil privately, explain the impact of the behaviour, hear their account and make clear what needs to change. If there is an immediate risk of harm, I seek assistance straight away."
-  - "I deal with minor breaches in the first instance. If the behaviour persists despite intervention, or the incident is more serious, I record the facts and refer the matter to the Year Head through the incident sheet or online system. I work with the Year Head and parents where appropriate. If further escalation is needed, the Deputy Principal can coordinate the disciplinary and pastoral response."
+  - "If a student keeps calling out after clear reminders and it is interrupting learning, I deal with the pattern, not just the latest interruption. I reset the room calmly, restate the expectation briefly and get the rest of the class back to the starter."
+  - "Then I check in discreetly. Is there something stopping the student from getting started? If so, I offer a short one-to-one prompt and check that they can take the next step themselves. That removes a barrier without lowering the expectation."
+  - "If it continues, I speak to the student privately. I listen to their account, explain the impact on the class and agree what they can do differently next time. I follow through promptly and proportionately under the Code of Behaviour. If it persists despite those interventions, I record what happened and what I tried, then use the school’s Ladder of Referral. If there is an immediate safety risk, I seek help straight away."
 headings:
-  - heading: "Identify the impact"
-    recall: "Name the behaviour, its impact on learning or safety, and whether it is repeated."
+  - heading: "Identify the pattern"
+    recall: "Repeated calling out after clear reminders is disrupting learning."
   - heading: "Reset the room"
-    recall: "Use the familiar signal or countdown. Don’t turn it into a public argument."
-  - heading: "Speak privately"
-    recall: "Explain the impact, agree a manageable next step and support a return to learning."
-  - heading: "Use the Ladder of Referral"
-    recall: "Handle minor breaches; record or refer as the seriousness and persistence warrant."
+    recall: "Restate the expectation briefly and get the class back to the starter."
+  - heading: "Check the barrier"
+    recall: "Speak discreetly and offer one-to-one help with the first step if needed."
+  - heading: "Speak privately and follow through"
+    recall: "Hear their account, explain the impact, agree a change, and record or refer as appropriate."
 mediumAnswer:
   - "I distinguish between a pupil not being ready to learn, persistent disruption, and behaviour that creates a safety risk. I look at what happened, its effect on others and whether it is recurring. I don’t assume that a pupil who hasn’t started is being deliberately defiant."
   - "I use familiar routines to settle the class, rather than arguing across the room. When I speak to the pupil privately, I name the behaviour and its effect, hear their response, and agree one thing they can do to rejoin the lesson. I reduce the first step if that helps, not the learning expectation. I notice when the behaviour changes."

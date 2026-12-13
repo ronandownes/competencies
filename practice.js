@@ -460,7 +460,6 @@ function setupExtraReading(panel,question) {
  }
  const domain=Array.from(panel.querySelectorAll(".sources")).find(el=>el.textContent.startsWith("Domain: "));
  if(domain)references.unshift(domain);
- const edit=panel.querySelector(".edit-card");if(edit)references.push(edit);
  details("Further reading",references);
  const notesButton=panel.querySelector(".notes-toggle"),notes=panel.querySelector(".cue-notes");
  if(notesButton&&notes){const block=document.createElement("details");const label=document.createElement("summary");label.textContent="My notes";block.append(label,notesButton,notes);block.addEventListener("toggle",()=>{const isOpen=notesButton.getAttribute("aria-expanded")==="true";if(block.open!==isOpen)notesButton.click();});extras.append(block);}
