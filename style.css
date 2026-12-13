@@ -379,3 +379,17 @@ body.audio-dock-open footer{padding-bottom:65px}
 
 .structured-answer section.answer-definition{border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:.5rem;padding:.7rem 1rem;margin-bottom:1em}
 .structured-answer section.answer-definition p{margin:0}
+
+@media screen {
+ #question-area .question-toggle[aria-expanded=true] .question-title {
+   font-size:clamp(26px,4vw,44px);
+   line-height:1.13;
+   letter-spacing:-.025em;
+   text-wrap:balance;
+ }
+ #question-area .question-toggle[aria-expanded=true] {padding:16px 14px}
+ .answer .full-question {font-size:clamp(17px,2vw,21px);line-height:1.35;font-weight:500}
+ .answer .answer-sheet > :is(.sheet-kicker,.sheet-title) {display:none}
+ .answer .answer-sheet {padding-top:4px;margin-top:8px}
+ .answer .answer-takeaways {font-size:.94rem}
+}
