@@ -5,12 +5,15 @@ domain: Teaching and Learning
 created_at: "2026-12-13"
 headingPrompts: true
 answer:
-  - "I use curriculum compacting to move exceptionally able students into problem-solving sooner. A brief diagnostic task establishes what they have already mastered. I then omit unnecessary practice and introduce an unfamiliar problem."
+  - "No single grouping works best for every student or every topic. I use target grouping, starting with a brief diagnostic task to establish what each student already knows."
+  - "Students who demonstrate mastery can move directly to extension. Where a gap remains, I use curriculum compacting to cover the essential core work quickly, freeing time for more demanding problem-solving."
   - "For example, once students can factorise x² + 7x + 12, I might ask, ‘If we keep the 7 and vary the constant term, which positive whole numbers give us two brackets with integer coefficients? How do you know you’ve found them all?’"
-  - "I invite students to compare approaches. An exceptionally able student might open the debate with a conjecture. I then ask, ‘Which idea from someone else helped you refine your argument?’"
+  - "I bring the groups together to compare approaches. An exceptionally able student might open the debate with a conjecture. I then ask, ‘Which idea from someone else helped you refine your argument?’"
 headings:
+  - heading: "Target grouping"
+    recall: "Group by prior learning for this topic and review membership as students progress."
   - heading: "Curriculum compacting"
-    recall: "Assess prior learning, omit repetition and move directly to problem-solving."
+    recall: "Skip mastered work or cover the remaining essentials quickly. Begin extension early."
   - heading: "Generalisation"
     recall: "Keep the sum fixed. Which products are possible?"
   - heading: "Discussion"
