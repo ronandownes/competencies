@@ -8,7 +8,8 @@
   "answer": [
     "Intellectual challenge is a form of support. I use diagnostic assessment to establish prior knowledge and to identify exceptional mathematical reasoning. A mark of 98% tells me how well a student met the demands of that test. How much further could they go?",
     "I give the whole class a problem with a high ceiling. I look for the student who spots a pattern, challenges a conjecture or proves a general result. Speed of completion is a poor proxy for mathematical ability.",
-    "I compare individual work with classroom observations and the perspectives of the student, parents and colleagues. I use that evidence to plan enrichment and extension, then review how independently the student can apply the idea in an unfamiliar context."
+    "I compare individual work with classroom observations and the perspectives of the student, parents and colleagues. I use that evidence to plan enrichment and extension, then review how independently the student can apply the idea in an unfamiliar context.",
+    "I pay particular attention to how students interpret their own mistakes. One student was distressed at having overlooked why we reject the negative root in a projectile problem. I acknowledged the disappointment and allowed processing time. Both roots satisfied the equation. Only one represented a time after launch."
   ],
   "headings": [
     {
@@ -26,6 +27,10 @@
     {
       "heading": "Plan and review",
       "recall": "What challenge should follow, and how will I know it worked?"
+    },
+    {
+      "heading": "Self-perception",
+      "recall": "How does the student interpret a mistake? Think of the negative root in the projectile problem."
     }
   ],
   "star": [
@@ -54,9 +59,26 @@
     "Inclusion requires appropriate intellectual challenge across the full range of ability. I make rich tasks available from the outset. If I reserve them for early finishers, whose mathematical ability might I overlook?",
     "At Presentation Secondary School, Thurles, I worked with colleagues to organise group investigations across year groups. The rectangle and locker problems allow a student to move from trying examples to constructing a proof.",
     "My next step would be to ask every student to record a conjecture privately, compare approaches in groups and justify a fresh case independently. I would compare that evidence with the student’s previous work and consult the student, family and colleagues.",
+    "Exceptional ability can coexist with considerable self-doubt. I ask how the student copes with setbacks, how they judge their own progress and what they hope to pursue.",
     "As a department, I would start by auditing one unit per year group for access to enrichment, extension and higher-order thinking. We could then review samples of individual reasoning and agree the next change to our schemes of work."
   ],
   "longAnswer": [
+    {
+      "heading": "When a mathematical error becomes a personal judgement",
+      "points": [
+        "A student was deeply disappointed at having missed the significance of a negative root in a projectile problem and wanted another question immediately. The intensity of the self-criticism concerned me more than the error.",
+        "I acknowledged the disappointment and explained that this was a common error of interpretation. I eased the immediate demands and allowed time to process the feedback.",
+        "With time measured from launch, the negative root corresponds to a point on the extended graph before launch. Only the positive root gives the time to impact.",
+        "My follow-up question would be, ‘Which part of your reasoning was sound, and what would you check next time?’"
+      ]
+    },
+    {
+      "heading": "Social and emotional development",
+      "points": [
+        "Like their peers, exceptionally able students may need support with emotional regulation, self-perception, behaviour and future planning. I ask how they experience the challenge and what they would like to pursue.",
+        "The ‘mad genius’ stereotype is inaccurate and can make parents reluctant to describe their child as exceptionally able. I begin with evidence of the student’s reasoning and ask what the family notices at home. We can agree on suitable challenge and support without insisting on a label."
+      ]
+    },
     {
       "heading": "Two tasks that reveal mathematical thinking",
       "points": [
@@ -85,9 +107,20 @@
     "Speed of completion is a poor proxy for mathematical ability.",
     "If I reserve the most challenging tasks for early finishers, whose ability might I overlook?",
     "What can each student justify independently?",
-    "Identification is ongoing and informs the next learning opportunity."
+    "Identification is ongoing and informs the next learning opportunity.",
+    "Exceptional ability can coexist with considerable self-doubt.",
+    "A correct solution to the equation can fall outside the domain of the model."
   ],
   "highlightedReading": [
+    {
+      "document": "Exceptionally-Able",
+      "page": 42,
+      "printed": 40,
+      "source": "NCCA / CCEA",
+      "heading": "Social and emotional development",
+      "shortLabel": "Self-perception and support · PDF p. 42",
+      "focus": "Read both highlights on emotional support and the effect of stereotypes on families."
+    },
     {
       "document": "Exceptionally-Able",
       "page": 25,

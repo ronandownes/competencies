@@ -1,0 +1,60 @@
+{
+  "cue": "Attendance",
+  "cardTitle": "Absence and Return to Class",
+  "question": "How do you follow up a student’s absence and support their return to class?",
+  "domain": "Inclusion and Student Support",
+  "created_at": "2026-12-13",
+  "headingPrompts": true,
+  "answer": [
+    "I record attendance promptly and check the reason given in the parent’s note or on the school’s attendance system. I follow up any unexplained absence in line with school procedures.",
+    "I welcome the student back and speak to them privately. After a medical absence, I might ask, ‘Is there anything I need to take into account in class today?’",
+    "I agree what to prioritise, check how the student is managing and raise any emerging pattern of absence with the year head."
+  ],
+  "headings": [
+    {
+      "heading": "Explanation",
+      "recall": "What reason has been given and what needs clarification?"
+    },
+    {
+      "heading": "Pastoral care",
+      "recall": "What might I learn from a quiet conversation on the student’s return?"
+    },
+    {
+      "heading": "Continuity of learning",
+      "recall": "What does the student need for today’s lesson?"
+    },
+    {
+      "heading": "Follow-up",
+      "recall": "Has the support helped? Is a pattern emerging?"
+    }
+  ],
+  "longAnswer": [
+    {
+      "heading": "An explained absence can still merit follow-up",
+      "points": [
+        "I check for a brief note of explanation from a parent or guardian. A medical appointment may fully explain the absence. A private conversation can establish whether I need to adjust the workload, pace or timing of an assessment. I ask only for information relevant to the student’s participation and welfare."
+      ]
+    },
+    {
+      "heading": "A practical example",
+      "points": [
+        "If a student missed the introduction to factorisation, I might work through one example with them and ask them to attempt the next independently. That tells me what further support they need and which missed work can wait."
+      ]
+    },
+    {
+      "heading": "Recurring absence",
+      "points": [
+        "If a student repeatedly misses the same lesson, I check the record and discuss the pattern discreetly with the student and year head. I establish the circumstances before drawing conclusions."
+      ]
+    }
+  ],
+  "phraseWall": [
+    "An explained absence can still merit follow-up.",
+    "What would help you rejoin the lesson today?",
+    "Prioritise the learning needed for the next lesson."
+  ],
+  "sourceLabel": "Tusla · Attendance procedures, sections 5.2–5.4 · pp. 16–17",
+  "sourceHref": "https://www.tusla.ie/uploads/content/FINAL_SAS_strategy_eng_2jun.pdf#page=23",
+  "resourceLabel": "Tusla · A parent’s note of explanation",
+  "resourceHref": "https://www.tusla.ie/tess/information-for-parents-and-guardians-tess/education-welfare-service/what-should-i-do-if-my-child-is-absent-from-school/"
+}

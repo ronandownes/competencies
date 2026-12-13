@@ -6,8 +6,51 @@
   "practice_order": 6,
   "created_at": "2026-12-12",
   "headingPrompts": true,
-  "answer": [],
-  "headings": [],
-  "sourceLabel": "Department of Education · Autism Good Practice Guidance for Schools",
-  "sourceHref": "https://ncseproductionsa.blob.core.windows.net/assets/2026/01/Autism_Good_Practice_Guidance_for_Schools.pdf#page=1"
+  "answer": [
+    "I help students recognise the early signs of frustration and agree how they can signal that they need support.",
+    "If a student becomes distressed, I acknowledge the disappointment, reduce the immediate demands and allow processing time. I keep my own language brief and calm.",
+    "Once the student is ready, I help them identify what went well and choose one manageable next step. We review what helped so that they can use the strategy independently."
+  ],
+  "headings": [
+    {
+      "heading": "Awareness",
+      "recall": "How does the student recognise and communicate frustration?"
+    },
+    {
+      "heading": "Co-regulation",
+      "recall": "What can I change in my language, pace and expectations?"
+    },
+    {
+      "heading": "Self-regulation",
+      "recall": "Which strategy can the student use independently next time?"
+    }
+  ],
+  "sourceLabel": "Department of Education · Autism Good Practice Guidance for Schools · Emotional development, p. 114",
+  "sourceHref": "https://ncseproductionsa.blob.core.windows.net/assets/2026/01/Autism_Good_Practice_Guidance_for_Schools.pdf#page=114",
+  "longAnswer": [
+    {
+      "heading": "Responding to self-criticism",
+      "points": [
+        "A student may ask for more work while still upset about a mistake. I check whether they are ready to continue and offer a choice of a pause or a supported first step.",
+        "When the student is ready, I might ask, ‘What did you get right? Where did the difficulty arise? What helped you get started again?’"
+      ]
+    }
+  ],
+  "phraseWall": [
+    "Recognising frustration",
+    "An agreed signal for support",
+    "Co-regulation",
+    "Processing time",
+    "A manageable return to learning"
+  ],
+  "highlightedReading": [
+    {
+      "document": "Autism",
+      "page": 114,
+      "printed": 114,
+      "source": "Department of Education",
+      "heading": "Emotional development",
+      "focus": "See the guidance on mutual regulation, reducing demands and helping students to ask for support."
+    }
+  ]
 }
