@@ -1,12 +1,12 @@
 cue: Differentiation
 question: "How do you differentiate your teaching to meet the needs of all learners?"
-domain: Inclusion and Student Support
+domain: Teaching and Learning
 created_at: "2026-12-10"
 headingPrompts: true
 answer:
-  - "I differentiate support and challenge according to assessed need. I translate curriculum outcomes into clear learning intentions and communicate them verbally, visually and in writing."
-  - "In coordinate geometry, an auxiliary triangle makes rise and run visible. Some students need the construction modelled. Others can justify the gradient formula or compare methods. The mathematical reasoning remains central."
-  - "I differentiate homework discreetly and assess transfer through an unfamiliar problem. Many strategies that support students with dyslexia benefit the whole class."
+  - "I vary the task, the level of support, the pace and the questions I ask, guided by formative assessment. I plan for different learning styles by giving students opportunities to visualise, discuss and express the same idea algebraically."
+  - "I plan for the use of higher-order learning skills in my teaching. In coordinate geometry, I might model how to draw a triangle to show rise and run, then ask why two different triangles on the same straight line give the same gradient."
+  - "I set high expectations for exceptionally able students. Once they demonstrate mastery, I compact routine practice and ask them to justify the result for any non-vertical line using similar triangles."
 headings:
   - heading: "Learning intentions"
     recall: "Translate curriculum outcomes into accessible language."
@@ -14,8 +14,12 @@ headings:
     recall: "Convey confidence in each student’s capacity to succeed."
   - heading: "Graduated scaffolding"
     recall: "Model the construction and withdraw prompts as independence develops."
-  - heading: "Extension"
-    recall: "Ask students to justify or compare methods."
+  - heading: "Different learning styles"
+    recall: "Connect diagrams, discussion and algebra."
+  - heading: "Higher-order learning skills"
+    recall: "Why does the gradient stay the same when the triangle changes size?"
+  - heading: "High expectations for exceptionally able students"
+    recall: "Compact routine practice and ask for a general proof."
   - heading: "Differentiated homework"
     recall: "Vary challenge discreetly."
   - heading: "Transfer"
@@ -23,8 +27,16 @@ headings:
 mediumAnswer:
   - "I regard a learning intention as a commitment to students about what they will be able to do. I explain it in accessible language and revisit it during the lesson. My tone conveys high expectations and confidence in their ability."
   - "I vary the scaffolding. An auxiliary triangle clarifies gradient. Arcs make distribution visible in algebra. I explicitly teach the visual cues for classroom routines and adjust the balance of symbols and text."
+  - "I plan for higher-order learning by asking students to compare two gradient triangles on the same line and explain why the ratios agree. Where exceptionally able students have demonstrated mastery, I compact routine work and move directly to generalisation and proof."
   - "I assign differentiated homework discreetly through digital platforms. Formative assessment indicates when to withdraw a prompt, retain an accommodation or extend the challenge. Many strategies that support students with dyslexia benefit the whole class."
 longAnswer:
+  - heading: "Planning for differentiation"
+    points:
+      - "Teachers use a variety of forms of differentiation in their teaching."
+      - "Teachers plan for the use of higher order learning skills in their teaching."
+      - "Teachers consider and plan for different learning styles."
+      - "Teachers set high expectations for the exceptionally able students."
+
   - heading: "Follow-up: differentiation in mathematics"
     points:
       - "Translate a curriculum learning outcome into a specific, accessible learning intention."
