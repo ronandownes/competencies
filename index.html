@@ -19,10 +19,35 @@ layout: null
     .subject-menu>summary{list-style:none;cursor:pointer;white-space:nowrap;color:var(--blue);background:white;border:1px solid var(--line);border-radius:7px;padding:5px 9px;font-size:14px}
     .subject-menu>summary::-webkit-details-marker{display:none}
     .subject-menu>summary:focus-visible,.subject-links a:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
-    .subject-links{position:absolute;z-index:5;top:calc(100% + 4px);left:0;min-width:140px;padding:5px;background:white;border:1px solid var(--line);border-radius:8px;box-shadow:var(--shadow)}
-    .subject-links{max-height:min(65vh,600px);overflow-y:auto}.subject-links a{display:block;color:var(--blue);text-decoration:none;padding:8px 10px;border-radius:4px;white-space:nowrap}
-    .subject-links a:hover,.subject-links a:focus-visible{background:#edf4f7}
-    @media(max-width:620px){.subject-menu[open]{flex-basis:100%}.subject-links{position:static;margin-top:4px;box-shadow:none}.subject-links a{white-space:normal}}
+    .subject-menu[open]>summary,.subject-links a[aria-current=true]{
+      text-decoration:underline solid #ffdc15 4px;text-underline-offset:3px;text-decoration-skip-ink:none;font-weight:650
+    }
+    .subject-menu[open]>summary{color:white;background:var(--blue)}
+    .subject-links{
+      position:absolute;z-index:5;top:calc(100% + 5px);left:50%;transform:translateX(-50%);
+      width:min(660px,calc(100vw - 24px));display:grid;grid-template-columns:1.16fr 1fr 1.15fr;
+      background:white;border:1px solid var(--line);border-radius:9px;box-shadow:0 6px 24px #102e431f;
+      padding:10px;overflow:auto;max-height:min(65vh,480px);overscroll-behavior:contain
+    }
+    .subject-links>div{padding-inline:6px;min-width:0}
+    .subject-links>div+div{border-left:1px solid var(--line)}
+    .subject-links strong{display:block;color:var(--muted,#526571);padding:4px 8px;font-size:13px}
+    .subject-links a{display:block;color:var(--blue);text-decoration:none;padding:9px 8px;line-height:1.35;border-radius:5px;font-size:14px}
+    .subject-links a:hover,.subject-links a:focus-visible,.subject-links a[aria-current=true]{background:#edf4f7}
+    .subject-links>a:only-child{grid-column:1/-1}
+    @media(max-width:980px){
+      .subject-links{left:var(--subject-centre,50%);max-height:min(65dvh,calc(100dvh - var(--subject-bottom,160px) - 14px))}
+    }
+    @media(max-width:660px){
+      .subject-links{grid-template-columns:1fr 1fr;gap:6px;padding:7px}
+      .subject-links>div{padding-inline:0}.subject-links>div+div{border:0}
+      .subject-links>div:last-child{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr}
+      .subject-links>div:last-child strong{grid-column:1/-1}
+      .subject-links a{padding:9px 6px;overflow-wrap:anywhere}
+    }
+    @media(max-height:500px){
+      .subject-links{position:fixed;top:6px;left:50%;max-height:calc(100dvh - 12px);width:min(660px,calc(100vw - 60px))}
+    }
   </style>
 </head>
 <body>
@@ -36,26 +61,8 @@ layout: null
       </div>
       <details id="subject-menu" class="subject-menu">
         <summary>Subjects</summary>
-        <nav class="subject-links" aria-label="Subject learning outcomes">
-          <a href="/learning-outcomes/">All learning outcomes</a>
-          <a href="/learning-outcomes/?subject=jc-maths">JC Mathematics</a>
-          <a href="/learning-outcomes/?subject=jc-science">JC Science</a>
-          <a href="/learning-outcomes/?subject=dml">Digital Media Literacy</a>
-          <a href="/learning-outcomes/?subject=coding">Coding</a>
-          <a href="/learning-outcomes/?subject=jc-history">JC History</a>
-          <a href="/learning-outcomes/?subject=jc-business">JC Business</a>
-          <a href="/learning-outcomes/?subject=ty-maths">TY Mathematics</a>
-          <a href="/learning-outcomes/?subject=lc-ordinary">LC Maths · Ordinary</a>
-          <a href="/learning-outcomes/?subject=lc-higher">LC Maths · Higher</a>
-          <a href="/learning-outcomes/?subject=lc-foundation">LC Maths · Foundation</a>
-          <a href="/learning-outcomes/?subject=lca-maths">LCA Mathematical Applications</a>
-          <a href="/learning-outcomes/?subject=physics">LC Physics</a>
-          <a href="/learning-outcomes/?subject=applied-maths">LC Applied Mathematics</a>
-          <a href="/learning-outcomes/?subject=computer-science">LC Computer Science</a>
-          <a href="/learning-outcomes/?subject=computer-science-2027">LC Computer Science · 2027</a>
-          <a href="/learning-outcomes/?subject=lc-business">LC Business</a>
-          <a href="/learning-outcomes/?subject=jc-pe">JC PE</a>
-          <a href="/learning-outcomes/?subject=lc-pe">LC PE</a>
+        <nav class="subject-links" aria-label="My subjects">
+          <a href="/learning-outcomes/?from=competencies">Open subjects ↗</a>
         </nav>
       </details>
       <a class="phrase-wall-link" href="./phrase-wall.html">Phrase Wall</a><a class="phrase-wall-link" href="./cpd.html">CPD</a><a class="phrase-wall-link" href="./cpd.html#glossary">Glossary</a><a class="phrase-wall-link" href="/">Home</a>
@@ -130,9 +137,72 @@ layout: null
           summary.focus();
         }
       });
-      subjects.querySelector("nav").addEventListener("click", event => {
-        if (event.target.closest("a")) subjects.open = false;
+      const links = subjects.querySelector("nav");
+      const catalogue = new URL(links.querySelector("a").href);
+      let loading = false;
+      function markSubject() {
+        let active;
+        try { active = sessionStorage.getItem("wc.subject"); } catch {}
+        for (const link of links.querySelectorAll("a[data-key]")) {
+          if (link.dataset.key === active) link.setAttribute("aria-current", "true");
+          else link.removeAttribute("aria-current");
+        }
+      }
+      async function loadSubjects() {
+        if (loading || links.querySelector("[data-key]")) return;
+        loading = true;
+        try {
+          // Read the same course records as the Learning Outcomes switcher.
+          const response = await fetch(catalogue.pathname, {cache: "no-cache"});
+          if (!response.ok) return;
+          const doc = new DOMParser().parseFromString(await response.text(), "text/html");
+          const groups = new Map();
+          for (const entry of doc.querySelectorAll("#courses [data-key][data-menu]")) {
+            const {key, menu, quick, label} = entry.dataset;
+            if (!groups.has(menu)) {
+              const group = document.createElement("div");
+              const heading = document.createElement("strong");
+              heading.textContent = menu;
+              group.append(heading);
+              groups.set(menu, group);
+            }
+            const link = document.createElement("a");
+            const url = new URL(catalogue);
+            url.searchParams.set("subject", key);
+            link.href = url.href;
+            link.dataset.key = key;
+            link.textContent = quick;
+            link.title = label;
+            groups.get(menu).append(link);
+          }
+          if (groups.size) {
+            links.replaceChildren(...groups.values());
+            markSubject();
+          }
+        } catch { /* The direct Subjects link remains usable if the request fails. */ }
+        finally { loading = false; }
+      }
+      function positionMenu() {
+        if (!subjects.open) return;
+        const box = summary.getBoundingClientRect();
+        links.style.setProperty("--subject-centre", (document.documentElement.clientWidth / 2 - box.left) + "px");
+        links.style.setProperty("--subject-bottom", box.bottom + "px");
+      }
+      window.addEventListener("resize", positionMenu);
+      subjects.addEventListener("toggle", () => {
+        if (subjects.open) { positionMenu(); markSubject(); loadSubjects(); }
       });
+      window.addEventListener("pageshow", markSubject);
+      links.addEventListener("click", event => {
+        const link = event.target.closest("a");
+        if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        try {
+          sessionStorage.setItem("wc.competencies.route", location.hash);
+          if (link.dataset.key) sessionStorage.setItem("wc.subject", link.dataset.key);
+        } catch {}
+        subjects.open = false;
+      });
+      loadSubjects();
     })();
   </script>
   <script src="./question-bank.js?v={{ build_version }}"></script>

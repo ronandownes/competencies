@@ -110,30 +110,6 @@ for(const {card,question} of entries){
   title.title=title.textContent;
   title.textContent=shortCue(question);
 }
-const subjectLinks=document.querySelector("#subject-menu nav");
-if(subjectLinks){
-  subjectLinks.setAttribute("aria-label","Interview topics and learning outcomes");
-  const section=document.createDocumentFragment();
-  function menuLink(label,route){
-    const a=document.createElement("a");
-    a.href="#/"+route;
-    a.textContent=label;
-    section.append(a);
-  }
-  function menuHeading(label){
-    const heading=document.createElement("strong");
-    heading.textContent=label;
-    section.append(heading);
-  }
-  menuHeading("Interview topics");
-  menuLink("Autism","autism");
-  for(const {question} of entries){
-    if(["Dyslexia","Student Support File","Reluctant Learner","Student Voice","Visualiser"].includes(shortCue(question)))
-      menuLink(shortCue(question),domainSlugs.get(question.domain)+"/"+encodeURIComponent(question.id));
-  }
-  menuHeading("Learning outcomes");
-  subjectLinks.prepend(section);
-}
 const domainGroups = new Map();
 let view = "cues";
 let selectedDomain = "";
