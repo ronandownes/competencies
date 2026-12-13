@@ -246,6 +246,16 @@ for(const slug of ["Student-Voice","Reluctant-Learner"]){
   studyFiles.push(slug+"-Highlighted-V1.pdf");
   markedPages.push([1]);
 }
+// Cards refer to the shared PDF by name. The first valid highlight is the main reading.
+const studyIndex = new Map(studyFiles.map((file,i)=>[file.split("-Highlighted")[0],i]));
+const studyUrl = (i,page) => "./reading/"+studyFiles[i]+"#page="+page;
+function questionReadings(question){
+  return (question?.highlightedReading || []).flatMap(ref=>{
+    const index=studyIndex.get(ref.document);
+    if(!markedPages[index]?.includes(ref.page))return [];
+    return [{...ref,index,href:studyUrl(index,ref.page)}];
+  });
+}
 function showStudyMaterial(domain, entry){
   study.replaceChildren();
   study.hidden=(area.hidden && domain!=="CPD") || (!domain && view!=="cues");
@@ -273,7 +283,6 @@ function showStudyMaterial(domain, entry){
     [/visual scaffolding|visuali[sz]er/,[7,6]],
     [/adhd/,[6,13,3]],
     [/dyspraxia|handwriting/,[6,1]],
-    [/complex needs/,[2,4,6]],
     [/differentiation/,[6,5,7]],
     [/referral/,[3,0,1]],
     [/sen policy/,[6,3,10]],
@@ -284,8 +293,12 @@ function showStudyMaterial(domain, entry){
     [/l2lp|level 2/,[4]]
   ];
   const cue=entry ? cueKey(shortCue(entry.question)) : cueKey(search.value);
-  const ids=matches.find(([pattern])=>pattern.test(cue))?.[1] ??
-    (topic && topic !== "cpd" ? documentsByTopic[topic] : (!search.value.trim() ? studyFiles.map((_,i)=>i) : []));
+  const selected=entry?.question ?? entries.find(item=>item.key===cue)?.question;
+  const readings=questionReadings(selected);
+  const ids=readings.length
+    ? [...new Set(readings.map(ref=>ref.index))]
+    : matches.find(([pattern])=>pattern.test(cue))?.[1] ??
+      (topic && topic !== "cpd" ? documentsByTopic[topic] : (!search.value.trim() ? studyFiles.map((_,i)=>i) : []));
   if(!ids?.length)return;
   const bar=document.createElement("div");
   bar.className="cover-tools";
@@ -305,22 +318,25 @@ function showStudyMaterial(domain, entry){
   picker.innerHTML='<summary>Jump to a highlighted page</summary><select aria-label="Document"></select> <select aria-label="Highlighted page"></select> <a target="_blank" rel="noopener">Open PDF ↗</a>';
   const [book,page]=picker.querySelectorAll("select");
   const voicePages={0:3,3:21,13:11,10:79};
+  const chosen=i=>readings.find(ref=>ref.index===Number(i));
   const first = i => {
+    const reading=chosen(i);
+    if (reading) return reading.page;
     if (Number(i) === 5 && topic === "inclusion" && !cue.includes("differentiation")) return 80;
     return (cue.includes("voice") && voicePages[i]) || markedPages[i][0];
   };
-  const url=(i,p)=>"./reading/"+studyFiles[i]+"#page="+p;
   for(const i of ids){
     const name=studyFiles[i].split("-Highlighted")[0].replace("PPAD-E","PPAD‑E").replaceAll("-"," ");
     book.add(new Option(name,i));
     const a=document.createElement("a");
-    a.href=url(i,first(i));
+    a.href=studyUrl(i,first(i));
     a.target="_blank";a.rel="noopener";
-    a.title=name;
-    a.setAttribute("aria-label",name+" — highlighted page "+first(i));
+    const ref=chosen(i);
+    a.title=ref ? ref.source+" · "+ref.heading+" · PDF p. "+ref.page : name;
+    a.setAttribute("aria-label",ref ? a.title : name+" — highlighted page "+first(i));
     const cover=document.createElement("span");
     cover.style.backgroundPosition=(i%5*25)+"% "+Math.floor(i/5)*50+"%";
-    if(i>=15)cover.style.background="white url("+url(i,1).split("#")[0].replace(".pdf",".png")+") center/contain no-repeat";
+    if(i>=15)cover.style.background="white url("+studyUrl(i,1).split("#")[0].replace(".pdf",".png")+") center/contain no-repeat";
     a.append(cover);
     const align=()=>{
       const r=a.getBoundingClientRect();
@@ -364,7 +380,7 @@ function showStudyMaterial(domain, entry){
     tile.append(a,controls);
     grid.append(tile);
   }
-  page.onchange=()=>picker.querySelector("a").href=url(book.value,page.value);
+  page.onchange=()=>picker.querySelector("a").href=studyUrl(book.value,page.value);
   book.onchange=()=>{
     page.replaceChildren(...markedPages[book.value].map(p=>new Option("Page "+p,p)));
     page.value=first(book.value);

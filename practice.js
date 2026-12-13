@@ -405,6 +405,30 @@ function setupExtraReading(panel,question) {
  }
  const domain=Array.from(panel.querySelectorAll(".sources")).find(el=>el.textContent.startsWith("Domain: "));
  if(domain)references.unshift(domain);
+ const readings=questionReadings(question);
+ if(readings.length){
+  const linkTo=(ref,label)=>{
+   const link=document.createElement("a");
+   link.href=ref.href;link.target="_blank";link.rel="noopener";
+   link.textContent=label;
+   link.setAttribute("aria-label",label+" (highlighted PDF, opens in a new tab)");
+   return link;
+  };
+  const main=readings[0];
+  const shortcut=linkTo(main,"Read "+main.heading+" · PDF p. "+main.page);
+  shortcut.className="highlighted-source";
+  shortcut.title=main.source+" · "+main.focus;
+  panel.querySelector(".practice-modes").append(shortcut);
+  const list=document.createElement("ul");
+  list.className="highlighted-reading";
+  for(const ref of readings){
+   const item=document.createElement("li");
+   const page="PDF p. "+ref.page+(ref.printed?" (printed p. "+ref.printed+")":"");
+   item.append(linkTo(ref,ref.source+" · "+ref.heading+" · "+page),document.createElement("br"),ref.focus);
+   list.append(item);
+  }
+  references.unshift(list);
+ }
  details("Further reading",references);
  const notesButton=panel.querySelector(".notes-toggle"),notes=panel.querySelector(".cue-notes");
  if(notesButton&&notes){const block=document.createElement("details");const label=document.createElement("summary");label.textContent="My notes";block.append(label,notesButton,notes);block.addEventListener("toggle",()=>{const isOpen=notesButton.getAttribute("aria-expanded")==="true";if(block.open!==isOpen)notesButton.click();});extras.append(block);}
@@ -811,7 +835,6 @@ function prepareAnswer(card, question) {
   for(const button of modes.querySelectorAll("[data-mode]")) if(!mainModes.has(button.dataset.mode))button.hidden=true;
  }
  modes.querySelector(".reading-modes").hidden=true;
- setupExtraReading(panel,question);
  if(!question.promptOnly&&!question.starOnly) {
   const actions=document.createElement("div");
   actions.className="answer-print-actions mode-group";
@@ -830,6 +853,7 @@ function prepareAnswer(card, question) {
   }
   modes.append(actions);
  }
+ setupExtraReading(panel,question);
  resources.linkTerms(panel, question);
  if(question.promptOnly)for(const x of panel.querySelectorAll(".mode-group,[data-mode],.audio-row"))x.hidden=true;
 }

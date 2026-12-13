@@ -24,6 +24,38 @@
       "recall": "Look for participation and independence. Record what worked and review with the team."
     }
   ],
+  "highlightedReading": [
+    {
+      "document": "Mainstream-Support",
+      "page": 46,
+      "source": "Post-primary guidelines",
+      "heading": "School Support Plus",
+      "focus": "Read both highlights under “Planning and Intervention”. Who plans with the student and family? What can you adapt in your maths class?"
+    },
+    {
+      "document": "Special-Classes",
+      "page": 17,
+      "printed": 15,
+      "source": "NCSE special classes",
+      "heading": "Individualised Planning",
+      "focus": "Look for the two highlights on setting clear goals and building independence and communication."
+    },
+    {
+      "document": "Continuum-of-Support",
+      "page": 57,
+      "printed": 52,
+      "source": "NEPS Continuum of Support",
+      "heading": "School Support Plus (for a Few)",
+      "focus": "Read section 4.1 on when students with complex needs may need more intensive support."
+    },
+    {
+      "document": "L2LP",
+      "page": 13,
+      "source": "Level 2 Learning Programmes",
+      "heading": "Personalising learning",
+      "focus": "For a student following a Level 2 programme, read the left column on planning together and tailoring teaching."
+    }
+  ],
   "sourceLabel": "NCSE · Special education teaching at post-primary",
   "sourceHref": "https://www.ncse.ie/teachers/resources-for-teachers/special-education-teachers/special-education-teacher-set-model-post-primary-schools/"
 }
