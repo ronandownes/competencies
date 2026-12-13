@@ -7,6 +7,7 @@ answer:
   - "I vary the task, the level of support, the pace and the questions I ask, guided by formative assessment. I plan for different learning styles by giving students opportunities to visualise, discuss and express the same idea algebraically."
   - "I plan for the use of higher-order learning skills in my teaching. In coordinate geometry, I might model how to draw a triangle to show rise and run, then ask why two different triangles on the same straight line give the same gradient."
   - "I set high expectations for exceptionally able students. Once they demonstrate mastery, I compact routine practice and ask them to justify the result for any non-vertical line using similar triangles."
+  - "I set challenging homework for exceptionally able students. For example, can two distinct lines have the same gradient and share a point? Justify your answer."
 headings:
   - heading: "Learning intentions"
     recall: "Translate curriculum outcomes into accessible language."
@@ -21,14 +22,14 @@ headings:
   - heading: "High expectations for exceptionally able students"
     recall: "Compact routine practice and ask for a general proof."
   - heading: "Differentiated homework"
-    recall: "Vary challenge discreetly."
+    recall: "Set challenging homework that requires independent reasoning and justification."
   - heading: "Transfer"
     recall: "Assess independent application in an unfamiliar context."
 mediumAnswer:
   - "I regard a learning intention as a commitment to students about what they will be able to do. I explain it in accessible language and revisit it during the lesson. My tone conveys high expectations and confidence in their ability."
   - "I vary the scaffolding. An auxiliary triangle clarifies gradient. Arcs make distribution visible in algebra. I explicitly teach the visual cues for classroom routines and adjust the balance of symbols and text."
   - "I plan for higher-order learning by asking students to compare two gradient triangles on the same line and explain why the ratios agree. Where exceptionally able students have demonstrated mastery, I compact routine work and move directly to generalisation and proof."
-  - "I assign differentiated homework discreetly through digital platforms. Formative assessment indicates when to withdraw a prompt, retain an accommodation or extend the challenge. Many strategies that support students with dyslexia benefit the whole class."
+  - "I assign differentiated homework discreetly through digital platforms. For exceptionally able students, I set unfamiliar problems that require a proof or a counterexample. Formative assessment indicates when to withdraw a prompt, retain an accommodation or extend the challenge. Many strategies that support students with dyslexia benefit the whole class."
 longAnswer:
   - heading: "Planning for differentiation"
     points:
@@ -36,6 +37,7 @@ longAnswer:
       - "Teachers plan for the use of higher order learning skills in their teaching."
       - "Teachers consider and plan for different learning styles."
       - "Teachers set high expectations for the exceptionally able students."
+      - "Teachers set homework which is challenging for the exceptionally able student."
 
   - heading: "Follow-up: differentiation in mathematics"
     points:
