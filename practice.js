@@ -203,11 +203,11 @@ function makeQuestionCard(question) {
  title.textContent = displayTitle;
  const domainLabel=card.querySelector(".cue-domain");
  const domain=question.domain||"";
- domainLabel.textContent=domainNames.get(domain)||domain;
- domainLabel.title=domain;
+ domainLabel.textContent=domainShortNames.get(domain)||domainNames.get(domain)||domain;
+ domainLabel.title=domainNames.get(domain)||domain;
  domainLabel.hidden=!domain;
  toggle.title = wording;
- toggle.setAttribute("aria-label", [displayTitle,domain,wording].filter(Boolean).join(". "));
+ toggle.setAttribute("aria-label", [displayTitle,domainNames.get(domain)||domain,wording].filter(Boolean).join(". "));
  if (question.promptOnly) {
   const tag = document.createElement("small");
   tag.className = "prompt-tag";
@@ -694,7 +694,7 @@ function prepareAnswer(card, question) {
  panel.querySelector(".full-question").textContent = question.question;
  panel.querySelector(".notes-heading label span").textContent = question.cue;
  setupCueNotes(panel, question);
- const domain=document.createElement("p");domain.className="sources";domain.style.margin="0 0 12px";domain.textContent="Domain: "+question.domain;panel.querySelector(".question-heading").after(domain);
+ const domain=document.createElement("p");domain.className="sources";domain.style.margin="0 0 12px";domain.textContent="Domain: "+(domainNames.get(question.domain)||question.domain);panel.querySelector(".question-heading").after(domain);
  if (question.glossary) domain.after(makeGlossary(question));
  const edit = panel.querySelector(".edit-card");
  edit.href = "https://github.com/ronandownes/competencies/edit/main/_data/cards/" + encodeURIComponent(question.id) + ".yml";

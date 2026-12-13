@@ -7,10 +7,10 @@ const domains = document.getElementById("domain-picker");
 const postsPanel = document.getElementById("posts-panel");
 const applicationsPanel = document.createElement("section");
 applicationsPanel.id = "applications-panel";
-applicationsPanel.setAttribute("aria-label", "Applications, Qualifications and Teaching Council Registration");
+applicationsPanel.setAttribute("aria-label", "Jobs");
 applicationsPanel.className = "application-documents";
 applicationsPanel.hidden = true;
-applicationsPanel.innerHTML = `<h2 class="domain-heading">Applications, Qualifications and Teaching Council Registration</h2><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:.8rem">
+applicationsPanel.innerHTML = `<h2 class="domain-heading">Jobs</h2><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:.8rem">
   <article class="card"><div class="answer" style="padding:1rem"><h2><a href="./science-maths-cv.html">Science and Maths CV</a></h2><p>Teaching experience, subjects and qualifications.</p></div></article>
   <article class="card"><div class="answer" style="padding:1rem"><h2><a href="./science-maths-cover-letter.html">Science and Maths Cover Letter</a></h2><p>A letter tailored to a Science and Maths teaching post.</p></div></article>
   <article class="card"><div class="answer" style="padding:1rem"><h2><a href="./science-maths-cv.html#qualifications">Qualifications and Registration</a></h2><p>What each qualification brings to teaching and what Teaching Council registration confirms.</p></div></article>
@@ -40,25 +40,25 @@ const domainNames = new Map([
   ["Assessment, Reporting and Feedback", "Assessment, Reporting and Feedback"],
   ["Classroom Management and Relationships", "Classroom Management and Relationships"],
   ["Community and Wider School Contribution", "Whole-School Contribution and Leadership"],
-  ["Curriculum and Planning", "Curriculum Development and Planning"],
-  ["Ethos and School Community", "School Ethos, Culture and Values"],
+  ["Curriculum and Planning", "Curriculum and Planning"],
+  ["Ethos and School Community", "Ethos, Culture and Values"],
   ["Professional Responsibilities and Reflective Practice", "Professional Experience and Reflective Practice"],
   ["Safeguarding and Child Protection", "Safeguarding, Anti-Bullying and Data Protection"],
-  ["Applications", "Applications, Qualifications and Teaching Council Registration"],
+  ["Applications", "Jobs"],
 ]);
 
 // Compact navigation labels; retain the full names for headings and breadcrumbs.
 const domainShortNames = new Map([
-  ["Teaching and Learning", "Teaching"],
-  ["Inclusion and Student Support", "Inclusion"],
-  ["Assessment, Reporting and Feedback", "Assessment"],
-  ["Classroom Management and Relationships", "Classroom"],
-  ["Community and Wider School Contribution", "Whole School"],
-  ["Curriculum and Planning", "Curriculum"],
-  ["Ethos and School Community", "Ethos"],
-  ["Professional Responsibilities and Reflective Practice", "Reflection"],
-  ["Safeguarding and Child Protection", "Safeguarding"],
-  ["Applications", "Applications"],
+  ["Teaching and Learning", "TL"],
+  ["Inclusion and Student Support", "INC"],
+  ["Assessment, Reporting and Feedback", "ASS"],
+  ["Classroom Management and Relationships", "CM"],
+  ["Community and Wider School Contribution", "WS"],
+  ["Curriculum and Planning", "CP"],
+  ["Ethos and School Community", "ECV"],
+  ["Professional Responsibilities and Reflective Practice", "PERP"],
+  ["Safeguarding and Child Protection", "SG"],
+  ["Applications", "Jobs"],
 ]);
 
 // Stable route identifiers: keep existing bookmarks and question links working
