@@ -1,19 +1,19 @@
 cue: Challenging
-question: "How do you identify and respond to challenging behaviour, and when do you use the Ladder of Referral?"
+question: "How do you respond to challenging behaviour if a student continues to disrupt learning despite clear reminders and support?"
 domain: Classroom Management and Relationships
 practice_order: 3
 position: 4
 created_at: "2026-12-08"
 # Code of Behaviour wording for reference: acting in loco parentis.
 answer:
-  - "If a student keeps calling out after clear reminders and it is interrupting learning, I deal with the pattern, not just the latest interruption. I reset the room calmly, restate the expectation briefly and get the rest of the class back to the starter."
+  - "If a student continues to disrupt learning despite clear reminders and support, I deal with the pattern, not just the latest incident. I reset the room calmly, restate the expectation briefly and get the rest of the class back to learning."
   - "Then I check in discreetly. Is there something stopping the student from getting started? If so, I offer a short one-to-one prompt and check that they can take the next step themselves. That removes a barrier without lowering the expectation."
   - "If it continues, I speak to the student privately. I listen to their account, explain the impact on the class and agree what they can do differently next time. I follow through promptly and proportionately under the Code of Behaviour. If it persists despite those interventions, I record what happened and what I tried, then use the school’s Ladder of Referral. If there is an immediate safety risk, I seek help straight away."
 headings:
   - heading: "Identify the pattern"
-    recall: "Repeated calling out after clear reminders is disrupting learning."
+    recall: "Repeated disruption despite clear reminders and support: identify the pattern."
   - heading: "Reset the room"
-    recall: "Restate the expectation briefly and get the class back to the starter."
+    recall: "Restate the expectation briefly and get the class back to learning."
   - heading: "Check the barrier"
     recall: "Speak discreetly and offer one-to-one help with the first step if needed."
   - heading: "Speak privately and follow through"
