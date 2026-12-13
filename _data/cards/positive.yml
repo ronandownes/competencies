@@ -8,6 +8,7 @@ headingPrompts: true
 answer:
   - "I open the door twice. First, I open it to greet the students and make sure they feel welcome. Then I open the door to the joy of learning. I give them a way into the Maths and a reason to want to stay with it. That’s how I set the tone, alongside clear expectations and mutual respect."
   - "I teach and practise clear routines and explain why punctuality matters. I give precise instructions, model what to do and ask pupils to model it back. A short starter on the board gets everyone working promptly, and active learning keeps downtime to a minimum."
+  - "From the first few days, I explicitly teach the language of behaviour. I empower students to recognise and name behaviours such as being off-task, calling out or distracting others. This develops self-awareness, metacognition and self-regulation. I want students to take ownership of their behaviour and learning, become increasingly independent and develop as leaders."
   - "I acknowledge effort, achievement and progress from each pupil’s starting point. Parents play a vital role, so I make a point of sharing positive progress with them, not just contacting home when something goes wrong."
   - "If disruption occurs, I address it early and use the school’s graduated sanctions where appropriate. That protects teaching and learning for everyone."
 headings:
@@ -15,6 +16,8 @@ headings:
     recall: "I open the door twice: first to welcome students, then to open the door to the joy of learning."
   - heading: "Teach the routines"
     recall: "I teach and practise clear routines and explain why punctuality matters."
+  - heading: "Language of behaviour and self-regulation"
+    recall: "Recognise and name behaviour; self-awareness, metacognition and self-regulation; ownership, independence and leadership."
   - heading: "Praise good behaviour"
     recall: "I acknowledge effort, achievement and progress from each pupil’s starting point."
   - heading: "Keep expectations high"
@@ -26,6 +29,9 @@ mediumAnswer:
   - heading: "Teach the routines"
     paragraphs:
       - "I teach and practise clear routines and explain why punctuality matters. I give precise instructions, model what to do and ask pupils to model it back. A starter on the board gives everyone a clear first task. I plan transitions and keep pupils actively engaged so there is little downtime."
+  - heading: "Language of behaviour and self-regulation"
+    paragraphs:
+      - "From the first few days, I explicitly teach classroom routines, expectations and the language of behaviour. I empower students to recognise and name behaviours such as being off-task, calling out or distracting others. We name the behaviour, not the person. Students learn to reflect on their own choices, recognise when they are drifting off task and redirect themselves. This develops self-awareness, metacognition and self-regulation. Ultimately, I want students to take ownership of their behaviour and learning, become increasingly independent and develop the capacity to lead others."
   - heading: "Praise good behaviour"
     paragraphs:
       - "I acknowledge effort, achievement and progress from each pupil’s starting point, individually and collectively. I use positive contact with home to recognise progress, so parents hear from me when things are going well, not only when I have a concern."
