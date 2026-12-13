@@ -605,7 +605,7 @@ function addStudyTakeaways(panel, question) {
   }catch{}
  }
  if(links.childNodes.length)detail.append(links);
- panel.querySelector(".practice-modes").before(detail);
+ panel.append(detail);
 }
 
 function prepareAnswer(card, question) {
@@ -652,7 +652,6 @@ function prepareAnswer(card, question) {
    </div>
    </div>
   `;
- addStudyTakeaways(panel, question);
  const modes = panel.querySelector(".practice-modes");
  if (question.caseStudies?.length) {
   const reading = document.createElement("details");
@@ -705,6 +704,7 @@ function prepareAnswer(card, question) {
   note.textContent=question.schoolNote;
   panel.append(note);
  }
+ addStudyTakeaways(panel, question);
  const mark = card.querySelector('[data-action="practised"]');
  let practised = practiceStatus(question.id) === "Practised";
  function updatePracticeButton() {
