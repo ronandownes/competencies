@@ -105,7 +105,7 @@ function prepareOpenCard(entry) {
   const focused = card.contains(document.activeElement) ? document.activeElement : null;
 
   // Keep the open answer in sequence so the next row is always the following question.
-  const reading = [...card.querySelectorAll(".answer-takeaways,.extra-reading")].map(node=>{
+  const reading = [...card.querySelectorAll(".answer-takeaways,.extra-reading")].filter(node=>!node.closest('[id$="-deep-dive"]')).map(node=>{
     const place=document.createComment("study material");
     node.before(place);
     return [node,place];

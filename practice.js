@@ -500,6 +500,10 @@ function setupExtraReading(panel,question) {
  dive.addEventListener("click",()=>{
   extras.hidden=!extras.hidden;
   dive.setAttribute("aria-expanded",String(!extras.hidden));
+  if(!extras.hidden){
+   for(const section of extras.children)if(section.tagName==="DETAILS")section.open=true;
+   extras.scrollIntoView({block:"nearest"});
+  }
  });
  panel.querySelector(".step-modes").append(dive);
  panel.querySelector(".audio-workbench").before(extras);
