@@ -147,7 +147,7 @@ const summaryLabels = {paragraphs:"Small",medium:"Medium",long:"Large"};
 const mainModes = new Set(["paragraphs","headings"]);
 const stepUnits = {headings: "heading", sentences: "sentence", medium: "paragraph", star: "step"};
 let defaultRecallMode = "paragraphs";
-const openingModeKey = "competencies-opening-answer-v3";
+const openingModeKey = "competencies-opening-answer-v4";
 try {
  const prior = localStorage.getItem("competencies-default-answer-mode");
  const saved = localStorage.getItem(openingModeKey) || (prior !== "headings" ? prior : null);
@@ -1534,10 +1534,10 @@ function setupStepRecall(panel,question){
   const unit=mode==="medium" && structuredMedium ? "point" : stepUnits[mode];
   const label=recallModes.get(mode);
   showAll.hidden=items.length<2;
-  showAll.setAttribute("aria-pressed",String(signposts?last:expanded));
-  showAll.textContent=signposts?"Show all":expanded?"Step through":"Show all";
-  showAll.disabled=signposts && last;
-  previous.hidden=next.hidden=!signposts;
+  showAll.setAttribute("aria-pressed",String(expanded));
+  showAll.textContent=expanded?"Step through":"Show all";
+  previous.hidden=next.hidden=!signposts || expanded;
+  reset.hidden=signposts && expanded;
   previous.disabled=index===0;
   reset.disabled=!expanded && index===0;
   next.textContent=last?"Show answer":"Reveal next →";
@@ -1555,17 +1555,17 @@ function setupStepRecall(panel,question){
    }
   });
   if(signposts){
-   count.textContent="Signpost "+(index+1)+" of "+items.length;
-   announcement.textContent=". "+items[index].text;
+   count.textContent=expanded?(items.length===1?"1 signpost":"All "+items.length+" signposts"):"Signpost "+(index+1)+" of "+items.length;
+   announcement.textContent=expanded?"":". "+items[index].text;
    hint.textContent="Select a phrase to see it in the answer.";
   }else{
    count.textContent=expanded?label+" · full view":unit[0].toUpperCase()+unit.slice(1)+" "+(index+1)+" of "+items.length;
    announcement.textContent=expanded?"":". "+list.children[index].textContent;
    hint.textContent=expanded?"Press "+label+" again to start at the first "+unit+".":last?"All shown. Press Start over to try again.":"Press "+label+" for the next "+unit+".";
   }
-  panel.querySelector('[data-mode="'+mode+'"]').title=signposts?next.title:hint.textContent;
+  panel.querySelector('[data-mode="'+mode+'"]').title=signposts?(expanded?"Step through":next.title):hint.textContent;
   panel.dataset.stepIndex = String(index);
-  panel.dataset.stepExpanded = String(expanded || (signposts && last));
+  panel.dataset.stepExpanded = String(expanded);
 
   if(expanded){list.scrollTop=0;syncQuickPractice(panel);return;}
   // Scroll inside the list so the mode button stays under the learner's finger.
@@ -1596,7 +1596,7 @@ function setupStepRecall(panel,question){
   mode = newMode;
   items = itemsByMode[mode];
   index = mode==="headings"?0:positions.get(mode)||0;
-  expanded=mode!=="headings";
+  expanded=true;
   section.dataset.stepKind = mode;
   list.replaceChildren();
   for (const [n, value] of items.entries()) {
@@ -1643,7 +1643,8 @@ function setupStepRecall(panel,question){
  }
  section.addEventListener("keydown",event=>{
   if(mode!=="headings" || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey)return;
-  if(event.key==="ArrowRight")choose(index+1);
+  if(expanded && ["ArrowRight","ArrowLeft","Home"].includes(event.key)){expanded=false;choose(0);}
+  else if(event.key==="ArrowRight")choose(index+1);
   else if(event.key==="ArrowLeft")choose(index-1);
   else if(event.key==="Home")choose(0);
   else return;
@@ -1654,9 +1655,9 @@ function setupStepRecall(panel,question){
  next.addEventListener("click",advance);
  reset.addEventListener("click",()=>{expanded=false;choose(0);if(mode==="headings")next.focus({preventScroll:true});});
  showAll.addEventListener("click",()=>{
-  if(mode==="headings"){choose(items.length-1);next.focus({preventScroll:true});}
-  else if(expanded){expanded=false;choose(0);}
-  else{expanded=true;paint();}
+  expanded=!expanded;
+  choose(0);
+  if(mode==="headings" && !expanded)next.focus({preventScroll:true});
  });
  panel.addEventListener("start-recall-steps",event=>start(event.detail));
  panel.addEventListener("recall-speech-position",event=>{
