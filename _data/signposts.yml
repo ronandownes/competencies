@@ -88,7 +88,8 @@ autism-collaboration: ["what works at home", "a practical target", "when to step
 autism-review: ["agreed targets", "independence as a priority", "co-regulation", "readiness to re-engage"]
 
 # Assessment
-formative: ["adapt my teaching", "observe, question and listen", "whole class", "check again"]
+formative: ["adapt my teaching", "prior learning", "observe students", "Listening to their reasoning", "whole class", "check again"]
+formative-star: ["ready to move on", "recognising the pattern", "odd one out", "sat with one student", "live scores", "choose one"]
 visualiser-assessment: ["same examination paper", "sequence the argument", "an unfamiliar question", "reasoning, notation and presentation"]
 summative: ["where the marks were lost", "interpret it", "follow-up lesson", "a different graph"]
 self-assessment: ["success criteria", "compare their working", "corrects their own solution", "the next question"]

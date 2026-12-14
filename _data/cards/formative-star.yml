@@ -1,0 +1,68 @@
+{
+  "cue": "Formative STAR",
+  "cardTitle": "Formative STAR",
+  "kind": "Classroom example",
+  "question": "Tell us about a time you used formative assessment to adapt your teaching. How did you know it had worked?",
+  "domain": "Assessment, Reporting and Feedback",
+  "created_at": "2026-12-14",
+  "headingPrompts": true,
+  "answer": [
+    {
+      "heading": "Situation",
+      "paragraphs": [
+        "My Second Years were factorising quadratics where both brackets started with x. They went from two plus signs to two minus signs so quickly that I thought they were ready to move on."
+      ]
+    },
+    {
+      "heading": "Task",
+      "paragraphs": [
+        "When I mixed two special cases, a unit factor and a unit diagonal, they struggled. I needed to find out whether the difficulty was in recognising the pattern or in doing the algebra."
+      ]
+    },
+    {
+      "heading": "Action",
+      "paragraphs": [
+        "I changed the task. I showed them four trinomials at a time. Each student used their own device to pick the odd one out. That let me check recognition before asking them to factorise.",
+        "I sat with one student and worked through the two checks side by side. For example, take two and five as the outside coefficients, with all signs positive. For a unit factor, two plus five gives seven in the middle. For a unit diagonal, two times five plus one gives eleven."
+      ]
+    },
+    {
+      "heading": "Result",
+      "paragraphs": [
+        "The live scores showed me they could now distinguish the two patterns independently. I moved on to general trinomials, with those two checks as a first step. I’d seen how quickly they could use a method. What I’d nearly missed was whether they could choose one."
+      ]
+    }
+  ],
+  "headings": [
+    {
+      "heading": "Situation",
+      "recall": "Both brackets started with x. Changing the signs was straightforward."
+    },
+    {
+      "heading": "Task",
+      "recall": "Could students recognise the pattern before they tried to factorise?"
+    },
+    {
+      "heading": "Action",
+      "recall": "Four choices on each device. Sit with one student and compare seven with eleven."
+    },
+    {
+      "heading": "Result",
+      "recall": "The live scores showed they could distinguish the patterns. Move on to general trinomials."
+    }
+  ],
+  "searchAliases": [
+    "formative assessment STAR",
+    "formative assessment example",
+    "formative assessment competency",
+    "tell me about a time you used formative assessment well",
+    "odd one out",
+    "factorising trinomials",
+    "factorisation",
+    "monic quadratics",
+    "unit starts",
+    "unit factor",
+    "unit diagonal",
+    "two special case tests"
+  ]
+}

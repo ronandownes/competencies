@@ -748,6 +748,23 @@ questions:
   - example: four
   - heading: What would you record?
   - Keep track through the agreed system of who could now apply the condition independently. Revisit it in an unfamiliar problem. The original response, your adjustment and the new explanation give a much clearer account of formative assessment than a list of tools.
+  formative-star:
+  - heading: What changed when the signs changed?
+  - Compare x² + 5x + 6 = (x + 2)(x + 3) with x² − 5x + 6 = (x − 2)(x − 3). The constants in the brackets changed sign. Both brackets still started with x. Success here gave me very little evidence about how students would choose between two different patterns.
+  - heading: Can you give us an odd-one-out question?
+  - Here is a sample round. Three of these trinomials have x + 1 as a factor. Which one is different? How do you know?
+  - A. 2x² + 7x + 5
+  - B. 3x² + 10x + 7
+  - C. 2x² + 11x + 5
+  - D. 4x² + 13x + 9
+  - C is the odd one out. In A, B and D, the two outside coefficients add to give the middle coefficient. In C, multiplying the outside coefficients and adding one gives the middle coefficient.
+  - heading: How would you help one student see it?
+  - I’d put A and C side by side and ask, “What stayed the same? Where did the seven come from? Can you account for the eleven?” I’d give the student time to explain and then check by expanding the brackets.
+  - Unit factor. In (x + 1)(2x + 5), the two terms in x are 5x and 2x. Together they give 7x.
+  - Unit diagonal. In (2x + 1)(x + 5), the two terms in x are 10x and x. Together they give 11x.
+  - These two checks use all-positive examples. With different signs, I ask students to track the signs of the cross products.
+  - heading: What did the scores actually tell you?
+  - The scores gave me evidence that the class could recognise the patterns. To check whether students can choose and carry out a method independently, I’d give them a fresh trinomial such as 6x² + 13x + 6. Neither special case fits. Can they explain why, factorise it as (3x + 2)(2x + 3) and check by expanding?
   visualiser-assessment:
   - heading: What should a reader be able to follow?
   - Your live exam paper gives the class a view of how you use the space available. Think aloud about the order of the argument. Where will the diagram go? Which calculation needs a label? What unit will make the final number meaningful?

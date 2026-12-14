@@ -5,21 +5,34 @@
   "domain": "Assessment, Reporting and Feedback",
   "created_at": "2026-12-14",
   "answer": [
-    "I use ongoing formative assessment to inform and adapt my teaching. I observe, question and listen to students explain their thinking. Mini-whiteboards, exit tickets and digital quizzes give me feedback from the whole class.",
-    "If I spot a misconception, I address it and check again with a fresh independent question."
+    "I use ongoing formative assessment in every lesson to inform and adapt my teaching. When I plan, I choose an opening question that checks prior learning and helps me establish where to start.",
+    "I observe students working individually and in groups. I ask, “How do you know?” or “Would that always work?” Listening to their reasoning helps me assess their conceptual understanding and pick up misconceptions, even when the answer is correct.",
+    "Mini-whiteboards and digital quizzes give me live feedback from the whole class. I also use exit tickets and responses to homework quizzes to plan the next lesson.",
+    "If one student is unsure, I can sit alongside them. If several students are struggling with the same idea, I change the task or explain it another way. I then check again with a fresh question that everyone tackles independently."
   ],
   "headings": [
     {
-      "heading": "Gather evidence",
-      "recall": "I use ongoing formative assessment to inform and adapt my teaching. I observe, question…"
+      "heading": "Starting point",
+      "recall": "Plan a question that checks the prior learning this lesson depends on."
     },
     {
-      "heading": "Adapt teaching",
-      "recall": "If I spot a misconception, I address it and check again with a fresh independent…"
+      "heading": "Question and listen",
+      "recall": "Listen to the reasoning behind an answer, even a correct one."
     },
     {
-      "heading": "Check again",
-      "recall": "Check again"
+      "heading": "Whole class",
+      "recall": "Use responses from classwork and homework to decide what needs attention."
+    },
+    {
+      "heading": "Adapt and check",
+      "recall": "Choose individual support or change the task. Check again independently."
     }
+  ],
+  "kind": "General approach",
+  "searchAliases": [
+    "general approach to formative assessment",
+    "assessment for learning",
+    "effective questioning",
+    "classwork and homework"
   ]
 }

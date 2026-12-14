@@ -25,7 +25,7 @@ function questionIndex(q) {
 }
 const schoolSet = [
   "tell-us-about-yourself","teaching-evolution","why-st-caimins","living-school-ethos","school-community","recent-science-maths","scientific-literacy","physics-investigation","active-learning","lab-safety",
-  "differentiation","aen","sen-policy","continuum","support-for-all","school-support-for-some","school-support-plus","complex-needs","adhd-support","adhd","working-in-a-special-class","formative",
+  "differentiation","aen","sen-policy","continuum","support-for-all","school-support-for-some","school-support-plus","complex-needs","adhd-support","adhd","working-in-a-special-class","formative","formative-star",
   "entry-routine","safeguarding","disclosure","bi-cinealta","ai-plan","contribution-school","whole-school-guidance","effectiveness"
 ];
 const relatedQuestions = {
@@ -54,7 +54,8 @@ const relatedQuestions = {
   "school-avoidance":["clare-toolkit","prevention","reluctant"],
   "clare-toolkit":["school-avoidance","prevention"],
   "safeguarding":["disclosure","gdpr","secure"],
-  "formative":["reassessment","school-systems","self-assessment"],
+  "formative":["formative-star","reassessment","school-systems","self-assessment"],
+  "formative-star":["formative","questioning","effectiveness"],
   "school-community":["living-school-ethos","ai-plan","school-systems"],
   "digital-tools":["visualiser-teaching","school-systems"],
   "assessment-cat4-iq":["cat4","assessment-ppad-e","exceptionally-able"],

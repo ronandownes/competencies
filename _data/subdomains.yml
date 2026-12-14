@@ -376,6 +376,7 @@
         "title": "Formative Assessment",
         "cards": [
           "formative",
+          "formative-star",
           "visualiser-assessment"
         ]
       },
