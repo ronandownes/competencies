@@ -2945,6 +2945,22 @@
         1
       ]
     },
+    "know-our-school": {
+      "caimins-admission": [
+        1,
+        0
+      ],
+      "caimins-asiam-student": [
+        0
+      ],
+      "caimins-asiam-parent": [
+        0
+      ],
+      "caimins-sse": [
+        1,
+        2
+      ]
+    },
     "why-st-caimins": {
       "caimins-admission": [
         1,

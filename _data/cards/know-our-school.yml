@@ -1,0 +1,39 @@
+{
+  "cue": "What do you know about our school?",
+  "cardTitle": "What do you know about our school?",
+  "question": "What do you know about our school?",
+  "domain": "Ethos and School Community",
+  "created_at": "2026-12-14",
+  "headingPrompts": true,
+  "answer": [
+    "I’ve taught here briefly on cover, so it’s lovely to be back. St Caimin’s has served Shannon and the surrounding parishes since 1985. It’s a co-educational, multi-denominational community school under the joint patronage of LCETB and the Bishop of Killaloe.",
+    "What struck me was how you put inclusion into practice. You invited students from every year group to work with staff and parents on AsIAm’s Autism Friendly Schools Project and suggest what needed to change.",
+    "I also read this year’s school improvement plan. The focus on the ethical use of AI in assessment interests me as a Maths and Science teacher. When a student shows me a graph, I want to hear their own reasoning. I’ll ask, “Which results support your conclusion? Is there one that makes you question it?”"
+  ],
+  "headings": [
+    {
+      "heading": "School and community",
+      "recall": "Short cover here. Opened in 1985. The catchment includes Shannon, Newmarket-on-Fergus, Sixmilebridge and Cratloe. The joint patrons are Limerick and Clare Education and Training Board and the Bishop of Killaloe."
+    },
+    {
+      "heading": "Inclusion and student voice",
+      "recall": "The school names care, respect, community, inclusion, equality, justice and fairness as its core values. In 2022, students from every year group could volunteer for the AsIAm working group through their year representative or the Student Council."
+    },
+    {
+      "heading": "School improvement in 2026–27",
+      "recall": "The plan focuses on the ethical use of AI in teaching and assessment, including Additional Assessment Components. The graph question is my example of how to hear a student reason from evidence."
+    }
+  ],
+  "searchAliases": [
+    "What do you know about St Caimin’s?",
+    "What do you know about us?",
+    "Tell us about our school",
+    "St Caimin's Community School",
+    "Shannon",
+    "school ethos",
+    "student voice",
+    "school self-evaluation"
+  ],
+  "sourceLabel": "St Caimin’s Community School · Principal’s welcome and school aims",
+  "sourceHref": "https://www.saintcaimins.ie/about-us"
+}
