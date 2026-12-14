@@ -1,4 +1,10 @@
 {% assign descriptors = "Yet to meet expectations|In line with expectations|Above expectations|Exceptional" | split: "|" %}
+{% capture science_safety %}
+  <div class="jc-links">
+    <a class="jc-key" href="https://circulars.gov.ie/pdf/circular/education/2004/M24.pdf" title="Aspects of Safety in Science Laboratories in Second Level Schools" target="_blank" rel="noopener">Safety in Science Labs · M24/04 (2004) PDF</a>
+    <a href="https://www.gov.ie/en/department-of-education/publications/safety-in-school-science/" target="_blank" rel="noopener">Safety in School Science ↗</a>
+  </div>
+{% endcapture %}
 <section id="jc-assessment" aria-labelledby="jc-assessment-title">
   <div class="resource-heading">
     <h2 id="jc-assessment-title" tabindex="-1">Junior Cycle · Specifications, CBAs and Features of Quality</h2>
@@ -30,6 +36,7 @@
           </div>
         </div>
       </div>
+      {% if subject.course == "jc-science" %}{{ science_safety }}{% endif %}
       {% for task in subject.tasks %}
       <section class="jc-task" aria-labelledby="{{ subject.course }}-cba-{{ forloop.index }}">
         <h4 id="{{ subject.course }}-cba-{{ forloop.index }}">CBA {{ forloop.index }} · {{ task.title }}</h4>
@@ -110,6 +117,7 @@
     </article>
     <article>
       <h3>Leaving Certificate Sciences</h3>
+      {{ science_safety }}
       <div class="jc-links"><a href="https://www.curriculumonline.ie/getmedia/04e86311-7225-4cf3-a723-675e33154daf/SC-BIOLOGY-Spec-ENG.pdf" target="_blank" rel="noopener">Biology specification</a> <a href="https://www.curriculumonline.ie/getmedia/fc6493fa-f5d7-4c8e-9c82-3fcd268ce1ba/AAC_Guidelines_Biology_Final.pdf" target="_blank" rel="noopener">Biology in Practice Investigation</a></div>
       <div class="jc-links"><a href="https://www.curriculumonline.ie/getmedia/aa7e3dd7-c156-49d2-9b2e-51cbc49c9d7e/SC-Chemistry-Specification-EN.pdf" target="_blank" rel="noopener">Chemistry specification</a> <a href="https://www.curriculumonline.ie/getmedia/fbcaa25e-596b-4269-a9ed-cdfcd281ee9c/AAC_Guidelines_Chemistry_Final.pdf" target="_blank" rel="noopener">Chemistry in Practice Investigation</a></div>
       <div class="jc-links"><a href="https://www.curriculumonline.ie/getmedia/aec702a9-4818-45f1-917e-497c3a9a2466/SC-PHYSICS-Spec-EN.pdf" target="_blank" rel="noopener">Physics specification</a> <a href="https://www.curriculumonline.ie/getmedia/661fe09e-2b93-4f55-b548-ff87d7e38331/AAC_Guidelines_Physics_Final.pdf" target="_blank" rel="noopener">Physics in Practice Investigation</a></div>
