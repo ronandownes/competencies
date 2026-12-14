@@ -190,7 +190,7 @@ studyFiles.push("Community-School-SEN-Policy-Highlighted-V1.pdf");
 markedPages.push([3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,20,21,22,23,24,25,26]);
 documentsByTopic.inclusion.unshift(senPolicy);
 const studyIndex = new Map(studyFiles.map((file,i)=>[file.split("-Highlighted")[0],i]));
-const studyUrl = (i,page) => "./reading/"+studyFiles[i]+"#page="+page;
+const studyUrl = (i,page) => "./reading/"+studyFiles[i]+(i===senPolicy?"?v=2":"")+"#page="+page;
 function questionReadings(question){
   return (question?.highlightedReading || []).flatMap(ref=>{
     const index=studyIndex.get(ref.document);
@@ -388,7 +388,7 @@ function showStudyMaterial(domain, entry){
     const tile = readingTile(a,cover,name,studyFiles[i].split("-Highlighted")[0]);
     if(i===aiV1 || i===aiV2 || i===senPolicy){
       const label=document.createElement("strong");
-      label.textContent=i===senPolicy?"SEN Policy":i===aiV2?"V2 · AI in Schools":"V1 · AI in Schools";
+      label.textContent=i===senPolicy?"A Community School SEN Policy":i===aiV2?"V2 · AI in Schools":"V1 · AI in Schools";
       label.style.cssText="display:block;font-size:.84rem;line-height:1.2;padding:.35rem 0;color:#183a50";
       if(i!==senPolicy) a.title=label.textContent+" · Guidance on Artificial Intelligence in Schools";
       tile.insertBefore(label,a.nextSibling);
