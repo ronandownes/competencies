@@ -165,16 +165,15 @@ function planningOutcomes(){
   section.append(title);
   const catalogue=byElementId("outcomes-catalogue").href;
   for(const [key,label] of [
+    ["","All subjects"],
     ["jc-science","Junior Cycle Science"],["physics","LC Physics"],
     ["jc-maths","Junior Cycle Maths"],["lc-higher","LC Maths · Higher"],
     ["lc-ordinary","LC Maths · Ordinary"],["lc-foundation","LC Maths · Foundation"],
-    ["ty-maths","TY Maths · Sample"],["lca-maths","LCA Maths"],
-    ["","All subjects"]
+    ["ty-maths","TY Maths · Sample"],["lca-maths","LCA Maths"]
   ]){
     const link=document.createElement("a");
     const url=new URL(catalogue);
     if(key)url.searchParams.set("subject",key);
-    else {url.searchParams.delete("from");url.hash="courses";}
     link.href=url.href;
     link.textContent=label;
     link.setAttribute("aria-haspopup","dialog");
@@ -273,13 +272,14 @@ function renderQuestionMenu(domain, cards) {
   if(domain?.slug==="planning"){
     const row=document.createElement("div");
     row.className="planning-title";
+    const catalogue=byElementId("outcomes-catalogue");
     const outcomes=document.createElement("a");
-    outcomes.href="/learning-outcomes/";
+    outcomes.href=catalogue.href;
     outcomes.target="_blank";
     outcomes.rel="noopener";
-    outcomes.textContent="LO";
-    outcomes.title="Learning outcomes · Opens in a new tab";
-    outcomes.setAttribute("aria-label","LO · Learning outcomes (opens in a new tab)");
+    outcomes.textContent=catalogue.textContent;
+    outcomes.title="Open all learning outcomes in a new tab";
+    outcomes.setAttribute("aria-label",outcomes.textContent+" (opens in a new tab)");
     row.append(heading,select,outcomes);
     aside.prepend(row);
     const plan=questionById.get("sip-2026");
