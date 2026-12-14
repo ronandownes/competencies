@@ -1,0 +1,43 @@
+{
+  "cue": "Maths Anxiety STAR",
+  "kind": "Classroom example",
+  "question": "Tell us about a student whose anxiety affected their participation in Maths. What did you do and what changed?",
+  "domain": "Inclusion and Student Support",
+  "created_at": "2026-12-14",
+  "exampleFor": "maths-anxiety",
+  "headingPrompts": true,
+  "answer": [
+    {
+      "heading": "Situation",
+      "paragraphs": [
+        "I worked with a student whose anxiety sometimes limited his participation in Maths. On those days, I was getting a very incomplete picture of his mathematical ability."
+      ]
+    },
+    {
+      "heading": "Task",
+      "paragraphs": [
+        "His mother had identified independence as a priority. My immediate aim was to help him feel comfortable enough to resume the work."
+      ]
+    },
+    {
+      "heading": "Action",
+      "paragraphs": [
+        "I got to know what helped him settle. When I noticed his anxiety rising, I paused the Maths. We’d take a short walk and I’d tell him a story I knew he enjoyed. That was a form of co-regulation. I took my cue from him as to when we could return to the Maths."
+      ]
+    },
+    {
+      "heading": "Result",
+      "paragraphs": [
+        "Over time he became more at ease. He was able to re-engage with the work and his mathematical strengths came through. For him, being ready to return to the Maths was progress in its own right."
+      ]
+    }
+  ],
+  "searchAliases": [
+    "maths anxiety example",
+    "anxiety around maths",
+    "anxiety in maths",
+    "co-regulation",
+    "return to learning",
+    "independence"
+  ]
+}

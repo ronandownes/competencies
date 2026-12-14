@@ -910,6 +910,32 @@
       "passages": [],
       "localPath": null
     },
+    "erc-pisa-maths-2022": {
+      "title": "Mathematics in context · Students’ attitudes towards mathematics and their experiences of the mathematics classroom in PISA 2022",
+      "shelfLabel": "ERC · PISA 2022",
+      "issuer": "Educational Research Centre",
+      "date": "2026",
+      "url": "https://www.erc.ie/wp-content/uploads/2026/04/PISA-2022-Mathematics-in-context.pdf",
+      "localPath": null,
+      "passages": [
+        {
+          "page": 86,
+          "label": "Table 6.5 · Maths anxiety in Ireland",
+          "phrase": "I feel anxious about failing in mathematics.",
+          "note": "In Ireland, 61.2% agreed or strongly agreed. A separate item on feeling very nervous while solving problems drew 34.1% agreement."
+        },
+        {
+          "page": 87,
+          "label": "Figure 6.1 · Comparing groups and cycles",
+          "note": "The average anxiety index was higher in Ireland in 2022 than in 2012. Group averages cannot tell us how an individual student feels."
+        },
+        {
+          "page": 88,
+          "label": "Table 6.6 · How students felt during problem solving",
+          "note": "In Ireland, 28.0% reported feeling helpless when solving a problem in 2012. That figure rose to 36.9% in 2022."
+        }
+      ]
+    },
     "erc-maths-report": {
       "title": "Drumcondra Post-Primary Maths Test • Sample Individual Report",
       "issuer": "Educational Research Centre",
@@ -1894,6 +1920,16 @@
     "low-numeracy": {
       "literacy-strategy": [
         1
+      ]
+    },
+    "maths-anxiety": {
+      "erc-pisa-maths-2022": [
+        0,
+        1,
+        2
+      ],
+      "sen-mainstream": [
+        2
       ]
     },
     "dyscalculia": {

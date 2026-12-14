@@ -1,0 +1,43 @@
+{
+  "cue": "Maths Anxiety General",
+  "kind": "General knowledge and approach",
+  "question": "How do you support a student who experiences anxiety around Maths?",
+  "domain": "Inclusion and Student Support",
+  "created_at": "2026-12-14",
+  "answer": [
+    "I start by finding out when the anxiety arises. A student can reason very well mathematically and still dread being asked a question in front of the class.",
+    "I ask privately, “When you’re working on your own, how far can you get? What changes when we discuss it in class?” I look at their work with them. If there’s a gap in understanding, I teach that explicitly.",
+    "I give everyone thinking time and an opportunity to rehearse an explanation with a partner. In algebra, I might put an anonymous solution on the board and ask, “Which steps can we justify? Where would you make a change?”",
+    "I review two things with the student. Do they feel more comfortable having a go? Can they now explain their reasoning on a fresh problem independently?"
+  ],
+  "searchAliases": [
+    "maths anxiety",
+    "anxiety around maths",
+    "math anxiety",
+    "mathematics anxiety",
+    "maths anxious",
+    "fear of failure",
+    "fear of getting it wrong",
+    "maths avoidance",
+    "anxiety in maths",
+    "maths confidence",
+    "exam anxiety",
+    "maths phobia"
+  ],
+  "phraseWall": [
+    "When does the anxiety arise?",
+    "What changes when we discuss it in class?",
+    "Which steps can we justify?",
+    "What can the student now do independently?"
+  ],
+  "glossary": {
+    "Maths anxiety": "Tension or worry that arises when a student anticipates or engages in mathematics.",
+    "Working memory": "The capacity to hold information in mind while using it, for example when keeping track of intermediate results.",
+    "Co-regulation": "The support a trusted adult gives a student to help them manage their emotional response and re-engage with learning.",
+    "Mathematical self-efficacy": "A student’s belief that they can carry out a particular mathematical task."
+  },
+  "sourceLabel": "NCCA · Junior Cycle Mathematics · Staying well",
+  "sourceHref": "https://curriculumonline.ie/junior-cycle/junior-cycle-subjects/mathematics/key-skills/",
+  "resourceLabel": "Finell and colleagues · Maths anxiety and working memory",
+  "resourceHref": "https://pubmed.ncbi.nlm.nih.gov/35126249/"
+}

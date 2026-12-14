@@ -322,6 +322,14 @@
           "reluctant-star",
           "reluctant-study"
         ]
+      },
+      {
+        "title": "Maths Anxiety",
+        "cards": [
+          "maths-anxiety",
+          "maths-anxiety-star",
+          "maths-anxiety-study"
+        ]
       }
     ]
   },

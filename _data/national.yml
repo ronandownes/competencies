@@ -115,6 +115,7 @@ publishers:
     works:
       - {id: ppad, title: PPAD-E · Manual 3 (NEPS and ERC), reading: PPAD-E}
       - erc-maths-report
+      - erc-pisa-maths-2022
       - erc-reasoning
   Tusla:
     name: Tusla · Child and Family Agency

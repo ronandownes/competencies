@@ -900,6 +900,30 @@ const readingSummaries = {
     ],
     example: "Bring a concise observation to the support team, agree one classroom action and report whether it improved participation at the next review."
   },
+  "erc-pisa-maths-2022": {
+    "lead": "In the Irish PISA 2022 survey, fear of failing Maths was more common than feeling very nervous when solving a problem. The distinction matters when planning support.",
+    "points": [
+      [
+        86,
+        "What are students worried about?",
+        "In Ireland, 61.2% reported anxiety about failing Maths and 34.1% reported feeling very nervous solving problems.",
+        "Table 6.5 separates worry about grades, lessons, homework and problem solving. Ask which situations cause concern for the particular student."
+      ],
+      [
+        87,
+        "Has the picture changed?",
+        "Ireland’s average score on the maths anxiety index rose from 0.11 in 2012 to 0.21 in 2022.",
+        "These figures are index scores. The report also identifies differences between groups. Ask students about their experience individually."
+      ],
+      [
+        88,
+        "Where might a teacher intervene?",
+        "In 2012, 28.0% of students in Ireland reported feeling helpless when solving a problem. In 2022 the figure was 36.9%.",
+        "These surveys involve different cohorts. In class, I would ask students which strategies they can use when they get stuck and model one they can try for themselves."
+      ]
+    ],
+    "example": "A student can explain their reasoning in a pair but leaves a test question blank. I’d ask what happened at that point, then compare their first steps on a similar task and discuss what helped."
+  },
   "erc-maths-report": {
     lead: "The sample Drumcondra Post-Primary Maths Test report shows achievement in curriculum content areas. Read the profile together with actual examples of work.",
     points: [
