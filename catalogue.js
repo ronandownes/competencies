@@ -43,6 +43,7 @@ const domainNames = new Map([
   ["Inclusion and Student Support", "Support"],
   ["Autism", "Autism"],
   ["Assessment, Reporting and Feedback", "Assessment, Reporting and Feedback"],
+  ["Digital Learning Technologies and AI", "Digital Learning Technologies and AI"],
   ["Classroom Management and Relationships", "Classroom Management and Relationships"],
   ["Community and Wider School Contribution", "Whole-School Contribution and Leadership"],
   ["Curriculum and Planning", "Curriculum and Planning"],
@@ -61,6 +62,7 @@ const domainShortNames = new Map([
   ["Inclusion and Student Support", "SUP"],
   ["Autism", "AUT"],
   ["Assessment, Reporting and Feedback", "ASS"],
+  ["Digital Learning Technologies and AI", "Digital"],
   ["Classroom Management and Relationships", "CM"],
   ["Community and Wider School Contribution", "WS"],
   ["Curriculum and Planning", "CP"],
@@ -77,6 +79,7 @@ const domainNavNames = new Map([
   ["Inclusion and Student Support", "Support"],
   ["Autism", "Autism"],
   ["Assessment, Reporting and Feedback", "Assessment"],
+  ["Digital Learning Technologies and AI", "Digital"],
   ["Classroom Management and Relationships", "Classroom"],
   ["Community and Wider School Contribution", "Whole School"],
   ["Curriculum and Planning", "Curriculum and Planning"],
@@ -95,6 +98,7 @@ const domainSlugs = new Map([
   ["Inclusion and Student Support", "inclusion"],
   ["Autism", "autism"],
   ["Assessment, Reporting and Feedback", "assessment"],
+  ["Digital Learning Technologies and AI", "digital"],
   ["Classroom Management and Relationships", "classroom"],
   ["Community and Wider School Contribution", "contribution"],
   ["Curriculum and Planning", "planning"],
@@ -257,6 +261,7 @@ markedPages.push([29,6,16,17],[21,5,15,16]);
 for(const topic of ["assessment","teaching","planning","safeguarding","experience","inclusion","contribution"]){
   documentsByTopic[topic].unshift(aiV2);
 }
+documentsByTopic["digital"]=[aiV2,aiV1];
 documentsByTopic.assessment.splice(1,0,aiV1);
 const studyIndex = new Map(studyFiles.map((file,i)=>[file.split("-Highlighted")[0],i]));
 const studyUrl = (i,page) => "./reading/"+studyFiles[i]+"#page="+page;
@@ -335,6 +340,22 @@ function showStudyMaterial(domain, entry){
     link.textContent="Official assessment resources";
     study.append(link);
   }
+  const relatedAI = {
+    "digital":["contribution/ai-plan","St Caimin’s · AI and school improvement"],
+    teaching:["digital/ai-differentiation","Digital · Differentiation"],
+    inclusion:["digital/ai-differentiation","Digital Learning Technologies and AI · Differentiation"],
+    assessment:["digital/ai-assessment","AI · Assessment"],
+    planning:["digital/ai-authenticity","AI · Authenticity"],
+    safeguarding:["digital/ai-privacy","AI · Data protection"],
+    experience:["digital/ai-approach","AI · My approach"],
+    contribution:["digital/ai-contribution","Digital · School contribution"]
+  }[topic];
+  if(relatedAI){
+    const jump=document.createElement("a");
+    jump.href="#/"+relatedAI[0];jump.textContent=relatedAI[1];
+    jump.style.cssText="display:block;margin:.6rem 0;font-weight:600";
+    study.append(jump);
+  }
   resources.linkTerms(study, entry?.question);
   if (entry?.question.id === "dimensions") {
     // Use the TY resource in Curriculum and Planning, including in the answer toolbar.
@@ -399,7 +420,7 @@ function showStudyMaterial(domain, entry){
   const voicePages={0:3,3:21,13:11,10:79};
   const chosen=i=>readings.find(ref=>ref.index===Number(i));
   const first = i => {
-    if(Number(i)===aiV2) return ({planning:6,teaching:16,inclusion:17})[topic] || 29;
+    if(Number(i)===aiV2 && !chosen(i)) return ({planning:6,teaching:16,inclusion:17})[topic] || 29;
     const reading=chosen(i);
     if (reading) return reading.page;
     if (Number(i) === 5 && topic === "inclusion" && !cue.includes("differentiation")) return 80;

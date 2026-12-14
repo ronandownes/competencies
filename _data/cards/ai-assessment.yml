@@ -1,0 +1,46 @@
+{
+  "cue": "AI · Assessment",
+  "cardTitle": "AI · Assessment",
+  "domain": "Digital Learning Technologies and AI",
+  "practice_order": 4,
+  "question": "Would you use AI to help mark student work?",
+  "created_at": "2026-12-14",
+  "headingPrompts": true,
+  "answer": [
+    "I’ve experimented with handwritten answers I created myself. I gave the AI a marking scheme and compared its suggestions with my own marking and the judgements of two colleagues.",
+    "What interested me was how consistently it applied the scheme. But a system can make the same mistake every time. I’d pay particular attention to partial credit and valid alternative methods.",
+    "Any classroom use would have to follow school policy and assessment rules. I’d check the original work myself and make the final grading decision."
+  ],
+  "headings": [
+    {
+      "heading": "Test",
+      "recall": "I’ve experimented with handwritten answers I created…"
+    },
+    {
+      "heading": "Check",
+      "recall": "What interested me was how consistently it…"
+    },
+    {
+      "heading": "Decide",
+      "recall": "Any classroom use would have to follow…"
+    }
+  ],
+  "searchAliases": [
+    "AI",
+    "Digital",
+    "Artificial Intelligence",
+    "Assessment",
+    "ICT",
+    "Digital learning"
+  ],
+  "sourceLabel": "AI in Schools V2 · PDF p. 29",
+  "sourceHref": "./reading/AI-in-Schools-V2-Highlighted.pdf#page=29",
+  "highlightedReading": [
+    {
+      "document": "AI-in-Schools-V2",
+      "page": 29,
+      "heading": "AI · Assessment",
+      "source": "AI in Schools V2"
+    }
+  ]
+}

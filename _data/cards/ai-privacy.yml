@@ -1,0 +1,46 @@
+{
+  "cue": "AI · Data protection",
+  "cardTitle": "AI · Data protection",
+  "domain": "Digital Learning Technologies and AI",
+  "practice_order": 6,
+  "question": "How would you protect students’ information when using AI?",
+  "created_at": "2026-12-14",
+  "headingPrompts": true,
+  "answer": [
+    "My duty of care extends to students’ data. I start by asking whether I need any personal information for the task. For testing a marking scheme, I can write my own sample answers.",
+    "Before using real work, I’d check that the school had authorised the tool for that particular use, what information was needed and who could access it. An enterprise account alone wouldn’t answer those questions.",
+    "I’d use only the information needed. If I was unsure, I’d keep the work out of the system and seek advice through the school’s data protection arrangements."
+  ],
+  "headings": [
+    {
+      "heading": "Purpose",
+      "recall": "My duty of care extends to students’…"
+    },
+    {
+      "heading": "Permission",
+      "recall": "Before using real work, I’d check that…"
+    },
+    {
+      "heading": "Minimise",
+      "recall": "I’d use only the information needed. If…"
+    }
+  ],
+  "searchAliases": [
+    "AI",
+    "Digital",
+    "Artificial Intelligence",
+    "Data protection",
+    "ICT",
+    "Digital learning"
+  ],
+  "sourceLabel": "AI in Schools V2 · PDF p. 29",
+  "sourceHref": "./reading/AI-in-Schools-V2-Highlighted.pdf#page=29",
+  "highlightedReading": [
+    {
+      "document": "AI-in-Schools-V2",
+      "page": 29,
+      "heading": "AI · Data protection",
+      "source": "AI in Schools V2"
+    }
+  ]
+}

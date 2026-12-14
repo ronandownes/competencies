@@ -121,3 +121,11 @@ cpd:
   Applying an idea: "If students are getting stuck on the first step, I try a visual prompt and then gradually remove it."
   Student voice: "I ask students which part of the explanation helped them get started."
   Impact: "I return to the same skill in a different question and check what students can now do independently."
+
+digital:
+  "Professional judgement": "I make the final assessment decision and can explain why."
+  "AI literacy": "Can students question a convincing answer and check it against evidence?"
+  "Authenticity": "Talk me through how you reached that conclusion."
+  "Data minimisation": "What information do I actually need for this task?"
+  "Prompt fading": "I gradually remove the hints and check for independent learning."
+  "Consistency and accuracy": "A system can make the same mistake every time."

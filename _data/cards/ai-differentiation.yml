@@ -1,0 +1,46 @@
+{
+  "cue": "Digital · Differentiation",
+  "cardTitle": "Digital · Differentiation",
+  "domain": "Digital Learning Technologies and AI",
+  "practice_order": 3,
+  "question": "How would you use Digital Learning Technologies and AI to differentiate a Maths lesson?",
+  "created_at": "2026-12-14",
+  "headingPrompts": true,
+  "answer": [
+    "A student may be able to do the trigonometry but struggle to pick out the relevant information in a word problem.",
+    "I’d use AI to draft a shorter version, check that the mathematics is unchanged and put the information beside a clear diagram. On screen, I can let the student reveal a hint about which rule to use.",
+    "I’d then switch off the hint and change the triangle. Can the student now choose between the sine and cosine rules and tell me why? That’s the learning I’m looking for."
+  ],
+  "headings": [
+    {
+      "heading": "Barrier",
+      "recall": "A student may be able to do…"
+    },
+    {
+      "heading": "Adapt",
+      "recall": "I’d use AI to draft a shorter…"
+    },
+    {
+      "heading": "Fade",
+      "recall": "I’d then switch off the hint and…"
+    }
+  ],
+  "searchAliases": [
+    "AI",
+    "Digital",
+    "Artificial Intelligence",
+    "Differentiation",
+    "ICT",
+    "Digital learning"
+  ],
+  "sourceLabel": "AI in Schools V2 · PDF p. 17",
+  "sourceHref": "./reading/AI-in-Schools-V2-Highlighted.pdf#page=17",
+  "highlightedReading": [
+    {
+      "document": "AI-in-Schools-V2",
+      "page": 17,
+      "heading": "Digital · Differentiation",
+      "source": "AI in Schools V2"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "cue": "AI · My approach",
+  "cardTitle": "AI · My approach",
+  "domain": "Digital Learning Technologies and AI",
+  "practice_order": 1,
+  "question": "What is your approach to artificial intelligence in education?",
+  "created_at": "2026-12-14",
+  "headingPrompts": true,
+  "answer": [
+    "AI is moving very quickly, so the first thing I did as part of my CPD was check the latest Department guidance. Version 2 came out just last week.",
+    "My starting point is always what I want the student to learn. I use AI to help me prepare resources, vary the level of support and give students another opportunity to practise.",
+    "I check the content myself. The real test for me is whether the student can then tackle a fresh problem independently and explain their reasoning."
+  ],
+  "headings": [
+    {
+      "heading": "Keep current",
+      "recall": "AI is moving very quickly, so the…"
+    },
+    {
+      "heading": "Start with learning",
+      "recall": "My starting point is always what I…"
+    },
+    {
+      "heading": "Check independence",
+      "recall": "I check the content myself. The real…"
+    }
+  ],
+  "searchAliases": [
+    "AI",
+    "Digital",
+    "Artificial Intelligence",
+    "My approach",
+    "ICT",
+    "Digital learning"
+  ],
+  "sourceLabel": "AI in Schools V2 · PDF p. 29",
+  "sourceHref": "./reading/AI-in-Schools-V2-Highlighted.pdf#page=29",
+  "highlightedReading": [
+    {
+      "document": "AI-in-Schools-V2",
+      "page": 29,
+      "heading": "AI · My approach",
+      "source": "AI in Schools V2"
+    }
+  ]
+}

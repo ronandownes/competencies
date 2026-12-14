@@ -1,0 +1,46 @@
+{
+  "cue": "AI · School contribution",
+  "cardTitle": "AI · School contribution",
+  "domain": "Digital Learning Technologies and AI",
+  "practice_order": 2,
+  "question": "What could you bring to our school in digital learning and AI?",
+  "created_at": "2026-12-14",
+  "headingPrompts": true,
+  "answer": [
+    "I bring a high level of preparation to my lessons. One of my deputy principals highlighted my use of digital learning technologies, group work and formative assessment.",
+    "For example, I’d put a graph on screen and ask pairs to agree on what it shows. One student explains their thinking and the other challenges it. I’d then ask everyone to answer a fresh question individually. That tells me what I need to teach next.",
+    "I also build interactive resources. I’d be happy to show colleagues how I use AI to draft variations of a task, check them together and share what works."
+  ],
+  "headings": [
+    {
+      "heading": "Preparation",
+      "recall": "I bring a high level of preparation…"
+    },
+    {
+      "heading": "Group work",
+      "recall": "I’d put a graph on screen…"
+    },
+    {
+      "heading": "Share practice",
+      "recall": "I also build interactive resources…"
+    }
+  ],
+  "searchAliases": [
+    "AI",
+    "Digital",
+    "Artificial Intelligence",
+    "School contribution",
+    "ICT",
+    "Digital learning"
+  ],
+  "sourceLabel": "AI in Schools V2 · PDF p. 16",
+  "sourceHref": "./reading/AI-in-Schools-V2-Highlighted.pdf#page=16",
+  "highlightedReading": [
+    {
+      "document": "AI-in-Schools-V2",
+      "page": 16,
+      "heading": "AI · School contribution",
+      "source": "AI in Schools V2"
+    }
+  ]
+}
