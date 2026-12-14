@@ -5,12 +5,11 @@
   "created_at": "2026-12-10",
   "headingPrompts": false,
   "answer": [
-    "My first concern is the child’s immediate safety. I would listen calmly, take them seriously and give them time to speak in their own words.",
-    "I fully respect confidentiality requirements. I would explain the limits of confidentiality in language the child understands. “You were right to tell me. I can’t promise to keep this secret. I’ll only tell the people who need to know to help keep you safe. I’ll explain what happens next.”",
-    "I would check that I’d understood them correctly. I would ask only what I needed to clarify, avoid leading questions and leave the investigation to the appropriate authorities.",
-    "I would report without delay to the Designated Liaison Person or, in their absence, the Deputy DLP. As soon as possible, I would give them a factual, signed and dated record of what I observed, when it happened and what the child said, using their own words wherever possible.",
-    "As a mandated person, I fully comply with my statutory obligation under the Children First Act 2015. Where the threshold of harm is met, I must report to Tusla as soon as practicable, jointly with the DLP or independently if necessary.",
-    "I would continue to offer ongoing pastoral support and check that the child feels safe."
+    "I would ensure the child’s immediate safety, listen carefully and attentively, take them seriously and reassure them they were right to tell me.",
+    "I would never promise secrecy. I would explain who needs to know and what happens next. I would ask questions for clarification only, avoid leading questions and check my understanding. I would not investigate.",
+    "I would report without delay to the DLP or, in their absence, the Deputy DLP. I would promptly record what I saw and when, and what the child said in their own words. I would sign and date the record and give it to the DLP.",
+    "As a mandated person, I fully comply with my statutory obligation. When the threshold of harm is met, I must report to Tusla as soon as practicable, jointly with the DLP or independently if necessary.",
+    "I would keep listening and check that the child feels safe."
   ],
   "headings": [
     {
@@ -81,6 +80,15 @@
     }
   ],
   "documentSummary": [
+    {
+      "heading": "Exact wording from the Department · printed pp. 27–28 and 47",
+      "points": [
+        "“Listen carefully and attentively.” (p. 27)",
+        "“Do not promise to keep anything secret.” (p. 27)",
+        "“Do not ask leading questions.” (p. 28)",
+        "“preferably quoting words actually used” (pp. 28 and 47)"
+      ]
+    },
     {
       "heading": "What if the child asks me to tell nobody? · pp. 13, 27–28, 37",
       "points": [
@@ -196,12 +204,13 @@
   "studyHref": "https://www.saintcaimins.ie/child-protection",
   "highlightPhrases": [
     "immediate safety",
-    "listen calmly",
-    "limits of confidentiality",
+    "listen carefully and attentively",
+    "never promise secrecy",
+    "clarification only",
     "report without delay",
-    "signed and dated record",
+    "sign and date",
     "fully comply with my statutory obligation",
     "Tusla",
-    "ongoing pastoral support"
+    "check that the child feels safe"
   ]
 }
