@@ -43,6 +43,18 @@ For each school document, add its ID under `policies` in the same index. Link th
 
 Keep the chronological list of improvement reports in `sse` and use `domainPdfs` to add relevant reading across a domain. A question’s references also feed its domain automatically. Assessment and Whole School share the same nine reports.
 
+### Small, Medium and Large document summaries
+
+Add a quick read with every new reading document. Reuse its ID from the source register or the national list in `summaries.js`. For a standalone PDF use the lowercase filename. For a TY item use its catalogue ID prefixed with `ty.` in `ty-summaries.js`. Use a single entry for repeated links to the same edition.
+
+* **Small** is the main point in one or two sentences.
+* **Medium** adds three labelled takeaways. Each point starts with the physical PDF page, or zero when there is no verified page.
+* **Large** expands each takeaway and ends with an original classroom or interview example. Keep examples distinct from official requirements. Identify historical editions and proposals.
+
+For a school inspection, keep the selected finding and page in `inspection.js`. Add the related teaching question, classroom idea and way to check impact under the lowercase report filename in `inspection-ideas.js`.
+
+Keep the cover and original links intact. Check the three sizes, the page links and next-document navigation after any change. Run `python3 _checks/summaries.py` with PyYAML and Node available to check recorded sources, completeness and local page ranges.
+
 ## Adding a teaching post
 
 Each entry in `_data/posts.yml` takes a `title`, a quoted ISO `advertised` date, and optional `preparation` and `asked` lists. Reference existing card IDs. An item in `asked` can also give an `id` and the panel’s `wording`. Posts appear below the school preparation panel, newest advertised first, and questions asked retain their interview order.

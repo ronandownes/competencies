@@ -87,6 +87,7 @@ const resources = (() => {
     }
     const tile = readingTile(link, cover, doc.title, "ty." + doc.id);
     tile.dataset.group = doc.group;
+    tile.dataset.publisher = doc.url;
     tile.dataset.search = (doc.title + " " + doc.group).toLowerCase();
     return tile;
   }

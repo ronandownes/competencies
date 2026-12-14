@@ -472,6 +472,7 @@ const inspectionReading = (() => {
   const {type, school, year, extra} = item;
   const [page, cue] = reading;
   const row = element("div");
+  row.dataset.reportTitle = type + " · " + school + " · " + year;
   const isSchool = group === "caimins";
   const tag = element("strong", "", isSchool ? String(year) : type);
   const links = element("div", "report-links");

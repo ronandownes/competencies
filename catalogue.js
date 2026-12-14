@@ -420,6 +420,7 @@ function readingTile(a, cover, name, documentKey) {
   a.onmouseenter=a.onfocus=align;
   const tile=document.createElement("div");
   tile.style.minWidth="0";
+  tile.dataset.readingKey=documentKey;
   tile.append(a,readingControls(name,documentKey));
   return tile;
 }
