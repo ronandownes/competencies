@@ -87,6 +87,51 @@ function questionLink(id) {
   a.append(questionIndex(q),shortCue(q));
   return a;
 }
+function planningOutcomes(){
+  const section=document.createElement("section");
+  section.className="planning-outcomes";
+  section.setAttribute("aria-label","Learning outcomes");
+  const title=document.createElement("h3");
+  title.textContent="Learning outcomes";
+  section.append(title);
+  const catalogue=byElementId("outcomes-catalogue").href;
+  for(const [key,label] of [
+    ["jc-science","Junior Cycle Science"],["physics","LC Physics"],
+    ["jc-maths","Junior Cycle Maths"],["lc-higher","LC Maths · Higher"],
+    ["lc-ordinary","LC Maths · Ordinary"],["lc-foundation","LC Maths · Foundation"],
+    ["ty-maths","TY Maths · Sample"],["lca-maths","LCA Maths"],
+    ["","All subjects"]
+  ]){
+    const link=document.createElement("a");
+    const url=new URL(catalogue);
+    if(key)url.searchParams.set("subject",key);
+    else {url.searchParams.delete("from");url.hash="courses";}
+    link.href=url.href;
+    link.textContent=label;
+    link.setAttribute("aria-haspopup","dialog");
+    link.onclick=event=>{
+      if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+      const dialog=document.createElement("dialog");
+      if(!dialog.showModal)return;
+      event.preventDefault();
+      dialog.className="curriculum-reader";
+      dialog.setAttribute("aria-label","Learning outcomes");
+      dialog.innerHTML='<header><a target="_blank" rel="noopener">Open in new tab ↗</a><button type="button" autofocus>Close</button></header><iframe title="Learning outcomes" allowfullscreen></iframe>';
+      const frame=dialog.querySelector("iframe");
+      const external=dialog.querySelector("a");
+      external.href=link.href;
+      external.onclick=()=>{try{external.href=frame.contentWindow.location.href;}catch{external.href=link.href;}};
+      frame.src=link.href;
+      dialog.querySelector("button").onclick=()=>dialog.close();
+      dialog.onclose=()=>dialog.remove();
+      document.body.append(dialog);
+      dialog.showModal();
+    };
+    section.append(link);
+  }
+  return section;
+}
+
 // Keep topic filters for rehearsal and old links. Here each choice opens its answer directly.
 function renderQuestionMenu(domain, cards) {
   const aside=byElementId("topics");
@@ -127,6 +172,7 @@ function renderQuestionMenu(domain, cards) {
     (group || select).append(option);
   }
   aside.replaceChildren(heading,select,list);
+  if(domain?.slug==="planning")aside.append(planningOutcomes());
 }
 function syncQuestionMenu(id="") {
   const aside=byElementId("topics");
