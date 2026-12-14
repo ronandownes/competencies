@@ -5,22 +5,37 @@
   "domain": "Autism",
   "created_at": "2026-12-14",
   "answer": [
-    "I built a two-player activity called Together. Two pupils share a screen. One chooses a shape and the other matches it. Together they remove a brick from a wall. Then they swap who leads.",
-    "I’d pause before prompting. Does the pupil notice their partner’s choice, wait for a turn or invite the other person to continue? They can show that without speaking or making eye contact.",
-    "I’d try the same exchange away from the screen, perhaps rolling a ball between us. I’m looking for the pupil to notice and respond to another person. The app can count taps, but it can’t tell me that."
+    "In the Junior Cycle Level 1 Learning Programme (L1LP), I’d draw on two learning outcomes from Priority Learning Unit 1, Communication, language and literacy, under the element Developing communicative relationships.",
+    "1.3 “engage in an activity requiring joint attention with one or more people”",
+    "1.4 “demonstrate turn-taking with a communicative partner”",
+    "I developed an app called Together to give two students a chance to practise those skills through play. They share a screen. One chooses a shape and draws their partner’s attention to it. The other matches it. Each match removes a brick from a wall they’re taking down together. Then they swap who leads.",
+    "Once they’re comfortable with the game, I’d gradually introduce short delays between turns. After a pause, one of them might forget whose turn it is. That’s where I’d pause before prompting. Does one student ask, “Whose turn is it?” Does the other point to their partner or use a symbol to say, “Your turn”?",
+    "I’d look for the same exchange away from the screen, perhaps as they roll a ball back and forth. Can they get the game going again between them, with less help from me?"
   ],
   "headings": [
     {
+      "heading": "Developing communicative relationships",
+      "recall": "Junior Cycle L1LP · PLU 1 · Communication, language and literacy"
+    },
+    {
+      "heading": "joint attention",
+      "recall": "1.3 · Share a focus with another person."
+    },
+    {
+      "heading": "turn-taking",
+      "recall": "1.4 · Take turns with a partner."
+    },
+    {
       "heading": "Together",
-      "recall": "One shared goal. Choose a shape, match it and swap roles."
+      "recall": "Choose, draw attention to the shape, match and swap roles."
     },
     {
-      "heading": "Pause",
-      "recall": "Watch for an invitation or a response to the partner."
+      "heading": "short delays",
+      "recall": "Give the students time to work out whose turn it is."
     },
     {
-      "heading": "Try it elsewhere",
-      "recall": "Can they initiate or respond when we roll a ball?"
+      "heading": "away from the screen",
+      "recall": "Can they restart the game together?"
     }
   ],
   "highlightedReading": [
@@ -40,7 +55,10 @@
     "PLU 1",
     "L1LP",
     "L2LP",
-    "turn-taking"
+    "turn-taking",
+    "Developing communicative relationships",
+    "1.3",
+    "1.4"
   ],
   "headingPrompts": true
 }
