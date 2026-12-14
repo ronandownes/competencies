@@ -1,7 +1,7 @@
 {
-  "cue": "ADHD and Dyslexia STAR",
-  "cardTitle": "ADHD and Dyslexia · Example",
-  "question": "STAR: Describe a specific occasion when you successfully supported a student with additional educational needs. What interventions did you implement, and what was their impact on student learning?",
+  "cue": "ADHD STAR",
+  "cardTitle": "ADHD STAR",
+  "question": "Tell us about a student with ADHD you taught. What did you change and what difference did it make?",
   "domain": "Inclusion and Student Support",
   "created_at": "2026-12-10",
   "headingPrompts": true,
@@ -9,54 +9,54 @@
     {
       "heading": "Situation",
       "paragraphs": [
-        "The situation involved a student with co-occurring ADHD and dyslexia who required support with task initiation, sustained attention, literacy demands and self-regulation."
+        "I taught a student with ADHD and dyslexia who found it difficult to get started in Maths and sustain his attention from one question to the next. The reading involved was an additional demand."
       ]
     },
     {
       "heading": "Task",
       "paragraphs": [
-        "My objective was to remove barriers to learning, maintain academic challenge and promote independence."
+        "I wanted him to tackle the same Maths as his classmates and take more responsibility for checking his own work."
       ]
     },
     {
       "heading": "Action",
       "paragraphs": [
-        "My actions began with reviewing his Student Support File and consulting him. For each new topic, I provide all students with an accessible visual first-step starter, a worked example, a scaffolded example and independent practice. I accommodated his preference for a standing desk, which he also used at home. I pinned worked solutions to a corkboard across the classroom. After each question he walked over, checked his answer, marked correct work in red and returned to his desk."
+        "I reviewed his Student Support File and spoke with him. He liked working at a standing desk at home, so I made that option available in class. I gave everyone a visual starting point, modelled one example and guided them through another before independent practice. I pinned worked solutions to a corkboard across the room. After each question he walked over, compared his work with the solution and gave himself a red tick if he was correct."
       ]
     },
     {
       "heading": "Result",
       "paragraphs": [
-        "As a result, the routine embedded purposeful movement, self-assessment and immediate formative feedback. He returned ready for the next question, supporting self-regulation and independence."
+        "He came back to his desk ready for the next question. He was checking his own work and the movement had a purpose."
       ]
     },
     {
       "heading": "Reflection",
       "paragraphs": [
-        "I document effective interventions and progress in the Student Support File and review provision with the student and SET team. Several complementary strategies address overlapping educational needs; many benefit all learners, while others are targeted at individual need."
+        "What I learnt was to ask the student what already works. To check his learning, I’d give him a fresh question and ask him to explain his method before looking at the solution."
       ]
     }
   ],
   "headings": [
     {
       "heading": "Situation",
-      "recall": "The situation involved a student with co-occurring ADHD and dyslexia who required support with task initiation, sustained attention, literacy demands and self-regulation."
+      "recall": "I taught a student with ADHD and dyslexia who found it difficult to get started in Maths and sustain his attention from one question to the next"
     },
     {
       "heading": "Task",
-      "recall": "My objective was to remove barriers to learning, maintain academic challenge and promote independence."
+      "recall": "I wanted him to tackle the same Maths as his classmates and take more responsibility for checking his own work"
     },
     {
       "heading": "Action",
-      "recall": "My actions began with reviewing his Student Support File and consulting him. For each new topic, I provide all students with an accessible visual first-step starter, a worked example, a scaffolded example and independent practice. I accommodated his preference for a standing desk, which he also used at home. I pinned worked solutions to a corkboard across the classroom. After each question he walked over, checked his answer, marked correct work in red and returned to his desk."
+      "recall": "I reviewed his Student Support File and spoke with him"
     },
     {
       "heading": "Result",
-      "recall": "As a result, the routine embedded purposeful movement, self-assessment and immediate formative feedback. He returned ready for the next question, supporting self-regulation and independence."
+      "recall": "He came back to his desk ready for the next question"
     },
     {
       "heading": "Reflection",
-      "recall": "I document effective interventions and progress in the Student Support File and review provision with the student and SET team. Several complementary strategies address overlapping educational needs; many benefit all learners, while others are targeted at individual need."
+      "recall": "What I learnt was to ask the student what already works"
     }
   ],
   "longAnswer": [

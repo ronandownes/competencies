@@ -1,29 +1,31 @@
 {
-  "cue": "ADHD in Class",
-  "cardTitle": "ADHD in Class",
-  "question": "How do you help a student with ADHD?",
+  "cue": "ADHD General",
+  "cardTitle": "ADHD General",
+  "question": "What is your understanding of ADHD and how does it influence your teaching?",
   "domain": "Inclusion and Student Support",
   "created_at": "2026-12-14",
   "answer": [
-    "I ask the student what helps them concentrate and check the agreed support plan. I make the first step clear and check in discreetly.",
-    "A purposeful movement break might help. I’d look for whether the student starts more readily, returns to the task and finishes with fewer prompts."
+    "ADHD can affect how a student regulates attention, activity and impulses. One student might call out an answer. Another might sit quietly, follow my explanation and still find it difficult to get started. I want to know where that particular student loses the thread.",
+    "I ask privately, “What helps you concentrate? When does it get difficult?” I check the Student Support Plan and agree an approach with the student and the special education team.",
+    "In Science, I might leave the first step on the board. “Mark where the walker stopped.” I check in discreetly, give immediate feedback and then ask the student to explain how they know. For some students, a change of seat or a purposeful movement break helps.",
+    "I look at whether the student can start, return to the task and explain their thinking with fewer prompts. I ask them what helped and use that to decide what to keep."
   ],
   "headings": [
     {
+      "heading": "Understand the barrier",
+      "recall": "ADHD can affect how a student regulates attention, activity and impulses"
+    },
+    {
       "heading": "Ask the student",
-      "recall": "I ask the student what helps them concentrate and check the agreed support plan. I make…"
+      "recall": "I ask privately, “What helps you concentrate? When does it get difficult?” I check the Student Support Plan and agree an approach with the student and the special education team"
     },
     {
-      "heading": "Make the start clear",
-      "recall": "A purposeful movement break might help. I’d look for whether the student starts more…"
+      "heading": "Make the start visible",
+      "recall": "In Science, I might leave the first step on the board"
     },
     {
-      "heading": "Build in movement",
-      "recall": "Build in movement"
-    },
-    {
-      "heading": "Review independence",
-      "recall": "Review independence"
+      "heading": "Check independence",
+      "recall": "I look at whether the student can start, return to the task and explain their thinking with fewer prompts"
     }
   ],
   "kind": "Specific support",
