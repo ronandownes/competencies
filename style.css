@@ -623,3 +623,16 @@ dialog.cue-notes{width:min(36rem,94vw);max-height:90dvh;overflow:auto;overscroll
 
 .progressive-signposts .step-line:not([aria-current="step"]){color:#53636b}
 .answer-source-shortcut{max-width:850px;margin:.25rem auto .75rem}
+
+/* Deep Dive stays inside its question, with a readable line length on large screens. */
+.extra-reading[id$="-deep-dive"]{scroll-margin-top:calc(var(--lookup-offset, 8rem) + 10px)}
+.dive-guide{max-width:68ch;margin:1.25rem auto;padding:1.2rem 0;border-block:1px solid var(--line);font-size:clamp(1rem,1.3vw,1.125rem);line-height:1.65;overflow-wrap:anywhere}
+.dive-bar{display:flex;flex-wrap:wrap;gap:.45rem 1rem;align-items:center;color:var(--muted);font-size:.875rem}
+.dive-play,.dive-back{font:inherit;font-weight:600;cursor:pointer;min-height:42px;padding:.45rem .9rem;border:1px solid var(--blue);border-radius:8px}
+.dive-play,.practice-modes .deep-dive-toggle[aria-expanded="true"]{background:var(--blue);color:white}
+.dive-back{font-size:.925rem;color:var(--blue);background:white}
+.dive-guide h3,.dive-guide h4{line-height:1.3;color:var(--ink);margin:1.2em 0 .45em}
+.dive-guide h3{font-size:1.24em}
+.dive-guide h4{font-size:1.05em}
+.dive-guide p{margin:.45em 0 1em;color:var(--ink);font:inherit}
+@media print{.dive-bar,.dive-back{display:none}}

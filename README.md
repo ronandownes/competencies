@@ -29,3 +29,7 @@ Each entry in `_data/posts.yml` takes a `title`, a quoted ISO `advertised` date,
 - **Posts** and **Jobs** link to **Applications and Interviews**. **Professional Development** includes reflection and CPD. It uses the same highlighted documents and saved notes as the question pages. Edit the shared reading notes in `_includes/cpd-notes.html`.
 - **Phrase Wall** brings together the current card’s phrases, the prompts in `_data/word_walls.yml`, shared phrases tagged by domain in `_includes/practice-phrases.html` and the other cards in that domain. A shared phrase can use several space-separated route names in `data-domains`. The original Phrase Wall page uses the same list.
 - **Definitions** come from `_includes/definitions.html`, the CPD notes and each card’s `glossary` entries. Select a dotted term to see its meaning. Escape returns to the answer.
+
+## Deep Dive
+
+Keep the spoken answer and its signposts on the original card. In `_data/deep_dives.yml`, add a list under `questions` using the same permanent ID. Use plain paragraphs and `heading` entries. Reuse an `example` by its key in the examples collection when it illustrates several questions. Give each question its own lead and follow-up. The player reads the displayed question and guide in order. Separate reference material stays in the expandable study notes. Distinguish an illustrative scenario from something that actually happened and keep students anonymous.

@@ -225,6 +225,10 @@ function makeQuestionCard(question) {
    }
    markStudied(question.id);
   }
+  if(!opening){
+   const openDive=panel.querySelector('.deep-dive-toggle[aria-expanded="true"]');
+   openDive?.click();
+  }
   panel.hidden = !opening;
   toggle.setAttribute("aria-expanded", String(opening));
   if (opening && !question.promptOnly) displayRecallMode(panel, question.starOnly ? "star" : defaultRecallMode);
@@ -449,6 +453,51 @@ function printAnswerSheet(sheet) {
   window.removeEventListener("afterprint",cleanup);cleanup();throw error;
  }
 }
+// The reading and its audio use the same ordered paragraphs. Keep the short answer separate.
+function guideLines(question) {
+ const entries=deepDives?.questions?.[question.id];
+ if(!entries?.length)return [];
+ const sections=entries.flatMap(part=>part.example ? deepDives.examples[part.example]||[] : [part]);
+ return [{title:question.question}, ...sections];
+}
+function readGuide(question) {
+ return guideLines(question).map(item=>item.title || (item.heading ? item.heading.replace(/([^.!?])$/,"$1.") : item));
+}
+function addGuide(extras,question,dive) {
+ const lines=guideLines(question);
+ if(!lines.length)return;
+ const guide=document.createElement("section");
+ guide.className="dive-guide";
+ guide.setAttribute("aria-label","Deep Dive");
+ const bar=document.createElement("div");
+ bar.className="dive-bar";
+ const audio=document.createElement("button");
+ audio.type="button";audio.className="dive-play";audio.textContent="Listen to Deep Dive";
+ audio.addEventListener("click",()=>listenAnswer(question,"dive",audio));
+ const duration=document.createElement("span");
+ const words=readGuide(question).join(" ").trim().split(/\s+/).length;
+ duration.textContent="About "+Math.max(1,Math.round(words/125))+" min at 1×";
+ bar.append(audio,duration);
+ guide.append(bar);
+ for(const line of lines){
+  const node=document.createElement(line.title ? "h3" : line.heading ? "h4" : "p");
+  node.dataset.guideLine="";
+  node.textContent=line.title || line.heading || line;
+  guide.append(node);
+ }
+ const back=document.createElement("button");
+ back.type="button";back.className="dive-back";back.textContent="Back to answer";
+ back.addEventListener("click",()=>{
+  dive.click();
+  const panel=extras.closest(".answer");
+  displayRecallMode(panel,"paragraphs");
+  dive.focus({preventScroll:true});
+  panel.closest(".card").scrollIntoView({block:"start"});
+ });
+ guide.append(back);
+ extras.prepend(guide);
+}
+
 function setupExtraReading(panel,question) {
  const extras=document.createElement("div");extras.className="extra-reading";
  const details=(title,nodes)=>{
@@ -496,13 +545,19 @@ function setupExtraReading(panel,question) {
  dive.type="button";dive.textContent="Deep Dive";dive.className="deep-dive-toggle";
  extras.id=question.id+"-deep-dive";extras.hidden=true;
  dive.setAttribute("aria-controls",extras.id);dive.setAttribute("aria-expanded","false");
+ addGuide(extras,question,dive);
  dive.hidden=!extras.childElementCount;
  dive.addEventListener("click",()=>{
   extras.hidden=!extras.hidden;
   dive.setAttribute("aria-expanded",String(!extras.hidden));
   if(!extras.hidden){
-   for(const section of extras.children)if(section.tagName==="DETAILS")section.open=true;
-   extras.scrollIntoView({block:"nearest"});
+   const audio=extras.querySelector(".dive-play");
+   if(!audio)for(const section of extras.children)if(section.tagName==="DETAILS")section.open=true;
+   syncAudioControls();
+   audio?.focus({preventScroll:true});
+   extras.scrollIntoView({block:audio?"start":"nearest"});
+  }else if(activePlayback?.questionId===question.id && activePlayback.mode==="dive"){
+   pauseListening();
   }
  });
  panel.querySelector(".step-modes").append(dive);
@@ -886,7 +941,9 @@ function prepareAnswer(card, question) {
  for (const button of modes.querySelectorAll("[data-mode]")) {
   const mode = button.dataset.mode;
   button.addEventListener("click", () => {
-   if (mode === panel.dataset.recallMode && stepUnits[mode]) advanceStep();
+   const openDive=panel.querySelector('.deep-dive-toggle[aria-expanded="true"]');
+   if(openDive)openDive.click();
+   if (mode === panel.dataset.recallMode && stepUnits[mode] && !openDive) advanceStep();
    else displayRecallMode(panel, mode);
   });
  }
@@ -1137,7 +1194,7 @@ function readPausedAudio() {
  try { const p=JSON.parse(localStorage.getItem(audioStorageKey)||"null");
   if(p && typeof p.questionId==="string" && Number.isFinite(p.position) && p.position>=0 &&
     questionById.has(p.questionId) &&
-     (p.kind==="take" ? typeof p.takeId==="string" : p.kind==="speech" && ["headings","answer","medium","long","summary","star"].includes(p.mode))) return p;
+     (p.kind==="take" ? typeof p.takeId==="string" : p.kind==="speech" && ["headings","answer","medium","long","summary","star","dive"].includes(p.mode))) return p;
  } catch {}
  return null;
 }
@@ -1157,7 +1214,7 @@ function paintAudioPosition(state=activePlayback||suspendedPlayback){
   panel.dispatchEvent(new CustomEvent("recall-speech-position",{detail:{mode:stepMode,index}}));
   return;
  }
- const selector = {answer:".short-answer [data-answer-line]",long:".long-answer [data-answer-line]",summary:".summary-answer [data-summary-speech]"}[state.mode];
+ const selector = {dive:"[data-guide-line]",answer:".short-answer [data-answer-line]",long:".long-answer [data-answer-line]",summary:".summary-answer [data-summary-speech]"}[state.mode];
  if (selector) card.querySelectorAll(selector)[state.paragraphIndex]?.classList.add("being-read");
 }
 function syncAudioControls() {
@@ -1170,7 +1227,7 @@ function syncAudioControls() {
   const number=p?.kind==="take"?(recordings.get(p.questionId)||[]).findIndex(take=>take.id===p.takeId)+1:0;
   const title=p&&recordingLabel(p.questionId,number);
   const answerMode = document.getElementById(p?.questionId)?.querySelector(".answer")?.dataset.recallMode;
-  const mode=p?.kind==="take"?"":({headings:"Headings",medium:"Further detail",long:"Long notes",summary:"Summary",star:"STAR/R",answer:answerMode==="sentences"?"Sentences":"Paragraphs"})[p?.mode]||"Answer";
+  const mode=p?.kind==="take"?"":({dive:"Deep Dive",headings:"Signposts",medium:"Further detail",long:"Long notes",summary:"Summary",star:"STAR/R",answer:answerMode==="sentences"?"Sentences":"Paragraphs"})[p?.mode]||"Answer";
   dock.querySelector("#audio-caption").textContent=p?[title,mode,activePlayback?"Playing":"Paused"].filter(Boolean).join(" · "):"";
  }
  for(const group of document.querySelectorAll('#audio-dock,[data-audio-kind]')){
@@ -1184,7 +1241,13 @@ function syncAudioControls() {
   stop.hidden=group===dock&&!(playing||paused);
   stop.disabled=speechRow?!(p&&p.questionId===id):!(playing||paused);
   if(speechRow){
-   const selected=speechModeForPanel(group.closest(".answer"));
+   const panel=group.closest(".answer");
+   const selected=speechModeForPanel(panel);
+   const guideButton=panel.querySelector(".dive-play");
+   if(guideButton){
+    guideButton.textContent=playing&&activePlayback.mode==="dive"?"Pause Deep Dive":
+     paused&&pausedAudio.mode==="dive"?"Resume Deep Dive":"Listen to Deep Dive";
+   }
    for(const [action,mode,label] of [["listen",selected,"answer"],["listen-headings","headings","headings"]]){
     const button=group.querySelector('[data-action="'+action+'"]');
     const on=playing&&activePlayback.mode===mode, rest=paused&&pausedAudio.mode===mode;
@@ -1287,14 +1350,14 @@ function listenAnswer(question,mode,playButton,position=0) {
  const panel=document.getElementById(question.id)?.querySelector(".answer");
  const view=mode==="answer"?"paragraphs":mode;
  const matchingStep=speechStepModes[mode];
- if(panel&&panel.dataset.recallMode!==matchingStep&&panel.dataset.recallMode!==view)displayRecallMode(panel,view);
+ if(mode!=="dive"&&panel&&panel.dataset.recallMode!==matchingStep&&panel.dataset.recallMode!==view)displayRecallMode(panel,view);
  let text,ranges;
  if(mode==="headings"){
   const parts=question.rows.map(([heading])=>heading+".");
   let cursor=0;ranges=parts.map((part,paragraph)=>{const start=cursor;cursor+=part.length+1;return{start,end:cursor-1,paragraph};});
   text=parts.join(" ");
  }else{
-  const parts=mode==="star"?(question.star||[]).map(({heading,recall})=>heading+". "+recall):mode==="medium"?question.mediumAnswer:mode==="long"?(question.longAnswer?.length?question.longAnswer:question.rows.map(([h,r])=>h+": "+r)):mode==="summary"?question.documentSummary?.flatMap(section=>[section.heading,...section.points]):question.answer;
+  const parts=mode==="dive"?readGuide(question):mode==="star"?(question.star||[]).map(({heading,recall})=>heading+". "+recall):mode==="medium"?question.mediumAnswer:mode==="long"?(question.longAnswer?.length?question.longAnswer:question.rows.map(([h,r])=>h+": "+r)):mode==="summary"?question.documentSummary?.flatMap(section=>[section.heading,...section.points]):question.answer;
   ({text,ranges}=sentenceRanges({answer:parts||[]}));
  }
  if(!ranges.length)return;

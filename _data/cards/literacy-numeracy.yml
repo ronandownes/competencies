@@ -4,22 +4,21 @@
   "question": "How do you develop literacy and numeracy in your subject?",
   "domain": "Teaching and Learning",
   "created_at": "2026-12-14",
+  "headingPrompts": true,
   "answer": [
-    "I teach the vocabulary explicitly. I might ask students to show ‘at least twelve’ on a number line and explain why twelve belongs.",
-    "Then I’d give them a real decision, like comparing two offers, and ask them to justify their choice in their own words, with figures and units."
+    "In Maths, I get students to put a problem into their own words, use the numbers to make a decision and explain why it makes sense.",
+    "I teach the language explicitly. We build our word wall together. Take the phrase ‘at least’. A club needs at least twelve players and nine have signed up. I’d ask, ‘Would eleven do? Would twelve? What about thirteen?’",
+    "In pairs, I’d ask them to decide how many more players the club needs. If one says three and the other says four, that’s a lovely discussion. Four would do, but three is the fewest. I want them to explain why.",
+    "Then I’d change the phrase to ‘more than twelve’ and ask each student to decide again. If they can explain why we now need four more, I know they’ve understood how the language changes the maths."
   ],
   "headings": [
-    {
-      "heading": "Teach the language",
-      "recall": "I teach the vocabulary explicitly. I might ask students to show ‘at least twelve’ on a…"
-    },
-    {
-      "heading": "Represent the idea",
-      "recall": "Then I’d give them a real decision, like comparing two offers, and ask them to justify…"
-    },
-    {
-      "heading": "Explain the decision",
-      "recall": "Explain the decision"
-    }
-  ]
+    {"heading": "Word wall", "recall": "The class puts ‘at least’ into everyday language. Twelve or more."},
+    {"heading": "Does twelve count?", "recall": "Try eleven, twelve and thirteen players. Which groups qualify?"},
+    {"heading": "Three or four?", "recall": "Nine have signed up. Four more would work, but three is the minimum."},
+    {"heading": "Change the words", "recall": "Ask each student why ‘more than twelve’ changes the minimum to four more."}
+  ],
+  "highlightPhrases": ["into their own words", "word wall", "three is the fewest", "more than twelve"],
+  "searchAliases": ["at least", "word wall", "vocabulary", "reading", "minimum", "numeracy in maths"],
+  "sourceHref": "https://curriculumonline.ie/junior-cycle/junior-cycle-subjects/mathematics/expectations-for-students/",
+  "sourceLabel": "NCCA · Junior Cycle Maths · U.4, U.7, U.9 and U.13"
 }
