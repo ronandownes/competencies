@@ -1,0 +1,27 @@
+{
+  "cue": "Science and Maths",
+  "question": "How have you been getting on teaching Science and Maths over the last two or three years?",
+  "domain": "Ethos and School Community",
+  "created_at": "2026-12-14",
+  "practice_order": -9,
+  "headingPrompts": true,
+  "answer": [
+    "Most of my recent timetable has been Maths and learning support. I’ve taught Science as well, and I find the two subjects work particularly well together when students have to interpret evidence.",
+    "Take a cooling experiment. In Science I’d ask students to predict what will happen and record the temperature at regular intervals. In Maths I’d ask them to use the graph to decide when the water cooled fastest.",
+    "What I’m looking for in both subjects is a student who can point to the evidence and explain how they reached their conclusion."
+  ],
+  "headings": [
+    {
+      "heading": "Recent balance",
+      "recall": "Most of my recent timetable has been Maths and learning support. I’ve taught Science as well, and I find the two subjects work particularly well together when students have to interpret evidence."
+    },
+    {
+      "heading": "One experiment",
+      "recall": "Take a cooling experiment. In Science I’d ask students to predict what will happen and record the temperature at regular intervals. In Maths I’d ask them to use the graph to decide when the water cooled fastest."
+    },
+    {
+      "heading": "One conclusion",
+      "recall": "What I’m looking for in both subjects is a student who can point to the evidence and explain how they reached their conclusion."
+    }
+  ]
+}
