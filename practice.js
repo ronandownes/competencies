@@ -499,7 +499,7 @@ function guideLines(question) {
  if(!entries?.length)return [];
  const sections=entries.flatMap(part=>part.example ? deepDives.examples[part.example]||[] : [part]);
  const lead=question.answer[question.guideParagraph ?? 0];
- return [{title:question.question}, ...(lead?[{lead}]:[]), ...sections];
+ return [{title:question.question}, ...(lead?[{lead}]:[]), ...(question.report || []), ...sections];
 }
 function readGuide(question) {
  return guideLines(question).map(item=>item.title || item.lead || (item.heading ? item.heading.replace(/([^.!?])$/,"$1.") : item));
@@ -605,16 +605,25 @@ function addGuide(extras,question,dive) {
  if(!lines.length)return;
  const guide=document.createElement("section");
  guide.className="dive-guide";
- guide.setAttribute("aria-label","Deep Dive");
+ guide.setAttribute("aria-label",question.report ? question.question : "Deep Dive");
  const bar=document.createElement("div");
  bar.className="dive-bar";
  const audio=document.createElement("button");
- audio.type="button";audio.className="dive-play";audio.textContent="Listen to Deep Dive";
+ audio.type="button";audio.className="dive-play";audio.textContent=question.report ? "Listen to report" : "Listen to Deep Dive";
  audio.addEventListener("click",()=>listenAnswer(question,"dive",audio));
  const duration=document.createElement("span");
  const words=readGuide(question).join(" ").trim().split(/\s+/).length;
  duration.textContent="About "+Math.max(1,Math.round(words/125))+" min at 1×";
  bar.append(audio,duration);
+ if(question.report){
+  const years=document.createElement("button");
+  years.type="button";years.textContent="2012–2027 timeline";
+  years.onclick=()=>{
+   const title=guide.querySelector("[data-history-start]");
+   if(title){title.focus({preventScroll:true});title.scrollIntoView({block:"center"});}
+  };
+  bar.append(years,questionLink(question.guideFor));
+ }
  guide.append(bar);
  for(const line of lines){
   const node=document.createElement(line.title ? "h3" : line.lead ? "blockquote" : line.heading ? "h4" : "p");
@@ -627,6 +636,9 @@ function addGuide(extras,question,dive) {
    node.setAttribute("aria-label","From your answer");
    renderSignpostedLine(node,line.lead,question.signposts.filter(m=>m.paragraph===i));
   }else node.textContent=line.title || line.heading || line;
+  if(question.report && line.heading && line===deepDives.questions[question.guideFor][0]){
+   node.dataset.historyStart="";node.tabIndex=-1;
+  }
   guide.append(node);
   if(line.graph)guide.append(supportGraph(line.graph));
   if(line.source==="dyslexia"||line.source==="dcd"){
@@ -641,7 +653,7 @@ function addGuide(extras,question,dive) {
   if(line.lead && ["assessment-confidence","assessment-cat4-percentile","cat4"].includes(question.id))guide.append(scoreModel());
  }
  const back=document.createElement("button");
- back.type="button";back.className="dive-back";back.textContent="Back to answer";
+ back.type="button";back.className="dive-back";back.textContent=question.report ? "Open the interview answer" : "Back to answer";
  back.addEventListener("click",()=>{
   if(question.guideFor)return goToQuestion(questionById.get(question.guideFor));
   dive.click();
@@ -1448,8 +1460,9 @@ function syncAudioControls() {
    const selected=speechModeForPanel(panel);
    const guideButton=panel.querySelector(".dive-play");
    if(guideButton){
-    guideButton.textContent=playing&&activePlayback.mode==="dive"?"Pause Deep Dive":
-     paused&&pausedAudio.mode==="dive"?"Resume Deep Dive":"Listen to Deep Dive";
+    const section=questionById.get(id)?.report?"report":"Deep Dive";
+    guideButton.textContent=(playing&&activePlayback.mode==="dive"?"Pause ":
+     paused&&pausedAudio.mode==="dive"?"Resume ":"Listen to ")+section;
    }
    for(const [action,mode,label] of [["listen",selected,"answer"],["listen-headings","headings","headings"]]){
     const button=group.querySelector('[data-action="'+action+'"]');

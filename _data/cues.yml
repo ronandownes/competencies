@@ -104,7 +104,7 @@
   "ai-differentiation": "Differentiation",
   "ai-authenticity": "Authenticity",
   "ai-privacy": "Data Protection",
-  "digital-ai-current": "Staying Current",
+  "digital-ai-current": "AI V2",
   "ai-assessment": "AI Assessment",
   "school-systems": "School Systems",
   "entry-routine": "Entry Routine",
@@ -151,5 +151,7 @@
   "sse-numeracy": "SSE Numeracy",
   "sse-reading": "SSE Reading",
   "assessment-confidence": "Confidence Bands",
-  "digital-responsibilities": "Digital Responsibilities"
+  "digital-responsibilities": "Digital Responsibilities",
+  "sip-2026": "SIP 2026",
+  "sip-evolution": "SIP Evolution"
 }

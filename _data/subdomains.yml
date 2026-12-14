@@ -206,12 +206,6 @@
         ]
       },
       {
-        "title": "SEN Team and SNA Collaboration",
-        "cards": [
-          "collaboration"
-        ]
-      },
-      {
         "title": "ADHD",
         "cards": [
           "adhd-support",
@@ -233,6 +227,12 @@
           "dyspraxia",
           "dyspraxia-star",
           "dyspraxia-study"
+        ]
+      },
+      {
+        "title": "SEN Team and SNA Collaboration",
+        "cards": [
+          "collaboration"
         ]
       },
       {
@@ -591,6 +591,13 @@
         "title": "School Self-Evaluation",
         "cards": [
           "inspection-sse"
+        ]
+      },
+      {
+        "title": "School Improvement Plan",
+        "cards": [
+          "sip-2026",
+          "sip-evolution"
         ]
       },
       {

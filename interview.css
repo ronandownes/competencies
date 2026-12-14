@@ -245,3 +245,5 @@ body.plain-signposts .guide-anchor strong{font-weight:inherit}
 .score-model label{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:.6em 0}
 .score-model input{flex:1;min-width:100px;accent-color:#12675b}
 .score-model output,.score-model small{display:block;margin-top:.6em}
+#topics a.planning-sip{display:block;margin:6px 0 0;padding:8px 7px;border-top:1px solid #ccdcd8;font-weight:650;line-height:1.35}
+#topics a.planning-sip:after{content:" · Whole School";font-size:.84em;font-weight:500}

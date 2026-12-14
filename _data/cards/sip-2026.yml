@@ -1,0 +1,60 @@
+{
+  "cue": "SIP 2026",
+  "cardTitle": "2026 School Improvement Plan",
+  "kind": "Illustrative report · 2026–27",
+  "question": "2026 School Improvement Plan",
+  "domain": "Community and Wider School Contribution",
+  "created_at": "2026-12-14",
+  "guideFor": "sip-evolution",
+  "answer": [
+    "Our priority is to help students judge the accuracy of AI responses and explain their own thinking, particularly when preparing for Additional Assessment Components (AACs)."
+  ],
+  "report": [
+    {
+      "heading": "Starting point"
+    },
+    "In this example, four in five teachers and three in four students report using AI. Half of staff feel confident guiding its use. A student can produce a polished report and still struggle to explain the graph. How will we know what the student has learned?",
+    {
+      "heading": "1. Agree what help students may use"
+    },
+    "By October 2026, each subject department will prepare a one-page guide for its students. It will distinguish practice, school tests and certified coursework. For each task, it will explain what help is allowed, what must be acknowledged and what the student must produce independently.",
+    "The subject coordinator will check the guide against current SEC rules and the subject brief. AI must not generate the coursework. Students will try three examples and tell us where the wording is unclear.",
+    {
+      "heading": "2. Build staff confidence"
+    },
+    "By December 2026, the aim is to raise staff confidence in guiding AI use from 50% to at least 75%. The AI team will run a practical workshop. Departments will bring one teaching example and one assessment decision to discuss.",
+    "The school self-evaluation team will repeat the same confidential survey and report the response rate. Teachers who want further support can bring a task to a follow-up session.",
+    {
+      "heading": "3. Check what students and families understand"
+    },
+    "By March 2027, at least 75% of each group surveyed — TY students, fifth years and parents — should be able to distinguish permitted support from work that must be completed independently. Year heads will organise workshops for students and a short information session for families.",
+    "Each group will consider three scenarios. Can I check a definition? Can a tool write my conclusion? How do I acknowledge permitted help? We will record each group’s responses separately and revisit any common misunderstanding.",
+    {
+      "heading": "A classroom trial in Science and Maths"
+    },
+    "In a practice lesson, students test the claim that doubling a pendulum’s length doubles its period. They compare repeated timings, plot the results and explain whether the measurements support the claim. Each student then gets unfamiliar data and a new claim to evaluate independently.",
+    "Teachers will compare an initial task with the follow-up. Can the student identify the claim, choose relevant evidence and justify a conclusion? Students can explain orally or in writing. The same three criteria apply.",
+    {
+      "heading": "Review in May 2027"
+    },
+    "The SSE team will compare staff confidence, responses to the scenarios and samples of independent reasoning. If confidence rises but students still accept unsupported claims, departments will model how to challenge a claim and repeat the check. The team will share the findings and agree the next priority."
+  ],
+  "searchAliases": [
+    "School Improvement Plan 2026",
+    "SIP 2026–2027",
+    "SSE",
+    "2026 SIP",
+    "AAC implementation",
+    "AI use in AACs",
+    "sample plan",
+    "model report",
+    "school improvement planning"
+  ],
+  "glossary": {
+    "SIP": "School Improvement Plan",
+    "SSE": "School self-evaluation",
+    "AAC": "Additional Assessment Component",
+    "AACs": "Additional Assessment Components",
+    "SEC": "State Examinations Commission"
+  }
+}

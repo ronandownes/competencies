@@ -38,7 +38,7 @@ maths-reform-modelling: ["a scaffold", "remove that prompt", "build and test a m
 maths-reform-planning: ["current syllabus", "map the outcomes", "a common task", "check again"]
 maths-reform-professional: ["approved curriculum", "evidence-based concerns", "adapt my planning", "evaluate student learning"]
 dimensions: ["Personal Growth", "Being a Learner", "Civic and Community Engagement", "Career Exploration", "portfolio reflections"]
-lca: ["a fixed budget", "compare quotations", "their own calculations"]
+lca: ["a decision the students care about", "Travel and Recreation", "per person", "a short itinerary", "justify a choice"]
 
 # Support
 aen: ["what helps", "Student Support File", "agree practical strategies", "do independently"]
@@ -119,7 +119,7 @@ ai-contribution: ["preparation", "ask pairs", "a fresh question individually", "
 ai-differentiation: ["relevant information", "a shorter version", "mathematics is unchanged", "switch off the hint"]
 ai-authenticity: ["what assistance is permitted", "current SEC instructions", "original measurements", "evidence of their thinking", "school’s procedures"]
 ai-privacy: ["duty of care", "my own sample answers", "authorised the tool", "only the information needed", "seek advice"]
-digital-ai-current: ["Department guidance", "AI in Schools Hub", "risk of each use", "school approval"]
+digital-ai-current: ["learning need", "weigh the risks", "professional judgement", "current SEC instructions", "better learning", "explain it independently"]
 ai-assessment: ["handwritten answers", "two colleagues", "partial credit", "final grading decision"]
 digital-responsibilities: ["Microsoft 365", "success criteria", "revise the graph", "ethical and effective AI use", "one-page guide", "anonymised work"]
 school-systems: ["Teams", "VSware", "Athena Tracker", "progress over time", "speak with them"]
@@ -144,6 +144,8 @@ whole-school-guidance: ["whole-school plan", "of course it includes me", "learni
 contribution-school: ["hit the ground running","Higher Level Maths","Level 1 and Level 2 Learning Programmes","numeracy across subjects","school improvement"]
 education-care-facilities: ["digital applications", "visualiser", "same examination paper", "transcription", "mathematical challenge"]
 collegiality: ["invite a colleague", "wait time", "which students respond", "silent thinking time", "A second observation"]
+sip-evolution: ["first cycle in 2012", "graph template", "Managing Myself", "homework in 2022–23", "listened to students", "2026–27 focus on AI", "Show me the evidence"]
+sip-2026: ["judge the accuracy", "explain their own thinking", "Additional Assessment Components"]
 inspection-sse: ["an agreed priority", "a baseline", "a measurable target", "adapt our questioning", "review progress", "next planning cycle"]
 inspection-looking-at-our-school: ["common framework", "learner outcomes", "learner experiences", "individual practice", "collaborative practice", "compare student work"]
 inspection-whole-school: ["subject inspection", "whole-school evaluation", "WSE-MLL", "evidence from my classroom"]

@@ -27,7 +27,7 @@ const schoolSet = [
   "tell-us-about-yourself","teaching-evolution","why-st-caimins","living-school-ethos","school-community","recent-science-maths","scientific-literacy","physics-investigation","active-learning","lab-safety",
   "differentiation","aen","sen-policy","continuum","support-for-all","school-support-for-some","school-support-plus","complex-needs","adhd-support","adhd","working-in-a-special-class","formative","formative-star",
   "assessment-recognise-maths-potential","sse-numeracy","sse-reading","digital-responsibilities",
-  "entry-routine","safeguarding","disclosure","bi-cinealta","ai-plan","contribution-school","whole-school-guidance","effectiveness"
+  "entry-routine","safeguarding","disclosure","bi-cinealta","sip-evolution","ai-plan","digital-ai-current","contribution-school","whole-school-guidance","effectiveness"
 ];
 const relatedQuestions = {
   "assessment-recognise-maths-potential":["exceptionally-able","assessment-cat4-iq","assessment-confidence"],
@@ -39,7 +39,10 @@ const relatedQuestions = {
   "sse-reading":["effectiveness","assessment-reading-in-maths","studentvoice"],
   "effectiveness":["self-assessment","studentvoice","inspection-sse","reflection"],
   "self-assessment":["effectiveness","sse-numeracy","reassessment"],
-  "inspection-sse":["sse-numeracy","sse-reading","digital-responsibilities"],
+  "inspection-sse":["sip-2026","sip-evolution","sse-numeracy","sse-reading","digital-responsibilities"],
+  "sip-evolution":["sip-2026","inspection-sse","ai-plan","digital-ai-current"],
+  "ai-plan":["sip-2026","sip-evolution","digital-ai-current"],
+  "digital-ai-current":["ai-approach","ai-authenticity","sip-2026"],
   "digital-responsibilities":["school-systems","ai-plan","ai-authenticity"],
   "school-systems":["digital-responsibilities","ai-plan","secure"],
   "whole-school-guidance":["pastoral","continuum","contribution-school"],
@@ -191,7 +194,16 @@ function renderQuestionMenu(domain, cards) {
     (group || select).append(option);
   }
   aside.replaceChildren(heading,select,list);
-  if(domain?.slug==="planning")aside.append(planningOutcomes());
+  if(domain?.slug==="planning"){
+    const plan=questionById.get("sip-2026");
+    if(plan){
+      const crosslink=questionLink(plan.id);
+      crosslink.className="planning-sip";
+      crosslink.title=plan.question+" · Whole School";
+      aside.append(crosslink);
+    }
+    aside.append(planningOutcomes());
+  }
 }
 function syncQuestionMenu(id="") {
   const aside=byElementId("topics");

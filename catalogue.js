@@ -196,8 +196,7 @@ markedPages.push([29,6,16,17],[21,5,15,16]);
 for(const topic of ["assessment","teaching","planning","safeguarding","experience","inclusion","contribution"]){
   documentsByTopic[topic].unshift(aiV2);
 }
-documentsByTopic["digital"]=[aiV2,aiV1,15];
-documentsByTopic.assessment.splice(1,0,aiV1);
+documentsByTopic["digital"]=[aiV2,15];
 const senPolicy=studyFiles.length;
 studyFiles.push("Community-School-SEN-Policy-Highlighted-V1.pdf");
 markedPages.push([3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,20,21,22,23,24,25,26]);

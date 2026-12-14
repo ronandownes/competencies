@@ -5,21 +5,29 @@
   "domain": "Curriculum and Planning",
   "created_at": "2026-12-14",
   "answer": [
-    "I might ask the class to cost a trip within a fixed budget. They’d compare quotations, allow for group size and explain their choice.",
-    "I would check the relevant module requirements and make sure each student could show their own calculations and justify a decision."
+    "In LCA Mathematical Applications I’d start with a decision the students care about. In the Travel and Recreation unit, I’d ask them to plan a class trip within a budget and recommend a coach company.",
+    "Suppose one company charges €300 for the coach and another charges €12 per person. With 20 travelling, the second quote saves €60. Then I’d say, “Ten more students want to go. Would you still book it?”",
+    "I’d give pairs the quotations and a timetable. Some might use a table or a calculator. Others could work out when both prices are the same. Each student would prepare a short itinerary showing times and costs.",
+    "Finally, I’d change the numbers and ask each student to justify a choice. That tells me who understands the difference between a fixed cost and a cost per person."
   ],
   "headings": [
     {
-      "heading": "Real decision",
-      "recall": "I might ask the class to cost a trip within a fixed budget. They’d compare quotations,…"
+      "heading": "Decision",
+      "recall": "Plan a trip within a budget."
     },
     {
-      "heading": "Practical task",
-      "recall": "I would check the relevant module requirements and make sure each student could show…"
+      "heading": "Change",
+      "recall": "What happens with ten more students?"
     },
     {
-      "heading": "Individual evidence",
-      "recall": "Individual evidence"
+      "heading": "Evidence",
+      "recall": "An itinerary with times and costs."
+    },
+    {
+      "heading": "Independence",
+      "recall": "Change the numbers and listen to each student’s explanation."
     }
-  ]
+  ],
+  "sourceLabel": "NCCA · LCA Mathematical Applications · Module 2, Unit 2, p. 27",
+  "sourceHref": "https://curriculumonline.ie/getmedia/e24dde0f-8fce-456a-bfd9-705f1473b8c2/LCA-Mathematical-Applications.pdf#page=27"
 }

@@ -1,0 +1,43 @@
+{
+  "cue": "SIP Evolution",
+  "cardTitle": "School improvement at St Caimin’s, 2012–2027",
+  "kind": "St Caimin’s · School improvement since 2012",
+  "question": "What struck you about the way our school improvement priorities have developed, and how would you contribute now?",
+  "domain": "Community and Wider School Contribution",
+  "created_at": "2026-12-14",
+  "answer": [
+    "I went back to your first cycle in 2012. As a Maths teacher, I loved the graph template in the student journal. Students could track their own progress across subjects.",
+    "You developed that independence through Managing Myself and the work on homework in 2022–23. You listened to students in 2023–24 and built choice and differentiation into the following year’s plan.",
+    "What interests me about the 2026–27 focus on AI is that I’d use a graph again. This time I’d ask a Science class, “Does your graph support what the AI is telling you? Show me the evidence.”"
+  ],
+  "headings": [
+    {
+      "heading": "Cycle 1",
+      "recall": "Students tracked results in their journals."
+    },
+    {
+      "heading": "Student voice",
+      "recall": "Link goal setting, homework and participation."
+    },
+    {
+      "heading": "Current priority",
+      "recall": "Use evidence to test an AI claim."
+    }
+  ],
+  "searchAliases": [
+    "SSE history",
+    "school improvement plans",
+    "2012 2016 2018 2019 2020 2021 2022 2023 2024 2025 2026 2027",
+    "St Caimins timeline",
+    "Managing Myself",
+    "SIP history",
+    "student voice"
+  ],
+  "sourceLabel": "St Caimin’s · Dated reports and improvement plans",
+  "sourceHref": "https://www.saintcaimins.ie/sse",
+  "glossary": {
+    "SIP": "School Improvement Plan",
+    "SSE": "School self-evaluation",
+    "AACs": "Additional Assessment Components"
+  }
+}

@@ -656,7 +656,7 @@
       "title": "Guidance on Artificial Intelligence in Schools, Version 2",
       "issuer": "Department of Education and Youth",
       "date": "2026-12-10",
-      "url": "https://assets.gov.ie/static/documents/0dd0e42d/Guidance_on_Artificial_Intelligence_in_Schools_Version_2.pdf",
+      "url": "https://assets.gov.ie/static/documents/639047e3/Final_2nd_Edition_Guidance_on_Artificial_Intelligence_in_Schools_2_2.pdf",
       "passages": [
         {
           "page": 3,
@@ -672,6 +672,16 @@
           "page": 19,
           "label": "Inclusion, oversight and assessment · printed pp. 34–35",
           "phrase": "Remain the final decision maker"
+        },
+        {
+          "page": 8,
+          "label": "Task performance and learning · printed p. 13",
+          "phrase": "improvements in task performance"
+        },
+        {
+          "page": 12,
+          "label": "Purpose, planning, policies and practice · printed p. 21",
+          "phrase": "4P Approach"
         }
       ],
       "localPath": null
@@ -1076,7 +1086,8 @@
         {
           "page": 3,
           "label": "What was the homework target for 2022–2023?",
-          "phrase": ""
+          "phrase": "",
+          "note": "The school lists this under 2022–23. The report is dated 2021–22 and sets a target for the following year."
         },
         {
           "page": 3,
@@ -1086,7 +1097,7 @@
       ],
       "localPath": "./reading/SIP-2021-2022.pdf",
       "shelfLabel": "Improvement plan 2021–2022",
-      "focus": "Student feedback and homework"
+      "focus": "Student feedback and the 2022–23 homework target"
     },
     "sse-2024": {
       "issuer": "St Caimin’s Community School",
@@ -1095,8 +1106,9 @@
       "passages": [
         {
           "page": 2,
-          "label": "What did students report?",
-          "phrase": ""
+          "label": "What did the 2023–24 student surveys and focus groups tell the school?",
+          "phrase": "",
+          "note": "Page 2 also records the school’s wellbeing work in 2022–23."
         },
         {
           "page": 3,
@@ -1757,7 +1769,11 @@
     },
     "digital-ai-current": {
       "ai-schools-v2": [
-        0
+        0,
+        1,
+        3,
+        4,
+        2
       ]
     },
     "ai-approach": {
@@ -2108,6 +2124,43 @@
         1,
         2,
         3
+      ]
+    },
+    "sip-2026": {
+      "caimins-sse": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "ai-schools-v2": [
+        1,
+        2
+      ],
+      "sse-2021": [
+        2
+      ],
+      "sse-2024": [
+        0
+      ]
+    },
+    "sip-evolution": {
+      "sse-cycle": [
+        2
+      ],
+      "sse-2021": [
+        2
+      ],
+      "sse-2024": [
+        0
+      ],
+      "sse-2025": [
+        1
+      ],
+      "caimins-sse": [
+        0,
+        1,
+        2
       ]
     }
   },
