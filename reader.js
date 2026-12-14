@@ -191,6 +191,7 @@
     const highlighted = d.url.includes("/reading/") || /highlight/i.test(d.url);
     links.replaceChildren(link(d.report ? "Read the report ↗" : highlighted ? "Highlighted PDF ↗" : /\.pdf/i.test(d.url) ? "Open PDF ↗" : "Open source ↗",d.url));
     if (d.original && key(d.original)!==key(d.url)) links.append(link("Original ↗",d.original));
+    if (isPack(d)) links.prepend(link("Highlight slides ↗","./continuum-slides/"));
     find("#qr-scroll").scrollTop = 0;
   }
   prev.onclick = () => render(index-1, level);
@@ -213,6 +214,9 @@
   });
   window.addEventListener("hashchange", () => { if (dialog.open) dialog.close(); });
 
+  function isPack(doc) {
+    return doc && (doc.id === "pack" || /continuum-resource-pack|cos-pp-resource-pack|continuum-of-support-for-post-primary-schools-resource-pac/i.test(doc.url));
+  }
   function controls(id, container, inline = false) {
     const row = node("div","",inline ? "qr-buttons qr-inline" : "qr-buttons");
     row.setAttribute("role","group");
@@ -235,6 +239,11 @@
       };
       row.append(btn);
     });
+    if (isPack(docs.get(id))) {
+      const deck = link("Slides ↗","./continuum-slides/");
+      deck.title = "Full-screen highlights with full context";
+      row.append(deck);
+    }
     return row;
   }
 
