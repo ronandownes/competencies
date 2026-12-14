@@ -1632,6 +1632,37 @@ questions:
   - Tell the class why the choice is there. “Some of you wanted the reminder about the middle term. Others wanted more room to work. Try the layout that helps you explain all four products.” Invite them to review the change after using it.
   - heading: What did the feedback add?
   - A correct expansion can show that a student understands the distributive law. It cannot tell you whether the layout helped or frustrated them. You need their perspective for that. Compare what they tell you with what you see when they organise a fresh solution independently.
+  why-teach-maths:
+  - heading: "What is it about Maths that still interests you?"
+  - "My interest in mathematical modelling is very much part of it. I enjoy taking a situation, deciding what matters and finding a way to express the relationships mathematically. As a teacher, I get to see somebody else make that connection, often by a route I hadn’t anticipated."
+  - heading: "Where is the algebra in the two solutions?"
+  - "Let x be the price of one notebook in euro. The first student sees three lots of x plus two. Dividing the total by three gives seven euro for a pack, leaving five for the notebook. The second sees three notebooks and six euro worth of pens. That leaves fifteen euro for three notebooks."
+  - "I’d write 3(x + 2) = 21 beside 3x + 6 = 21. Then I’d ask, “Where can you see the three pens in each equation?” Their explanations give meaning to the distributive law. If I buy four identical packs instead, which numbers in each equation must change and why?"
+  - heading: "How does that develop mathematical proficiency?"
+  - "The Junior Cycle Mathematics specification connects conceptual understanding, procedural fluency, strategic competence, adaptive reasoning and productive disposition. A student who can recognise their own reasoning in the equation has a concrete reason to believe they can make sense of algebra. That is the aspect of productive disposition I want to develop."
+  - heading: "What does the research support?"
+  - "Rittle-Johnson and Star (2007) randomly assigned 70 seventh-grade students to compare equation-solving methods or consider the same methods one at a time. The comparison group made greater gains in procedural knowledge and flexibility. Gains in conceptual knowledge were similar. That is why I ask students to explain what each step means as well as which method they prefer."
+  why-teach-science:
+  - heading: "What did engineering add to your teaching?"
+  - "I taught Science before I went into telecommunications. Working on radio networks gave me a practical appreciation of how much depends on asking the right question. I can bring that experience back to a class through something as familiar as the signal on a device."
+  - heading: "How would you turn that question into a fair test?"
+  - "I’d ask pairs to improve my first comparison. Distance and the presence of a wall both changed. A more precise question is, “At a fixed distance, what happens to the measured signal strength when we put this particular screen between the transmitter and the receiver?”"
+  - "Keep the same access point, frequency band, receiving device, positions and orientation. Alternate readings with and without the screen. Record signal strength in decibels relative to one milliwatt, written dBm, if the equipment allows. With a class new to this unit, I’d model how to read the scale first. A reading of minus 50 dBm is stronger than minus 60 dBm."
+  - heading: "What would count as convincing evidence?"
+  - "Compare the change with the variation in repeated readings. If the results fluctuate too much to draw a conclusion, I’d ask what we could improve. Reflections can affect the signal indoors. A result for one screen in one set-up cannot establish what caused the original difference between rooms."
+  - heading: "Why teach this explicitly?"
+  - "In Junior Cycle Science, Nature of Science outcomes 2, 3 and 4 connect a testable hypothesis with the design of an investigation and a justified conclusion. I’d listen for a student explaining which comparison would distinguish the two explanations."
+  - "Schwichow and colleagues (2016) reviewed 72 intervention studies on teaching control of variables. Their findings support giving students instruction and practice in this skill. I’d model the weakness in one comparison, then ask students to identify and correct a different one independently."
+  good-teacher:
+  - heading: "What would students notice about those qualities?"
+  - "I take an interest in what helps each student to learn. If a student can explain a problem orally but has left the written answer blank, I need to find out what got in the way. I might ask them to talk me through the first step, then decide with them what support would help them record their reasoning."
+  - heading: "How do you reconcile care with high expectations?"
+  - "The Teaching Council’s Code of Professional Conduct for Teachers identifies respect, care, integrity and trust. Standards 1.1 and 1.5 concern fairness and relationships. Standard 4.3 asks teachers to set and communicate clear, challenging and achievable expectations. Standard 5.1 makes the review of my own practice a professional responsibility."
+  - "In Second Year, students used a worked solution guide and discussed the method with a partner. The new attempt was individual. That distinction matters. I could see which steps they could now take without the guide and where they still needed my help."
+  - heading: "How does that fit the quality framework?"
+  - "Looking at Our School 2022 places subject knowledge, pedagogy, classroom management, assessment and responsiveness to individual needs together under teachers’ individual practice. I’d bring two anonymised attempts to a subject department discussion and ask a colleague how they would interpret a recurring error."
+  - heading: "What is the evidence for the importance of relationships?"
+  - "Roorda and colleagues (2017) reviewed 189 studies. In both primary and secondary education, student engagement partly accounted for the association between the quality of teacher–student relationships and achievement. The finding is an association. In my classroom, I’d look for a student asking for help, attempting a difficult question again and using feedback independently."
   tell-us-about-yourself:
   - heading: Which part of your story belongs in the opening?
   - Begin where you are now. An experienced Maths and Science teacher who has taught across levels and worked in learning support. Your route through telecommunications engineering and back to the classroom in 2017 is distinctive. One sentence about it is enough to open the door to a follow-up.

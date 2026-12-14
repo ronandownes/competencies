@@ -1,0 +1,50 @@
+{
+  "cue": "Teacher Qualities",
+  "cardTitle": "Teacher Qualities",
+  "question": "What personal and professional qualities make a good teacher?",
+  "domain": "Ethos and School Community",
+  "created_at": "2026-12-14",
+  "headingPrompts": true,
+  "answer": [
+    "I’d put attentiveness very high on the list. You need to know your subject well enough to recognise the thinking behind a mistake and know the student well enough to judge how to respond.",
+    "I’d add warmth, fairness and consistency. I want students to trust me enough to tell me where they’re struggling and to know that I still have high expectations of them.",
+    "After a Second Year Maths test, I went through each script and set individual follow-up questions on the steps each student had found difficult. For the reassessment, I changed the numbers and kept the mathematical demand the same.",
+    "A good teacher also needs professional humility. When I put the two attempts side by side, I’m asking two questions. What can this student now do independently? What do I need to teach differently?"
+  ],
+  "headings": [
+    {
+      "heading": "Attentiveness",
+      "recall": "Know the subject and the individual student."
+    },
+    {
+      "heading": "Relationships",
+      "recall": "Earn trust through warmth, fairness and consistency."
+    },
+    {
+      "heading": "Expectations",
+      "recall": "Personalise the support and retain the mathematical challenge."
+    },
+    {
+      "heading": "Reflection",
+      "recall": "Use the second attempt to judge what to teach differently."
+    }
+  ],
+  "searchAliases": [
+    "What traits does a good teacher have to have?",
+    "What traits does a good teacher need?",
+    "What makes a good teacher?",
+    "What makes an effective teacher?",
+    "teacher qualities",
+    "attributes of a good teacher",
+    "characteristics of a good teacher",
+    "professional values",
+    "Roorda",
+    "What qualities does a good teacher need?"
+  ],
+  "sourceLabel": "Teaching Council · Code of Professional Conduct · Values and standards",
+  "sourceHref": "https://www.teachingcouncil.ie/assets/uploads/2023/09/code-of-professional-conduct-for-teachers1.pdf#page=8",
+  "studyHref": "https://oide.ie/wp-content/uploads/2023/10/Looking-at-Our-School-2022-A-Quality-Framework-for-Post-Primary-Schools.pdf#page=30",
+  "resourceLabel": "Roorda et al. (2017) · Relationships and engagement",
+  "resourceHref": "https://doi.org/10.17105/SPR-2017-0035.V46-3",
+  "showSourcesInPractice": true
+}

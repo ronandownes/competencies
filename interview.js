@@ -24,13 +24,17 @@ function questionIndex(q) {
   return num;
 }
 const schoolSet = [
-  "tell-us-about-yourself","teaching-evolution","why-st-caimins","living-school-ethos","teaching-philosophy","school-community","recent-science-maths","abstract-maths","maths-difficulties","science-difficulties","planning-learning","planning-science","atom-model-star","scientific-literacy","scientific-literacy-star","physics-investigation","active-learning","lab-safety",
+  "tell-us-about-yourself","why-teach-maths","why-teach-science","good-teacher","teaching-evolution","why-st-caimins","living-school-ethos","teaching-philosophy","school-community","recent-science-maths","abstract-maths","maths-difficulties","science-difficulties","planning-learning","planning-science","atom-model-star","scientific-literacy","scientific-literacy-star","physics-investigation","active-learning","lab-safety",
   "differentiation","aen","sen-policy","continuum","support-for-all","school-support-for-some","school-support-plus","complex-needs","adhd-support","adhd","working-in-a-special-class","formative","formative-star","feedback","reassessment","parent-teacher-meeting",
   "assessment-recognise-maths-potential","sse-numeracy","sse-reading","digital-tools","digital-tools-star","digital-responsibilities",
   "relate","relate-star","names-star","entry-routine","challenging","code-values","code-expectations","code-homework","code-recognition","code-disruption",
   "safeguarding","disclosure","bi-cinealta","sip-evolution","ai-plan","digital-ai-classroom","digital-ai-current","contribution-school","whole-school-guidance","effectiveness"
 ];
 const relatedQuestions = {
+  "tell-us-about-yourself":["why-teach-maths","why-teach-science","good-teacher"],
+  "why-teach-maths":["why-teach-science","abstract-maths","maths-difficulties","teaching-philosophy"],
+  "why-teach-science":["why-teach-maths","scientific-literacy","scientific-literacy-star","recent-science-maths"],
+  "good-teacher":["reassessment","professional-conduct","relate","effectiveness"],
   "pedagogy":["abstract-maths","visualiser-teaching"],
   "maths-difficulties":["abstract-maths","science-difficulties","planning-learning"],
   "science-difficulties":["maths-difficulties","scientific-literacy","planning-science"],

@@ -1,0 +1,47 @@
+{
+  "cue": "Why Teach Science?",
+  "cardTitle": "Why Teach Science?",
+  "question": "Why did you want to become a Science teacher?",
+  "domain": "Ethos and School Community",
+  "created_at": "2026-12-14",
+  "headingPrompts": true,
+  "answer": [
+    "I wanted to teach Science because I enjoy finding out how things work. I wanted young people to have the confidence to challenge an explanation, including mine, and the skills to put it to the test.",
+    "My years in telecommunications engineering gave me some good questions to bring back to the classroom. Suppose I tell a class, “The Wi-Fi signal is weaker in the next room because there’s a wall in the way.”",
+    "I’d be delighted if a student said, “How do you know it’s the wall? You’ve moved further away from the router as well.” Now we have an investigation. How could we test the effect of a barrier while keeping the distance the same?",
+    "That’s what I find so rewarding about teaching Science. A student can question a claim, design a fair test and make up their own mind on the evidence."
+  ],
+  "headings": [
+    {
+      "heading": "Curiosity",
+      "recall": "Give students the confidence and skill to test an explanation."
+    },
+    {
+      "heading": "Engineering",
+      "recall": "Bring a question about radio signals into the classroom."
+    },
+    {
+      "heading": "Fair test",
+      "recall": "The barrier and the distance both changed."
+    },
+    {
+      "heading": "Scientific literacy",
+      "recall": "What conclusion can the student defend?"
+    }
+  ],
+  "searchAliases": [
+    "Why did you become a science teacher?",
+    "Why science?",
+    "Why teach physics?",
+    "motivation for teaching science",
+    "Nature of Science",
+    "scientific literacy",
+    "control of variables",
+    "Schwichow"
+  ],
+  "sourceLabel": "NCCA · Junior Cycle Science · Nature of Science 2–4",
+  "sourceHref": "https://www.curriculumonline.ie/junior-cycle/junior-cycle-subjects/science/expectations-for-students-learning-outcomes/",
+  "resourceLabel": "Schwichow et al. (2016) · Teaching control of variables",
+  "resourceHref": "https://www.sciencedirect.com/science/article/pii/S0273229715000581",
+  "showSourcesInPractice": true
+}

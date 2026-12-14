@@ -1,0 +1,46 @@
+{
+  "cue": "Why Teach Maths?",
+  "cardTitle": "Why Teach Maths?",
+  "question": "Why did you become a Maths teacher?",
+  "domain": "Ethos and School Community",
+  "created_at": "2026-12-14",
+  "headingPrompts": true,
+  "answer": [
+    "I became a Maths teacher because I wanted young people to experience the satisfaction I get from working out why something is true. I’m particularly interested in the student who has already decided, “I can’t do algebra.”",
+    "Suppose three identical packs cost €21 altogether. Each contains a notebook and a €2 pen. One student might divide by three first. Another might say, “Take off the six euro for the pens and divide what’s left by three.”",
+    "What I love about teaching Maths is being able to say to that student, “You’ve just solved a linear equation. Let’s write it down the way you thought it through.”",
+    "That’s the kind of confidence I want them to develop. They can explain their own method, see why somebody else’s works and decide for themselves which one to use."
+  ],
+  "headings": [
+    {
+      "heading": "Motivation",
+      "recall": "Share the pleasure of reasoning with a student who doubts their ability."
+    },
+    {
+      "heading": "Two methods",
+      "recall": "Find the price of one pack or remove the cost of all three pens."
+    },
+    {
+      "heading": "Algebra",
+      "recall": "Use symbols to record the student’s own reasoning."
+    },
+    {
+      "heading": "Independence",
+      "recall": "Ask the student to justify a choice of method."
+    }
+  ],
+  "searchAliases": [
+    "Why did you want to become a maths teacher?",
+    "Why mathematics?",
+    "Why teach mathematics?",
+    "motivation for teaching maths",
+    "mathematical proficiency",
+    "productive disposition",
+    "Rittle-Johnson and Star"
+  ],
+  "sourceLabel": "NCCA · Junior Cycle Mathematics · Aim",
+  "sourceHref": "https://www.curriculumonline.ie/junior-cycle/junior-cycle-subjects/mathematics/aim/",
+  "resourceLabel": "Rittle-Johnson & Star (2007) · Comparing solution methods",
+  "resourceHref": "https://doi.org/10.1037/0022-0663.99.3.561",
+  "showSourcesInPractice": true
+}

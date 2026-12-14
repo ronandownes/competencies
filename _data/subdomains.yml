@@ -27,6 +27,14 @@
         "cards": [
           "school-community"
         ]
+      },
+      {
+        "title": "Why Teaching?",
+        "cards": [
+          "why-teach-maths",
+          "why-teach-science",
+          "good-teacher"
+        ]
       }
     ]
   },
