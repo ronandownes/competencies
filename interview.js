@@ -27,9 +27,16 @@ const schoolSet = [
   "tell-us-about-yourself","teaching-evolution","why-st-caimins","living-school-ethos","teaching-philosophy","school-community","recent-science-maths","scientific-literacy","physics-investigation","active-learning","lab-safety",
   "differentiation","aen","sen-policy","continuum","support-for-all","school-support-for-some","school-support-plus","complex-needs","adhd-support","adhd","working-in-a-special-class","formative","formative-star",
   "assessment-recognise-maths-potential","sse-numeracy","sse-reading","digital-responsibilities",
-  "entry-routine","safeguarding","disclosure","bi-cinealta","sip-evolution","ai-plan","digital-ai-current","contribution-school","whole-school-guidance","effectiveness"
+  "entry-routine","code-values","code-expectations","code-homework","code-recognition","code-disruption",
+  "safeguarding","disclosure","bi-cinealta","sip-evolution","ai-plan","digital-ai-current","contribution-school","whole-school-guidance","effectiveness"
 ];
 const relatedQuestions = {
+  "cob":["code-values","code-expectations","code-homework","code-recognition","code-disruption"],
+  "code-values":["cob","living-school-ethos"],
+  "code-expectations":["entry-routine","names","lab-safety"],
+  "code-homework":["homework","code-disruption"],
+  "code-recognition":["positive","code-values"],
+  "code-disruption":["low","challenging","persistent-disruption"],
   "assessment-recognise-maths-potential":["exceptionally-able","assessment-cat4-iq","assessment-confidence"],
   "assessment-numeracy-interpret":["assessment-confidence","sse-numeracy","assessment-reading-in-maths"],
   "assessment-confidence":["cat4","assessment-cat4-percentile","assessment-numeracy-interpret"],

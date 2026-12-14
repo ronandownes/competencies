@@ -516,8 +516,8 @@
   },
   {
     "slug": "classroom",
-    "label": "Classroom",
-    "key": "Classroom Management and Relationships",
+    "label": "Relationships and Behaviour",
+    "key": "Relationships and Behaviour",
     "topics": [
       {
         "title": "Entry Routines",
@@ -538,9 +538,24 @@
         ]
       },
       {
+        "title": "Code of Behaviour",
+        "cards": [
+          "cob"
+        ]
+      },
+      {
+        "title": "St Caimin’s Code of Behaviour",
+        "cards": [
+          "code-values",
+          "code-expectations",
+          "code-homework",
+          "code-recognition",
+          "code-disruption"
+        ]
+      },
+      {
         "title": "Expectations and Behaviour",
         "cards": [
-          "cob",
           "behaviours",
           "reasons"
         ]

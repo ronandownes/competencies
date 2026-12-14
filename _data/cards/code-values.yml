@@ -1,0 +1,37 @@
+{
+  "cue": "Code Values",
+  "question": "Which values underpin the code?",
+  "domain": "Relationships and Behaviour",
+  "created_at": "2026-12-14",
+  "searchAliases": [
+    "Classroom management",
+    "St Caimin’s Code of Behaviour",
+    "Relationships and Behaviour"
+  ],
+  "answer": [
+    "For me, the starting point is community. In the Christian tradition of St Caimin’s, every person is valued equally. Students should feel cared for and safe, and experience tolerance, fairness and respect.",
+    "You see those values in how we handle a wrong answer in Maths. If someone laughs, I stop it. I give the student time to explain their thinking and ask the class, “Which part of that method can we build on?”"
+  ],
+  "headings": [
+    {
+      "heading": "Community",
+      "recall": "Everyone belongs and has equal worth."
+    },
+    {
+      "heading": "Respect",
+      "recall": "Protect the student’s dignity when they take a risk."
+    },
+    {
+      "heading": "Learning",
+      "recall": "Invite the class to build on the reasoning."
+    }
+  ],
+  "longAnswer": [
+    {
+      "heading": "How does that shape a correction?",
+      "paragraphs": [
+        "I name the behaviour and explain its effect. I speak to the student privately where possible and make sure they have a way back into the lesson."
+      ]
+    }
+  ]
+}

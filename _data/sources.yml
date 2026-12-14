@@ -473,13 +473,63 @@
     "caimins-code": {
       "title": "Code of Behaviour",
       "issuer": "St Caimin’s Community School",
-      "date": null,
+      "date": "2020-08-21",
       "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_f7f91241024a4f68aae220a822745b2a.pdf",
       "passages": [
         {
           "page": 3,
           "label": "Mission statement · Equality, care and respect",
-          "phrase": "Every person is valued equally"
+          "phrase": "Every person is valued equally",
+          "shortcut": "Code of Behaviour · p. 3"
+        },
+        {
+          "page": 7,
+          "label": "Standards of Behaviour",
+          "phrase": "Good Manners and Respect",
+          "shortcut": "Code of Behaviour · p. 7"
+        },
+        {
+          "page": 9,
+          "label": "School work and Homework",
+          "phrase": "record all homework",
+          "shortcut": "Code of Behaviour · p. 9"
+        },
+        {
+          "page": 12,
+          "label": "Acknowledging positive behaviour",
+          "phrase": "Verbal praise",
+          "shortcut": "Code of Behaviour · p. 12"
+        },
+        {
+          "page": 15,
+          "label": "Level 2 · Disrupting the learning environment",
+          "phrase": "Shouting in class",
+          "shortcut": "Code of Behaviour · p. 15"
+        },
+        {
+          "page": 20,
+          "label": "Disciplinary procedures and referral",
+          "phrase": "online incident referral system"
+        },
+        {
+          "page": 27,
+          "label": "Appendix 2 · Actions and consequences",
+          "phrase": "Referral to year head"
+        },
+        {
+          "page": 8,
+          "label": "Punctuality",
+          "phrase": "punctual in arriving at school"
+        },
+        {
+          "page": 19,
+          "label": "Detention and interventions",
+          "phrase": "Detention is a sanction"
+        },
+        {
+          "page": 14,
+          "label": "Level 1 · Readiness for learning",
+          "phrase": "No Homework"
         }
       ],
       "localPath": "./reading/Community-Behaviour.pdf",
@@ -1368,6 +1418,14 @@
       "url": "https://assets.gov.ie/static/documents/e013d269/Circular_School_Self_Evaluation_SSE_The_Next_Phase_0084_2026.pdf",
       "localPath": null,
       "passages": []
+    },
+    "newb-code": {
+      "title": "Developing a Code of Behaviour · Guidelines for Schools",
+      "issuer": "NEWB",
+      "date": "2008",
+      "url": "https://www.tusla.ie/uploads/content/guidelines_school_codes_eng.pdf",
+      "passages": [],
+      "localPath": null
     }
   },
   "references": {
@@ -2167,6 +2225,51 @@
         1,
         2
       ]
+    },
+    "cob": {
+      "caimins-code": [
+        0,
+        6
+      ]
+    },
+    "code-values": {
+      "caimins-code": [
+        0
+      ],
+      "newb-code": []
+    },
+    "code-expectations": {
+      "caimins-code": [
+        1,
+        7
+      ],
+      "newb-code": []
+    },
+    "code-homework": {
+      "caimins-code": [
+        2
+      ],
+      "caimins-homework": [
+        0,
+        1
+      ],
+      "newb-code": []
+    },
+    "code-recognition": {
+      "caimins-code": [
+        3
+      ],
+      "newb-code": []
+    },
+    "code-disruption": {
+      "caimins-code": [
+        4,
+        5,
+        6,
+        8,
+        9
+      ],
+      "newb-code": []
     }
   },
   "sse": [

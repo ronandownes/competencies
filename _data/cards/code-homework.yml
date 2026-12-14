@@ -1,0 +1,38 @@
+{
+  "cue": "Homework Journal",
+  "question": "Where is homework covered?",
+  "domain": "Relationships and Behaviour",
+  "created_at": "2026-12-14",
+  "searchAliases": [
+    "Classroom management",
+    "St Caimin’s Code of Behaviour",
+    "Relationships and Behaviour"
+  ],
+  "answer": [
+    "It’s on page 9 of St Caimin’s Code of Behaviour, under School work and Homework. There’s also a separate Homework Policy.",
+    "Students record all homework in their journal, including study and oral work. They show it at home each evening and a parent signs it at least weekly. Work is due on time. If there’s a valid reason for a delay, the school expects a note from a parent.",
+    "Before the class leaves, I check that they’ve recorded exactly what to do. For revision, I might ask them to explain why a graph levels off."
+  ],
+  "headings": [
+    {
+      "heading": "Location",
+      "recall": "Page 9 and the separate Homework Policy."
+    },
+    {
+      "heading": "Journal",
+      "recall": "Record written and non-written work. Show it nightly and have it signed at least weekly."
+    },
+    {
+      "heading": "Clarity",
+      "recall": "Give students a specific revision task and check that they understand it."
+    }
+  ],
+  "longAnswer": [
+    {
+      "heading": "What if a student misses class for a school activity?",
+      "paragraphs": [
+        "The student is expected to find out what was set and make every effort to complete it. I make the task and resources available digitally and check in when they return."
+      ]
+    }
+  ]
+}

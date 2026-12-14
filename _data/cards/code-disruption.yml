@@ -1,0 +1,39 @@
+{
+  "cue": "Disrupted Learning",
+  "question": "What happens when learning is disrupted?",
+  "domain": "Relationships and Behaviour",
+  "created_at": "2026-12-14",
+  "searchAliases": [
+    "Classroom management",
+    "St Caimin’s Code of Behaviour",
+    "Relationships and Behaviour"
+  ],
+  "answer": [
+    "I intervene promptly and calmly so the class can keep learning. If a student shouts over a classmate, I might say, “Let your classmate finish. I’ll come back to you.” Then I make sure I do.",
+    "St Caimin’s lists shouting in class as Level 2. I deal with minor breaches myself. At Level 2, I record the facts and refer the incident to the Year Head using the incident sheet or the online system.",
+    "I speak privately with the student, listen to their account and agree what they’ll do differently. I follow up next lesson and acknowledge improvement."
+  ],
+  "headings": [
+    {
+      "heading": "Restore learning",
+      "recall": "Stop the interruption, return the floor to the speaker and follow through."
+    },
+    {
+      "heading": "Referral",
+      "recall": "Distinguish a minor breach from Level 2. Record the incident and follow the school’s referral procedure."
+    },
+    {
+      "heading": "Follow-up",
+      "recall": "Listen privately, agree an alternative and check back."
+    }
+  ],
+  "longAnswer": [
+    {
+      "heading": "Where is the distinction between Levels 1 and 2?",
+      "paragraphs": [
+        "A missed homework assignment falls under Level 1. A pattern of missed assignments without a written explanation from home falls under Level 2. I check what is getting in the way and record the support I have offered.",
+        "The code places detention with the Year Head, Deputy Principal or Principal. The subject teacher can explain the impact of the behaviour, agree a change and check whether it lasts."
+      ]
+    }
+  ]
+}

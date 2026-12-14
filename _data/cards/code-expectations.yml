@@ -1,0 +1,37 @@
+{
+  "cue": "Student Expectations",
+  "question": "What is expected of students?",
+  "domain": "Relationships and Behaviour",
+  "created_at": "2026-12-14",
+  "searchAliases": [
+    "Classroom management",
+    "St Caimin’s Code of Behaviour",
+    "Relationships and Behaviour"
+  ],
+  "answer": [
+    "St Caimin’s expects students to attend regularly, arrive on time, respect staff and one another, follow instructions and allow everyone to learn. Bullying is unacceptable.",
+    "I teach those expectations explicitly. In a Science practical, for example, I ask each pair to agree who will take the first reading and who will record it. Then they swap. I check that both students can explain the result."
+  ],
+  "headings": [
+    {
+      "heading": "Attendance",
+      "recall": "Attend each day and arrive on time."
+    },
+    {
+      "heading": "Respect",
+      "recall": "Listen to others, follow instructions and let everyone participate."
+    },
+    {
+      "heading": "Participation",
+      "recall": "Give both partners a role and check both can explain the result."
+    }
+  ],
+  "longAnswer": [
+    {
+      "heading": "What if one partner takes over?",
+      "paragraphs": [
+        "I ask the pair whose turn it is and have them switch roles. I return to hear the other student’s explanation. That tells me whether both had a chance to learn."
+      ]
+    }
+  ]
+}

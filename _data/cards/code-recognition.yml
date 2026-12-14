@@ -1,0 +1,37 @@
+{
+  "cue": "Recognition",
+  "question": "How do we acknowledge positive behaviour?",
+  "domain": "Relationships and Behaviour",
+  "created_at": "2026-12-14",
+  "searchAliases": [
+    "Classroom management",
+    "St Caimin’s Code of Behaviour",
+    "Relationships and Behaviour"
+  ],
+  "answer": [
+    "I name what the student did and why it mattered. I might say, “You gave your partner time to work it out. Now you can both explain it.” I know some students prefer a quiet word to public praise.",
+    "At St Caimin’s I can write a positive note in the journal, use a merit sticker or share the good news with the class tutor. Assembly and the school awards give us a chance to recognise effort as well as achievement."
+  ],
+  "headings": [
+    {
+      "heading": "Specific praise",
+      "recall": "Say what the student did and how it helped."
+    },
+    {
+      "heading": "Personal judgement",
+      "recall": "Choose public or private praise to suit the student."
+    },
+    {
+      "heading": "Wider recognition",
+      "recall": "Share progress with home and colleagues. Recognise endeavour at assembly and through awards."
+    }
+  ],
+  "longAnswer": [
+    {
+      "heading": "Whose progress might go unnoticed?",
+      "paragraphs": [
+        "A student who usually waits for reassurance may start a problem independently for the first time. I would mention that particular step privately and look for it again next lesson."
+      ]
+    }
+  ]
+}
