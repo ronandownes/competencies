@@ -157,7 +157,18 @@ function addInterviewTools(panel,q) {
     const activity=document.querySelector('#subjects-panel a[data-activity="'+key+'"]');
     if(activity)links.append(activity.cloneNode(true));
   }
-  for(const id of relatedQuestions[q.id]||[]) if(questionById.has(id)) links.append(questionLink(id));
+  const related=(relatedQuestions[q.id] || []).filter(id=>questionById.has(id));
+  if(related.length){
+    const nav=document.createElement("nav");
+    nav.className="study-links";
+    nav.setAttribute("aria-label","Related questions");
+    nav.append(...related.map(questionLink));
+    const dive=panel.querySelector(".deep-dive-toggle");
+    if(q.answer.length && dive){
+      panel.querySelector(".extra-reading").append(nav);
+      dive.hidden=false;
+    }else links.append(nav);
+  }
   const sources=document.createElement("details");
   const title=document.createElement("summary");
   title.textContent="Sources and highlighted passages";

@@ -117,6 +117,10 @@ body #lookup-bar{padding:7px max(14px,calc((100vw - 1352px)/2))}
 #lookup-bar .lookup-menu .view-switch button{width:auto}
 #study-layout #question-area{display:flex;flex-direction:column;align-items:stretch;gap:3px}
 #study-layout #question-area[hidden]{display:none}
+/* Keep [hidden] for filtering. The menu and Read & next use the full filtered list. */
+#study-layout .reading-question > :not(#question-area),
+.reading-question #question-area > .domain-heading,
+.reading-question #question-area > .card:has(> .question-toggle[aria-expanded=false]){display:none}
 #question-area .card .question-toggle{min-height:38px;display:grid;grid-template-columns:minmax(180px,26%) minmax(0,1fr) auto;gap:12px;padding:6px 12px}
 #question-area .question-toggle[aria-expanded=true]{grid-template-columns:minmax(0,1fr) auto}
 #question-area .question-toggle[aria-expanded=true] .row-question{display:none}

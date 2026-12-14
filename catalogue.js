@@ -1,6 +1,7 @@
 "use strict";
 
 const area = document.getElementById("question-area");
+const reader = area.closest("main");
 const search = document.getElementById("practice-search");
 const alphabet = document.getElementById("alphabet");
 const domains = document.getElementById("domain-picker");
@@ -89,6 +90,11 @@ function restoreCardPosition() {
 function revealAnswer(card) {
   requestAnimationFrame(() => {
     if (openCardPosition?.card !== card) return;
+    // Keep the domain menu (including the phone picker) above the answer.
+    if (reader.classList.contains("reading-question")) {
+      window.scrollTo({top: 0, behavior: "instant"});
+      return;
+    }
     document.documentElement.style.setProperty("--lookup-offset", (header.offsetHeight + 6) + "px");
     card.scrollIntoView({block: "start", behavior: "instant"});
   });
@@ -104,7 +110,7 @@ function prepareOpenCard(entry) {
 
   const focused = card.contains(document.activeElement) ? document.activeElement : null;
 
-  // Keep the open answer in sequence so the next row is always the following question.
+  // Keep the cards in the same order for the question menu and Read & next.
   const reading = [...card.querySelectorAll(".answer-takeaways,.extra-reading")].filter(node=>!node.closest('[id$="-deep-dive"]')).map(node=>{
     const place=document.createComment("study material");
     node.before(place);
@@ -422,6 +428,7 @@ function showStudyMaterial(domain, entry){
 function updateLocationTrail() {
   const trail = document.getElementById("location-trail");
   const entry = entries.find(({card}) => !card.hidden && card.querySelector('.question-toggle[aria-expanded="true"]'));
+  reader.classList.toggle("reading-question", Boolean(entry && view === "domains" && selectedDomain));
   prepareOpenCard(entry);
   const question = entry?.question;
   syncQuestionMenu(question?.id);
@@ -620,6 +627,8 @@ function selectView(next, destination, topic) {
 }
 
 function applySearch() {
+  // Show matching rows even when the open question is also a match.
+  if (reader.classList.contains("reading-question")) collapseCard();
   // A full reference also works from another domain or a legacy topic link.
   const ref = search.value.trim();
   if (selectedDomain && /^\d+\.\d+$/.test(ref)) {
