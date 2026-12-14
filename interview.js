@@ -230,6 +230,17 @@ function renderQuestionMenu(domain, cards) {
   }
   aside.replaceChildren(heading,select,list);
   if(domain?.slug==="planning"){
+    const row=document.createElement("div");
+    row.className="planning-title";
+    const outcomes=document.createElement("a");
+    outcomes.href="/learning-outcomes/";
+    outcomes.target="_blank";
+    outcomes.rel="noopener";
+    outcomes.textContent="LO";
+    outcomes.title="Learning outcomes · Opens in a new tab";
+    outcomes.setAttribute("aria-label","LO · Learning outcomes (opens in a new tab)");
+    row.append(heading,select,outcomes);
+    aside.prepend(row);
     const plan=questionById.get("sip-2026");
     if(plan){
       const crosslink=questionLink(plan.id);
