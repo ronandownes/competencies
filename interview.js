@@ -303,13 +303,16 @@ function setupRehearsal() {
     else return;
     event.preventDefault();
   });
+  let openedFrom;
   dialog.onclose=()=>{
+    if(dialog.open || openedFrom!==location.hash)return;
     if(location.hash.startsWith("#/rehearsal"))updateLocationTrail();
     if (!openCardPosition) resumeFocus?.focus({preventScroll:true});
   };
   startRehearsal=({domain:name,topic:title,id,school}={})=>{
     if(activePlayback)pauseListening();
     if(questionScreen)closeQuestionScreen();
+    openedFrom=location.hash;
     resumeFocus=document.activeElement;
     const q=questionById.get(id);
     domain.value=school?"school":q?.domain||name||"";
@@ -390,4 +393,3 @@ function reviewNext(q) {
   if(questions.some(item=>!reviewed[item.id]))jumpToUnread();
   else window.scrollTo(0,0);
 }
-

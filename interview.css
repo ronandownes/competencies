@@ -156,4 +156,3 @@ body #lookup-bar{padding:7px max(14px,calc((100vw - 1352px)/2))}
   #lookup-bar #lookup-tools{order:4}
 }
 @media print{.review-actions,#resume-reading,.answer-map,.row-question{display:none!important}}
-

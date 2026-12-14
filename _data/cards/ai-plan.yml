@@ -1,12 +1,12 @@
 {
   "cue": "AI",
   "cardTitle": "St Caimin’s · AI and school improvement",
-  "question": "How would you contribute to the AI priorities in St Caimin’s School Improvement Plan 2026–2027?",
+  "question": "How could you help the Science and Mathematics departments at St Caimin’s trial and evaluate AI?",
   "domain": "Community and Wider School Contribution",
   "created_at": "2026-12-14",
   "headingPrompts": true,
   "answer": [
-    "I’d welcome the opportunity to help the Science and Mathematics departments trial and evaluate the use of AI, as outlined in your School Improvement Plan.",
+    "I’d offer to try one Science investigation with colleagues and agree beforehand what evidence of learning we’d look for.",
     "I use AI to develop interactive resources, adjust the readability of tasks and prepare targeted reassessments. I check the content myself and retain the same learning intention.",
     "In Science, I’d ask students to test an AI-generated claim that doubling the length of a pendulum doubles its period. They’d use their own measurements to challenge the claim and justify their conclusion.",
     "I’d make clear from the outset what assistance students may use, what they must acknowledge and which work must be their own.",
@@ -14,8 +14,8 @@
   ],
   "headings": [
     {
-      "heading": "School priority",
-      "recall": "Each subject department trials an approach involving AI."
+      "heading": "Agree a trial",
+      "recall": "Choose a shared task and agree what to look for."
     },
     {
       "heading": "Current practice",
@@ -36,27 +36,27 @@
   ],
   "documentSummary": [
     {
-      "heading": "1 · Teaching and learning",
+      "heading": "Possible action · Teaching and learning",
       "points": [
-        "Each subject department trials at least one teaching or learning approach involving AI."
+        "Trial one teaching or learning approach involving AI in each participating department."
       ]
     },
     {
-      "heading": "2 · Academic integrity",
+      "heading": "Possible action · Academic integrity",
       "points": [
-        "Teachers clarify appropriate and inappropriate uses of AI in homework, coursework and projects."
+        "Clarify what assistance is permitted in homework, coursework and projects."
       ]
     },
     {
-      "heading": "3 · AI literacy",
+      "heading": "Possible action · AI literacy",
       "points": [
-        "All students take part in a lesson on responsible AI use, bias and academic honesty."
+        "Teach a lesson on responsible AI use, bias and academic honesty."
       ]
     },
     {
-      "heading": "4 · Collaborative practice",
+      "heading": "Possible action · Collaborative practice",
       "points": [
-        "Teachers share examples of effective AI practice within departments and across the school."
+        "Share examples of effective practice within departments and across the school."
       ]
     }
   ],
@@ -99,8 +99,8 @@
     "evaluate a fresh claim unaided"
   ],
   "recallPrompt": "What would I trial, what would students do independently and what evidence would I share?",
-  "sourceLabel": "St Caimin’s Community School, Shannon · School Improvement Plan 2026–2027 · pp. 4–6 (PDF)",
-  "sourceHref": "https://www.saintcaimins.ie/_files/ugd/7faa15_5a68a7bf06b6452c878e255285859e5a.pdf#page=4",
+  "sourceLabel": "St Caimin’s · School Improvement Plan 2026–2027",
+  "sourceHref": "https://www.saintcaimins.ie/_files/ugd/7faa15_5a68a7bf06b6452c878e255285859e5a.pdf",
   "resourceLabel": "St Caimin’s · School self-evaluation reports",
   "resourceHref": "https://www.saintcaimins.ie/sse"
 }
