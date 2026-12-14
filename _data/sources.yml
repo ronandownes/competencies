@@ -322,6 +322,18 @@
           "page": 17,
           "label": "Digital literacy and critical thinking · printed p. 33",
           "phrase": "respectful online communication"
+        },
+        {
+          "page": 16,
+          "label": "Spatial awareness, data and patterns · printed pp. 30–31",
+          "phrase": "Have spatial awareness and to understand patterns and sequences.",
+          "note": "A student can show the boundary and the enclosed area on the same sketch."
+        },
+        {
+          "page": 17,
+          "label": "Post-primary numeracy · printed p. 32",
+          "phrase": "gathering, interpreting, critiquing and representing data",
+          "note": "Ask students to organise measurements and use them to justify a decision."
         }
       ],
       "localPath": null
@@ -351,6 +363,17 @@
           "page": 18,
           "label": "AF.3 · Algebra and functions",
           "phrase": "generate equivalent expressions"
+        },
+        {
+          "page": 14,
+          "label": "U.4 and U.13 · Representation and communication",
+          "phrase": "represent a mathematical situation",
+          "note": "Move between the sketch, table and spoken explanation."
+        },
+        {
+          "page": 18,
+          "label": "AF.1(a) · Tables and graphs",
+          "phrase": "represent these patterns and relationships in tables and graphs"
         }
       ],
       "localPath": null
@@ -1711,7 +1734,14 @@
       "issuer": "Department of Education and Youth",
       "url": "https://assets.gov.ie/static/documents/e013d269/Circular_School_Self_Evaluation_SSE_The_Next_Phase_0084_2026.pdf",
       "localPath": null,
-      "passages": []
+      "passages": [
+        {
+          "page": 7,
+          "label": "Section 6 · Monitoring progress",
+          "phrase": "the targets and actions agreed",
+          "note": "Agree the evidence, review progress and record what changes next."
+        }
+      ]
     },
     "newb-code": {
       "title": "Developing a Code of Behaviour · Guidelines for Schools",
@@ -2314,9 +2344,13 @@
     },
     "maths-numeracy": {
       "literacy-strategy": [
+        3,
+        4,
         1
       ],
       "jc-maths": [
+        4,
+        5,
         0,
         1,
         2
@@ -2325,13 +2359,20 @@
         0,
         2,
         3
+      ],
+      "sse-circular": [
+        0
       ]
     },
     "numeracy": {
       "literacy-strategy": [
+        4,
+        3,
         1
       ],
       "jc-maths": [
+        4,
+        5,
         1,
         2
       ],
@@ -2339,6 +2380,9 @@
         0,
         2,
         3
+      ],
+      "sse-circular": [
+        0
       ]
     },
     "digital-tools": {

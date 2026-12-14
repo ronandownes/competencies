@@ -4,9 +4,9 @@
   "cue": "Numeracy in Maths · In Depth",
   "kind": "Independent study",
   "guideFor": "maths-numeracy",
-  "question": "How would you take a pattern in the times tables into estimation, problem-solving and algebra?",
+  "question": "How do you set a numeracy target and check that students can use the skill independently?",
   "answer": [
-    "I’d ask students to predict the answer, show why the pattern holds and use it to make a decision about a rectangular garden. There’s an opportunity to generalise as soon as somebody asks, “Does that always work?”"
+    "I set a numeracy target in terms of the evidence of learning I want to see. For example, can students read and explain four out of five entries in an unfamiliar table? I check the starting point, teach the skill explicitly and assess it again in a new context."
   ],
   "searchAliases": [
     "numeracy in depth",
@@ -14,6 +14,119 @@
     "difference of two squares",
     "mental strategies",
     "fencing",
-    "generalisation"
+    "generalisation",
+    "30 numeracy targets",
+    "numeracy targets",
+    "school improvement plan",
+    "SSE",
+    "official numeracy documents",
+    "tables and graphs",
+    "sketching",
+    "numeracy in science"
+  ],
+  "lessonPlan": [
+    {
+      "heading": "30 sample numeracy targets",
+      "jump": "Targets 1–10"
+    },
+    "These are sample classroom targets. Select one after a short baseline task. For each example, the student should meet the stated criterion independently by the end of six weeks, using fresh tasks and their usual access supports. Adjust the deadline and threshold to the starting point. The thresholds are illustrative.",
+    {
+      "heading": "1–5 · Reading and constructing tables"
+    },
+    "1. Find the correct entry and explain what both headings tell you in 4 of 5 questions.",
+    "2. Use the correct pair of values and give the difference with its unit in 4 of 5 comparisons.",
+    "3. For two new investigations, choose headings, include units and pair every reading with the right condition.",
+    "4. Turn an unsorted list into a frequency table and check the total against the original count on 3 occasions.",
+    "5. Choose a suitable bus from a timetable and justify the choice using arrival time and walking time in 3 of 4 journeys.",
+    {
+      "heading": "6–10 · Sketching and spatial reasoning"
+    },
+    "6. Draw and label the known dimensions and mark the unknown in 4 of 5 unfamiliar problems.",
+    "7. Sketch three different rectangles, each with a perimeter of 40 m, and use their areas to test whether they enclose equal space.",
+    "8. Split 3 of 4 L-shaped floor plans into rectangles, work out the missing lengths and find each total area.",
+    "9. Use a scale bar to convert 4 of 5 map distances into actual distances, giving the correct unit.",
+    "10. Match 4 of 5 arrangements of cubes to their plan and front elevation and explain one match.",
+    {
+      "heading": "11–15 · Graphs, change and prediction",
+      "jump": "11–20"
+    },
+    "11. Sketch distance travelled against time for 3 described journeys. Show each stop and identify the fastest stage of each trip.",
+    "12. On two fresh data sets, label both axes with units, choose even scales and plot every point within half a small division.",
+    "13. Read 4 of 5 values from graphs with different scales, accurate to half the smallest marked interval.",
+    "14. Identify the faster change in 3 of 4 examples with unequal time intervals. Justify each choice using change per minute.",
+    "15. In two pairs of bar charts showing the same data, explain how changing the vertical axis affects the apparent difference.",
+    {
+      "heading": "16–20 · Number sense and patterns"
+    },
+    "16. Use rounded numbers to give a sensible estimate and explain the choice of rounding in 4 of 5 problems.",
+    "17. Spot and correct a misplaced decimal point in 4 of 5 answers, using a benchmark to justify the correction.",
+    "18. Match fractions, decimals and percentages for 8 of 10 quantities and place two of them on a number line.",
+    "19. Use a nearby square to calculate 19 × 21, 29 × 31 and 49 × 51 mentally and explain why each product is one less than the square.",
+    "20. For two growing tile patterns, make a table, state a rule and use it to predict the number of tiles in the tenth figure.",
+    {
+      "heading": "21–25 · Measurement and proportional reasoning",
+      "jump": "21–30"
+    },
+    "21. Choose a suitable unit and measuring instrument for 4 of 5 quantities and justify one choice in terms of precision.",
+    "22. Work out the value of one division and read 4 of 5 marked scales correctly, including the unit.",
+    "23. Convert 4 of 5 measurements between units such as mL and L and explain why the numerical value changes.",
+    "24. Adapt all quantities in 3 recipes to a new number of servings, including one change from 4 servings to 6.",
+    "25. Calculate a common unit price and justify the better buy in 4 of 5 comparisons involving different pack sizes.",
+    {
+      "heading": "26–30 · Evidence and decision-making"
+    },
+    "26. Give both the saving and the final price in 4 of 5 offers, then explain which of two discounts saves more in euro.",
+    "27. For two sets of repeat readings with a possible anomaly, calculate the mean and range and justify which reading to check.",
+    "28. For two data sets, enter a formula, check one result by hand and explain what happens when one input changes.",
+    "29. In 3 of 4 cases, judge a claim using two relevant figures and identify one limit of the evidence.",
+    "30. In one Maths task and one Science task, choose a table, sketch or graph without prompting and use it to justify a conclusion.",
+    {
+      "heading": "What would a whole-school target look like?",
+      "jump": "SSE"
+    },
+    "Example only. By the end of the term, increase from 55% to 75% the proportion of first years who can independently construct a results table with appropriate headings, units and correctly paired readings, then draw a conclusion supported by two values.",
+    "Agree the criteria with Science colleagues. Start with a short common task, model one row, compare examples and remove the template. At review, use an equivalent task with fresh data and compare the proportion meeting all four criteria. Identify which step still needs teaching.",
+    "St Caimin’s Cycle 1 review (2012–2016) describes shared approaches to graphing, percentages and estimation. It distinguishes students reporting encouragement to estimate from students answering questions on fractions and percentages correctly. Ask about the current priority before proposing a new measure.",
+    {
+      "heading": "Official documents and the school review",
+      "jump": "Documents",
+      "links": [
+        [
+          "Ireland’s Literacy, Numeracy and Digital Literacy Strategy 2024–2033",
+          "https://oide.ie/wp-content/uploads/2023/09/Irelands-Literacy-Numeracy-and-Digital-Strategy-2024-2033.pdf#page=16"
+        ],
+        [
+          "Implementation Plan to 2028",
+          "https://oide.ie/wp-content/uploads/2023/09/Irelands-Literacy-Numeracy-and-Digital-Literacy-Strategy-2024-2033-Implementation-Plan-to-2028.pdf#page=14"
+        ],
+        [
+          "Junior Cycle Mathematics",
+          "https://curriculumonline.ie/getmedia/6a7f1ff5-9b9e-4d71-8e1f-6d4f932191db/JC_Mathematics_Specification.pdf#page=14"
+        ],
+        [
+          "Junior Cycle Science",
+          "https://curriculumonline.ie/getmedia/f668d804-6283-4d4a-84ab-c71e5b37d198/Specification-for-Junior-Cycle-Science.pdf#page=16"
+        ],
+        [
+          "School self-evaluation",
+          "https://assets.gov.ie/static/documents/e013d269/Circular_School_Self_Evaluation_SSE_The_Next_Phase_0084_2026.pdf#page=7"
+        ],
+        [
+          "St Caimin’s school review",
+          "https://ronandownes.github.io/competencies/reading/SSE-Cycle-1.pdf#page=2"
+        ]
+      ]
+    },
+    "Ireland’s Literacy, Numeracy and Digital Literacy Strategy 2024–2033 · Printed pp. 30–32 · Numeracy, spatial awareness, data, reasoning and decisions across subjects.",
+    "Implementation Plan to 2028 · Action 2.1.10b · Support for teachers in integrating numeracy across the curriculum.",
+    "Junior Cycle Mathematics · U.4 and U.13 · Represent and justify. N.4, GT.2 and AF.1 · Tables, areas and patterns.",
+    "Junior Cycle Science · Nature of Science 4 · Analyse data, recognise patterns, identify anomalies and justify conclusions.",
+    "School self-evaluation · Circular 0084/2026, section 6 · Evidence, agreed targets, actions, monitoring and review.",
+    "St Caimin’s school review · Cycle 1, pp. 2–3 · Historical targets and shared teaching approaches in the school’s own report.",
+    {
+      "heading": "From a sketch to a general rule",
+      "jump": "Garden"
+    },
+    "For the garden problem, ask students to sketch two layouts, construct their own table and identify what changes. Can they use it to predict the next area? The following worked example starts with the number pattern behind the problem."
   ]
 }
