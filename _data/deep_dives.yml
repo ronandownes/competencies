@@ -577,25 +577,36 @@ questions:
   - heading: What informs my approach?
   - Dyspraxia, also called developmental coordination disorder or DCD, can affect how a student learns and carries out coordinated movements. A student can know exactly where a line should go and still struggle to draw it. Start with a piece of work the student can talk you through.
   - Dyspraxia/DCD Ireland’s secondary classroom guide gives you practical options. Blank and colleagues’ international recommendations emphasise working on meaningful activities and participation. My seven checks are a way of applying that thinking in Maths. I use them to plan teaching. Diagnosis is a separate matter.
-  - heading: Seven barriers I can check in one lesson
-  - Imagine a student has plotted only two of six points. Privately ask them to show you what happened. They may already have a solution that works in another subject.
-  - Handwriting. Can they read the coordinates they copied? If written figures are hard to read back, the student can type their working and fill in the answers directly on a digital worksheet.
-  - Fine motor coordination. Can they point to the correct place but find the ruler slips when they draw? Try a non-slip ruler. If getting a calculator out of the pencil case or handling its keys causes difficulty, the student can try my online calculator emulator on the device they already have open.
-  - Spatial organisation. Can they find the right row in the table and move across the grid without losing their place? Try a larger grid or a tracking line. Ask them to explain which axis they use first.
-  - Transcription. Are they losing their place between the board and their page? Put the table beside the grid on their sheet. Model one point under the HoverCam on an identical copy.
-  - Motor planning and sequencing. Can they describe the method but struggle to initiate it? Model one point, leave a short sequence visible and let the student take the next pair of coordinates.
-  - Personal organisation. Is the work ready but the equipment missing? Agree a short checklist, keep a spare set to hand and put the homework on OneNote so the student can check it later.
-  - Fatigue. Is the first point accurate but the last one much harder to mark? Ask how their hand feels. Reduce repeated copying or agree a short pause and compare the next attempt.
-  - heading: How do I decide what to keep?
-  - If the aim is graph interpretation, provide the graph. If the aim is construction, teach the construction. Agree one useful change with the student. On the next example, look at accuracy, effort and the number of prompts needed. Ask what they would like to keep and review it with the special education teacher.
+  - heading: "Seven things I can picture"
+  - "The pen. Handwriting is about forming and recording the marks. A student can know that the answer is minus seven and struggle to write it clearly. They can type their working and answer beside the question, or explain it aloud."
+  - "The pencil case. Fine motor coordination is the control needed to adjust the compass or handle small keys. Offer larger compasses and set squares. If getting the calculator out or operating it is awkward, the student can try my online calculator emulator on the same device."
+  - "The page. A blank answer space gives many students freedom to organise a solution. If a student loses their place, I can put a light grey grid of 1 cm squares inside a black outline just where the answer goes. For example, the student can line up decimal points. I ask them to try the two layouts and choose."
+  - "The visualiser. Transcription is copying something that already exists. The student might enjoy doing calculations by hand but lose their place copying the question. I put my copy of the worksheet under the visualiser, or we use the same app. They can work on paper and submit their work digitally without rewriting it."
+  - "The compass. Motor planning involves working out how to make a movement. A student may know exactly where the arc belongs but need to see how to steady the point and turn the compass. I model the movement slowly, then let them try."
+  - "The schoolbag. We agree a short equipment checklist. I keep materials together in one digital book and post homework on the school-approved system. That removes a copying task at the busiest point in the lesson."
+  - "The last line. I check for fatigue and ask quietly how the student is feeling. We can pause, rest the hand or take a few slow breaths. A student who already finds a soft ball comfortable can use it during a break. I ask what helps them return to the work."
+  - heading: "What is the first move?"
+  - "Sequencing is knowing the order of the steps. When expanding brackets, a student might draw the arcs, find the products and collect like terms. When factorising, they might start with an empty frame. A familiar first move helps them get started and can reduce unnecessary cognitive load."
+  - "Drawing takes effort too. If the student can tell me which terms belong together, I can provide the frame or let them point to the pairs. The decision stays with the student."
+  - heading: "One mathematical idea, different ways to show it"
+  - "The core mathematical principle is the distributive law. In factorisation we use it in reverse to write a sum as a product. The factoring frame is a spatial organiser. Its diagonals make the cross-products visible. Splitting the middle term and grouping is one method."
+  - "Take x² + 5x + 6. The frame can show 2x and 3x as the cross-products. By grouping, x² + 2x + 3x + 6 becomes x(x + 2) + 3(x + 2), giving (x + 3)(x + 2). Ask, “Where can you see the 5x in each version?”"
+  - "To develop strategic competence I ask, “Which representation would help you here? What method will you use? How will you check?” I want the student to recognise the same idea when the layout changes."
+  - heading: "How do I decide what to keep?"
+  - "If the aim is graph interpretation, I can provide the graph. For construction, I model one point with the coordinates beside the grid. The student plots the next one. We compare accuracy, effort and the number of prompts needed, then agree the next step with the special education teacher."
   dyspraxia-star:
-  - heading: What did I change?
-  - In independent practice the class worked from the book. My prepared sheet let a student go directly to the part of the question that called for a decision. Giving it out discreetly mattered. The student could work on the same question alongside everyone else.
-  - heading: How much would I put on the sheet?
-  - Take an equation such as three x plus five equals twenty. I can print the equation, leave space for the next line and ask the student to explain their first operation. If choosing that operation is what I want to assess, I leave that choice open.
-  - If the lesson is about checking a proposed solution, the answer alone may be enough to start a discussion. If I need to assess the method, I leave room for the key steps. Those are two different decisions about the same worksheet.
-  - heading: What can I say about the result?
-  - The immediate change was less copying and a clearer view of the part the student had to supply. A follow-up question is how I would establish progress. I would compare a fresh example, note which steps the student completed without prompting and ask how the change affected the effort involved.
+  - heading: "How much detail does the panel need?"
+  - "I was new to the school. The student could do the Maths. The barrier was copying and organising the working. I describe one adjustment, the two-dimensional frame, then give the result. I can explain the design or the AI conversation if the panel follows up."
+  - heading: "What did the frame leave for the student to do?"
+  - "For example, when expanding (x + 2)(x + 3), the frame gives each product a place. I leave the four products for the student to identify. I can ask, “Where did the 5x come from?” A student can point to 3x and 2x, combine them and explain why."
+  - "The principle is the distributive law. The frame is one representation. The same student might later prefer to draw arcs on the brackets and work along a line."
+  - heading: "What did the AI conversation tell me?"
+  - "The student had digital copies and could record an idea in their own words. Looking at the prompts together helped me see what they had attempted and where they sought help. A polished answer alone would tell me very little."
+  - "An example prompt I could model is “Write down my explanation as I give it. Keep my words and stop there.” I would ask the student to check the transcription, show me the relevant exchange and explain a choice. They can also talk me through the work directly."
+  - "For an independent check, I’d change the brackets to (x + 2)(x − 3). The student can keep the frame. I’d ask, “What changes in the middle term, and why?” The two products are now −3x and 2x, so the middle term is −x."
+  - heading: "How does the Continuum of Support apply?"
+  - "The formal term is School Support Plus, also called Support for a Few. The student needed individualised support with access to the task and could still achieve above the class average. The score, enjoyment and growing trust are three different parts of the result."
+  - "A special class describes a placement. The Continuum of Support describes provision. The NCSE expects a detailed plan for each student in a special class. I check the individual plan and discuss the agreed support with the team. A mainstream student can also receive this level of support."
   handwriting:
   - heading: Start with the student’s own writing
   - Imagine a student who says “minus seven” while you can only make out a seven. Ask them to read that line back before correcting it. Can they see the sign? Did they leave it out while copying, or do they think the answer is positive? Each possibility calls for a different response.

@@ -9,47 +9,62 @@
     {
       "heading": "Situation",
       "paragraphs": [
-        "I was setting independent work from the textbook. There was a lot of copying before students could begin. For a student with dyspraxia, that can be the most demanding part of the exercise."
+        "I was new to the school. As a special education teacher, I worked with a student with dyspraxia who was receiving Support for a Few on the Continuum of Support. Copying and organising the page made it hard to show what they knew."
       ]
     },
     {
       "heading": "Task",
       "paragraphs": [
-        "I wanted everyone tackling the same questions and making the same mathematical decisions."
+        "My task was to keep the Maths at the same level and remove that barrier."
       ]
     },
     {
       "heading": "Action",
       "paragraphs": [
-        "I set questions 2 and 4 and quietly gave partially completed worksheets to those who needed them. I left the mathematical decisions to the students. I also offer a digital worksheet so they can type their answers. If getting the calculator out of the pencil case is a barrier, they can use my online calculator emulator on the same device."
+        "I used AI to help design exam-style worksheets with different levels of scaffolding and space to work around each question. For expanding two binomials, I offered a two-dimensional frame. The student still had to find all four products and collect like terms.",
+        "I provided digital copies and showed the student how to record their thinking in an AI conversation. We reviewed their prompts together to see what they’d tried and where they’d asked for help."
       ]
     },
     {
       "heading": "Result",
       "paragraphs": [
-        "That meant the first thing I saw on the page was the student’s own working. I could pick out a particular step and ask, “Talk me through how you got that.”"
+        "The student scored above the class average and enjoyed the work. Their trust in me grew because they knew I’d help them show what they could do."
       ]
     }
   ],
   "headings": [
     {
       "heading": "Situation",
-      "recall": "Copying before starting the maths."
+      "recall": "New school. Support for a Few. The student understood the Maths."
     },
     {
       "heading": "Task",
-      "recall": "Keep the same questions and mathematical decisions."
+      "recall": "Keep the Maths. Remove the barrier."
     },
     {
       "heading": "Action",
-      "recall": "Questions 2 and 4 on a prepared sheet. I also offer typed answers and my online calculator emulator where helpful."
+      "recall": "One example. The frame organised the page. The student did the thinking."
     },
     {
       "heading": "Result",
-      "recall": "The work on the page showed the steps the student had to supply."
+      "recall": "Above the class average. Enjoyment. Trust."
     }
   ],
   "longAnswer": [
+    {
+      "heading": "Where does this sit on the Continuum of Support?",
+      "points": [
+        "The student was receiving intensive, individualised support at the Support for a Few level. The formal term is School Support Plus. The level describes the support the student needed. A strong Maths result is entirely compatible with that need.",
+        "A special class is a placement. I check the individual Student Support Plan for the student’s strengths, priority needs, agreed supports and review arrangements. Students in mainstream classes can also receive School Support Plus."
+      ]
+    },
+    {
+      "heading": "How would I check whose thinking I was seeing?",
+      "points": [
+        "I would ask the student to show me just the relevant exchange and explain one choice. For example, “Which two products gave you the middle term?” Then I’d give them a fresh pair of brackets with the same layout and ask them to talk me through it without AI giving them the next step.",
+        "For classroom use I would check school approval, age requirements and permission to use the material. I would keep personal information and unapproved textbook content out of the tool and offer an equivalent way to respond without AI."
+      ]
+    },
     {
       "heading": "A follow-up for the panel",
       "points": [
@@ -63,7 +78,22 @@
     "dyspraxia example",
     "partially completed worksheets",
     "independent work",
-    "reducing copying"
+    "reducing copying",
+    "School Support Plus",
+    "Support for a Few",
+    "Continuum of Support",
+    "special education teacher",
+    "expanding binomials",
+    "expanding brackets",
+    "two-dimensional frame",
+    "2D",
+    "AI conversation",
+    "prompts",
+    "exam-style worksheet",
+    "class average",
+    "trust",
+    "confidence",
+    "SET"
   ],
   "highlightedReading": [
     {
@@ -73,6 +103,29 @@
       "heading": "Accessible assessment",
       "focus": "Which part of the task assesses mathematical understanding? Which part depends on organising the page?",
       "printed": 12
+    },
+    {
+      "document": "Community-School-SEN-Policy",
+      "page": 26,
+      "source": "A Community School SEN Policy",
+      "heading": "Numeracy provision",
+      "focus": "Read across the three columns. Pick one universal approach, one targeted intervention and one individualised support."
+    },
+    {
+      "document": "Community-School-SEN-Policy",
+      "page": 20,
+      "source": "A Community School SEN Policy",
+      "heading": "All, some, a few",
+      "focus": "Read the three headings across the provision map. Cover the headings and say them aloud in order."
     }
-  ]
+  ],
+  "glossary": {
+    "Support for a Few": "School Support Plus. Intensive, individualised support for students whose needs have a significant and lasting impact on learning and participation.",
+    "Special education teacher": "A special education teacher (SET) works with students, subject teachers and others to plan, provide and review additional teaching support.",
+    "Scaffolding": "Support that helps a student take the next step. Here, the frame organises the working space and leaves the products for the student to find."
+  },
+  "sourceHref": "https://ncse.ie/wp-content/uploads/2022/04/neps_post_primary_continuum_resource_pack_0.pdf#page=2",
+  "sourceLabel": "NEPS · The three levels of support · PDF p. 2",
+  "resourceHref": "https://ncseproductionsa.blob.core.windows.net/assets/2025/11/NCSE-Guidelines-for-Setting-Up-and-Organising-Special-Classes-2024-ENG.pdf#page=17",
+  "resourceLabel": "NCSE · Individualised planning in special classes · PDF p. 17"
 }

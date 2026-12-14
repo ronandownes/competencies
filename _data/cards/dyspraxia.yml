@@ -5,57 +5,80 @@
   "created_at": "2026-12-10",
   "headingPrompts": true,
   "answer": [
-    "My CPD includes positive mental health for children with dyspraxia. I draw on Dyspraxia/DCD Ireland’s guidance, read the Student Support Plan and ask the student what helps them in Maths.",
+    "I ask the student, “Can you show me where it gets difficult?” I read their Student Support Plan and draw on Dyspraxia/DCD Ireland’s guidance and my CPD on positive mental health for children with dyspraxia.",
     {
       "heading": "Seven things I check",
       "points": [
-        "If handwriting is difficult, the student can type their working and answers directly into a digital worksheet.",
-        "If fine motor coordination makes it difficult to get the calculator out of the pencil case, they can use my online calculator emulator on the same device.",
-        "For spatial organisation, I use squared paper to help them line up decimal points.",
-        "To reduce transcription, I put my copy of their worksheet under the visualiser. They can follow each step on their own page.",
-        "For motor planning and sequencing, I model the first move and let them take the next step.",
-        "For personal organisation, I use an equipment checklist and post homework on OneNote.",
-        "If I notice fatigue, I ask how their hand feels, reduce repetitive writing and allow a short break."
+        "I avoid unnecessary handwriting. Students can type their working and answers straight into the worksheet.",
+        "For fine motor coordination, I offer larger compasses and set squares, or my online calculator emulator.",
+        "For spatial organisation, I usually leave plenty of white space. Some students prefer a light grey 1 cm grid inside a black border to line up their work.",
+        "I reduce transcription by modelling on an identical worksheet under the visualiser or in the same app. Students can calculate on paper and submit digitally.",
+        "For motor planning and sequencing, I model a familiar first move, like drawing the factoring frame. If drawing is the barrier, I supply the frame. The student decides what goes in it.",
+        "For personal organisation, I use an equipment checklist, keep resources in one digital book and post homework on the school’s system.",
+        "I watch for fatigue and build in breaks. We might rest our hands or take a few slow breaths."
       ]
     },
-    "I keep the mathematical challenge the same and review the next piece of independent work with the student and the special education teacher."
+    "I keep the mathematical challenge the same. In factorising, the core idea is the distributive law in reverse. The student can choose how to show it. I agree the next step with the student and the special education teacher after reviewing a fresh piece of independent work."
   ],
   "headings": [
     {
-      "heading": "Handwriting",
-      "recall": "The pen. Type the answer beside the question."
+      "heading": "Avoid unnecessary handwriting",
+      "recall": "The pen. Can the student record their own thinking by typing or speaking?"
     },
     {
       "heading": "Fine motor coordination",
-      "recall": "The pencil case. Use the online calculator emulator on the same device."
+      "recall": "The pencil case. Larger instruments or my online calculator emulator."
     },
     {
       "heading": "Spatial organisation",
-      "recall": "The grid. Line up decimal points on squared paper."
+      "recall": "The page. Open space or a light grey 1 cm grid inside a black border."
     },
     {
-      "heading": "Transcription",
-      "recall": "The board. Model on the identical worksheet under the visualiser."
+      "heading": "Reduce transcription",
+      "recall": "The visualiser. Identical sheets or the same app. Work on paper and submit digitally."
     },
     {
       "heading": "Motor planning and sequencing",
-      "recall": "The blank page. Model the first move and pause."
+      "recall": "The frame. Model the movement, make the order visible and leave the decisions to the student."
     },
     {
       "heading": "Personal organisation",
-      "recall": "The schoolbag. Use an equipment checklist and put homework on OneNote."
+      "recall": "The schoolbag. Equipment checklist, one digital book and homework on the school’s system."
     },
     {
-      "heading": "Fatigue",
-      "recall": "The last line. Compare it with the first and ask about comfort."
+      "heading": "Fatigue and wellbeing",
+      "recall": "The last line. Check comfort, pause and agree what helps the student continue."
     }
   ],
   "mediumAnswer": [
-    "Dyspraxia, or developmental coordination disorder, can affect the planning and execution of movements. My professional learning includes positive mental health for children with dyspraxia. I am conscious of the effect on confidence when effort is mistaken for carelessness.",
-    "I ask the student to show me where a task becomes difficult. I check handwriting, fine motor coordination, spatial organisation, transcription, motor planning and sequencing, personal organisation and fatigue. A student can type their answers into a digital worksheet and use my online calculator emulator if taking out the physical calculator is difficult.",
-    "I agree a practical adjustment with the student and the special education teacher. For example, if the aim is to interpret a graph, I can supply the graph. If the aim is to construct one, I teach the steps explicitly. I ask the student to try a fresh example and explain their choices."
+    "I ask the student to show me a piece of Maths they understand but find difficult to record. I check their Student Support Plan and ask what already works for them.",
+    "Handwriting and transcription are two different demands. A student might be happy to calculate on paper but find copying the question exhausting. An identical worksheet under the visualiser lets them begin with their own thinking. For another student, typing directly into the sheet may remove the need for handwriting altogether.",
+    "I keep the core mathematical idea in view. When we factorise, we use the distributive law in reverse. The factoring frame is one way of representing the products. Grouping is one method. I ask the student to choose a route and explain how they know it works.",
+    "I review a fresh example with the student and the special education teacher. Can the student make the next decision independently with the agreed support?"
   ],
   "longAnswer": [
+    {
+      "heading": "How do I make the first move accessible?",
+      "points": [
+        "Motor planning is working out how to organise a movement. With a compass, I model where to place the point, how to hold it steady and how to turn the pencil arm. Sequencing is knowing what comes next. In an expansion, I mark the pairs, multiply and then collect like terms.",
+        "A familiar first move can reduce unnecessary cognitive load and help a student get started. Drawing the arcs can itself be demanding. If so, I supply the arcs or ask the student to point to each pair.",
+        "I normally give students room to organise their own solutions. Where a grid helps, I fill just the answer space with light grey 1 cm squares inside a black border. We try both layouts and the student tells me which is easier to use."
+      ]
+    },
+    {
+      "heading": "What stays the same when the layout changes?",
+      "points": [
+        "I name the core mathematical idea or principle. The distributive law connects expansion and factorisation. The frame or arcs show the relationships. The method is the route the student takes to solve the problem.",
+        "To develop strategic competence, I ask, “Which way would you show this? Why? How could you check it another way?”"
+      ]
+    },
+    {
+      "heading": "How do I organise the resources?",
+      "points": [
+        "I keep my Maths resources together in one digital book, from First Year onwards. I can use the same familiar apps for the Level 1 Learning Programme (L1LP), the Level 2 Learning Programme (L2LP) and Leaving Certificate Applied (LCA), with tasks matched to the learning outcomes.",
+        "I post homework on the school-approved system, such as OneNote where it is used, so the student can check the task without having to copy it into a journal."
+      ]
+    },
     {
       "heading": "If the panel asks about research",
       "points": [
@@ -107,13 +130,37 @@
     "online calculator emulator",
     "pencil case",
     "digital worksheet",
-    "transcription"
+    "transcription",
+    "1 cm grid",
+    "grid solution box",
+    "squared paper",
+    "factoring frame",
+    "arcs",
+    "wellbeing",
+    "cognitive load",
+    "big mathematical idea",
+    "core mathematical idea or principle",
+    "strategic competence",
+    "solution paths",
+    "L1LP",
+    "L2LP",
+    "LCA",
+    "OneNote",
+    "hand exercises"
   ],
   "glossary": {
     "DCD": "Developmental coordination disorder, often called dyspraxia. It affects the acquisition and execution of coordinated motor skills. Its impact on school tasks varies from student to student.",
     "Fine motor coordination": "Using precise hand and finger movements, for example to position the point of a compass.",
     "Spatial organisation": "Arranging and relating information in space, for example keeping decimal points aligned or finding the correct square on a grid.",
-    "Task initiation": "Getting started on a task. Knowing the first move can help a student begin without waiting for a prompt."
+    "Task initiation": "Getting started on a task. Knowing the first move can help a student begin without waiting for a prompt.",
+    "Transcription": "Copying existing information from one place to another. A student may prefer to do the calculation by hand while avoiding copying out the question.",
+    "Motor planning": "Working out how to organise and carry out a movement. A student may know which two terms to connect and still find it difficult to draw the arc.",
+    "Sequencing": "Putting actions or steps in the right order. It can apply to physical movements or to the steps of a mathematical method.",
+    "Strategic competence": "Being able to formulate, represent and solve mathematical problems in familiar and unfamiliar situations. One sign is choosing a suitable approach and explaining why it fits.",
+    "Cognitive load": "The demand a task places on working memory. An orderly layout can reduce the effort of locating information while leaving the mathematical decisions to the student.",
+    "L1LP": "Level 1 Learning Programme. Say “Level One Learning Programme”.",
+    "L2LP": "Level 2 Learning Programme. Say “Level Two Learning Programme”.",
+    "LCA": "Leaving Certificate Applied."
   },
   "resourceHref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6850610/",
   "resourceLabel": "Blank et al. (2019) · DCD research and recommendations 22–24"
