@@ -6,38 +6,120 @@ const resources = (() => {
   const catalogue = new URL(subjects.querySelector("a").href);
   let loading = false;
 
-  // The TY catalogue derives these page links from the one annotated PDF.
-  const portfolio = document.querySelector("#ty-reading .ty-portfolio");
-  let fetchingPortfolio = false;
-  async function loadPortfolio() {
-    const pages = portfolio.querySelector(".ty-pages");
-    if (fetchingPortfolio || pages.childElementCount) return;
-    fetchingPortfolio = true;
+  // The TY site owns the list, cover images, local copies and highlighted pages.
+  const ty = document.getElementById("ty-reading");
+  const grid = ty.querySelector(".cover-grid");
+  const status = ty.querySelector(".ty-status");
+  const count = ty.querySelector("#ty-title span");
+  const toolbar = ty.querySelector(".cover-tools");
+  const [smaller, larger] = toolbar.querySelectorAll("button");
+  const category = toolbar.querySelector("select");
+  const filter = toolbar.querySelector("input");
+  const portfolio = ty.querySelector(".ty-start");
+  let fetchingTY = false;
+  let width = 112;
+
+  function sizeTY(change) {
+    width = Math.max(64, Math.min(240, width + change));
+    grid.style.setProperty("--cover", width + "px");
+    smaller.disabled = width === 64;
+    larger.disabled = width === 240;
+  }
+  smaller.onclick = () => sizeTY(-16);
+  larger.onclick = () => sizeTY(16);
+
+  function filterTY() {
+    const term = filter.value.trim().toLowerCase();
+    let shown = 0;
+    for (const tile of grid.children) {
+      tile.hidden = (category.value && category.value !== tile.dataset.group) ||
+        !tile.dataset.search.includes(term);
+      if (!tile.hidden) shown++;
+    }
+    count.textContent = (shown === grid.childElementCount ? shown : shown + " of " + grid.childElementCount) + " PDFs";
+    status.textContent = shown ? "" : "No matching TY PDFs. Try another topic or search term.";
+  }
+  category.onchange = filter.oninput = filterTY;
+
+  function portfolioLinks(item) {
+    if (!item?.highlights) return;
+    const {start, version, quick} = item.highlights;
+    const url = new URL("/ty/" + item.path, location.href);
+    url.searchParams.set("v", version);
+    url.hash = "page=" + start;
+    portfolio.href = url.href;
+    portfolio.textContent = item.title + " · " + version;
+    const pages = ty.querySelector(".ty-pages");
+    pages.replaceChildren();
+    for (const [page, prompt] of Object.entries(quick)) {
+      const link = portfolio.cloneNode(false);
+      link.removeAttribute("class");
+      url.hash = "page=" + page;
+      link.href = url.href;
+      const number = document.createElement("span");
+      number.textContent = "PDF p. " + page;
+      link.append(number, prompt);
+      pages.append(link);
+    }
+  }
+
+  function tyTile(doc, local) {
+    const page = local?.highlights?.start || (doc.id === "programme" ? 12 : null);
+    const url = new URL(local ? "/ty/" + local.path : doc.url, location.href);
+    if (local?.highlights) url.searchParams.set("v", local.highlights.version);
+    if (page) url.hash = "page=" + page;
+    const link = document.createElement("a");
+    link.href = doc.id === "portfolio" ? portfolio.href : url.href;
+    link.target = "_blank";
+    link.rel = "noopener";
+    link.title = doc.title + (page ? " · PDF p. " + page : "") + (local ? "" : " · Publisher");
+    link.setAttribute("aria-label", link.title);
+    const cover = document.createElement("span");
+    cover.textContent = doc.title;
+    // The publisher-only poster has no cover in the TY catalogue yet.
+    if (doc.id !== "competencies-posters" || local) {
+      const image = new Image();
+      image.alt = "";
+      image.loading = "lazy";
+      image.onerror = () => image.remove();
+      image.src = "/ty/covers/" + encodeURIComponent(doc.id) + ".webp";
+      cover.append(image);
+    }
+    const tile = readingTile(link, cover, doc.title, "ty." + doc.id);
+    tile.dataset.group = doc.group;
+    tile.dataset.search = (doc.title + " " + doc.group).toLowerCase();
+    return tile;
+  }
+
+  async function loadTY() {
+    if (fetchingTY || grid.childElementCount) return;
+    fetchingTY = true;
+    status.textContent = "Loading TY PDFs…";
     try {
-      const response = await fetch("/ty/documents/manifest.json", {cache: "no-cache"});
-      if (!response.ok) return;
-      const item = (await response.json()).portfolio;
-      if (!item?.highlights) return;
-      const {start, version, quick} = item.highlights;
-      const url = new URL("/ty/" + item.path, location.href);
-      url.searchParams.set("v", version);
-      url.hash = "page=" + start;
-      const first = portfolio.querySelector(".ty-start");
-      first.href = portfolio.querySelector(".ty-cover").href = url.href;
-      first.textContent = item.title + " · " + version;
-      for (const [page, prompt] of Object.entries(quick)) {
-        const link = document.createElement("a");
-        url.hash = "page=" + page;
-        link.href = url.href;
-        link.target = "_blank";
-        link.rel = "noopener";
-        const number = document.createElement("span");
-        number.textContent = "PDF p. " + page;
-        link.append(number, prompt);
-        pages.append(link);
-      }
-    } catch { /* The cover and title work even if the manifest is unavailable. */ }
-    finally { fetchingPortfolio = false; }
+      const [html, manifest] = await Promise.all([
+        fetch("/ty/", {cache:"no-cache"}).then(r => r.ok ? r.text() : "").catch(() => ""),
+        fetch("/ty/documents/manifest.json", {cache:"no-cache"}).then(r => r.ok ? r.json() : {}).catch(() => ({}))
+      ]);
+      portfolioLinks(manifest.portfolio);
+      const source = new DOMParser().parseFromString(html, "text/html").querySelector("script#catalogue");
+      const items = source ? JSON.parse(source.textContent) : [];
+      // Still show the site's own copies if its catalogue is temporarily unavailable.
+      const docs = items.length ? items : Object.values(manifest).map(d => ({...d, url:d.source, group:"TY documents"}));
+      const pdfs = docs.filter(d => /^https:\/\//.test(d.url) && /\.pdf(?:[?#]|$)/i.test(d.url));
+      if (!pdfs.length) throw new Error("No TY PDFs");
+      const priority = d => d.id === "programme" ? 0 : d.id === "portfolio" ? 1 : 2;
+      pdfs.sort((a,b) => priority(a) - priority(b));
+      grid.replaceChildren(...pdfs.map(d => tyTile(d, manifest[d.id])));
+      for (const group of new Set(pdfs.map(d => d.group))) category.add(new Option(group,group));
+      toolbar.hidden = false;
+      sizeTY(0);
+      filterTY();
+      if (!items.length) status.textContent = "Showing local copies. Open All TY documents for the full collection.";
+    } catch {
+      status.textContent = "Use All TY documents to open the collection.";
+    } finally {
+      fetchingTY = false;
+    }
   }
 
   function markSubject() {
@@ -75,6 +157,13 @@ const resources = (() => {
         link.textContent = quick || label;
         link.title = label || quick;
         groups.get(menu).append(link);
+        if (key === "ty-maths") {
+          const jump = document.createElement("a");
+          jump.href = "#/planning/ty";
+          jump.textContent = "TY PDFs ↓";
+          jump.onclick = () => { if (location.hash === jump.hash) focusTY(); };
+          groups.get(menu).append(jump);
+        }
       }
       links.replaceChildren(...groups.values());
       markSubject();
@@ -229,7 +318,8 @@ const resources = (() => {
 
   function show(topic, label, question) {
     subjects.hidden = topic !== "planning";
-    if (!subjects.hidden) { loadSubjects(); markSubject(); loadPortfolio(); }
+    ty.hidden = subjects.hidden;
+    if (!subjects.hidden) { loadSubjects(); markSubject(); loadTY(); }
     if (topic === lastTopic && question === lastQuestion) return;
     if (topic !== lastTopic) details.open = false;
     if (slide.open) slide.close();

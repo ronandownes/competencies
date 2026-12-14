@@ -260,6 +260,52 @@ function questionReadings(question){
     return [{...ref,index,href:studyUrl(index,ref.page)}];
   });
 }
+// Keep cover interaction and local notes consistent across the two catalogues.
+function readingTile(a, cover, name, documentKey) {
+  a.append(cover);
+  const align=()=>{
+    const r=a.getBoundingClientRect();
+    cover.style.transformOrigin=(r.left<r.width?"left":innerWidth-r.right<r.width?"right":"center")+" "+(innerHeight-r.bottom<r.height?"bottom":"center");
+  };
+  a.onmouseenter=a.onfocus=align;
+  const tile=document.createElement("div");
+  tile.style.minWidth="0";
+  const key="competencies.reading."+documentKey;
+  const controls=document.createElement("div");
+  controls.className="reading-actions";
+  controls.innerHTML='<label><input type="checkbox">Read</label><button type="button">Note</button>';
+  const read=controls.querySelector("input"), edit=controls.querySelector("button");
+  read.setAttribute("aria-label","Read "+name);
+  edit.setAttribute("aria-label","Note for "+name);
+  const saved=()=>{
+    try{return JSON.parse(localStorage.getItem(key)) || {};}catch{return {};}
+  };
+  read.checked=!!saved().read;
+  const badge=()=>edit.textContent=saved().note?"Note •":"Note";
+  badge();
+  const save=change=>{
+    try{localStorage.setItem(key,JSON.stringify({...saved(),...change}));badge();return true;}
+    catch{alert("Could not save in this browser.");return false;}
+  };
+  read.onchange=()=>{if(!save({read:read.checked}))read.checked=!read.checked;};
+  edit.onclick=()=>{
+    const dialog=document.createElement("dialog");
+    dialog.className="reading-note";
+    dialog.innerHTML='<strong></strong><p>Saved in this browser on this device. Leave out personal details.</p><textarea aria-label="Reading note" rows="6" placeholder="What will I try or mention at interview?"></textarea><button type="button">Save note</button> <button type="button">Cancel</button>';
+    dialog.querySelector("strong").textContent=name;
+    const note=dialog.querySelector("textarea");
+    note.value=saved().note || "";
+    const [ok,cancel]=dialog.querySelectorAll("button");
+    ok.onclick=()=>{if(save({note:note.value.trim()}))dialog.close();};
+    cancel.onclick=()=>dialog.close();
+    dialog.onclose=()=>dialog.remove();
+    document.body.append(dialog);
+    dialog.showModal();
+  };
+  tile.append(a,controls);
+  return tile;
+}
+
 function showStudyMaterial(domain, entry){
   study.replaceChildren();
   study.hidden=(area.hidden && domain!=="CPD") || (!domain && view!=="cues");
@@ -353,47 +399,7 @@ function showStudyMaterial(domain, entry){
     const cover=document.createElement("span");
     cover.style.backgroundPosition=(i%5*25)+"% "+Math.floor(i/5)*50+"%";
     if(i>=15)cover.style.background="white url("+studyUrl(i,1).split("#")[0].replace(".pdf",".png")+") center/contain no-repeat";
-    a.append(cover);
-    const align=()=>{
-      const r=a.getBoundingClientRect();
-      cover.style.transformOrigin=(r.left<r.width?"left":innerWidth-r.right<r.width?"right":"center")+" "+(innerHeight-r.bottom<r.height?"bottom":"center");
-    };
-    a.onmouseenter=a.onfocus=align;
-    const tile=document.createElement("div");
-    tile.style.minWidth="0";
-    const key="competencies.reading."+studyFiles[i].split("-Highlighted")[0];
-    const controls=document.createElement("div");
-    controls.className="reading-actions";
-    controls.innerHTML='<label><input type="checkbox">Read</label><button type="button">Note</button>';
-    const read=controls.querySelector("input"), edit=controls.querySelector("button");
-    read.setAttribute("aria-label","Read "+name);
-    edit.setAttribute("aria-label","Note for "+name);
-    const saved=()=>{
-      try{return JSON.parse(localStorage.getItem(key)) || {};}catch{return {};}
-    };
-    read.checked=!!saved().read;
-    const badge=()=>edit.textContent=saved().note?"Note •":"Note";
-    badge();
-    const save=change=>{
-      try{localStorage.setItem(key,JSON.stringify({...saved(),...change}));badge();return true;}
-      catch{alert("Could not save in this browser.");return false;}
-    };
-    read.onchange=()=>{if(!save({read:read.checked}))read.checked=!read.checked;};
-    edit.onclick=()=>{
-      const dialog=document.createElement("dialog");
-      dialog.className="reading-note";
-      dialog.innerHTML='<strong></strong><p>Saved in this browser on this device. Leave out personal details.</p><textarea aria-label="Reading note" rows="6" placeholder="What will I try or mention at interview?"></textarea><button type="button">Save note</button> <button type="button">Cancel</button>';
-      dialog.querySelector("strong").textContent=name;
-      const note=dialog.querySelector("textarea");
-      note.value=saved().note || "";
-      const [ok,cancel]=dialog.querySelectorAll("button");
-      ok.onclick=()=>{if(save({note:note.value.trim()}))dialog.close();};
-      cancel.onclick=()=>dialog.close();
-      dialog.onclose=()=>dialog.remove();
-      document.body.append(dialog);
-      dialog.showModal();
-    };
-    tile.append(a,controls);
+    const tile = readingTile(a,cover,name,studyFiles[i].split("-Highlighted")[0]);
     grid.append(tile);
   }
   page.onchange=()=>picker.querySelector("a").href=studyUrl(book.value,page.value);
@@ -524,7 +530,7 @@ function arrangeCards() {
         ty.className = "ty-jump";
         ty.href = "#/planning/ty";
         ty.textContent = "TY";
-        ty.title = "Transition Year · highlighted portfolio guidance";
+        ty.title = "Transition Year · PDFs and highlighted portfolio guidance";
         ty.onclick = () => { if (location.hash === ty.hash) focusTY(); };
         const inspection = document.createElement("a");
         inspection.className = "ty-jump";

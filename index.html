@@ -80,21 +80,6 @@ layout: null
             <a href="./reading/L2LP-Highlighted-V2.pdf">Earlier guidelines · highlighted V2</a> · <a href="https://curriculumonline.ie/Junior-cycle/Level-2-LPs">NCCA resources</a></div>
         </div>
       </section>
-      <section id="ty-reading" aria-labelledby="ty-title">
-        <div class="resource-heading">
-          <h2 id="ty-title" tabindex="-1">TY <span>Transition Year</span></h2>
-          <a href="/ty/">All TY documents ↗</a>
-        </div>
-        <div class="ty-portfolio">
-          <a class="ty-cover" href="/ty/documents/portfolio.pdf?v=V1#page=6" target="_blank" rel="noopener">
-            <img src="/ty/covers/portfolio.webp" loading="lazy" alt="Open the highlighted TY portfolio guidance" width="91" height="129">
-          </a>
-          <div>
-            <h3><a class="ty-start" href="/ty/documents/portfolio.pdf?v=V1#page=6" target="_blank" rel="noopener">Guidance for Portfolio Development · V1</a></h3>
-            <nav aria-label="Four key pages in the TY portfolio guidance" class="ty-pages"></nav>
-          </div>
-        </div>
-      </section>
     </section>
     <section id="cpd-panel" hidden aria-labelledby="cpd-title">
       <h2 class="domain-heading" id="cpd-title">Continuing professional development</h2>
@@ -121,6 +106,24 @@ layout: null
         <div class="phrase-list"></div>
       </details>
       <button class="start-phrases" type="button" aria-haspopup="dialog">Practise</button>
+    </section>
+    <section id="ty-reading" hidden aria-labelledby="ty-title">
+      <div class="resource-heading">
+        <h2 id="ty-title" tabindex="-1">Transition Year <span aria-live="polite">TY PDFs</span></h2>
+        <a href="/ty/">All TY documents ↗</a>
+      </div>
+      <div class="ty-portfolio">
+        <h3><a class="ty-start" href="/ty/documents/portfolio.pdf?v=V1#page=6" target="_blank" rel="noopener">Guidance for Portfolio Development · V1</a></h3>
+        <nav aria-label="Four key pages in the TY portfolio guidance" class="ty-pages"></nav>
+      </div>
+      <div class="cover-tools" hidden>
+        <button type="button" aria-label="Smaller TY covers">−</button>
+        <button type="button" aria-label="Larger TY covers">+</button>
+        <select aria-label="Filter TY PDFs by topic"><option value="">All topics</option></select>
+        <input type="search" placeholder="Find a TY PDF…" aria-label="Find a TY PDF">
+      </div>
+      <div class="cover-grid" aria-label="TY PDFs"></div>
+      <p class="ty-status" role="status"></p>
     </section>
   </main>
   <template id="phrase-bank">{% include practice-phrases.html %}</template>
