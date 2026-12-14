@@ -92,20 +92,23 @@ formative: ["adapt my teaching", "prior learning", "observe students", "Listenin
 formative-star: ["ready to move on", "recognising the pattern", "odd one out", "sat with one student", "live scores", "choose one"]
 visualiser-assessment: ["same examination paper", "sequence the argument", "an unfamiliar question", "reasoning, notation and presentation"]
 summative: ["where the marks were lost", "interpret it", "follow-up lesson", "a different graph"]
-self-assessment: ["success criteria", "compare their working", "corrects their own solution", "the next question"]
+sse-numeracy: ["estimate", "fractions and percentages", "54% to 65%", "24.78% to 40%", "54% to 60%", "Science practical", "new context"]
+sse-reading: ["six months", "average gain of 6.39 months", "who completed both assessments", "the spread", "enjoyed reading", "in their own words"]
+assessment-confidence: ["bell curve", "standard deviation", "confidence band", "lower and upper bounds", "reasons in class"]
+self-assessment: ["independently", "success criteria", "the slope", "their own correction", "a fresh question"]
 assessment-diagnostic-choice: ["ability test", "attainment test", "diagnostic assessment", "what to teach next"]
 cat4: ["four CAT4 reasoning scores", "Standard Age Score", "quantitative and spatial", "classroom tasks"]
 assessment-cat4-iq: ["verbal, quantitative, non-verbal or spatial", "four scores individually", "comprehensive individual IQ assessment"]
 assessment-ppad-e: ["word reading", "spelling", "reading speed", "reading comprehension", "writing samples", "one practical response"]
-assessment-numeracy-interpret: ["curriculum attainment", "four content areas", "explain a similar problem"]
+assessment-numeracy-interpret: ["achievement", "four content areas", "questions the student attempted", "talk me through", "the fraction, the units or the comparison", "without a prompt"]
 assessment-reading-in-maths: ["two equivalent problems", "listen to their reasoning", "reading demands"]
 parent-teacher-meeting: ["one demonstrated strength", "one priority", "a sample", "at home", "a review date", "follow up"]
 reassessment: ["lost most marks", "changed the numbers", "worked solutions", "do independently"]
 viva: ["one decision", "What would change", "compare their explanation", "assessment rules"]
 assessment-cat4-percentile: ["highest 5%", "same-age comparison group", "doesn’t mean they got 95%", "build on it"]
 assessment-outlier-followup: ["investigate", "review classwork", "a specific target", "review date"]
-assessment-recognise-maths-potential: ["spots a pattern", "justify a general rule", "work over time"]
-exceptionally-able: ["beyond high marks", "room to go further", "take a risk", "explain independently"]
+assessment-recognise-maths-potential: ["spot the assumption", "thinking time", "counterexample", "a fairer test", "individual work over time", "greater challenge"]
+exceptionally-able: ["the whole class", "investigations", "a proof", "change their mind", "getting stuck", "independently"]
 
 # Digital
 digital-tools: ["change one coefficient", "predict the effect", "close the app", "a new example"]
@@ -117,6 +120,7 @@ ai-authenticity: ["what assistance is permitted", "current SEC instructions", "o
 ai-privacy: ["duty of care", "my own sample answers", "authorised the tool", "only the information needed", "seek advice"]
 digital-ai-current: ["Department guidance", "AI in Schools Hub", "risk of each use", "school approval"]
 ai-assessment: ["handwritten answers", "two colleagues", "partial credit", "final grading decision"]
+digital-responsibilities: ["Microsoft 365", "success criteria", "revise the graph", "ethical and effective AI use", "one-page guide", "anonymised work"]
 school-systems: ["Teams", "VSware", "Athena Tracker", "progress over time", "speak with them"]
 
 # Classroom
@@ -164,5 +168,5 @@ conflict: ["listen first", "agreed criteria", "a consistent approach", "a furthe
 
 # Professional Development
 development: ["learning from colleagues", "NCSE autism training", "communication checklist", "I wait", "without my prompting"]
-effectiveness: ["independent performance", "justify rejecting one root", "adjust my teaching", "retention and transfer"]
+effectiveness: ["independently", "Did you enjoy the reading?", "check the language", "what I’ve changed", "retention and transfer"]
 reflection: ["intended learning", "participation", "Did I intervene", "a minute to sketch", "a wider range"]

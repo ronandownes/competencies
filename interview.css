@@ -217,3 +217,31 @@ body:has(.curriculum-reader[open]){overflow:hidden}
   .planning-outcomes h3{font-size:.82rem;margin:0}
   #topics .planning-outcomes a{padding:10px 0}
 }
+
+.domain-study .cover-grid{gap:1.2rem .9rem;margin:.75rem 0 1.25rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,var(--cover)),1fr))}
+.domain-study .cover-grid>div{max-width:calc(var(--cover) * 1.48)}
+.domain-study .cover-grid small{line-height:1.32;color:#425969;margin-bottom:.6em;font-size:.79rem}
+.domain-study .cover-grid a.file-title{padding:.5rem 0 .23rem}
+.domain-study .cover-grid .reading-actions{padding-top:.25rem}
+.domain-study .cover-tools strong,.domain-study h3{font-size:1rem}
+.domain-study details li{padding:.2em 0;line-height:1.45}
+.domain-study .cover-tools button{border:1px solid var(--line);border-radius:5px;background:white;cursor:pointer}
+.domain-study .cover-tools{margin:1rem 0 .6rem}
+.domain-study .cover-tools strong{margin-right:auto}
+.domain-study .cover-grid a:focus-visible span{transform:scale(1.15)}
+.domain-study details select{font:inherit;padding:.35rem;margin:0 0 .55rem}
+@media(max-width:600px){
+  .domain-study .cover-tools strong{width:100%}
+  .domain-study .cover-grid{gap:1rem .7rem}
+  .domain-study .cover-grid a:is(:hover,:focus-visible) span{transform:none}
+  .domain-study details select{display:block;width:100%}
+}
+.guide-anchor{margin:.8rem 0 1rem;padding:.7rem 1rem;border-left:3px solid #12675b;background:#eff7f5}
+.guide-anchor::before{content:"From your answer";display:block;font:650 .83rem/1.5 system-ui;color:#12675b;margin-bottom:.3rem}
+body.plain-signposts .guide-anchor strong{font-weight:inherit}
+.score-model{margin:1rem 0;padding:1rem;background:#f5f8fa;border:1px solid var(--line);border-radius:8px;font:400 .94rem/1.45 system-ui}
+.score-model figcaption,.score-model output{font-weight:650;color:#183a50}
+.score-model svg{display:block;width:100%;max-width:510px;margin:auto}
+.score-model label{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:.6em 0}
+.score-model input{flex:1;min-width:100px;accent-color:#12675b}
+.score-model output,.score-model small{display:block;margin-top:.6em}

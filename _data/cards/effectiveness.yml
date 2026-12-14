@@ -1,35 +1,44 @@
 {
   "cue": "Effectiveness",
-  "question": "How do you judge your own teaching?",
+  "question": "How do you assess your own teaching and use student feedback to improve it?",
   "domain": "Professional Responsibilities and Reflective Practice",
   "created_at": "2026-12-12",
   "headingPrompts": false,
   "headings": [
     {
-      "heading": "Independent performance",
-      "recall": "Can students select a method unaided?"
+      "heading": "Independently",
+      "recall": "I judge my teaching by what students can do independently. Can they choose a method, explain why it works and use it in a different context?"
     },
     {
-      "heading": "Mathematical reasoning",
-      "recall": "Can they justify rejecting a root?"
+      "heading": "Did you enjoy the reading?",
+      "recall": "I also ask students about their experience. Did you enjoy the reading? What was clear? Was there a word or a sentence that held you up? Their answers often tell me something I couldn’t see in a mark."
     },
     {
-      "heading": "Progression",
-      "recall": "Whose reliance on prompts has diminished?"
+      "heading": "Check the language",
+      "recall": "For example, if a student can explain a graph to me but struggles with the written question, I’d check the language first. I might teach the phrase “rate of change” using a distance–time graph."
+    },
+    {
+      "heading": "What I’ve changed",
+      "recall": "I tell the class what I’ve changed. A week later I check again with a fresh graph in Science and ask what helped. That gives me evidence of retention and transfer."
     },
     {
       "heading": "Retention and transfer",
-      "recall": "Reassess the concept in a different context."
+      "recall": "I tell the class what I’ve changed. A week later I check again with a fresh graph in Science and ask what helped. That gives me evidence of retention and transfer."
     }
   ],
   "answer": [
-    {
-      "heading": "Spoken answer",
-      "paragraphs": [
-        "I judge my teaching by students’ independent performance. Can they select a method, justify it and apply it in an unfamiliar context?",
-        "For example, a student may solve a quadratic correctly. Can they justify rejecting one root in the context of the problem?",
-        "I monitor whose independence is developing and who still relies on prompts. I adjust my teaching and revisit the concept a week later to assess retention and transfer."
-      ]
-    }
-  ]
+    "I judge my teaching by what students can do independently. Can they choose a method, explain why it works and use it in a different context?",
+    "I also ask students about their experience. Did you enjoy the reading? What was clear? Was there a word or a sentence that held you up? Their answers often tell me something I couldn’t see in a mark.",
+    "For example, if a student can explain a graph to me but struggles with the written question, I’d check the language first. I might teach the phrase “rate of change” using a distance–time graph.",
+    "I tell the class what I’ve changed. A week later I check again with a fresh graph in Science and ask what helped. That gives me evidence of retention and transfer."
+  ],
+  "searchAliases": [
+    "teacher self-assessment",
+    "self-evaluation",
+    "student voice",
+    "effectiveness",
+    "reflective practice",
+    "evaluate my teaching"
+  ],
+  "guideParagraph": 1
 }

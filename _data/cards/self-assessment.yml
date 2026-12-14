@@ -5,21 +5,35 @@
   "domain": "Assessment, Reporting and Feedback",
   "created_at": "2026-12-14",
   "answer": [
-    "I make the success criteria clear. In pairs, students compare their working and identify the first point where their methods differ.",
-    "Each student then corrects their own solution and explains the change. I check they can carry the idea into the next question."
+    "I want students to be able to tell me what they can do independently and what they need to work on next. We agree the success criteria before they start.",
+    "For a graph in Science I might ask, “Have I labelled both axes with units? Can I explain what the slope tells me?” In pairs they compare their work and identify the first point where they disagree.",
+    "Each student makes their own correction, explains why and tries a fresh question without looking at the worked solution. That last step tells both of us whether the learning has stuck."
   ],
   "headings": [
     {
-      "heading": "Agree criteria",
-      "recall": "I make the success criteria clear. In pairs, students compare their working and identify…"
+      "heading": "Independently",
+      "recall": "I want students to be able to tell me what they can do independently and what they need to work on next. We agree the success criteria before they start."
     },
     {
-      "heading": "Compare",
-      "recall": "Each student then corrects their own solution and explains the change. I check they can…"
+      "heading": "Success criteria",
+      "recall": "I want students to be able to tell me what they can do independently and what they need to work on next. We agree the success criteria before they start."
     },
     {
-      "heading": "Correct independently",
-      "recall": "Correct independently"
+      "heading": "The slope",
+      "recall": "For a graph in Science I might ask, “Have I labelled both axes with units? Can I explain what the slope tells me?” In pairs they compare their work and identify the first point where they disagree."
+    },
+    {
+      "heading": "Their own correction",
+      "recall": "Each student makes their own correction, explains why and tries a fresh question without looking at the worked solution. That last step tells both of us whether the learning has stuck."
+    },
+    {
+      "heading": "A fresh question",
+      "recall": "Each student makes their own correction, explains why and tries a fresh question without looking at the worked solution. That last step tells both of us whether the learning has stuck."
     }
-  ]
+  ],
+  "searchAliases": [
+    "peer assessment",
+    "how do I assess my learning"
+  ],
+  "guideParagraph": 1
 }

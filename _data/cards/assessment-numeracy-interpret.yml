@@ -1,26 +1,39 @@
 {
   "cue": "Numeracy in Second Year",
   "cardTitle": "Numeracy in Second Year",
-  "question": "How would you follow up a low score in a standardised maths test?",
+  "question": "Is the Drumcondra Post-Primary Maths Test an IQ test? How would you follow up a low score?",
   "domain": "Assessment, Reporting and Feedback",
   "created_at": "2026-12-14",
   "answer": [
-    "The Drumcondra Post-Primary Maths Test measures curriculum attainment towards the end of Second Year.",
-    "I’d compare performance across the four content areas, check what we’ve taught and look at the questions attempted.",
-    "Then I’d ask the student to explain a similar problem."
+    "No. The Drumcondra Post-Primary Maths Test measures achievement in the Maths curriculum towards the end of Second Year. It tells me how a student performed on that content. It doesn’t give me an IQ score.",
+    "I look at the four content areas, what we’ve taught and how many questions the student attempted. I ask the student to talk me through a similar problem.",
+    "If Number and Measure stood out, I might ask, “Which is more, three quarters of a litre or 700 millilitres?” I’d listen for whether the difficulty was with the fraction, the units or the comparison.",
+    "I’d teach the missing step and check it again in Science with a different volume, without a prompt."
   ],
   "headings": [
     {
-      "heading": "Maths attainment",
-      "recall": "The Drumcondra Post-Primary Maths Test measures curriculum attainment towards the end of…"
+      "heading": "Achievement",
+      "recall": "No. The Drumcondra Post-Primary Maths Test measures achievement in the Maths curriculum towards the end of Second Year. It tells me how a student performed on that content. It doesn’t give me an IQ score."
     },
     {
-      "heading": "Content areas",
-      "recall": "I’d compare performance across the four content areas, check what we’ve taught and look…"
+      "heading": "Four content areas",
+      "recall": "I look at the four content areas, what we’ve taught and how many questions the student attempted. I ask the student to talk me through a similar problem."
     },
     {
-      "heading": "Ask for reasoning",
-      "recall": "Then I’d ask the student to explain a similar…"
+      "heading": "Questions the student attempted",
+      "recall": "I look at the four content areas, what we’ve taught and how many questions the student attempted. I ask the student to talk me through a similar problem."
+    },
+    {
+      "heading": "Talk me through",
+      "recall": "I look at the four content areas, what we’ve taught and how many questions the student attempted. I ask the student to talk me through a similar problem."
+    },
+    {
+      "heading": "The fraction, the units or the comparison",
+      "recall": "If Number and Measure stood out, I might ask, “Which is more, three quarters of a litre or 700 millilitres?” I’d listen for whether the difficulty was with the fraction, the units or the comparison."
+    },
+    {
+      "heading": "Without a prompt",
+      "recall": "I’d teach the missing step and check it again in Science with a different volume, without a prompt."
     }
   ],
   "longAnswer": [
@@ -31,5 +44,14 @@
         "If Number and Measure stands out, I’d check whether the student can estimate, choose a unit and convert it. I’d teach the missing step and revisit it in a different context. A single score cannot establish dyscalculia."
       ]
     }
-  ]
+  ],
+  "searchAliases": [
+    "standardised maths test",
+    "numeracy",
+    "Drumcondra Reasoning Test",
+    "DPPT-Maths",
+    "attainment",
+    "Drumcondra IQ"
+  ],
+  "guideParagraph": 1
 }

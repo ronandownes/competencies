@@ -1,32 +1,40 @@
 {
   "cue": "Exceptionality",
   "cardTitle": "Exceptionally Able",
-  "question": "How do you identify and support exceptionally able students in mathematics?",
+  "question": "How do you challenge and support exceptionally able students in Maths and Science?",
   "domain": "Inclusion and Student Support",
   "created_at": "2026-12-13",
   "headingPrompts": true,
   "answer": [
-    "I look beyond high marks. Who spots a pattern, questions an assumption or offers a second proof?",
-    "I give the whole class a problem with room to go further. I might ask which pairs of integers add to seven and how we know there are infinitely many.",
-    "I pay attention to how a student reacts when the answer isn’t immediately obvious. I want them to take a risk and learn from a mistake.",
-    "I check what they can explain independently on a new problem and use that to plan the next challenge."
+    "I make the most interesting question available to the whole class. If I keep it for early finishers, I may miss a very able student who thinks slowly and deeply.",
+    "At Presentation Secondary School in Thurles, I worked with colleagues on investigations across year groups. One asked which rectangle with a perimeter of 24 centimetres has the greatest area.",
+    "Once a student suggests the square, I’d ask, “How do you know you haven’t missed a better rectangle between two of the ones you tried?” That moves them from a table of results to a proof.",
+    "In Science, I’d ask what evidence would make them change their mind. I also check how they cope with getting stuck. I want students to be willing to revise an idea and able to explain a new case independently."
   ],
   "headings": [
     {
-      "heading": "Identify strengths",
-      "recall": "I look beyond high marks. Who spots a pattern, questions an assumption or offers a second…"
+      "heading": "The whole class",
+      "recall": "I make the most interesting question available to the whole class. If I keep it for early finishers, I may miss a very able student who thinks slowly and deeply."
     },
     {
-      "heading": "Challenge thinking",
-      "recall": "I give the whole class a problem with room to go further. I might ask which pairs of…"
+      "heading": "Investigations",
+      "recall": "At Presentation Secondary School in Thurles, I worked with colleagues on investigations across year groups. One asked which rectangle with a perimeter of 24 centimetres has the greatest area."
     },
     {
-      "heading": "Support confidence",
-      "recall": "I pay attention to how a student reacts when the answer isn’t immediately obvious. I want…"
+      "heading": "A proof",
+      "recall": "Once a student suggests the square, I’d ask, “How do you know you haven’t missed a better rectangle between two of the ones you tried?” That moves them from a table of results to a proof."
     },
     {
-      "heading": "Review independence",
-      "recall": "I check what they can explain independently on a new problem and use that to plan the…"
+      "heading": "Change their mind",
+      "recall": "In Science, I’d ask what evidence would make them change their mind. I also check how they cope with getting stuck. I want students to be willing to revise an idea and able to explain a new case independently."
+    },
+    {
+      "heading": "Getting stuck",
+      "recall": "In Science, I’d ask what evidence would make them change their mind. I also check how they cope with getting stuck. I want students to be willing to revise an idea and able to explain a new case independently."
+    },
+    {
+      "heading": "Independently",
+      "recall": "In Science, I’d ask what evidence would make them change their mind. I also check how they cope with getting stuck. I want students to be willing to revise an idea and able to explain a new case independently."
     }
   ],
   "star": [
@@ -175,6 +183,10 @@
   "resourceLabel": "Nebraska Starry Night · pp. 18–19",
   "searchAliases": [
     "Gifted learners",
-    "Exceptionally able"
-  ]
+    "Exceptionally able",
+    "gifted and talented",
+    "enrichment",
+    "extension"
+  ],
+  "guideParagraph": 2
 }

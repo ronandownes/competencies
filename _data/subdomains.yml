@@ -381,6 +381,13 @@
         ]
       },
       {
+        "title": "Exceptional Ability Identification",
+        "cards": [
+          "assessment-recognise-maths-potential",
+          "exceptionally-able"
+        ]
+      },
+      {
         "title": "Summative Assessment",
         "cards": [
           "summative"
@@ -389,7 +396,15 @@
       {
         "title": "Assessment as Learning",
         "cards": [
-          "self-assessment"
+          "self-assessment",
+          "effectiveness"
+        ]
+      },
+      {
+        "title": "School Self-Evaluation",
+        "cards": [
+          "sse-numeracy",
+          "sse-reading"
         ]
       },
       {
@@ -425,14 +440,8 @@
         "title": "Standardised Testing",
         "cards": [
           "assessment-cat4-percentile",
+          "assessment-confidence",
           "assessment-outlier-followup"
-        ]
-      },
-      {
-        "title": "Exceptional Ability Identification",
-        "cards": [
-          "assessment-recognise-maths-potential",
-          "exceptionally-able"
         ]
       }
     ]
@@ -445,7 +454,8 @@
       {
         "title": "Digital Pedagogy",
         "cards": [
-          "digital-tools"
+          "digital-tools",
+          "digital-responsibilities"
         ]
       },
       {
@@ -652,7 +662,6 @@
       {
         "title": "Reflection and Evaluation",
         "cards": [
-          "effectiveness",
           "reflection"
         ]
       }

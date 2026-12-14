@@ -19,7 +19,9 @@ Keep one YAML file per chosen question in `_data/cards/`. The filename is its pe
 
 For each new or revised answer, check its entry in `_data/signposts.yml`. Use the card ID and an ordered list of short, exact phrases copied from the spoken text. Match case and punctuation. Each phrase must fit inside one paragraph and come after the previous phrase. The same selection drives bold text, Signposts, read-aloud and rehearsal. The site skips phrases it cannot find in order. Check that the number displayed in Signposts matches the list after an edit.
 
-For contextual reading, add one record per source to `_data/sources.yml`. Use a null localPath for externally hosted originals. Reference the source ID and zero-based passage indices under the question ID. Each passage uses the physical PDF page and a brief locator phrase. The yellow highlights appear beside the link on the card. PDFs remain unchanged.
+For contextual reading, add one record per source to `_data/sources.yml`. Use a null localPath for externally hosted originals. Reference the source ID and zero-based passage indices under the question ID. Each passage uses the physical PDF page and a brief locator phrase. Use the page number in the linked edition. For a school study copy, retain the original in `url`, point `localPath` to the highlighted edition in `reading/` and provide a matching PNG thumbnail. The [cover previews](reading/Community-Covers.png) show how the first-page links work. The original pages in the study copies still identify the source.
+
+Keep the chronological list of improvement reports in `sse` and use `domainPdfs` to add relevant reading across a domain. A question’s references also feed its domain automatically. Assessment and Whole School share the same nine reports.
 
 ## Adding a teaching post
 
@@ -36,3 +38,5 @@ Each entry in `_data/posts.yml` takes a `title`, a quoted ISO `advertised` date,
 ## Deep Dive
 
 Keep the spoken answer on the original card. In `_data/deep_dives.yml`, add a list under `questions` using the same permanent ID. Use plain paragraphs and `heading` entries. Reuse an `example` by its key in the examples collection when it illustrates several questions. Give each question its own lead and follow-up. The player reads the displayed question and guide in order. Separate reference material stays in the expandable study notes. Distinguish an illustrative scenario from something that actually happened and keep students anonymous.
+
+The guide and its audio open with a passage from the current answer. Set `guideParagraph` on the card to choose a different paragraph, counting from zero. The normal curve and adjustable interval are illustrative. Use published norms and the actual report for individual scores.

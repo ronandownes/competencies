@@ -1,0 +1,49 @@
+{
+  "cue": "Digital Responsibilities",
+  "cardTitle": "Digital Responsibilities",
+  "domain": "Digital Learning Technologies and AI",
+  "created_at": "2026-12-14",
+  "question": "How would you meet your responsibilities under our digital learning and school improvement plans?",
+  "answer": [
+    "I’d use the school’s Microsoft 365 platform for classwork and feedback, keep information within the agreed systems and make sure every student can access the task.",
+    "In Science I’d share the success criteria for a graph in Teams. I’d give one specific piece of feedback, ask the student to revise the graph and then check a new example independently.",
+    "Your 2026–2027 improvement plan focuses on ethical and effective AI use. I’d work with the department on a one-page guide for students explaining what assistance is permitted, what has to be acknowledged and what they must produce themselves under the rules for that assessment.",
+    "I’d bring anonymised work to a department meeting so that we could see whether the feedback had improved students’ reasoning."
+  ],
+  "headings": [
+    {
+      "heading": "Microsoft 365",
+      "recall": "I’d use the school’s Microsoft 365 platform for classwork and feedback, keep information within the agreed systems and make sure every student can access the task."
+    },
+    {
+      "heading": "Success criteria",
+      "recall": "In Science I’d share the success criteria for a graph in Teams. I’d give one specific piece of feedback, ask the student to revise the graph and then check a new example independently."
+    },
+    {
+      "heading": "Revise the graph",
+      "recall": "In Science I’d share the success criteria for a graph in Teams. I’d give one specific piece of feedback, ask the student to revise the graph and then check a new example independently."
+    },
+    {
+      "heading": "Ethical and effective AI use",
+      "recall": "Your 2026–2027 improvement plan focuses on ethical and effective AI use. I’d work with the department on a one-page guide for students explaining what assistance is permitted, what has to be acknowledged and what they must produce themselves under the rules for that assessment."
+    },
+    {
+      "heading": "One-page guide",
+      "recall": "Your 2026–2027 improvement plan focuses on ethical and effective AI use. I’d work with the department on a one-page guide for students explaining what assistance is permitted, what has to be acknowledged and what they must produce themselves under the rules for that assessment."
+    },
+    {
+      "heading": "Anonymised work",
+      "recall": "I’d bring anonymised work to a department meeting so that we could see whether the feedback had improved students’ reasoning."
+    }
+  ],
+  "searchAliases": [
+    "Digital Learning Plan",
+    "acceptable usage policy",
+    "AUP",
+    "AAC",
+    "Additional Assessment Components",
+    "AI literacy",
+    "digital learning team"
+  ],
+  "guideParagraph": 2
+}

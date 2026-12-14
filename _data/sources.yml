@@ -362,7 +362,9 @@
           "phrase": "Science Week etc – consult with subject teachers",
           "note": "One idea for Shannon is to invite a technician to show how measurements inform a decision at work."
         }
-      ]
+      ],
+      "shelfLabel": "Whole School Guidance Plan",
+      "focus": "The subject teacher’s role"
     },
     "caimins-safeguarding": {
       "title": "Child Safeguarding Statement and Risk Assessment",
@@ -371,22 +373,24 @@
       "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_e130843528424b68833d036617f20503.pdf",
       "passages": [
         {
-          "page": 1,
+          "page": 2,
           "label": "School procedures · DLP and Deputy DLP · printed p. 4",
           "phrase": "Deputy Designated Liaison Person"
         },
         {
-          "page": 3,
+          "page": 4,
           "label": "Staff training and reporting routes · printed p. 6",
           "phrase": "all school personnel"
         },
         {
-          "page": 5,
-          "label": "Risk assessment · Safeguards in learning support · printed p. 8",
-          "phrase": "Learning Support"
+          "page": 6,
+          "label": "School activities and supervision",
+          "phrase": "Child Safeguarding Risk Assessment"
         }
       ],
-      "localPath": null
+      "localPath": "./reading/Community-Safeguarding.pdf",
+      "shelfLabel": "Child Safeguarding Statement",
+      "focus": "School procedures and risk assessment"
     },
     "caimins-bi": {
       "title": "Bí Cineálta Policy to Prevent and Address Bullying Behaviour",
@@ -395,27 +399,29 @@
       "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_a50c1a0084b04147a867a34a7db5843a.pdf",
       "passages": [
         {
-          "page": 5,
-          "label": "School values and prevention in practice",
-          "phrase": "core values"
+          "page": 9,
+          "label": "Reporting and responsibility",
+          "phrase": "confidential online reporting form"
         },
         {
           "page": 10,
-          "label": "Section C · Use Appendix A and refer to the Year Head",
-          "phrase": "referral form"
+          "label": "Section C · Recording and early contact with parents",
+          "phrase": "Appendix B"
         },
         {
-          "page": 12,
-          "label": "Contact with families, recording and follow-up",
-          "phrase": "initial contact"
+          "page": 10,
+          "label": "Follow-up with students and parents",
+          "phrase": "20 school days after the initial engagement"
         },
         {
-          "page": 14,
-          "label": "Appendix A · School referral form",
-          "phrase": "Referral Form for Alleged Bullying"
+          "page": 17,
+          "label": "Appendix B · Recording template",
+          "phrase": "Template for Recording Bullying Behaviour"
         }
       ],
-      "localPath": null
+      "localPath": "./reading/Community-Bi-Cinealta.pdf",
+      "shelfLabel": "Bí Cineálta Policy",
+      "focus": "Preventing and addressing bullying behaviour"
     },
     "caimins-admission": {
       "title": "Admission Policy",
@@ -424,13 +430,15 @@
       "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_634136d947c848d58f91fb9b525f62fa.pdf",
       "passages": [
         {
-          "page": 2,
+          "page": 3,
           "label": "Section 4 · Characteristic spirit and general objectives",
           "phrase": "care, respect, community, inclusion, equality, justice and fairness",
           "shortcut": "St Caimin’s seven values · PDF p. 2"
         }
       ],
-      "localPath": null
+      "localPath": "./reading/Community-Admission.pdf",
+      "shelfLabel": "Admission Policy",
+      "focus": "School values and admissions"
     },
     "caimins-materials": {
       "title": "Required Classroom Resources",
@@ -439,12 +447,14 @@
       "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_ef0bd7a94a44496e8fffae3d4ee8138d.pdf",
       "passages": [
         {
-          "page": 1,
+          "page": 2,
           "label": "Schoolbooks Scheme · Junior and Senior Cycle",
           "phrase": "all new textbooks will be provided for students"
         }
       ],
-      "localPath": null
+      "localPath": "./reading/Community-Resources.pdf",
+      "shelfLabel": "Classroom Resources",
+      "focus": "Preparing for lessons"
     },
     "cognitive-load-guide": {
       "title": "Cognitive load theory in practice · Examples for the classroom",
@@ -472,7 +482,9 @@
           "phrase": "Every person is valued equally"
         }
       ],
-      "localPath": null
+      "localPath": "./reading/Community-Behaviour.pdf",
+      "shelfLabel": "Code of Behaviour",
+      "focus": "Relationships, expectations and responses"
     },
     "caimins-sse": {
       "title": "School Self-Evaluation Report and Improvement Plan 2026–2027",
@@ -481,22 +493,38 @@
       "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_5a68a7bf06b6452c878e255285859e5a.pdf",
       "passages": [
         {
+          "page": 2,
+          "label": "Review of previous targets",
+          "phrase": "21% to 15.3%",
+          "note": "The share missing at least 20 days fell by 5.7 percentage points. The previous target was 12%."
+        },
+        {
+          "page": 3,
+          "label": "Survey findings and the 2026–2027 priority",
+          "phrase": "80% of teachers",
+          "note": "The 75% figure refers to students surveyed who were using AI. It does not measure their judgement."
+        },
+        {
           "page": 4,
-          "label": "TY for all · Wellbeing and Creativity in the revised programme",
-          "phrase": "Wellbeing and Creativity"
+          "label": "Department and classroom actions",
+          "phrase": "AI Use in AACs",
+          "note": "Discuss implementation in departments and prepare a one-page guide."
         },
         {
           "page": 5,
-          "label": "Tracking growth · Reflection and portfolio work",
-          "phrase": "TY portfolios"
+          "label": "Staff confidence target",
+          "phrase": "50% to 75%+"
         },
         {
           "page": 6,
-          "label": "Positive behaviour · Attendance and punctuality",
-          "phrase": "Positive Behaviour Strategy"
+          "label": "TY, first-year Leaving Certificate students and parents",
+          "phrase": "75%+",
+          "note": "The plan proposes workshops, a check of understanding, support for parents and a subject guide."
         }
       ],
-      "localPath": null
+      "localPath": "./reading/SIP-2026-2027.pdf",
+      "shelfLabel": "Improvement plan 2026–2027",
+      "focus": "Ethical use of AI in teaching and assessment"
     },
     "dey-testing": {
       "title": "Circular 0023/2026 • Assessment in Post-Primary Schools",
@@ -663,9 +691,26 @@
           "page": 9,
           "label": "Attainment and tracking · CAT4 and Athena Tracker",
           "phrase": "The Athena Tracker uses all past results"
+        },
+        {
+          "page": 13,
+          "label": "Standardised testing and student support",
+          "phrase": "CAT4 Level E"
+        },
+        {
+          "page": 13,
+          "label": "Reviewing assessment practice",
+          "phrase": "student reflections and evaluations"
+        },
+        {
+          "page": 8,
+          "label": "Classroom-Based Assessments",
+          "phrase": "Classroom Based Assessments"
         }
       ],
-      "localPath": null
+      "localPath": "./reading/Community-Assessment.pdf",
+      "shelfLabel": "Assessment Policy",
+      "focus": "From classroom feedback to reporting"
     },
     "maths-schedule": {
       "title": "Schedule of senior cycle subjects for redevelopment",
@@ -849,6 +894,468 @@
         }
       ],
       "localPath": null
+    },
+    "sse-cycle": {
+      "issuer": "St Caimin’s Community School",
+      "title": "SSE · Cycle 1 review 2012–2016 · Literacy, numeracy and learning to learn",
+      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_9c896232406f4c429502197449f52b67.pdf",
+      "passages": [
+        {
+          "page": 2,
+          "label": "Numeracy targets",
+          "phrase": "24.78% to 40.0%",
+          "note": "Encouragement to estimate, success with fractions and percentages, and liking Maths are three different measures."
+        },
+        {
+          "page": 3,
+          "label": "Progress in literacy",
+          "phrase": "6.39 months",
+          "note": "A mean gain in reading age. The report does not give the spread of individual gains."
+        },
+        {
+          "page": 3,
+          "label": "Numeracy practice",
+          "phrase": "plotting graphs",
+          "note": "A common approach to percentages and graphing, estimation when returning tests and a graph template in the journal."
+        },
+        {
+          "page": 4,
+          "label": "What teachers agreed to embed",
+          "phrase": "estimation of results"
+        },
+        {
+          "page": 2,
+          "label": "Literacy target",
+          "phrase": "6 months"
+        }
+      ],
+      "localPath": "./reading/SSE-Cycle-1.pdf",
+      "shelfLabel": "Cycle 1 review 2012–2016",
+      "focus": "Literacy, numeracy and learning to learn"
+    },
+    "sse-managing": {
+      "issuer": "St Caimin’s Community School",
+      "title": "SSE · Managing Myself 2016–2018 · Setting goals and reviewing progress",
+      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_f9c73c5b32bc41519e35677a8f752cf7.pdf",
+      "passages": [
+        {
+          "page": 2,
+          "label": "What carried forward from Cycle 1?",
+          "phrase": ""
+        },
+        {
+          "page": 3,
+          "label": "How often did students set their own targets?",
+          "phrase": ""
+        },
+        {
+          "page": 4,
+          "label": "How can students use their exam results?",
+          "phrase": ""
+        },
+        {
+          "page": 4,
+          "label": "Where does Science contribute?",
+          "phrase": ""
+        }
+      ],
+      "localPath": "./reading/SSE-Managing-Myself.pdf",
+      "shelfLabel": "Managing Myself 2016–2018",
+      "focus": "Setting goals and reviewing progress"
+    },
+    "sse-2018": {
+      "issuer": "St Caimin’s Community School",
+      "title": "SSE · Improvement plan 2018–2019 · Feedback, assessment and reporting",
+      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_e2fda24133824a668a2c723d38e0eb73.pdf",
+      "passages": [
+        {
+          "page": 2,
+          "label": "How did the school follow up on numeracy?",
+          "phrase": ""
+        },
+        {
+          "page": 3,
+          "label": "What did students and teachers report?",
+          "phrase": ""
+        },
+        {
+          "page": 5,
+          "label": "How should reports help students improve?",
+          "phrase": ""
+        },
+        {
+          "page": 6,
+          "label": "How can departments coordinate assessment?",
+          "phrase": ""
+        }
+      ],
+      "localPath": "./reading/SIP-2018-2019.pdf",
+      "shelfLabel": "Improvement plan 2018–2019",
+      "focus": "Feedback, assessment and reporting"
+    },
+    "sse-2019": {
+      "issuer": "St Caimin’s Community School",
+      "title": "SSE · Improvement plan 2019–2020 · Reviewing classroom practice and study skills",
+      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_2fcf35b47ac94cc29b8c2adc3e0d00d5.pdf",
+      "passages": [
+        {
+          "page": 2,
+          "label": "Which practices were already embedded?",
+          "phrase": ""
+        },
+        {
+          "page": 2,
+          "label": "What needed further attention?",
+          "phrase": ""
+        },
+        {
+          "page": 3,
+          "label": "How were study skills developed?",
+          "phrase": ""
+        },
+        {
+          "page": 4,
+          "label": "How can families support learning?",
+          "phrase": ""
+        }
+      ],
+      "localPath": "./reading/SIP-2019-2020.pdf",
+      "shelfLabel": "Improvement plan 2019–2020",
+      "focus": "Reviewing classroom practice and study skills"
+    },
+    "sse-2020": {
+      "issuer": "St Caimin’s Community School",
+      "title": "SSE · Improvement plan 2020–2021 · Digital learning and formative feedback",
+      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_0fce72da048148fbaaaaeffba915e988.pdf",
+      "passages": [
+        {
+          "page": 2,
+          "label": "Why review the Digital Learning Plan?",
+          "phrase": ""
+        },
+        {
+          "page": 5,
+          "label": "What did students and staff report?",
+          "phrase": ""
+        },
+        {
+          "page": 6,
+          "label": "How could teachers share success criteria?",
+          "phrase": ""
+        },
+        {
+          "page": 6,
+          "label": "What practical training would help?",
+          "phrase": ""
+        },
+        {
+          "page": 7,
+          "label": "What can families do with feedback?",
+          "phrase": ""
+        }
+      ],
+      "localPath": "./reading/SIP-2020-2021.pdf",
+      "shelfLabel": "Improvement plan 2020–2021",
+      "focus": "Digital learning and formative feedback"
+    },
+    "sse-2021": {
+      "issuer": "St Caimin’s Community School",
+      "title": "SSE · Improvement plan 2021–2022 · Student feedback and homework",
+      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_f52dc3223a554539aa07f33af89e1133.pdf",
+      "passages": [
+        {
+          "page": 2,
+          "label": "How were digital tools used for feedback?",
+          "phrase": ""
+        },
+        {
+          "page": 2,
+          "label": "How was student opinion gathered?",
+          "phrase": ""
+        },
+        {
+          "page": 3,
+          "label": "What was the homework target for 2022–2023?",
+          "phrase": ""
+        },
+        {
+          "page": 3,
+          "label": "How could teachers vary homework?",
+          "phrase": ""
+        }
+      ],
+      "localPath": "./reading/SIP-2021-2022.pdf",
+      "shelfLabel": "Improvement plan 2021–2022",
+      "focus": "Student feedback and homework"
+    },
+    "sse-2024": {
+      "issuer": "St Caimin’s Community School",
+      "title": "SSE · Improvement plan 2024–2025 · Wellbeing, participation and differentiation",
+      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_0e9e00250de647bbacdfb9d17fbce81c.pdf",
+      "passages": [
+        {
+          "page": 2,
+          "label": "What did students report?",
+          "phrase": ""
+        },
+        {
+          "page": 3,
+          "label": "What evidence informed the plan?",
+          "phrase": ""
+        },
+        {
+          "page": 4,
+          "label": "How was participation to be reviewed?",
+          "phrase": ""
+        },
+        {
+          "page": 6,
+          "label": "How could assessment be differentiated?",
+          "phrase": ""
+        }
+      ],
+      "localPath": "./reading/SIP-2024-2025.pdf",
+      "shelfLabel": "Improvement plan 2024–2025",
+      "focus": "Wellbeing, participation and differentiation"
+    },
+    "sse-2025": {
+      "issuer": "St Caimin’s Community School",
+      "title": "SSE · Improvement plan 2025–2026 · Wellbeing, attendance and sustainability",
+      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_7d75ff83a71d4288980080096dac9762.pdf",
+      "passages": [
+        {
+          "page": 2,
+          "label": "What did the school learn from surveys?",
+          "phrase": ""
+        },
+        {
+          "page": 3,
+          "label": "What were the three targets?",
+          "phrase": ""
+        },
+        {
+          "page": 5,
+          "label": "How would attendance be monitored?",
+          "phrase": ""
+        },
+        {
+          "page": 6,
+          "label": "What could students measure?",
+          "phrase": ""
+        }
+      ],
+      "localPath": "./reading/SIP-2025-2026.pdf",
+      "shelfLabel": "Improvement plan 2025–2026",
+      "focus": "Wellbeing, attendance and sustainability"
+    },
+    "caimins-sen": {
+      "issuer": "St Caimin’s Community School",
+      "title": "Special Educational Needs Policy",
+      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_2f2a09356df5431ca06fb3369440bc4a.pdf",
+      "passages": [
+        {
+          "page": 4,
+          "label": "What are the aims of the policy?",
+          "phrase": ""
+        },
+        {
+          "page": 12,
+          "label": "What is the mainstream teacher’s role?",
+          "phrase": ""
+        },
+        {
+          "page": 13,
+          "label": "How can colleagues share differentiated work?",
+          "phrase": ""
+        },
+        {
+          "page": 14,
+          "label": "How do students help to set their own targets?",
+          "phrase": ""
+        }
+      ],
+      "localPath": "./reading/Community-School-SEN-Policy-Highlighted-V1.pdf",
+      "shelfLabel": "Special Educational Needs Policy",
+      "focus": "Inclusion and the continuum of support"
+    },
+    "caimins-aup": {
+      "issuer": "St Caimin’s Community School",
+      "title": "Internet Acceptable Usage Policy (AUP)",
+      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_9461702ea1094566bfd33dc7e3c5e5d6.pdf",
+      "passages": [
+        {
+          "page": 3,
+          "label": "Scope",
+          "phrase": "own devices"
+        },
+        {
+          "page": 4,
+          "label": "Accounts and confidentiality",
+          "phrase": "Passwords and accounts"
+        },
+        {
+          "page": 5,
+          "label": "Digital learning platform",
+          "phrase": "Microsoft 365"
+        },
+        {
+          "page": 6,
+          "label": "Staff and social media",
+          "phrase": "confidential information"
+        },
+        {
+          "page": 7,
+          "label": "Sharing images and student work",
+          "phrase": "consent"
+        }
+      ],
+      "localPath": "./reading/Community-Acceptable-Use.pdf",
+      "shelfLabel": "Acceptable Usage Policy",
+      "focus": "Digital learning and professional boundaries"
+    },
+    "caimins-data": {
+      "issuer": "St Caimin’s Community School",
+      "title": "Data Protection Policy",
+      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_1a691de853d648a5addb80e6a54d37c4.pdf",
+      "passages": [
+        {
+          "page": 3,
+          "label": "Who is responsible for personal data?",
+          "phrase": ""
+        },
+        {
+          "page": 4,
+          "label": "How should information be processed?",
+          "phrase": ""
+        },
+        {
+          "page": 6,
+          "label": "What constitutes a breach?",
+          "phrase": ""
+        },
+        {
+          "page": 7,
+          "label": "How does the school respond?",
+          "phrase": ""
+        },
+        {
+          "page": 10,
+          "label": "Where are the key terms explained?",
+          "phrase": ""
+        }
+      ],
+      "localPath": "./reading/Community-Data-Protection.pdf",
+      "shelfLabel": "Data Protection Policy",
+      "focus": "Responsibilities when handling personal data"
+    },
+    "caimins-homework": {
+      "issuer": "St Caimin’s Community School",
+      "title": "Homework Policy",
+      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_546416a6c31146989c2b85f22718dc7c.pdf",
+      "passages": [
+        {
+          "page": 2,
+          "label": "What is the purpose of homework?",
+          "phrase": ""
+        },
+        {
+          "page": 3,
+          "label": "What is expected of the subject teacher?",
+          "phrase": ""
+        },
+        {
+          "page": 3,
+          "label": "Where can students get help?",
+          "phrase": ""
+        },
+        {
+          "page": 4,
+          "label": "How does the school follow up?",
+          "phrase": ""
+        }
+      ],
+      "localPath": "./reading/Community-Homework.pdf",
+      "shelfLabel": "Homework Policy",
+      "focus": "Student responsibility and teacher support"
+    },
+    "caimins-induction": {
+      "issuer": "St Caimin’s Community School",
+      "title": "Induction and Mentoring",
+      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_c2a7cdeff92f4bc192c8242dc652d45f.pdf",
+      "passages": [
+        {
+          "page": 5,
+          "label": "How are new teachers introduced?",
+          "phrase": ""
+        },
+        {
+          "page": 8,
+          "label": "How does Droichead work?",
+          "phrase": ""
+        },
+        {
+          "page": 10,
+          "label": "What is the focus of observation?",
+          "phrase": ""
+        },
+        {
+          "page": 13,
+          "label": "What supports professional development?",
+          "phrase": ""
+        },
+        {
+          "page": 16,
+          "label": "How are learning needs identified?",
+          "phrase": ""
+        },
+        {
+          "page": 18,
+          "label": "How is the process reviewed?",
+          "phrase": ""
+        }
+      ],
+      "localPath": "./reading/Community-Induction.pdf",
+      "shelfLabel": "Induction and Mentoring",
+      "focus": "Joining the staff and supporting colleagues"
+    },
+    "erc-reasoning": {
+      "title": "Drumcondra Reasoning Test · Explainer",
+      "issuer": "ERC",
+      "url": "https://www.erc.ie/wp-content/uploads/2025/07/DRT-Explainer.pdf",
+      "localPath": null,
+      "passages": [
+        {
+          "page": 1,
+          "label": "A different Drumcondra test",
+          "phrase": "general reasoning ability"
+        }
+      ]
+    },
+    "digital-example": {
+      "title": "Digital Learning Plan · Comparison only",
+      "issuer": "Holy Family Community School · 2019",
+      "localPath": null,
+      "url": "https://www.hfcs.ie/wp-content/uploads/2021/10/Digital-Learning-Plan-March-2019.pdf",
+      "passages": [
+        {
+          "page": 6,
+          "label": "Staff learning and collaboration",
+          "phrase": "professional collaboration",
+          "note": "This is a historical example from another school. It does not set expectations at St Caimin’s."
+        },
+        {
+          "page": 7,
+          "label": "Sharing practice with colleagues",
+          "phrase": "staff meetings"
+        }
+      ]
+    },
+    "sse-circular": {
+      "title": "School Self-Evaluation · The Next Phase · Circular 0084/2026",
+      "issuer": "Department of Education and Youth",
+      "url": "https://assets.gov.ie/static/documents/e013d269/Circular_School_Self_Evaluation_SSE_The_Next_Phase_0084_2026.pdf",
+      "localPath": null,
+      "passages": []
     }
   },
   "references": {
@@ -913,7 +1420,7 @@
         2
       ],
       "caimins-sse": [
-        2
+        0
       ]
     },
     "pastoral": {
@@ -947,6 +1454,12 @@
       ],
       "dey-testing": [
         0
+      ],
+      "caimins-assessment": [
+        2
+      ],
+      "erc-maths-report": [
+        0
       ]
     },
     "clare-toolkit": {
@@ -963,6 +1476,11 @@
       "jc-maths": [
         1,
         2
+      ],
+      "sse-cycle": [
+        0,
+        2,
+        3
       ]
     },
     "literacy": {
@@ -973,6 +1491,9 @@
     "scientific-literacy": {
       "literacy-strategy": [
         0
+      ],
+      "sse-2020": [
+        2
       ]
     },
     "numeracy": {
@@ -982,10 +1503,18 @@
       "jc-maths": [
         1,
         2
+      ],
+      "sse-cycle": [
+        0,
+        2,
+        3
       ]
     },
     "digital-tools": {
       "literacy-strategy": [
+        2
+      ],
+      "caimins-aup": [
         2
       ]
     },
@@ -1074,20 +1603,20 @@
       ]
     },
     "living-school-ethos": {
-    "caimins-admission": [
-      0
-    ],
+      "caimins-admission": [
+        0
+      ],
       "caimins-code": [
         0
       ]
     },
     "school-community": {
-    "caimins-admission": [
-      0
-    ],
-    "caimins-materials": [
-      0
-    ],
+      "caimins-admission": [
+        0
+      ],
+      "caimins-materials": [
+        0
+      ],
       "caimins-code": [
         0
       ],
@@ -1095,37 +1624,64 @@
         0
       ],
       "caimins-sse": [
-        0,
         1,
-        2
+        2,
+        3,
+        4
       ]
     },
     "inspection-sse": {
       "caimins-sse": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "sse-circular": [],
+      "sse-cycle": [
         0,
+        2,
+        3
+      ],
+      "sse-2025": [
         1,
         2
       ]
     },
     "whole-school-guidance": {
-      "caimins-guidance": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+      "caimins-guidance": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
     },
     "contribution-school": {
       "caimins-sse": [
-        0,
         1,
-        2
+        2,
+        3,
+        4
       ]
     },
     "dimensions": {
       "caimins-sse": [
-        0,
-        1
+        4
       ]
     },
     "entry-routine": {
-      "caimins-sse": [
-        2
+      "caimins-code": [
+        0
       ]
     },
     "assessment-cat4-iq": {
@@ -1145,12 +1701,21 @@
       "erc-maths-report": [
         0,
         1
+      ],
+      "erc-reasoning": [
+        0
+      ],
+      "caimins-assessment": [
+        2
       ]
     },
     "assessment-reading-in-maths": {
       "dey-instruments": [
         1,
         2
+      ],
+      "sse-cycle": [
+        1
       ]
     },
     "assessment-cat4-percentile": {
@@ -1162,6 +1727,9 @@
       "dey-testing": [
         2,
         1
+      ],
+      "gl-cat4-ireland": [
+        0
       ]
     },
     "assessment-recognise-maths-potential": {
@@ -1172,11 +1740,13 @@
     },
     "cat4": {
       "gl-cat4-ireland": [
+        0,
         1,
         2
       ],
       "caimins-assessment": [
-        1
+        1,
+        2
       ]
     },
     "exceptionally-able": {
@@ -1193,11 +1763,20 @@
     "ai-approach": {
       "ai-schools-v2": [
         0
+      ],
+      "caimins-sse": [
+        1
       ]
     },
     "ai-contribution": {
       "ai-schools-v2": [
         0
+      ],
+      "caimins-sse": [
+        1,
+        2,
+        3,
+        4
       ]
     },
     "ai-differentiation": {
@@ -1208,11 +1787,19 @@
     "digital-ai-classroom": {
       "ai-schools-v2": [
         2
+      ],
+      "caimins-sse": [
+        1
       ]
     },
     "ai-privacy": {
       "ai-schools-v2": [
         2
+      ],
+      "caimins-aup": [
+        1,
+        3,
+        4
       ]
     },
     "ai-assessment": {
@@ -1223,16 +1810,34 @@
     "ai-plan": {
       "ai-schools-v2": [
         2
+      ],
+      "caimins-sse": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "sse-2020": [
+        2,
+        3
       ]
     },
     "ai-authenticity": {
       "ai-schools-v2": [
         1
+      ],
+      "caimins-sse": [
+        2,
+        4
       ]
     },
     "viva": {
       "ai-schools-v2": [
         1
+      ],
+      "caimins-sse": [
+        2,
+        4
       ]
     },
     "maths-reform-ai": {
@@ -1244,12 +1849,21 @@
       "caimins-assessment": [
         0,
         1
+      ],
+      "caimins-aup": [
+        2
+      ],
+      "sse-2020": [
+        2
       ]
     },
     "formative": {
       "caimins-assessment": [
         0,
         1
+      ],
+      "sse-2020": [
+        2
       ]
     },
     "curriculum-reform": {
@@ -1340,6 +1954,260 @@
       "jc-maths": [
         3
       ]
+    },
+    "sse-numeracy": {
+      "sse-cycle": [
+        0,
+        2,
+        3
+      ],
+      "sse-managing": [
+        0
+      ],
+      "sse-2019": [
+        0
+      ]
+    },
+    "sse-reading": {
+      "sse-cycle": [
+        4,
+        1
+      ],
+      "sse-managing": [
+        0
+      ],
+      "literacy-strategy": [
+        0
+      ]
+    },
+    "self-assessment": {
+      "sse-managing": [
+        1,
+        2
+      ],
+      "sse-2019": [
+        1
+      ]
+    },
+    "effectiveness": {
+      "caimins-assessment": [
+        3
+      ],
+      "sse-cycle": [
+        1
+      ],
+      "sse-2024": [
+        0,
+        3
+      ]
+    },
+    "studentvoice": {
+      "sse-2021": [
+        1,
+        3
+      ]
+    },
+    "assessment-confidence": {
+      "gl-cat4-ireland": [
+        0
+      ],
+      "erc-maths-report": [
+        1
+      ]
+    },
+    "summative": {
+      "sse-2018": [
+        2
+      ]
+    },
+    "parent-teacher-meeting": {
+      "sse-2018": [
+        2
+      ],
+      "caimins-assessment": [
+        0
+      ]
+    },
+    "reassessment": {
+      "sse-managing": [
+        2
+      ]
+    },
+    "formative-star": {
+      "caimins-assessment": [
+        0
+      ]
+    },
+    "visualiser-assessment": {
+      "caimins-assessment": [
+        0
+      ]
+    },
+    "digital-responsibilities": {
+      "caimins-aup": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "sse-2020": [
+        2,
+        3
+      ],
+      "caimins-sse": [
+        2,
+        3,
+        4
+      ],
+      "digital-example": [
+        0,
+        1
+      ]
+    },
+    "development": {
+      "caimins-induction": [
+        3
+      ]
+    },
+    "collegiality": {
+      "caimins-induction": [
+        0,
+        2
+      ]
+    },
+    "reflection": {
+      "sse-2024": [
+        3
+      ]
+    },
+    "homework": {
+      "caimins-homework": [
+        1,
+        3
+      ],
+      "sse-2021": [
+        2,
+        3
+      ]
+    },
+    "gdpr": {
+      "caimins-data": [
+        0,
+        3
+      ]
+    },
+    "secure": {
+      "caimins-data": [
+        0,
+        3
+      ]
+    },
+    "sen-policy": {
+      "caimins-sen": [
+        0,
+        1,
+        2,
+        3
+      ]
     }
+  },
+  "sse": [
+    "sse-cycle",
+    "sse-managing",
+    "sse-2018",
+    "sse-2019",
+    "sse-2020",
+    "sse-2021",
+    "sse-2024",
+    "sse-2025",
+    "caimins-sse"
+  ],
+  "domainPdfs": {
+    "assessment": [
+      "caimins-assessment",
+      "sse-circular",
+      "erc-maths-report",
+      "gl-cat4-ireland",
+      "dey-testing",
+      "dey-instruments"
+    ],
+    "ethos": [
+      "caimins-guidance",
+      "caimins-safeguarding",
+      "caimins-code",
+      "caimins-admission",
+      "caimins-data"
+    ],
+    "teaching": [
+      "caimins-assessment",
+      "caimins-homework",
+      "sse-2024",
+      "sse-cycle",
+      "sse-managing"
+    ],
+    "planning": [
+      "caimins-assessment",
+      "caimins-sse",
+      "sse-2019",
+      "jc-maths"
+    ],
+    "inclusion": [
+      "caimins-sen",
+      "caimins-guidance",
+      "sse-2024",
+      "caimins-assessment"
+    ],
+    "autism": [
+      "caimins-sen",
+      "caimins-guidance",
+      "caimins-code"
+    ],
+    "safeguarding": [
+      "caimins-safeguarding",
+      "caimins-bi",
+      "caimins-guidance",
+      "caimins-code",
+      "sse-2025",
+      "child-protection"
+    ],
+    "digital": [
+      "caimins-aup",
+      "caimins-sse",
+      "sse-2020",
+      "sse-2021",
+      "caimins-assessment",
+      "caimins-data",
+      "digital-example"
+    ],
+    "classroom": [
+      "caimins-code",
+      "caimins-homework",
+      "caimins-materials",
+      "caimins-aup",
+      "caimins-bi",
+      "sse-2021"
+    ],
+    "contribution": [
+      "caimins-guidance",
+      "caimins-induction",
+      "caimins-sen",
+      "caimins-aup",
+      "sse-circular"
+    ],
+    "experience": [
+      "caimins-induction",
+      "caimins-data",
+      "caimins-aup",
+      "caimins-guidance",
+      "caimins-assessment"
+    ],
+    "cpd": [
+      "caimins-induction",
+      "sse-2020",
+      "sse-2024",
+      "caimins-sse",
+      "caimins-guidance",
+      "sse-circular"
+    ]
   }
 }

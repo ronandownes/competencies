@@ -498,11 +498,58 @@ function guideLines(question) {
  const entries=deepDives?.questions?.[question.id];
  if(!entries?.length)return [];
  const sections=entries.flatMap(part=>part.example ? deepDives.examples[part.example]||[] : [part]);
- return [{title:question.question}, ...sections];
+ const lead=question.answer[question.guideParagraph ?? 0];
+ return [{title:question.question}, ...(lead?[{lead}]:[]), ...sections];
 }
 function readGuide(question) {
- return guideLines(question).map(item=>item.title || (item.heading ? item.heading.replace(/([^.!?])$/,"$1.") : item));
+ return guideLines(question).map(item=>item.title || item.lead || (item.heading ? item.heading.replace(/([^.!?])$/,"$1.") : item));
 }
+// The example uses a normal reference model, never a student's record or a test norm table.
+function scoreModel(){
+ const figure=document.createElement("figure");
+ figure.className="score-model";
+ figure.innerHTML=`<figcaption>Illustration · Mean 100, standard deviation 15</figcaption>
+ <svg viewBox="0 0 480 218" role="img" aria-label="Bell curve with the area below the selected score shaded, and an example confidence band on the same scale">
+ <path class="area" fill="#aadbd1"/><path class="curve" fill="none" stroke="#14685f" stroke-width="2.5"/>
+ <path d="M24 128H456 M240 18V128" stroke="#617585" stroke-dasharray="3 3" fill="none"/>
+ <g class="ticks" text-anchor="middle" fill="#274254" font-size="15"></g>
+ <path class="marker" stroke="#193e5f" stroke-width="2" fill="none"/>
+ <g class="band" fill="#173c5a" font-size="15" text-anchor="middle">
+ <path class="bounds" stroke="#173c5a" stroke-width="3"/><circle cy="178" r="5"/>
+ <text class="lower" y="207" text-anchor="end"/><text class="upper" y="207" text-anchor="start"/>
+ </g></svg>
+ <label>Example score <input type="range" min="70" max="130" value="115" step="1"></label>
+ <label>Margin either side <input type="range" min="3" max="12" value="6" step="1"></label>
+ <output aria-live="polite"></output>
+ <small>Shading shows the share below the score. The bar shows uncertainty around one estimate. For a real student, use the band printed on the report.</small>`;
+ const find=selector=>figure.querySelector(selector);
+ const x=v=>240+4.8*(v-100), y=v=>128-108*Math.exp(-.5*((v-100)/15)**2);
+ const path=stop=>Array.from({length:stop-54},(_,i)=>(i?"L":"M")+x(55+i)+" "+y(55+i)).join(" ");
+ find(".curve").setAttribute("d",path(145));
+ for(let v=70;v<=130;v+=15){
+  const tick=document.createElementNS("http://www.w3.org/2000/svg","text");
+  tick.setAttribute("x",x(v));tick.setAttribute("y",149);tick.textContent=v;
+  find(".ticks").append(tick);
+ }
+ const [score,margin]=figure.querySelectorAll("input");
+ function draw(){
+  const v=score.valueAsNumber, m=margin.valueAsNumber, low=x(v-m), high=x(v+m);
+  find(".area").setAttribute("d",path(v)+" L"+x(v)+" 128H24Z");
+  find(".marker").setAttribute("d","M"+x(v)+" "+y(v)+"V128");
+  find(".bounds").setAttribute("d","M"+low+" 169v18m0 -9H"+high+"m0 -9v18");
+  find("circle").setAttribute("cx",x(v));
+  for(const [name,n] of [["lower",v-m],["upper",v+m]]){
+   const el=find("."+name);el.setAttribute("x",x(n));el.textContent=n;
+  }
+  // Integrate the standard normal density using midpoint rectangles.
+  let share=0;
+  for(let z=-6+.0005;z<(v-100)/15;z+=.001)share+=.001*Math.exp(-.5*z*z)/Math.sqrt(2*Math.PI);
+  find("output").textContent="Score "+v+" · About "+Math.round(share*100)+"% below · Band "+(v-m)+"–"+(v+m);
+ }
+ figure.addEventListener("input",draw);draw();
+ return figure;
+}
+
 function addGuide(extras,question,dive) {
  const lines=guideLines(question);
  if(!lines.length)return;
@@ -520,10 +567,18 @@ function addGuide(extras,question,dive) {
  bar.append(audio,duration);
  guide.append(bar);
  for(const line of lines){
-  const node=document.createElement(line.title ? "h3" : line.heading ? "h4" : "p");
+  const node=document.createElement(line.title ? "h3" : line.lead ? "blockquote" : line.heading ? "h4" : "p");
   node.dataset.guideLine="";
-  node.textContent=line.title || line.heading || line;
+  if(line.lead){
+   // Use the spoken answer itself for the text, signposts and audio.
+   const i=question.guideParagraph ?? 0;
+   node.className="guide-anchor";
+   node.textContent=line.lead;
+   node.setAttribute("aria-label","From your answer");
+   renderSignpostedLine(node,line.lead,question.signposts.filter(m=>m.paragraph===i));
+  }else node.textContent=line.title || line.heading || line;
   guide.append(node);
+  if(line.lead && ["assessment-confidence","assessment-cat4-percentile","cat4"].includes(question.id))guide.append(scoreModel());
  }
  const back=document.createElement("button");
  back.type="button";back.className="dive-back";back.textContent="Back to answer";

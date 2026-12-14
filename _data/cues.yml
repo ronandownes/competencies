@@ -84,7 +84,7 @@
   "cat4": "CAT4",
   "assessment-cat4-iq": "IQ",
   "assessment-ppad-e": "PPAD-E",
-  "assessment-numeracy-interpret": "Numeracy",
+  "assessment-numeracy-interpret": "Drumcondra",
   "assessment-reading-in-maths": "Maths Reading",
   "parent-teacher-meeting": "Reporting",
   "reassessment": "Reassessment",
@@ -140,8 +140,12 @@
   "secure": "Data Security",
   "conflict": "Disagreement",
   "development": "Professional Development",
-  "effectiveness": "Effectiveness",
+  "effectiveness": "My Teaching",
   "reflection": "Reflection",
   "physics-investigation": "Physics Investigation",
-  "teaching-evolution": "Teaching Development"
+  "teaching-evolution": "Teaching Development",
+  "sse-numeracy": "SSE Numeracy",
+  "sse-reading": "SSE Reading",
+  "assessment-confidence": "Confidence Bands",
+  "digital-responsibilities": "Digital Responsibilities"
 }

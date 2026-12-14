@@ -743,11 +743,12 @@ questions:
   - heading: How would you review progress fairly?
   - Use the prompting example as a possible comparison. In your own story, stay with what you actually observed. Compare similar tasks over time, including the amount of prompting, the student’s comfort and their own view. Agree with the team what to retain and the next step to try.
   formative:
-  - heading: What did the answer make you do?
-  - Your digital literacy tasks can give you a response from each student. The useful part of the interview story starts when you see which sentence someone chose. That choice tells you what to ask next, even when two students have the same total score.
-  - example: four
-  - heading: What would you record?
-  - Keep track through the agreed system of who could now apply the condition independently. Revisit it in an unfamiliar problem. The original response, your adjustment and the new explanation give a much clearer account of formative assessment than a list of tools.
+  - heading: "What did the opening question tell you?"
+  - "Before teaching percentage change, ask the class to find 10% of 80 and to explain the calculation. If students can find 8, ask whether an increase of 10% followed by a decrease of 10% returns to 80. Have everyone commit to an answer before discussion."
+  - heading: "How do you decide whom to help?"
+  - "The increase takes 80 to 88. The decrease is 8.8, leaving 79.2. If one student used 8 both times, ask privately which quantity is now the whole. If several did, show the class both starting amounts in a double number line. The decision to change teaching is what makes the assessment formative."
+  - heading: "How would you check the change?"
+  - "Try 100 mL increased by 20% and then decreased by 20%. Ask for the reason the result is 96 mL. Record who can identify the changing base independently. Your factorising example in Formative STAR illustrates the same decision about whether to support one student or change the task for everyone."
   formative-star:
   - heading: What changed when the signs changed?
   - Compare x² + 5x + 6 = (x + 2)(x + 3) with x² − 5x + 6 = (x − 2)(x − 3). The constants in the brackets changed sign. Both brackets still started with x. Success here gave me very little evidence about how students would choose between two different patterns.
@@ -778,35 +779,82 @@ questions:
   - heading: What comes after the mark?
   - For the gradient example, ask students to explain what a rise of two litres per minute means for a filling tank. Use a new graph later. Distinguish the attainment recorded on the original paper from what you learn after teaching the idea again.
   self-assessment:
-  - heading: What does a student do with a worked solution?
-  - Your paired review gives students an opportunity to identify the first decision they would change. Ask them to choose the question they feel least secure about and say why. Offer a specific criterion, such as “I can explain both numbers in the coordinates.”
-  - example: retest
-  - heading: How do you stop the guide doing the thinking?
-  - Close the solution and ask the student to reconstruct the disputed step. Then ask what they will check on the next attempt. Compare their judgement of their own confidence with the fresh work. A student who can locate and repair an error is learning how to assess themselves.
+  - heading: "What would a student say about their own graph?"
+  - "“I put time on the horizontal axis and volume on the vertical axis. I can read a point, but I’m not sure what the slope tells me.” That identifies a next step you can act on. Agree that a good interpretation names the two quantities and the unit of rate."
+  - heading: "What happens in the pair?"
+  - "A tank contains 6 litres at two minutes and 14 litres at six minutes. One student divides 14 by 6. Ask the partner to mark the interval. The change is 8 litres in 4 minutes, so the rate is 2 litres per minute. Ask each student to explain why the first volume matters."
+  - heading: "Where is the evidence of self-assessment?"
+  - "The student identifies the error, corrects the working and chooses a check for next time. Close the guide. Ask for the rate on a fresh line with a non-zero intercept. Let the student explain how they now know their answer is reasonable. The Managing Myself plan links this habit to goal setting."
   reassessment:
-  - heading: Start with the decision after marking
-  - You have a genuine answer here. Students can look at a corrected script, register the percentage and never revisit the difficult mathematics. You built an opportunity into the next lesson for them to do something with the feedback.
-  - example: retest
-  - heading: How would you answer a challenge about fairness?
-  - Explain what was kept comparable, what was personalised and what students could use while preparing. Be clear about the school’s arrangements for recording marks. A second correct response is encouraging. An explanation on a different problem a few lessons later is stronger evidence of lasting learning.
+  - heading: "How did you decide what to put on each paper?"
+  - "You used the marked Second Year scripts to identify the questions that cost each student most marks. The changed numbers preserve the method while requiring a fresh solution. Students could study a worked solution and discuss it before attempting the new question individually."
+  - heading: "What can you compare fairly?"
+  - "Suppose a student moves from 1 out of 5 to 4 out of 5 on a comparable item. Identify the recovered step. Did they now use the correct area formula, substitute correctly or include square units? Different students tackled different items, so the personalised totals do not rank the class fairly."
+  - heading: "Would the improvement last?"
+  - "Give a short delayed question that requires the same decision in another setting. A student who now chooses the formula without a heading or hint gives stronger evidence of transfer. Retain the original result separately and follow the school’s agreed reporting arrangements."
+  assessment-confidence:
+  - heading: "What does the curve describe?"
+  - "Imagine a normal reference distribution centred on 100 with a standard deviation of 15. About 68% lie between 85 and 115. A score of 115 is around the 84th percentile. A class of twenty can have quite a different shape. Use the actual report for a student’s rank."
+  - heading: "What do the ends of the bar mean?"
+  - "The dot is an estimate. In this example the lower bound is 109 and the upper bound is 121. The margin on either side is six score points. That is a fictional example, unrelated to the six months in the reading plan."
+  - "The Irish CAT4 sample explains a 90% confidence band. Over repeated comparable measurements, a method with 90% coverage would produce intervals containing the underlying score about nine times in ten. It does not put 90% of the class between the two endpoints."
+  - heading: "Which uncertainty matters?"
+  - "Standard deviation describes variation across students. The standard error of measurement describes the uncertainty in one score arising from imperfect reliability. Use the test provider’s interval. A small gap or overlapping bands alone cannot settle whether two scores differ meaningfully."
+  - "In Science, two error bars might show the range of repeat timings, a standard deviation or a confidence interval for a mean. Ask what the bars represent before comparing them. The same habit applies to a test report."
+  - heading: "What would I do on Monday?"
+  - "For a student showing strong spatial reasoning, offer a net with one square misplaced. Ask them to predict which faces collide and justify a repair before folding. Watch what they can explain on a different net next time."
+  sse-numeracy:
+  - heading: "What was the school actually measuring?"
+  - "Cycle 1 ran from 2012 to 2016. Read the numeracy column on PDF page 2 beside the progress account on page 3. The first sets targets. The second describes what teachers put into practice. It does not supply final percentages for all three targets."
+  - "Encouragement to estimate in all classes was to rise from 54% to 65%, an increase of 11 percentage points. Success on fractions and percentages was to rise from 24.78% to 40%, an increase of 15.22 points. Liking Maths was to rise from 54% to 60%, an increase of six points."
+  - "A further line gives 12.82% to 40% but leaves the skill unnamed. The review separately mentions a common approach to graphing. There is no basis for assigning that unnamed target to graphs."
+  - heading: "What would a Maths and Science department agree?"
+  - "Before returning a test, ask for a reasoned estimate of the percentage. For 38 marks out of 50, three quarters of 50 is 37.5 so the result should be just above 75%. Compare with 76%. Students can plot results in their journal and annotate one change in study strategy."
+  - "In Science the same reasoning gives 150 mL for three quarters of 200 mL. Suppose the reading is 148 mL. That is 74% of capacity. Ask whether the instrument supports reporting to the nearest millilitre. Agree axis labels, units and scale with colleagues."
+  - heading: "How would I evaluate it?"
+  - "Give an equivalent task later without an instruction to estimate. Record who estimates spontaneously and who converts correctly. Ask separately about encouragement and enjoyment. Report counts alongside percentages, compare like groups and note absences. A student can enjoy Maths more while still needing help with fractions."
+  sse-reading:
+  - heading: "Was it plus six or minus six?"
+  - "The Cycle 1 aim was to raise reading age by six months. The recorded mean pre-to-post increase was 6.39 months, 0.39 months above the target. There is no plus-or-minus interval in that statement. It does not compare a student’s reading age with their chronological age."
+  - heading: "Why ask about the time between tests?"
+  - "Six months of gain over six months and the same gain over a full school year would prompt different questions. Check the testing interval, instrument, comparability and pupils included before discussing progress relative to expectations. The report alone does not establish the effect of the reading initiative."
+  - heading: "What could a mean hide?"
+  - "As an illustration, gains of 0, 6 and 12 months have the same mean as 6, 6 and 6. Only two students in the first group reached six months. Look at individual changes, the median and spread. No distribution or confidence interval can be recovered from the published mean alone."
+  - heading: "How do you ask about enjoyment without leading the student?"
+  - "Try “What did you enjoy, if anything?”, “Where did you stop or go back?” and “What would you choose to read next?” Ask separately for a short explanation of a Science text. Enjoying reading, finding classes interesting and understanding a passage are three different outcomes."
+  - "If the phrase “falls at a decreasing rate” causes difficulty, compare two cooling curves. Follow with a new passage on a graph and ask students which words helped them interpret it."
+  digital-responsibilities:
+  - heading: "What comes from this school?"
+  - "The 2020–2021 report records digital sharing of learning intentions, success criteria and feedback, alongside professional learning for staff. The 2021–2022 review reports regular digital feedback. Page 5 of the Acceptable Usage Policy identifies Microsoft 365. The separate Holy Family plan is a historical comparison only."
+  - heading: "What would the student actually do?"
+  - "In Teams, give students a small data set and ask them to plot temperature against time. Share two criteria up front. Each axis needs a quantity and unit. Each conclusion needs evidence from the graph. Use a school account and a private return channel. Make an accessible alternative available."
+  - "A comment such as “Which two readings show that cooling slowed?” asks for a decision. Ask students to revise their conclusion, then interpret a new graph unaided. Compare the reasoning before and after, keeping the information within approved systems."
+  - heading: "What does the 2026–2027 plan ask of departments?"
+  - "The plan sets out a one-page subject guide on AI in Additional Assessment Components, support for staff, workshops for TY and first-year Leaving Certificate students, and information for parents. Check the applicable assessment brief and current school procedures before specifying what assistance is permitted."
+  - "The survey reports AI use by 80% of teachers and 75% of students surveyed. The target for staff confidence is to move from 50% to at least 75%. A separate target concerns understanding among TY and first-year Leaving Certificate students and parents. Participation, confidence and demonstrated understanding need different evidence."
+  - heading: "How would you evaluate the work?"
+  - "Offer three short scenarios. Ask students to decide what is allowed, what must be acknowledged and when to seek guidance. Discuss the least secure decision with colleagues. Share an anonymised example and repeat with a new scenario. Ask parents what the guide still leaves unclear."
   assessment-diagnostic-choice:
-  - heading: Decide what you want to find out
-  - “How does this student tackle unfamiliar relationships?” is a question about reasoning. “What have they learned about geometry?” is about attainment. “Where does this particular difficulty begin?” calls for a closer diagnostic look. One score cannot answer all three.
-  - example: profile
-  - heading: Which would you use first?
-  - If the immediate problem is an error reading a scale, start with the actual graph. Vary one feature and ask the student to explain. Discuss wider patterns with the support team and choose a suitable assessment only when it will inform a decision.
+  - heading: "One student, three different questions"
+  - "Can they reason about an unfamiliar pattern? CAT4 may contribute evidence. How well have they learned the Maths content? The Drumcondra Post-Primary Maths Test samples attainment towards the end of Second Year. Why did this student miss a percentage question today? Begin with the work in front of you."
+  - heading: "A diagnostic conversation"
+  - "Ask for half of €60 and then 50% of €60. If the student answers the first but hesitates on the second, have them shade half a hundred-square. Invite them to name the same part as a fraction, decimal and percentage."
+  - heading: "Did your explanation travel?"
+  - "Ask for 25% of 200 mL in Science. Listen for a quarter and 50 mL. If the difficulty persists, compare examples with the support teacher and agree what further information would help. Follow the school’s testing arrangements and the requirements for the particular instrument."
   cat4:
-  - heading: What would you notice in the profile?
-  - Look at verbal, quantitative, non-verbal and spatial reasoning in context. A single average may conceal a relative strength. Take the report to colleagues who know the student. Ask which patterns they recognise and where ordinary classroom evidence tells a different story.
-  - example: profile
-  - heading: What might change in Science?
-  - Ask the student to interpret a diagram of a familiar apparatus or predict a view from another angle. If the idea is clear but the explanation is difficult, teach the words needed to communicate it. Continue offering varied representations and check what the student can do independently.
+  - heading: "Which of the four scores led to your question?"
+  - "The Irish sample separates verbal, quantitative, non-verbal and spatial reasoning. Check the questions attempted and the confidence bands before comparing scores. The same average can hide quite different patterns. The school’s assessment policy describes CAT4 at entry and again in Third Year."
+  - heading: "Hold the underlying reasoning steady"
+  - "Suppose a student can count the cubes in a physical model but struggles with a drawing. Ask them to predict the number of hidden cubes and then rotate the model. In Science compare the same apparatus with a labelled diagram. Notice whether the viewpoint, the vocabulary or the quantity is causing difficulty."
+  - heading: "How would you act on the information?"
+  - "Teach the link between the two views, then ask for an unfamiliar diagram independently. If spatial thinking is a strength, ask the student to design a net that almost works and explain why it fails. Use that evidence alongside the profile when discussing appropriate challenge."
   assessment-cat4-iq:
-  - heading: Answer the IQ question directly
-  - CAT4 can draw attention to unusually strong reasoning. You would describe the reported measure and the strength it suggests. Avoid converting a score into an individual IQ conclusion. The educational decision you can make straight away is what opportunity to offer next.
-  - example: profile
-  - heading: What if parents want a firmer conclusion?
-  - Listen to what they hope to understand. Bring examples from more than one context and discuss appropriate next steps with the support team. A specific question about formal assessment belongs with a suitably qualified professional. Appropriate classroom challenge can begin while that discussion continues.
+  - heading: "What can I say to a parent?"
+  - "“This result suggests a particular strength in quantitative reasoning. I can show you where I’ve seen it in class.” Name the battery and the comparison group. Avoid converting the CAT4 average into a Full Scale IQ. A psychologist can advise on a broader individual assessment where appropriate."
+  - heading: "How can an average conceal a strength?"
+  - "Imagine four scores of 130, 110, 90 and 90. Their arithmetic mean is 105. Four scores of 105 give the same mean. Those patterns raise different questions. These are invented figures, not a way to calculate a new clinical score."
+  - heading: "How would I test my interpretation?"
+  - "If 130 was quantitative, offer the odd-number proof from Recognising Potential. If it was spatial, ask for a prediction about a folded net. Allow a diagram or an oral response. A student should have access to challenge while you gather evidence over time."
   assessment-ppad-e:
   - heading: What do you read in the profile?
   - Think of the route from a printed question to a written explanation. Can the student recognise the words, read at a manageable pace and make sense of the relationship? Can they express the idea in writing? PPAD-E brings together word reading, spelling, reading speed, reading comprehension and samples of writing.
@@ -816,21 +864,27 @@ questions:
   - heading: What would you check?
   - Keep necessary access supports available. Ask for a new explanation independently and compare it with the oral one. You have used the literacy profile to decide what to teach. Stay with that purpose if the panel asks about IQ.
   assessment-numeracy-interpret:
-  - heading: Look beneath the total
-  - Check what the test measures, when it was given and which content the student had encountered. Look across the areas assessed. A low total can conceal sound number work alongside a very specific difficulty interpreting data. Compare with classroom evidence before deciding.
-  - example: axes
-  - heading: What would you agree?
-  - If the student can read individual values but misses changes of scale, agree a short teaching sequence on scales. Check with an unfamiliar graph and a spoken explanation. Share the result with the student and support team and decide whether the difficulty needs further attention.
+  - heading: "Which Drumcondra test is on the report?"
+  - "Read the full title. The Post-Primary Maths Test samples curriculum achievement. The separate Drumcondra Reasoning Test looks at general reasoning. A standard score is a way of reporting a result. It does not turn a Maths assessment into an IQ test."
+  - heading: "Read the ERC example with the student"
+  - "On page 2 of the online sample, the overall standard score is 118. The student attempted 38 of 50 questions. That is a count of attempts. You cannot calculate the percentage correct from it."
+  - "The content scores are 115 for Statistics and Probability, 120 for Geometry, 112 for Number and Measure and 117 for Algebra and Functions. The largest gap is eight points. The ERC suggests usually looking for at least 15 points before treating a content gap as potentially meaningful on this report. Even then, check coverage, order and time. That guidance is specific to this report."
+  - heading: "Now suppose Number and Measure really is a concern"
+  - "Ask the student to mark three quarters on a one-litre jug. If they can mark it but cannot compare it with 700 mL, ask how many millilitres are in a quarter. Build up 250, 500, 750. The difference is 50 mL. Their explanation identifies which step needs teaching."
+  - "In a later Science lesson, ask whether two fifths of a litre will fit into a 350 mL container. Listen for 400 mL and the reason it exceeds the capacity. A correct answer with a defensible estimate is stronger evidence than repeating the first conversion."
+  - heading: "What can I say about this school?"
+  - "Page 13 of the school’s assessment policy names CAT4 and literacy testing. Use Drumcondra Maths as an example of interpreting attainment. The policy does not establish that the school administers it."
   assessment-reading-in-maths:
-  - heading: Change one demand at a time
-  - Take two comparable problems. Keep the numbers and the reasoning similarly demanding. Offer one in writing and another orally or diagrammatically. Check with the student which words are confusing. Hearing a question twice may also help, so treat a difference as a clue.
-  - example: language
-  - heading: What would you try next?
-  - Teach the phrase that caused difficulty and let the student use it with a partner. Later try a fresh written example with agreed supports available. Compare the decision and the explanation with the first attempt. Share persistent patterns with the special education teacher.
+  - heading: "Can the student read the relationship?"
+  - "“After a fall of 20%, a quantity is 80. What was it at the start?” First ask the student to describe what the 80 represents. Then offer an equivalent example orally or as a bar with four fifths shaded. Keep the mathematical demand constant."
+  - heading: "Which decision went wrong?"
+  - "If the student adds 20% of 80, ask which amount represents 100%. When 80 represents four equal parts, one part is 20 and five parts are 100. If the student succeeds with the diagram, explore whether the language, representation or extra time made the difference."
+  - heading: "How would you check transfer?"
+  - "A sample has 60 mL left after losing a quarter of its original volume. Ask for the original 80 mL and an explanation. Use a fresh task and vary one support at a time. Pair the work with the student’s account of the wording before drawing conclusions about reading."
   parent-teacher-meeting:
   - heading: Choose the piece of work first
   - Prepare a specific strength and one area to develop. Place two pieces of the student’s own work side by side. Ask what the family notices at home. If a parent asks about a mark, explain the skill behind it in everyday language.
-  - example: gradient
+  - On a distance–time graph, mark 100 metres at 20 seconds and 160 metres at 30 seconds. Can the student read both points? Do they then identify a change of 60 metres over 10 seconds? Record whether they needed a hint to find 6 metres per second.
   - heading: What would you actually say?
   - A possible explanation is, “Your child can calculate the rate correctly. We’re working now on explaining exactly what the three means. Here it’s three litres every minute.” Use only examples the work supports. Finish with one action for school and an agreed point to review.
   viva:
@@ -840,29 +894,38 @@ questions:
   - heading: What if the explanation is unclear?
   - Offer time to sketch, point or explain in another accessible way. Compare with earlier drafts and work you observed. If a concern remains, follow the applicable assessment procedure. Keep the evidence of understanding separate from any formal decision about an irregularity.
   assessment-cat4-percentile:
-  - heading: Say it in parent language
-  - “On this particular measure your child performed around the top five per cent of the same-age comparison group.” Pause. It is common to hear ninety-five and think of a percentage correct. Explain that this number describes relative position and identify the particular area of reasoning.
-  - example: profile
-  - heading: What will you do with that information?
-  - Give a classroom example of the strength if you have one. Ask what the parent notices at home. Agree how you will provide challenge and what you will look for next. Avoid promising a future grade or a fixed place in a group.
+  - heading: "What would you tell a parent?"
+  - "“Your child’s result on this reasoning measure is around the highest five per cent for their age. Let me show you what that looks like in their work.” The percentile compares a position in the reference group. Percentage correct needs the number of correct answers and the number of questions."
+  - heading: "How does it sit on a bell curve?"
+  - "On a normal model with mean 100 and standard deviation 15, the 95th percentile is near 125. A score of 115 is near the 84th percentile. The test’s own norms take precedence. Ranks bunch towards the ends, so a change of five percentile points does not represent a fixed amount of learning."
+  - heading: "What will you offer next?"
+  - "For strong quantitative reasoning, show a table of results with a fixed starting value. Ask whether doubling the input doubles the output and invite a counterexample. Share what the student explained independently and the challenge you will offer next."
   assessment-outlier-followup:
-  - heading: Where would you start?
-  - Ask how the assessment went and look at the circumstances, the tasks attempted and the student’s usual work. One unexpected score warrants attention. It does not settle either the cause or the amount of additional teaching that would help.
-  - example: prompt
-  - heading: How would you decide on more support?
-  - Compare evidence from other subjects and discuss the pattern with the student, family and team. Give appropriate help while you investigate. Review response to a defined change. Persistent difficulty across situations gives you a reason to consider a more targeted response together.
+  - heading: "What would make a score look unusual?"
+  - "Compare the result with previous independent work. Check the test date, coverage, access arrangements, attempted items and any reported interval. A student who ran out of time may have answered most attempted items correctly."
+  - heading: "What would you do tomorrow?"
+  - "For difficulty reading a measuring cylinder, ask for one reading and the value of a single division. Revisit the scale with a different interval. Keep a brief record of the precise step the student can now carry out unaided."
+  - heading: "What would count as progress?"
+  - "Agree a review point with the student and support team. Compare independent work in Maths and Science. An extreme result can be less extreme on retesting through measurement variation alone. Look for an explanation and transfer before attributing a change to the intervention."
   assessment-recognise-maths-potential:
-  - heading: Which student might you miss?
-  - The student who challenges the wording may have a deeper insight than the one who finishes first. Give everyone a low-pressure opportunity to make a conjecture. Pay attention to a question that opens up an unexpected line of reasoning.
-  - example: seven
-  - heading: What makes it more than a lucky observation?
-  - Change the target sum. Ask whether the same argument works and why. Look for that reasoning again in a different topic. Share a concrete example with colleagues and ask what the student would like to explore further.
+  - heading: "What exactly did the student see?"
+  - "In your question, 9 and 11 add to 20. A student might notice that moving one unit from 11 to 9 produces two tens. Ask why the middle number is always even. Two copies of an even number make a multiple of four. That is already a proof in words."
+  - heading: "Remove “consecutive”"
+  - "Three and seven add to ten. One counterexample defeats the broader claim. A student who asks which odd pairs still work is ready to go further. The sum is divisible by four precisely when their midpoint is even. Can they show this with counters or with algebra?"
+  - heading: "Look for the same habit in Science"
+  - "Two groups compare how quickly equal volumes of water cool in different containers. A student asks whether both started at the same temperature. Invite them to redesign the comparison and say which evidence would change their conclusion."
+  - heading: "Whose potential could be missed?"
+  - "Offer thinking time, a diagram or an oral explanation. Keep a dated example of what the student noticed without prompting and revisit it with a new problem. A test ceiling, slow writing or an uneven profile can hide reasoning. Check with the student, colleagues and family. Agree one challenge and review both engagement and independence."
   exceptionally-able:
-  - heading: Recognise and respond in the same lesson
-  - Give the whole class an accessible problem with room for an argument. Invite a second method or a challenge to an assumption. Notice who persists when their first answer is challenged and who can make a general case.
-  - example: seven
-  - heading: Where does the challenge go next?
-  - Ask whether the product of the pair can be as large as they like, or whether there is a greatest product. Let them choose a table, an algebraic argument or a graph. Bring the reasoning back to the class and review the level of challenge with the student.
+  - heading: "What did the group investigation establish?"
+  - "At Thurles the investigation gave several year groups a common starting point. Say what you organised with colleagues. The individual proof below is a follow-up you could use. A group answer alone cannot establish who supplied the reasoning."
+  - heading: "How do you get from a table to a proof?"
+  - "With perimeter 24 cm, the two side lengths add to 12 cm. Try 5 by 7 and 6 by 6. The areas are 35 and 36 square centimetres. Ask what happens at 5.9 by 6.1. A longer table still leaves untested rectangles."
+  - "Write the sides as 6 + x and 6 − x with |x| less than 6. The area is 36 − x². Moving away from the square costs exactly x² square centimetres. Ask the student to draw the missing square or adapt the argument to a perimeter of 40 cm."
+  - heading: "How does that transfer to Science?"
+  - "Ask whether the student could establish a maximum from a handful of experimental readings. In Maths the argument covers every permitted value. In Science ask about the spacing of measurements, the uncertainty and which new observation would be most informative."
+  - heading: "How do you support a student who expects immediate success?"
+  - "Acknowledge the sound part of their argument. Ask for the smallest case that still troubles them and allow time to revise. Use a fresh individual explanation to decide on the next challenge. Your locker investigation in the study notes offers another route into proof."
   digital-tools:
   - heading: What can the display reveal?
   - You build interactive resources and you also teach with pen and paper. Pick a situation where the screen earns its place. A moving graph lets students see many cases quickly. A prediction on paper makes them commit to an idea before the display supplies an answer.
@@ -912,17 +975,19 @@ questions:
   - heading: What would cause you to pause?
   - There is a substantial change of purpose between trialling a made-up answer and using an output in a decision affecting a student. Revisit approval, privacy, fairness and teacher oversight at that point. Bring one concrete decision back to colleagues and update the resource if guidance changes.
   ai-assessment:
-  - heading: What question were you testing?
-  - Your experiment lets you speak from experience. Explain that you wanted to know where a suggested mark might differ from a professional judgement. A total alone can hide a correct decision on one line and an incorrect one on another.
-  - example: invent
-  - heading: What would you tell a panel?
-  - Describe the comparison you made. Avoid claiming a level of accuracy unless you measured it. Explain how you would check partial credit and valid alternatives. Keep responsibility for interpreting the original work, giving feedback and making any permitted grading decision with the teacher.
+  - heading: "What did comparing judgements reveal?"
+  - "Your trial used handwritten answers you produced yourself. Separate your judgement, the two colleagues’ judgements and the AI suggestion for each item. Explain the question you were investigating without claiming a level of agreement you did not measure."
+  - heading: "How could a total hide errors?"
+  - "Suppose a system gives one extra mark for a wrong unit and removes one for an unconventional but valid method. The total agrees exactly. The feedback is wrong twice. Compare decisions by step, investigate disagreement and check partial credit explicitly."
+  - heading: "Where is the professional responsibility?"
+  - "Use invented examples for the departmental discussion. Check the current assessment rules and approved systems. You retain the final judgement and should be able to explain each mark to a student. A successful demonstration with invented work does not establish permission to upload student scripts."
   school-systems:
-  - heading: Follow one piece of learning
-  - Start with the purpose of each system mentioned in the school’s policy. A student needs the task and worked example. A teacher needs an accurate record. A pattern over time may prompt a conversation. Check the school’s current arrangements and your access for each.
-  - example: gradient
-  - heading: Where is the professional judgement?
-  - A change on a tracker might mean the student was absent, the task was different or an idea has finally clicked. Look at the actual work and ask the student. Return individual materials privately and keep the official record in the agreed place.
+  - heading: "Which system serves which purpose?"
+  - "The school’s Acceptable Usage Policy specifies Microsoft 365. Its assessment policy mentions Teams and VSware on page 4 and discusses the Athena Tracker on page 9. Check the local procedures and access attached to your role before recording information."
+  - heading: "What would you do with a dip in results?"
+  - "Suppose a student usually explains graphs well but struggled on a recent paper. Look at what was assessed, the work attempted and the student’s explanation. A missed topic, greater reading demand or a changed marking scheme could alter the result."
+  - heading: "What would the student see?"
+  - "Return one precise instruction privately in Teams. Ask the student to annotate where the slope changes and explain what that means. Review the next independent attempt and record the agreed follow-up securely. A tracking system can flag the question. The work helps answer it."
   entry-routine:
   - heading: What have you actually taught them to do?
   - A routine works when a new student could learn it by watching and listening. Teach it explicitly. Show where the starter is, how long the class has to think and what to do if they are unsure. Practise it with the group.
@@ -1044,11 +1109,14 @@ questions:
   - heading: Make the exchange reciprocal
   - Thank the colleague for one observation that surprised you. Decide what to try and invite them back to see the effect. Offer to observe a question of their choosing. The value for both of you lies in a shared enquiry into learning.
   inspection-sse:
-  - heading: What are we trying to improve?
-  - Start with an agreed school priority. If independence is the focus, turn it into a question that makes sense in Maths. How many students can select and justify a method without a prompt? Decide how to establish the starting position before setting a target.
-  - example: method
-  - heading: What would you bring back to the team?
-  - Report the comparison, the students’ views and where the evidence is mixed. A rise in correct calculations may leave the original question unanswered. Agree what to continue, who will follow up and when you will review the next sample.
+  - heading: "What would a baseline look like?"
+  - "Your proposed focus is independent problem-solving. Give a mixed set of questions without naming the method. Count who selects a suitable method and who can justify it. Collect the student’s explanation of what helped or hindered them. Compare samples with a colleague before agreeing the target."
+  - heading: "What has the school already done?"
+  - "The Cycle 1 review gives an example of common approaches to estimation, percentages and graphing. The 2016–2018 plan develops student goal setting. The next reports address feedback, digital assessment and homework. The 2024–2025 plan includes differentiation, and the 2025–2026 plan sets attendance, wellbeing and sustainability targets."
+  - heading: "How do you distinguish progress from meeting a target?"
+  - "The previous attendance aim was to reduce the proportion missing 20 days or more from 21% to 12%. The next report records 15.3%. That is an improvement of 5.7 percentage points, with 3.3 points still to go. Check the groups compared before proposing a cause."
+  - heading: "What could you bring to this year’s priority?"
+  - "The 2026–2027 plan focuses on ethical and effective AI use. In a joint Science and Maths task, ask students to test a generated claim against measurements, explain their choice of method and then evaluate a fresh claim independently. Agree a review date and report which reasoning improved and which part still needs teaching."
   inspection-looking-at-our-school:
   - heading: Put the framework beside a real task
   - Use the learning and teaching dimension to look at one decision from four perspectives. What students learn, what they experience, what you do as a teacher and what you work on together with colleagues can all be seen in a small set of work.
@@ -1097,6 +1165,8 @@ questions:
   - heading: Try the pendulum claim
   - A draft says that doubling the length doubles the period. Have everyone predict, then compare repeated timings for two lengths, one twice the other. Ask students to explain what ten complete swings measure. If the total times are ten and fourteen seconds, the periods are one second and one point four seconds. The period increased, but it did not double.
   - The Maths colleague can listen for the comparison of ratios. The Science colleague can ask about the fair test, repeats and the strength of the evidence. Give everyone a different claim and unfamiliar data to evaluate independently.
+  - heading: Which measure would be convincing?
+  - The current improvement plan distinguishes staff confidence from students’ understanding. For the pendulum trial, ask students to critique an unfamiliar claim before and after the teaching. Keep the scoring criteria fixed. A staff survey can measure confidence in leading the lesson. Only individual explanations tell you what students have learned.
   - heading: What would you share?
   - Compare the reasoning with a similar task completed before the trial. Ask students which part made them check the claim. Share the checked task, the evidence and any limitations. If the same learning is easier to achieve with a simpler resource, include that judgement in your report.
   studentvoice:
@@ -1176,16 +1246,23 @@ questions:
   - heading: Bring the training back to one pupil
   - Describe sitting beside a pupil, asking where they would start and allowing them time to respond. Keep their usual means of communication available. A similar problem gives you a way to see what they can initiate independently. Talk to the pupil and team about what helped. That closes the gap between attending training and improving practice.
   effectiveness:
-  - heading: What could the student do without you?
-  - Your strongest measure is a decision a student can justify on a fresh problem. Imagine a class that can solve a quadratic by factorising. You want to know whether they can also interpret the answers. Put the algebra back into a situation.
-  - heading: Two roots and one possible length
-  - A rectangle has area twenty-four square metres. Its length is two metres greater than its width. Multiply the width by the length. The product must be twenty-four. The equation gives four and negative six as possible algebraic roots. Ask, “Which answer would you put on a drawing? Why did we get another one?”
-  - Four metres gives a length of six and the required area. A negative width makes no sense here. A student who explains that has connected a valid algebraic result to the original question. If someone says, “You always throw away negatives,” ask about a temperature or a loss.
-  - heading: How would that change your teaching?
-  - If interpretation is weak, build comparisons of contexts into the next lesson. Ask for individual explanations and notice whose thinking you have yet to hear. Check again with an unfamiliar problem. Judge your teaching by what changed for those students after you adapted it.
+  - heading: "Which part of my teaching am I evaluating?"
+  - "Start with your claim that students can interpret rate of change. Ask everyone individually what the slope of a distance–time graph means. Listen for a quantity and a unit. Record who explains it without prompting and how many still need the axis labels pointed out."
+  - heading: "What does the student add?"
+  - "“Did you enjoy the reading?” opens the conversation. Follow it with “Which sentence helped you picture the journey?” and “Where did you have to stop?” A student can dislike a passage and understand it, or enjoy it while missing the meaning of the slope."
+  - heading: "What would change next week?"
+  - "If a student explains the journey accurately aloud, work on the language of rate. If the difficulty persists in a diagram, revisit change in distance over change in time. Keep access supports in place. Ask each student to interpret a new volume–time graph and explain the unit."
+  - "Compare matched attempts and listen for transfer. Tell the class which change came from their feedback. If the next task is easier or different students are present, say how that limits your conclusion."
   reflection:
   - heading: Which of your decisions would you examine?
   - Start with the intended learning and one piece of evidence that made you curious. Perhaps the class appeared fluent while the same few volunteers did most of the explaining. You can ask a much sharper question about your own practice. When did you first give a hint?
   - example: wait
   - heading: How do you close the loop?
   - Ask for a first attempt from everyone on a new question. Compare the range of methods and the quality of the explanations with what you saw before. Seek the students’ view of the thinking time. Keep the change if it helps and review the next difficulty that appears in their work.
+  why-st-caimins:
+  - heading: Which part of this post draws on your range?
+  - "Take a single Science investigation. Ask one student to choose a measuring scale, another to explain the shape of the graph and a third to challenge the conclusion. Describe how your experience in Maths, Science and learning support helps you plan access and challenge together."
+  - heading: What would the school see in the first few weeks?
+  - "You have taught here on short cover. Keep that experience distinct from what you would do on return. Agree common language for estimation and graphing, check the learning with a fresh task and share an anonymised example with colleagues."
+  - heading: Where do the school’s values enter the answer?
+  - "Suppose a student in a group notices an important error but finds writing slow. Give them time to explain the observation and a genuine role in testing it. That is a concrete way to show care, fairness and intellectual challenge in the same lesson."

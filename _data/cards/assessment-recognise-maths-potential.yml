@@ -1,26 +1,39 @@
 {
   "cue": "Spot Exceptional Ability",
   "cardTitle": "Spot Exceptional Ability",
-  "question": "What might alert you to exceptional mathematical ability in a student with ordinary marks?",
+  "question": "How would you recognise an exceptionally able student whose marks look ordinary?",
   "domain": "Assessment, Reporting and Feedback",
   "created_at": "2026-12-14",
   "answer": [
-    "I listen for the student who spots a pattern, challenges an assumption or finds a second solution.",
-    "I’d offer a problem that allows different approaches and ask them to justify a general rule.",
-    "I’d compare that evidence with their work over time and what others have observed."
+    "I listen for the student who asks, “Will that always work?” A student who takes time to write an answer may be the first to spot the assumption everyone else has made.",
+    "In Maths, I might ask whether the sum of two consecutive odd numbers is always divisible by four. I’d give everyone thinking time and let them show me with a diagram, in words or through algebra.",
+    "I’d then take out the word “consecutive”. Who can give me a counterexample and explain why the original rule worked? In Science, I listen for the student who spots a variable we’ve overlooked and suggests a fairer test.",
+    "I compare that reasoning with individual work over time and the views of the student, family and colleagues. I can offer greater challenge straight away while keeping any support the student needs."
   ],
   "headings": [
     {
-      "heading": "Listen for reasoning",
-      "recall": "I listen for the student who spots a pattern, challenges an assumption or finds a second…"
+      "heading": "Spot the assumption",
+      "recall": "I listen for the student who asks, “Will that always work?” A student who takes time to write an answer may be the first to spot the assumption everyone else has made."
     },
     {
-      "heading": "Offer a challenge",
-      "recall": "I’d offer a problem that allows different approaches and ask them to justify a general…"
+      "heading": "Thinking time",
+      "recall": "In Maths, I might ask whether the sum of two consecutive odd numbers is always divisible by four. I’d give everyone thinking time and let them show me with a diagram, in words or through algebra."
     },
     {
-      "heading": "Check over time",
-      "recall": "I’d compare that evidence with their work over time and what others have…"
+      "heading": "Counterexample",
+      "recall": "I’d then take out the word “consecutive”. Who can give me a counterexample and explain why the original rule worked? In Science, I listen for the student who spots a variable we’ve overlooked and suggests a fairer test."
+    },
+    {
+      "heading": "A fairer test",
+      "recall": "I’d then take out the word “consecutive”. Who can give me a counterexample and explain why the original rule worked? In Science, I listen for the student who spots a variable we’ve overlooked and suggests a fairer test."
+    },
+    {
+      "heading": "Individual work over time",
+      "recall": "I compare that reasoning with individual work over time and the views of the student, family and colleagues. I can offer greater challenge straight away while keeping any support the student needs."
+    },
+    {
+      "heading": "Greater challenge",
+      "recall": "I compare that reasoning with individual work over time and the views of the student, family and colleagues. I can offer greater challenge straight away while keeping any support the student needs."
     }
   ],
   "longAnswer": [
@@ -34,6 +47,11 @@
   ],
   "searchAliases": [
     "Gifted learners",
-    "Exceptionally able"
-  ]
+    "Exceptionally able",
+    "recognising exceptionally able",
+    "high potential",
+    "twice exceptional",
+    "underachievement"
+  ],
+  "guideParagraph": 2
 }

@@ -44,7 +44,7 @@ function searchableText(q){
   const readings=(q.highlightedReading||[]).flatMap(r=>[r.label,r.title,r.document?.replaceAll("-"," ")]);
   return cueKey([shortCue(q),q.cue,q.cardTitle,q.question,q.topic,...q.answer,...q.mediumAnswer,...q.longAnswer,
     ...q.signposts.map(s=>s.text),...(q.searchAliases||[]),q.sourceLabel,q.resourceLabel,
-    ...(q.documentSummary||[]).map(d=>d.heading),...titles,...readings].filter(Boolean).join(" ")).replaceAll("visualiz","visualis");
+    ...(q.documentSummary||[]).map(d=>d.heading),...titles,...documents.flatMap(d=>[d?.focus,...(d?.passages||[]).map(p=>p.label)]),...readings].filter(Boolean).join(" ")).replaceAll("visualiz","visualis");
 }
 for(const {card,question} of entries){
   const title=card.querySelector(".question-title");
@@ -179,8 +179,8 @@ study.setAttribute("aria-label","Reference files");
 area.after(study);
 const documentsByTopic = {
  inclusion:[0,9,3,1,6,10,2,12,5,16,13],
- autism:[11,2,13], assessment:[14,8,0,9], teaching:[16,15,7,12,5,10],
- classroom:[16,13,3], planning:[4,7,5], contribution:[10,3], experience:[15,9,13,0,3,1,6,10], ethos:[10], safeguarding:[]
+ autism:[11,2,13,4,0], assessment:[7,14,8,5,12,15,0,9], teaching:[16,15,7,12,5,10],
+ classroom:[16,13,3], planning:[4,7,5], contribution:[10,3], experience:[15,9,13,0,3,1,6,10], ethos:[10,3], safeguarding:[3,0,13], cpd:[15,9,6,10,13]
 };
 let coverSize=112;
 const markedPages=[[1, 2, 3, 4, 5], [2, 4, 5, 6, 7, 9, 10, 12, 13, 15, 22, 23, 34, 35, 36, 39, 40, 41, 42, 43, 45, 46, 47, 56, 58, 60, 61, 62, 64, 65], [4, 5, 6, 7, 8, 10, 11, 12, 14, 15, 16, 17, 18, 19], [6, 9, 11, 12, 13, 14, 15, 16, 17, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 32, 33, 34, 37, 38, 39, 40, 45, 46, 47, 48, 49, 50, 51, 57, 58, 59, 60, 62, 64, 65, 66, 72, 76, 79, 80], [6, 7, 8, 9, 12, 13, 15, 26, 30, 32, 33, 35, 37, 38, 40, 42, 43, 44, 46, 48, 50, 51, 53, 56, 57, 58, 60, 61, 62, 64, 68, 72, 73, 79, 80, 83, 87, 89, 91], [7, 8, 9, 10, 11, 13, 14, 15, 17, 18, 19, 25, 40, 42, 43, 48, 54, 57, 59, 61, 62, 64, 65, 66, 68, 69, 70, 71, 75, 80, 82, 85, 86, 93, 94, 96, 99, 101, 105, 113, 114, 115, 117, 118, 124, 127, 128, 134], [4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 50, 51, 56, 57, 58, 59], [4, 7, 12, 13, 15, 16, 17, 18, 19, 20, 21, 22, 24, 25, 26, 28, 30, 31, 35, 36, 38, 39, 40, 42, 43, 45, 46, 47, 48, 49, 52, 55, 56, 57, 58, 59, 60, 62, 64, 65, 66, 69, 70, 75], [2, 5, 8, 20, 21, 24, 26, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 40, 41, 44, 47, 50, 51, 52, 53, 54, 55, 57, 59, 60, 61, 62, 63, 64, 65, 66, 70, 73, 74, 80, 86, 88, 89, 90], [2, 3, 4, 5, 6, 7, 8], [9, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 28, 29, 30, 31, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 72, 73, 74, 75, 78, 79, 80, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 97, 98, 99, 100, 101, 102, 103, 106, 107, 108, 109, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 141, 142], [3, 4, 5, 6, 11, 12, 13, 15, 16, 17, 19, 20, 21, 22, 23, 24, 26, 28, 29, 30, 31, 32, 33, 34, 35, 39, 40, 41, 42, 43, 44, 45, 46, 47, 49, 50, 52, 53, 54, 55, 56, 57, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 76, 77, 78, 79, 81, 82, 84, 85, 86, 87, 88, 89, 90, 91, 94, 95, 96, 98, 99, 101, 102, 103, 104, 105, 106, 107, 109, 110, 112, 113, 114, 115, 116, 117, 118, 119, 120, 122, 125, 126, 127, 128, 129, 130, 132, 133, 135, 136, 137, 138, 140, 141, 142, 143, 144, 146, 147, 148, 149, 150, 151, 152, 154, 155, 156, 159, 160, 161, 162, 163, 164, 165, 167, 172, 173, 174, 175, 179, 180, 181, 182, 183, 187, 188, 190, 191, 192, 193, 194, 195, 197, 198, 199, 200, 201, 203, 204, 205, 206, 207, 208, 209, 211, 212, 213, 216, 217, 218, 220, 223, 224, 225, 228, 232, 233, 234, 236, 238, 242, 243, 246, 248], [2, 4, 5, 7, 11, 14, 16, 17, 18, 20, 21, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 36, 37, 38, 39, 40, 41, 42, 45, 46, 48, 49, 50, 51, 54, 55, 59, 61, 62, 63, 66, 67, 68, 69, 70, 71, 72, 73, 74, 79, 80, 81, 82, 86, 95, 98, 104, 105, 106, 107, 109, 111, 114, 115, 116, 117, 118, 119, 120, 121, 124, 127, 128, 129, 131, 134, 135, 137, 138, 140, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 156], [4, 9, 10, 11, 12, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 29, 30, 31, 32, 34, 36, 37, 38, 39, 40, 41, 42, 43, 44, 46, 47, 48, 56, 58, 60, 61, 62, 63, 64, 65, 67, 68, 69, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 84, 85, 86, 87, 88, 90, 91], [7, 9, 10, 14, 20, 23, 30, 32, 33, 35, 38, 54, 60, 63, 68, 70, 73, 75, 79, 80, 82, 83, 84, 85, 95, 101, 103, 104, 105, 107, 108, 112, 114, 115, 117, 118, 119, 120, 121, 125, 126, 127, 128, 129, 130, 135, 136, 137, 138, 140, 147, 148, 149, 150, 151, 152, 153, 154, 155, 157, 158, 159, 160]];
@@ -196,7 +196,7 @@ markedPages.push([29,6,16,17],[21,5,15,16]);
 for(const topic of ["assessment","teaching","planning","safeguarding","experience","inclusion","contribution"]){
   documentsByTopic[topic].unshift(aiV2);
 }
-documentsByTopic["digital"]=[aiV2,aiV1];
+documentsByTopic["digital"]=[aiV2,aiV1,15];
 documentsByTopic.assessment.splice(1,0,aiV1);
 const senPolicy=studyFiles.length;
 studyFiles.push("Community-School-SEN-Policy-Highlighted-V1.pdf");
@@ -207,8 +207,48 @@ const guidanceSource=sourceRegistry.documents["caimins-guidance"];
 studyFiles.push(guidanceSource.localPath.split("/").pop());
 markedPages.push([5,6,7,8,9,10,11,13,15,16,18,19,25,27,28,31,32,35,38,40,41,42,45,46,48,49,50,53,54,56,57,58,59,61,62,65,68,69,70,73,74,75,76,77,81,84,86,88,89,91,92,94,95,97,98,99,100,101,102,103,105,107,108,109,110,111,112,115,116]);
 documentsByTopic.contribution.unshift(guidancePlan);
+// Use the same school document for the card, its domain shelf and the page picker.
+const schoolBooks=new Map();
+const bookIndex=new Map();
+for(const [id,doc] of Object.entries(sourceRegistry.documents)){
+  if(!doc.localPath)continue;
+  const file=doc.localPath.split("/").pop();
+  let i=studyFiles.indexOf(file);
+  if(i<0){
+    i=studyFiles.push(file)-1;
+    markedPages.push([...new Set(doc.passages.map(p=>p.page))].sort((a,b)=>a-b));
+  }
+  schoolBooks.set(i,doc);
+  bookIndex.set(id,i);
+}
 const studyIndex = new Map(studyFiles.map((file,i)=>[file.split("-Highlighted")[0],i]));
-const studyUrl = (i,page) => "./reading/"+studyFiles[i]+(i===senPolicy?"?v=2":"")+"#page="+page;
+const studyUrl = (i,page) => "./reading/"+studyFiles[i]+(schoolBooks.has(+i)?"?v=guide2":"")+(page?"#page="+page:"");
+function domainBooks(topic,domain,q) {
+  const members=questions.filter(item=>item.domain===domain);
+  const links=new Map();
+  const keys=new Set([...(sourceRegistry.domainPdfs[topic]||[]),
+    ...members.flatMap(item=>Object.keys(sourceRegistry.references[item.id]||{}))]);
+  const school=[], covered=new Set();
+  for(const id of keys){
+    const doc=sourceRegistry.documents[id];
+    if(!doc)continue;
+    const url=doc.url.split("#")[0];
+    if(bookIndex.has(id)){
+      school.push(bookIndex.get(id));
+      covered.add(url);
+    }else if(/\.pdf$/i.test(url))links.set(url,doc.title+" · "+doc.issuer);
+  }
+  for(const item of members)for(const [href,label] of [[item.sourceHref,item.sourceLabel],[item.studyHref],[item.resourceHref,item.resourceLabel]]){
+    const url=href?.split("#")[0];
+    if(!url?.startsWith("https://") || !/\.pdf$/i.test(url) || url.includes("/competencies/reading/") || covered.has(url) || links.has(url))continue;
+    links.set(url,label||decodeURIComponent(url.split("/").pop()).replace(/[-_]/g," ").replace(/\.pdf$/i,""));
+  }
+  const sse=["assessment","contribution"].includes(topic) ? sourceRegistry.sse.map(id=>bookIndex.get(id)) : [];
+  const selected=Object.keys(sourceRegistry.references[q?.id]||{}).map(id=>bookIndex.get(id)).filter(i=>i!=null);
+  const other=[...new Set([...selected,...questionReadings(q).map(r=>r.index),...school,
+    ...(documentsByTopic[topic]||[]),...members.flatMap(m=>questionReadings(m).map(r=>r.index))])].filter(i=>!sse.includes(i));
+  return {sse,other,links};
+}
 function questionReadings(question){
   return (question?.highlightedReading || []).flatMap(ref=>{
     const index=studyIndex.get(ref.document);
@@ -291,7 +331,7 @@ function showStudyMaterial(domain, entry){
   const related={
     teaching:["literacy","exceptionally-able"],inclusion:["working-in-a-special-class","referral"],
     safeguarding:["reluctant","gdpr"],assessment:["differentiating-upwards"],
-    cpd:["collegiality","studentvoice"],experience:["development","effectiveness"]
+    cpd:["effectiveness","collegiality","studentvoice"],experience:["development","effectiveness"]
   }[topic];
   if(related && !entry){
     const links=document.createElement("nav");
@@ -321,58 +361,23 @@ function showStudyMaterial(domain, entry){
     const shortcut = document.querySelector(".ty-start").cloneNode(false);
     shortcut.textContent = "Read the four Student Dimensions · PDF p. 6";
     study.append(shortcut);
-    return;
   }
-  if (topic === "inspection") return;
-  const matches=[
-    [/reluctant/,[16,13,6,7]],
-    [/voice/,[15,0,3,13,9,10]],
-    [/effectiveness/,[15,9,6,1]],
-    [/reflection/,[15,9,13,3,6]],
-    [/collegiality/,[6,3,9]],
-    [/referees/,[]],
-    [/dyslexia|literacy|reading difficulty/,[12,8,6]],
-    [/support file/,[0,9,1]],
-    [/visual scaffolding|visuali[sz]er/,[7,6]],
-    [/adhd/,[6,13,3]],
-    [/dyspraxia|handwriting/,[6,1]],
-    [/differentiation/,[6,5,7]],
-    [/referral/,[3,0,1]],
-    [/sen policy/,[6,3,10]],
-    [/^aen$/,[3,6,1]],
-    [/gifted|talented|exceptionally able|enrichment|extension|appropriate challenge/,[5]],
-    [/numeracy/,[7]],
-    [/cat4/,[14]],
-    [/l2lp|level 2/,[4]]
-  ];
-  const cue=entry ? cueKey(entry.question.cardTitle || entry.question.cue) : cueKey(search.value);
-  const selected=entry?.question ?? entries.find(item=>item.key===cue)?.question;
+  const selected=entry?.question;
   const readings=questionReadings(selected);
-  let ids=readings.length
-    ? [...new Set(readings.map(ref=>ref.index))]
-    : matches.find(([pattern])=>pattern.test(cue))?.[1] ??
-      (topic && topic !== "cpd" ? documentsByTopic[topic] : (!search.value.trim() ? studyFiles.map((_,i)=>i) : []));
-  if(topic==="inclusion"){
-    // Keep the existing national readings alongside the school policy.
-    if(readings.length && readings.every(ref=>ref.index===senPolicy)){
-      ids=matches.find(([pattern])=>pattern.test(cue))?.[1] ?? documentsByTopic.inclusion;
-    }
-    ids=[...new Set([senPolicy,...(ids||[])])];
-  }
-  if(topic==="assessment" || /\bai\b|genai|artificial intelligence|chatgpt/i.test(cue))
-    ids=[...new Set([aiV2,aiV1,...(ids||[])])];
-  if(!ids?.length){
-    if(entry && study.childElementCount===1)study.hidden=true;
-    return;
-  }
+  const cue=cueKey(selected?.cardTitle || selected?.cue || search.value);
+  const {sse,other,links}=domainBooks(topic,domain,selected);
+  const ids=[...sse,...other];
+  if(!ids.length)return;
   const bar=document.createElement("div");
   bar.className="cover-tools";
   bar.innerHTML='<strong>Highlighted PDFs</strong><button type="button" aria-label="Smaller covers">−</button><button type="button" aria-label="Larger covers">+</button>';
   const grid=document.createElement("div");
   grid.className="cover-grid";
+  const reports=document.createElement("div");
+  reports.className="cover-grid sse-files";
   const size=delta=>{
     coverSize=Math.min(240,Math.max(64,coverSize+delta));
-    grid.style.setProperty("--cover",coverSize+"px");
+    study.style.setProperty("--cover",coverSize+"px");
     bar.children[1].disabled=coverSize===64;
     bar.children[2].disabled=coverSize===240;
   };
@@ -385,6 +390,13 @@ function showStudyMaterial(domain, entry){
   const voicePages={0:3,3:21,13:11,10:79};
   const chosen=i=>readings.find(ref=>ref.index===Number(i));
   const first = i => {
+    if(schoolBooks.has(+i)){
+      const doc=schoolBooks.get(+i);
+      const key=[...bookIndex].find(([,index])=>index===+i)[0];
+      const index=sourceRegistry.references[selected?.id]?.[key]?.[0];
+      const p=doc.passages[index]?.page;
+      if(p && markedPages[i].includes(p) && !chosen(i))return p;
+    }
     if(Number(i)===senPolicy && !chosen(i)) return 20;
     if(Number(i)===aiV2 && !chosen(i)) return ({planning:6,teaching:16,inclusion:17})[topic] || 29;
     const reading=chosen(i);
@@ -393,14 +405,15 @@ function showStudyMaterial(domain, entry){
     return (cue.includes("voice") && voicePages[i]) || markedPages[i][0];
   };
   for(const i of ids){
-    const name=i===guidancePlan ? guidanceSource.title : studyFiles[i].split("-Highlighted")[0].replace("PPAD-E","PPAD‑E").replaceAll("-"," ");
+    const doc=schoolBooks.get(i);
+    const name=doc?.shelfLabel || studyFiles[i].split("-Highlighted")[0].replace("PPAD-E","PPAD‑E").replaceAll("-"," ");
     book.add(new Option(name,i));
     const a=document.createElement("a");
-    a.href=i===guidancePlan ? guidanceSource.localPath : studyUrl(i,first(i));
+    a.href=studyUrl(i,doc ? null : first(i));
     a.target="_blank";a.rel="noopener";
     const ref=chosen(i);
     a.title=ref ? ref.source+" · "+ref.heading+" · PDF p. "+ref.page : name;
-    a.setAttribute("aria-label",i===guidancePlan ? name+" · Highlighted reading guide" : ref ? a.title : name+" — highlighted page "+first(i));
+    a.setAttribute("aria-label",doc ? name+" · Highlighted reading guide" : ref ? a.title : name+" — highlighted page "+first(i));
     const cover=document.createElement("span");
     cover.style.backgroundPosition=(i%5*25)+"% "+Math.floor(i/5)*50+"%";
     if(i>=15)cover.style.background="white url("+studyUrl(i,1).split("#")[0].replace(".pdf",".png")+") center/contain no-repeat";
@@ -410,19 +423,48 @@ function showStudyMaterial(domain, entry){
     label.className="file-title";
     label.textContent=i===senPolicy?"A Community School SEN Policy":i===aiV2?"V2 · AI in Schools":i===aiV1?"V1 · AI in Schools":name;
     tile.insertBefore(label,a.nextSibling);
-    grid.append(tile);
+    if(doc){
+      const focus=document.createElement("small");
+      focus.textContent=doc.focus;
+      label.after(focus);
+      tile.dataset.book=[...bookIndex].find(([,index])=>index===i)[0];
+    }
+    (sse.includes(i)?reports:grid).append(tile);
   }
   page.onchange=()=>picker.querySelector("a").href=studyUrl(book.value,page.value);
   book.onchange=()=>{
     page.replaceChildren(...markedPages[book.value].map(p=>{
-      const topic=Number(book.value)===guidancePlan && guidanceSource.passages.find(item=>item.page===p);
+      const topic=schoolBooks.get(+book.value)?.passages.find(item=>item.page===p);
       return new Option("Page "+p+(topic ? " · "+topic.label : ""),p);
     }));
     page.value=first(book.value);
     page.onchange();
   };
+  const preferred=Object.keys(sourceRegistry.references[selected?.id]||{}).map(id=>bookIndex.get(id)).find(i=>ids.includes(i));
+  book.value=String(readings[0]?.index ?? preferred ?? ids[0]);
   book.onchange();
-  study.append(bar,grid,picker);
+  if(sse.length){
+    bar.querySelector("strong").textContent="School self-evaluation · "+sse.length+" reports and plans";
+    study.append(bar,reports);
+    const heading=document.createElement("h3");
+    heading.textContent="Other highlighted PDFs";
+    study.append(heading);
+  }else study.append(bar);
+  study.append(grid,picker);
+  if(links.size){
+    const more=document.createElement("details");
+    const summary=document.createElement("summary");
+    summary.textContent="Further PDF references · "+links.size;
+    more.append(summary);
+    const list=document.createElement("ul");
+    for(const [url,label] of links){
+      const row=document.createElement("li"), link=document.createElement("a");
+      link.href=url;link.textContent=label;link.target="_blank";link.rel="noopener";
+      row.append(link);list.append(row);
+    }
+    more.append(list);
+    study.append(more);
+  }
   if (topic === "teaching") {
     for (const original of document.querySelectorAll('#subjects-panel a[data-programme]')) {
       const reader = original.cloneNode(false);

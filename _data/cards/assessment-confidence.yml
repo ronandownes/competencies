@@ -1,0 +1,46 @@
+{
+  "cue": "Confidence Bands",
+  "cardTitle": "Confidence Bands",
+  "domain": "Assessment, Reporting and Feedback",
+  "created_at": "2026-12-14",
+  "question": "How would you explain a bell curve and the bars around a standardised score?",
+  "answer": [
+    "The bell curve helps me explain how scores are spread across a reference group. On a scale with a mean of 100 and a standard deviation of 15, a score of 115 is one standard deviation above the mean.",
+    "The confidence band answers a different question. How precisely have we estimated this student’s score? If the report showed 115 with a band from 109 to 121, those would be the lower and upper bounds.",
+    "I wouldn’t make a placement decision on a difference of two points. I’d look at how the student reasons in class and give them a task that lets me test the strength the report suggests."
+  ],
+  "headings": [
+    {
+      "heading": "Bell curve",
+      "recall": "The bell curve helps me explain how scores are spread across a reference group. On a scale with a mean of 100 and a standard deviation of 15, a score of 115 is one standard deviation above the mean."
+    },
+    {
+      "heading": "Standard deviation",
+      "recall": "The bell curve helps me explain how scores are spread across a reference group. On a scale with a mean of 100 and a standard deviation of 15, a score of 115 is one standard deviation above the mean."
+    },
+    {
+      "heading": "Confidence band",
+      "recall": "The confidence band answers a different question. How precisely have we estimated this student’s score? If the report showed 115 with a band from 109 to 121, those would be the lower and upper bounds."
+    },
+    {
+      "heading": "Lower and upper bounds",
+      "recall": "The confidence band answers a different question. How precisely have we estimated this student’s score? If the report showed 115 with a band from 109 to 121, those would be the lower and upper bounds."
+    },
+    {
+      "heading": "Reasons in class",
+      "recall": "I wouldn’t make a placement decision on a difference of two points. I’d look at how the student reasons in class and give them a task that lets me test the strength the report suggests."
+    }
+  ],
+  "searchAliases": [
+    "error bars",
+    "confidence interval",
+    "standard error of measurement",
+    "confidence limits",
+    "normal distribution",
+    "bell curves",
+    "CAT4",
+    "percentiles",
+    "bounds"
+  ],
+  "guideParagraph": 1
+}

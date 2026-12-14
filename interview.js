@@ -26,9 +26,22 @@ function questionIndex(q) {
 const schoolSet = [
   "tell-us-about-yourself","teaching-evolution","why-st-caimins","living-school-ethos","school-community","recent-science-maths","scientific-literacy","physics-investigation","active-learning","lab-safety",
   "differentiation","aen","sen-policy","continuum","support-for-all","school-support-for-some","school-support-plus","complex-needs","adhd-support","adhd","working-in-a-special-class","formative","formative-star",
+  "assessment-recognise-maths-potential","sse-numeracy","sse-reading","digital-responsibilities",
   "entry-routine","safeguarding","disclosure","bi-cinealta","ai-plan","contribution-school","whole-school-guidance","effectiveness"
 ];
 const relatedQuestions = {
+  "assessment-recognise-maths-potential":["exceptionally-able","assessment-cat4-iq","assessment-confidence"],
+  "assessment-numeracy-interpret":["assessment-confidence","sse-numeracy","assessment-reading-in-maths"],
+  "assessment-confidence":["cat4","assessment-cat4-percentile","assessment-numeracy-interpret"],
+  "assessment-cat4-percentile":["assessment-confidence","assessment-recognise-maths-potential"],
+  "cat4":["assessment-confidence","assessment-cat4-iq","assessment-numeracy-interpret"],
+  "sse-numeracy":["self-assessment","sse-reading","inspection-sse","numeracy"],
+  "sse-reading":["effectiveness","assessment-reading-in-maths","studentvoice"],
+  "effectiveness":["self-assessment","studentvoice","inspection-sse","reflection"],
+  "self-assessment":["effectiveness","sse-numeracy","reassessment"],
+  "inspection-sse":["sse-numeracy","sse-reading","digital-responsibilities"],
+  "digital-responsibilities":["school-systems","ai-plan","ai-authenticity"],
+  "school-systems":["digital-responsibilities","ai-plan","secure"],
   "whole-school-guidance":["pastoral","continuum","contribution-school"],
   "contribution-school":["whole-school-guidance"],
   "pastoral":["whole-school-guidance"],
@@ -254,9 +267,9 @@ function addInterviewTools(panel,q) {
     citation.textContent=[doc.title,doc.issuer,doc.date].filter(Boolean).join(" · ");
     if(doc.localPath){
       const highlighted=citation.cloneNode(false);
-      highlighted.href=doc.localPath;
+      highlighted.href=doc.localPath+"?v=guide2";
       highlighted.textContent=doc.title+" · Highlighted PDF";
-      citation.textContent="School original · Unmarked PDF";
+      citation.textContent="School original · "+(doc.shelfLabel||doc.title);
       addFile(highlighted);
     }
     addFile(citation);
@@ -266,7 +279,7 @@ function addInterviewTools(panel,q) {
       const row=document.createElement("p");
       const link=document.createElement("a");
       link.textContent="PDF p. "+p.page+" · "+p.label;
-      link.href=(doc.localPath || doc.url).split("#")[0]+"#page="+p.page;
+      link.href=(doc.localPath ? doc.localPath+"?v=guide2" : doc.url).split("#")[0]+"#page="+p.page;
       link.target="_blank";link.rel="noopener";
       row.append(link);
       if(p.phrase) {
