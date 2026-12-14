@@ -262,6 +262,19 @@ function showStudyMaterial(domain, entry){
     link.textContent="Official assessment resources";
     study.append(link);
   }
+  // Cross-domain links are study resources, separate from the numbered questions.
+  const related={
+    teaching:["literacy","exceptionally-able"],inclusion:["working-in-a-special-class","referral"],
+    safeguarding:["reluctant","gdpr"],assessment:["differentiating-upwards"],
+    cpd:["collegiality","studentvoice"],experience:["development","effectiveness"]
+  }[topic];
+  if(related){
+    const links=document.createElement("nav");
+    links.className="study-links";
+    links.setAttribute("aria-label","Related questions");
+    for(const id of related)if(questionById.has(id))links.append(questionLink(id));
+    study.append(links);
+  }
   const relatedAI = {
     "digital":["contribution/ai-plan","St Caimin’s · AI and school improvement"],
     teaching:["digital/ai-differentiation","Digital · Differentiation"],
@@ -456,7 +469,7 @@ function filterCues() {
   let count = 0;
   const visibleDomains = new Set();
   for (const {key, question, card} of entries) {
-    const candidate = [key, shortCue(question), question.question, question.topic, ...(question.searchAliases||[])];
+    const candidate = [key, shortCue(question), question.question, question.topic, ...question.signposts.map(s=>s.text), ...(question.searchAliases||[])];
     const matches = !prefix || candidate.some(term => cueKey(term||"").replaceAll("visualiz","visualis").includes(prefix.replaceAll("visualiz","visualis")));
     const show = !waitingForDomain && !area.hidden && (letterFilter ? key.startsWith(prefix) : matches)
       && (view !== "domains" || !selectedDomain || (question.domain === selectedDomain && (!selectedTopic || question.topic === selectedTopic)));
@@ -467,8 +480,18 @@ function filterCues() {
       visibleDomains.add(question.domain);
     }
   }
-  let number = 0;
-  for (const {card} of orderedEntries()) if (!card.hidden) card.querySelector(".question-title").dataset.number = ++number;
+  // Use one snapshot of the displayed order. Recently studied dates can change
+  // while a card is open, without moving that card under the reader.
+  const domain=interviewMap.find(d=>d.key===selectedDomain);
+  const cards=[...area.querySelectorAll(".card:not([hidden])")];
+  const aside=document.getElementById("topics");
+  aside.hidden=!domain;
+  const numbers=document.getElementById("number-cues");
+  document.getElementById("number-control").hidden=!!selectedDomain;
+  area.classList.toggle("numbered",!!domain || numbers.checked);
+  cards.forEach((card,i)=>card.querySelector(".question-title").dataset.number=i+1);
+  if(domain)renderQuestionMenu(domain,cards);
+  else aside.replaceChildren();
   for (const [domain, heading] of domainGroups) heading.hidden = !visibleDomains.has(domain);
   document.getElementById("no-matches").hidden = waitingForDomain || area.hidden || count > 0;
   document.getElementById("empty-label").textContent = prefix ? "No matching cues." : "No cues in this selection yet.";
@@ -484,11 +507,12 @@ function filterCues() {
 
 function arrangeCards() {
   restoreCardPosition();
+  const ordered=orderedEntries();
   for (const heading of domainGroups.values()) heading.remove();
   domainGroups.clear();
   if (view === "domains") {
     for (const [domain, label] of domainNames) {
-      const members = orderedEntries().filter(entry => entry.question.domain === domain);
+      const members = ordered.filter(entry => entry.question.domain === domain);
       if (!members.length) continue;
       const heading = document.createElement("h2");
       heading.className = "domain-heading";
@@ -539,7 +563,7 @@ function arrangeCards() {
       area.append(heading, ...members.map(entry => entry.card));
     }
   } else {
-    area.append(...orderedEntries().map(entry => entry.card));
+    area.append(...ordered.map(entry => entry.card));
   }
   filterCues();
 }
@@ -547,7 +571,7 @@ function arrangeCards() {
 function setDomain(name, topic = "") {
   selectedDomain = name;
   selectedTopic = topic;
-  renderTopics(name);
+  document.getElementById("topics").scrollTop=0;
   const activeTab=[...domains.children].find(button=>button.dataset.domain===name);
   if(activeTab && domains.scrollWidth>domains.clientWidth) domains.scrollLeft=activeTab.offsetLeft-domains.offsetLeft-16;
   for (const button of domains.children) button.setAttribute("aria-current", String(button.dataset.domain === name));
@@ -810,7 +834,7 @@ for (const {key:domain, label} of interviewMap) {
 for (const button of document.getElementById("views").children) {
   button.addEventListener("click", () => selectView(button.dataset.view));
 }
-sort.addEventListener("change", () => { collapseCard(); renderTopics(selectedDomain); arrangeCards(); });
+sort.addEventListener("change", () => { collapseCard(); arrangeCards(); });
 search.addEventListener("input", () => { letterFilter = false; applySearch(); });
 document.getElementById("clear-search").addEventListener("click", () => {
   search.value = "";

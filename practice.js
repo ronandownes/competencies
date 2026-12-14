@@ -8,12 +8,34 @@ function spokenParagraphs(blocks) {
  return blocks.flatMap(blockLines).map(line => typeof line === "string" ? line : line.lead + " " + line.text);
 }
 
+// Keep the wording, punctuation and order of the spoken answer in every view.
+function locateSignposts(answer, phrases) {
+ const result=[];
+ let paragraph=0, offset=0;
+ for(const phrase of phrases){
+  if(!phrase)continue;
+  for(let i=paragraph;i<answer.length;i++){
+   const start=answer[i].indexOf(phrase,i===paragraph?offset:0);
+   if(start<0)continue;
+   paragraph=i;
+   offset=start+phrase.length;
+   result.push({text:phrase,paragraph,start,end:offset});
+   break;
+  }
+ }
+ return result;
+}
+
 const questions = Object.entries(cardData || {}).map(([id, fields]) => {
  const blocks = {short: fields.answer || [], medium: fields.mediumAnswer || [], long: fields.longAnswer || []};
  const answer = spokenParagraphs(blocks.short);
+ const phrases=answerSignposts[id] || (fields.headings||[]).map(h=>h.heading);
+ const signposts=locateSignposts(answer,phrases);
+ if(signposts.length!==phrases.length)console.warn("Check signpost wording and order for "+id);
  return {
   ...fields, domain: fields.domain === "Assessment and Feedback" ? "Assessment, Reporting and Feedback" : fields.domain, id, blocks, answer, mediumAnswer: spokenParagraphs(blocks.medium),
   longAnswer: spokenParagraphs(blocks.long), promptOnly: answer.length === 0,
+  signposts,
   rows: (fields.headings || []).map(({heading, recall}) => [heading, recall])
  };
 });
@@ -231,7 +253,11 @@ function makeQuestionCard(question) {
   }
   panel.hidden = !opening;
   toggle.setAttribute("aria-expanded", String(opening));
-  if (opening && !question.promptOnly) displayRecallMode(panel, question.starOnly ? "star" : defaultRecallMode);
+  if (opening && !question.promptOnly) {
+   if(defaultRecallMode==="headings" && panel.dataset.recallMode==="headings")
+    panel.dispatchEvent(new CustomEvent("start-recall-steps",{detail:"headings"}));
+   else displayRecallMode(panel,defaultRecallMode);
+  }
   syncQuickPractice();
   if (!opening) {
    panel.querySelector(".cue-notes[open]")?.close();
@@ -378,34 +404,46 @@ function setupCueNotes(panel, question) {
  };
 }
 
-function emphasisePhrases(container, phrases) {
- const selected=(phrases||[]).filter(p=>typeof p==="string"&&p.length>3&&p.length<=100).sort((a,b)=>b.length-a.length);
- if(!selected.length)return;
- for(const element of container.querySelectorAll("[data-answer-line]")){
-  if(element.children.length)continue;
-  const raw=element.textContent;
-  let index=0, changed=false;
-  const fragment=document.createDocumentFragment();
-  while(index<raw.length){
-   let best=null, at=raw.length;
-   for(const phrase of selected){const next=raw.indexOf(phrase,index);if(next>=0&&next<at){best=phrase;at=next;}}
-   if(!best){fragment.append(raw.slice(index));break;}
-   fragment.append(raw.slice(index,at));
-   const strong=document.createElement("strong");strong.textContent=best;fragment.append(strong);
-   changed=true;index=at+best.length;
-  }
-  if(changed)element.replaceChildren(fragment);
+function renderSignpostedLine(element, text, marks) {
+ if(!marks.length)return;
+ const fragment=document.createDocumentFragment();
+ let cursor=0;
+ for(const mark of marks){
+  const strong=document.createElement("strong");
+  strong.className="signpost-phrase";
+  strong.textContent=text.slice(mark.start,mark.end);
+  fragment.append(text.slice(cursor,mark.start),strong);
+  cursor=mark.end;
  }
+ fragment.append(text.slice(cursor));
+ element.replaceChildren(fragment);
+}
+function setSignpostEmphasis(enabled){
+ document.body.classList.toggle("plain-signposts",!enabled);
+ for(const box of document.querySelectorAll(".signpost-emphasis input"))box.checked=enabled;
+}
+function addEmphasisControl(parent){
+ const label=document.createElement("label");
+ label.className="signpost-emphasis";
+ const input=document.createElement("input");
+ input.type="checkbox";
+ input.checked=!document.body.classList.contains("plain-signposts");
+ input.onchange=()=>{
+  setSignpostEmphasis(input.checked);
+  savePreference("boldSignposts",input.checked);
+ };
+ label.append(input,"Bold signposts");
+ parent.append(label);
 }
 function renderTypesetAnswer(container, question) {
  container.classList.add("answer-sheet");
  const kicker=document.createElement("p");kicker.className="sheet-kicker";kicker.textContent="COMPETENCIES  /  "+(domainNames.get(question.domain)||question.domain||"").toUpperCase();
  const heading=document.createElement("h2");heading.className="sheet-title";heading.textContent=question.cardTitle||question.cue;
  container.append(kicker,heading);
- if(question.rows.length){
+ if(question.signposts.length){
   const cues=document.createElement("ul");cues.className="sheet-cues";cues.setAttribute("aria-label","Headings");
-  for(const [heading] of question.rows){
-   const item=document.createElement("li");item.textContent=heading;cues.append(item);
+  for(const mark of question.signposts){
+   const item=document.createElement("li");item.textContent=mark.text;cues.append(item);
   }
   container.append(cues);
  }
@@ -433,7 +471,9 @@ function renderTypesetAnswer(container, question) {
    nav.append(label,list);container.append(nav);
   }
  }
- emphasisePhrases(body,question.highlightPhrases||question.phraseWall);
+ body.querySelectorAll("[data-answer-line]").forEach((line,i)=>{
+  renderSignpostedLine(line,question.answer[i],question.signposts.filter(mark=>mark.paragraph===i));
+ });
  container.append(body);
 }
 function printAnswerSheet(sheet) {
@@ -724,8 +764,8 @@ function prepareAnswer(card, question) {
      <p class="step-position" role="status" aria-atomic="true"><strong class="step-count"></strong><span class="visually-hidden step-announcement"></span></p>
      <span class="step-hint"></span>
      <div class="toolbar step-controls" role="group" aria-label="Navigate recall steps">
-      <button type="button" class="step-prev" hidden aria-label="Previous step" title="Previous step">‹</button>
-      <button type="button" class="step-next" hidden aria-label="Next step" title="Next step">›</button>
+      <button type="button" class="step-prev" hidden title="Previous signpost">← Back</button>
+      <button type="button" class="step-next" hidden>Reveal next →</button>
       <button type="button" class="step-all" aria-pressed="false" hidden>Show all headings</button>
       <button type="button" class="step-reset" aria-label="Start over" title="Start over">Start over</button>
      </div>
@@ -857,7 +897,6 @@ function prepareAnswer(card, question) {
   }
  }
  panel.querySelector('[data-mode="summary"]').hidden=conciseBullying||!question.documentSummary?.length;
- if(conciseBullying)panel.querySelector('[data-mode="paragraphs"]').hidden=true;
  const long=panel.querySelector(".long-answer");
  const detailed=question.longAnswer.length?question.blocks.long:question.rows.map(([heading,recall])=>heading+": "+recall);
  renderAnswer(long, detailed.length?detailed:question.blocks.short, question.phraseWall || []);
@@ -918,7 +957,7 @@ function prepareAnswer(card, question) {
   cueBox.prepend(prompt);
  }
  const cueNext=cueBox.querySelector(".blank-next"),cueReset=cueBox.querySelector(".blank-reset"),cueCurrent=cueBox.querySelector(".blank-current");
- const blankHeadings=question.rows.map(([heading])=>heading);
+ const blankHeadings=question.signposts.map(mark=>mark.text);
  let blankIndex=-1;
  function paintBlankCue(){
   cueCurrent.textContent=blankIndex<0?"":(blankIndex+1)+" of "+blankHeadings.length+": "+blankHeadings[blankIndex];
@@ -990,18 +1029,14 @@ function prepareAnswer(card, question) {
   if(takes.length&&!clearingQuestions.has(question.id)&&window.confirm("Delete all "+takes.length+" recording"+(takes.length===1?"":"s")+" for "+question.cue+" from this browser?"))removeTakes(question.id,takes,takesContainer);
  });
  showTakes(takesContainer,question.id);
- if(question.starOnly&&question.star?.length){
-  for(const button of modes.querySelectorAll('[data-mode]:not([data-mode="star"])'))button.hidden=true;
-  panel.querySelector('[data-action="listen-headings"]').hidden=true;
- } else {
-  const practiseStar = question.id === "exceptionally-able" && question.star?.length;
-  for(const button of modes.querySelectorAll("[data-mode]")) {
-   if (practiseStar && button.dataset.mode === "star") continue;
-   if (!mainModes.has(button.dataset.mode)) button.hidden = true;
-  }
+ const practiseStar = (question.starOnly || question.id==="exceptionally-able") && question.star?.length;
+ for(const button of modes.querySelectorAll("[data-mode]")) {
+  if (practiseStar && button.dataset.mode === "star") continue;
+  if (!mainModes.has(button.dataset.mode)) button.hidden = true;
  }
  modes.querySelector(".reading-modes").hidden=true;
- if(!question.promptOnly&&!question.starOnly) {
+ if(!question.promptOnly) {
+  if(question.signposts.length)addEmphasisControl(modes);
   const actions=document.createElement("div");
   actions.className="answer-print-actions mode-group";
   actions.setAttribute("role","group");
@@ -1063,7 +1098,7 @@ function setupStepRecall(panel,question){
  const showAll = section.querySelector(".step-all");
  let expanded = true;
  const itemsByMode = {
-  headings: question.rows.map(([heading, recall]) => question.headingPrompts ? {heading, recall} : heading),
+  headings: question.signposts,
   star: (question.star || []).map(({heading, recall}) => ({heading, line: recall})),
   sentences: sentenceRanges(question).ranges.map(part => part.text),
   medium: question.blocks.medium.flatMap(block => blockLines(block).map((line, n) => ({
@@ -1077,30 +1112,43 @@ function setupStepRecall(panel,question){
   panel.querySelector('[data-mode="' + name + '"]').hidden = values.length === 0;
  }
  function paint() {
+  const signposts=mode==="headings";
+  const last=index===items.length-1;
+  const unit=mode==="medium" && structuredMedium ? "point" : stepUnits[mode];
+  const label=recallModes.get(mode);
   showAll.hidden=items.length<2;
-  showAll.setAttribute("aria-pressed",String(expanded));
-  showAll.textContent=expanded?(mode==="headings"?"Work through":"Step through"):mode==="headings"?"Show all signposts":"Show all";
-  if(mode==="headings"){previous.hidden=expanded;next.hidden=expanded;reset.hidden=expanded;}
-  list.classList.toggle("progressive-signposts",mode==="headings"&&!expanded);
+  showAll.setAttribute("aria-pressed",String(signposts?last:expanded));
+  showAll.textContent=signposts?"Show all":expanded?"Step through":"Show all";
+  showAll.disabled=signposts && last;
+  previous.hidden=next.hidden=!signposts;
+  previous.disabled=index===0;
+  reset.disabled=!expanded && index===0;
+  next.textContent=last?"Show answer":"Reveal next →";
+  next.title=last?"Show answer":"Reveal next signpost";
+  list.classList.toggle("progressive-signposts",signposts);
   list.style.maxHeight=expanded?"none":"";
-  Array.from(list.children).forEach((row, n) => {
-   row.hidden = !expanded && n > index;
-   const line = row.firstElementChild;
-   if (!expanded && n === index) line.setAttribute("aria-current", "step");
+  Array.from(list.children).forEach((row,n)=>{
+   row.hidden=!expanded && n>index;
+   const line=row.firstElementChild;
+   if(!expanded && n===index)line.setAttribute("aria-current","step");
    else line.removeAttribute("aria-current");
+   if(signposts){
+    line.setAttribute("aria-expanded","false");
+    row.lastElementChild.hidden=true;
+   }
   });
-  const unit = mode === "headings" ? "signpost" : mode === "medium" && structuredMedium ? "point" : stepUnits[mode];
-  const label = recallModes.get(mode);
-  const last = index === items.length - 1;
-  count.textContent = expanded ? label + " · full view" : unit[0].toUpperCase() + unit.slice(1) + " " + (index + 1) + " of " + items.length;
-  announcement.textContent = expanded ? "" : ". " + list.children[index].textContent;
-  hint.textContent = expanded ? (mode === "headings" && question.headingPrompts ? "Choose a heading to reveal your opening words." : "Press " + label + " again to start at the first " + unit + ".") : last ? (items.length === 1 ? "All shown." : "All shown. Press Reset to start over.") : "Press " + label + " for the next " + unit + ".";
-  panel.querySelector('[data-mode="' + mode + '"]').title = hint.textContent;
-  previous.disabled = expanded || index === 0;
-  reset.disabled = !expanded && index === 0;
-  next.disabled = expanded || last;
+  if(signposts){
+   count.textContent="Signpost "+(index+1)+" of "+items.length;
+   announcement.textContent=". "+items[index].text;
+   hint.textContent="Select a phrase to see it in the answer.";
+  }else{
+   count.textContent=expanded?label+" · full view":unit[0].toUpperCase()+unit.slice(1)+" "+(index+1)+" of "+items.length;
+   announcement.textContent=expanded?"":". "+list.children[index].textContent;
+   hint.textContent=expanded?"Press "+label+" again to start at the first "+unit+".":last?"All shown. Press Start over to try again.":"Press "+label+" for the next "+unit+".";
+  }
+  panel.querySelector('[data-mode="'+mode+'"]').title=signposts?next.title:hint.textContent;
   panel.dataset.stepIndex = String(index);
-  panel.dataset.stepExpanded = String(expanded);
+  panel.dataset.stepExpanded = String(expanded || (signposts && last));
 
   if(expanded){list.scrollTop=0;syncQuickPractice(panel);return;}
   // Scroll inside the list so the mode button stays under the learner's finger.
@@ -1120,13 +1168,18 @@ function setupStepRecall(panel,question){
  }
  function advance() {
   if(expanded){expanded=false;choose(0);return;}
-  if (index < items.length - 1) choose(index + 1);
+  if(index<items.length-1)choose(index+1);
+  else if(mode==="headings"){
+   const answer=panel.querySelector('[data-mode="paragraphs"]');
+   answer.click();
+   answer.focus({preventScroll:true});
+  }
  }
  function start(newMode) {
   mode = newMode;
   items = itemsByMode[mode];
-  index = positions.get(mode) || 0;
-  expanded=true;
+  index = mode==="headings"?0:positions.get(mode)||0;
+  expanded=mode!=="headings";
   section.dataset.stepKind = mode;
   list.replaceChildren();
   for (const [n, value] of items.entries()) {
@@ -1142,32 +1195,55 @@ function setupStepRecall(panel,question){
      button.append(heading, " ");
     }
     appendAnswerLine(button, value.line);
-   } else if (mode === "headings" && question.headingPrompts) {
-    button.textContent=value.heading;
-    const prompt=document.createElement("span");
-    prompt.className="heading-starter";
-    prompt.textContent=value.recall;
-    button.append(prompt);
+   } else if(mode==="headings"){
+    button.textContent=value.text;
+    const context=document.createElement("p");
+    context.className="signpost-context";
+    context.id=question.id+"-context-"+n;
+    context.hidden=true;
+    renderSignpostedLine(context,question.answer[value.paragraph],[value]);
+    button.setAttribute("aria-controls",context.id);
+    button.onclick=()=>{
+     context.hidden=!context.hidden;
+     button.setAttribute("aria-expanded",String(!context.hidden));
+     if(!context.hidden)context.scrollIntoView({block:"nearest"});
+    };
+    row.append(button,context);
    } else button.textContent = value;
-   button.addEventListener("click", () => {
-    if(expanded){expanded=false;choose(n);return;}
-    if (n === index) {
-     advance();
-     list.children[index].firstElementChild.focus({preventScroll: true});
-    } else choose(n);
-   });
-   row.append(button);
+   if(mode!=="headings"){
+    button.addEventListener("click", () => {
+     if(expanded){expanded=false;choose(n);return;}
+     if (n === index) {
+      advance();
+      list.children[index].firstElementChild.focus({preventScroll:true});
+     } else choose(n);
+    });
+    row.append(button);
+   }
    list.append(row);
   }
   paint();
  }
+ section.addEventListener("keydown",event=>{
+  if(mode!=="headings" || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey)return;
+  if(event.key==="ArrowRight")choose(index+1);
+  else if(event.key==="ArrowLeft")choose(index-1);
+  else if(event.key==="Home")choose(0);
+  else return;
+  event.preventDefault();
+  next.focus({preventScroll:true});
+ });
  previous.addEventListener("click",()=>choose(index-1));
- next.addEventListener("click",()=>choose(index+1));
- reset.addEventListener("click",()=>{expanded=false;choose(0);});
- showAll.addEventListener("click",()=>{if(expanded){expanded=false;choose(0);}else{expanded=true;paint();}});
+ next.addEventListener("click",advance);
+ reset.addEventListener("click",()=>{expanded=false;choose(0);if(mode==="headings")next.focus({preventScroll:true});});
+ showAll.addEventListener("click",()=>{
+  if(mode==="headings"){choose(items.length-1);next.focus({preventScroll:true});}
+  else if(expanded){expanded=false;choose(0);}
+  else{expanded=true;paint();}
+ });
  panel.addEventListener("start-recall-steps",event=>start(event.detail));
  panel.addEventListener("recall-speech-position",event=>{
-  if(!section.hidden&&event.detail.mode===mode&&event.detail.index!==index)choose(event.detail.index,true);
+  if(!section.hidden&&event.detail.mode===mode&&Number.isInteger(event.detail.index)&&event.detail.index!==index)choose(event.detail.index,true);
  });
  return advance;
 }
@@ -1364,7 +1440,7 @@ function listenAnswer(question,mode,playButton,position=0) {
  if(mode!=="dive"&&panel&&panel.dataset.recallMode!==matchingStep&&panel.dataset.recallMode!==view)displayRecallMode(panel,view);
  let text,ranges;
  if(mode==="headings"){
-  const parts=question.rows.map(([heading])=>heading+".");
+  const parts=question.signposts.map(mark=>mark.text+".");
   let cursor=0;ranges=parts.map((part,paragraph)=>{const start=cursor;cursor+=part.length+1;return{start,end:cursor-1,paragraph};});
   text=parts.join(" ");
  }else{

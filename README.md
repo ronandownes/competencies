@@ -1,9 +1,10 @@
 # Competencies
 
-Start in **Ethos**, move through the domains across the top and the topics down the left. **Read & next** records a review on this device and advances. **Continue** opens the earliest unread question. Opening a card or a rehearsal slide records a study date separately. **More** contains all-question search, numbering and sort options.
+Choose a domain and select a numbered question to open its answer. The sidebar, phone menu and answer list follow the same order. Interview priority is the default. **Read & next** records a review on this device and advances. **Continue** opens the earliest unread question. Opening a card or a rehearsal slide records a study date separately. **More** offers alphabetical and recently studied order. Domain questions always show numbers.
 
 - [St Caimin’s rehearsal](https://ronandownes.github.io/competencies/#/rehearsal/caimins) opens the school selection. [All domains](https://ronandownes.github.io/competencies/#/rehearsal) starts the full set.
-- In rehearsal, use H for headings or answer, Q for the question, Left and Right for steps, Home to restart, and Escape to close. Advancing past the final answer paragraph marks it read. Skimming headings leaves reading progress unchanged.
+- **Signposts** shows the first phrase. Use **Reveal next** to build the sequence, select a phrase to read its paragraph or use **Show all**. **Start over** returns to the first phrase. On the answer, clear **Bold signposts** to practise without emphasis.
+- In rehearsal, use H for signposts or answer, Q for the question, Left and Right for steps, Home to restart the current question, and Escape to close. Advancing past the final answer paragraph marks it read. Revealing signposts leaves reading progress unchanged.
 - [Applications and Interviews](https://ronandownes.github.io/competencies/#/applications) includes public research and anonymised examples. Sign in to your own Drive to find private records. Keep private links, application documents, results and identifying student details out of Git.
 
 ## Interview answers
@@ -14,7 +15,9 @@ Use the shortest accurate expression. Keep signposts brief and reserve policy de
 
 ## Adding a card
 
-Keep one YAML file per chosen question in `_data/cards/`. The filename is its permanent ID. Use a brief cue and put the complete wording in the question. The fields follow the original Interview bank, including `cue`, `question`, `domain`, `answer`, `headings`, `longAnswer` and `sourceHref`. Jekyll builds the question bank from these files. Assign the ID once in `_data/subdomains.yml` to set its domain, topic and priority. The key on the map overrides historical domain names. Keep the existing slug for inbound links. Use the same ID for the school selection and cross-links in `interview.js`. Write the answer once. The opening paragraph is available on the Phrase Wall. Supply an ordered list of headings for verbal recall.
+Keep one YAML file per chosen question in `_data/cards/`. The filename is its permanent ID. Use a brief cue and put the complete wording in the question. The fields follow the original Interview bank, including `cue`, `question`, `domain`, `answer`, `headings`, `longAnswer` and `sourceHref`. Jekyll builds the question bank from these files. Assign the ID once in `_data/subdomains.yml` to set its domain, topic and priority. The key on the map overrides historical domain names. Keep the existing slug for inbound links. Use the same ID for the school selection and cross-links in `interview.js`. Write the answer once. The opening paragraph is available on the Phrase Wall. Keep explanatory headings and recall notes on the card for further study.
+
+For each new or revised answer, check its entry in `_data/signposts.yml`. Use the card ID and an ordered list of short, exact phrases copied from the spoken text. Match case and punctuation. Each phrase must fit inside one paragraph and come after the previous phrase. The same selection drives bold text, Signposts, read-aloud and rehearsal. The site skips phrases it cannot find in order. Check that the number displayed in Signposts matches the list after an edit.
 
 For contextual reading, add one record per source to `_data/sources.yml`. Use a null localPath for externally hosted originals. Reference the source ID and zero-based passage indices under the question ID. Each passage uses the physical PDF page and a brief locator phrase. The yellow highlights appear beside the link on the card. PDFs remain unchanged.
 
@@ -32,4 +35,4 @@ Each entry in `_data/posts.yml` takes a `title`, a quoted ISO `advertised` date,
 
 ## Deep Dive
 
-Keep the spoken answer and its signposts on the original card. In `_data/deep_dives.yml`, add a list under `questions` using the same permanent ID. Use plain paragraphs and `heading` entries. Reuse an `example` by its key in the examples collection when it illustrates several questions. Give each question its own lead and follow-up. The player reads the displayed question and guide in order. Separate reference material stays in the expandable study notes. Distinguish an illustrative scenario from something that actually happened and keep students anonymous.
+Keep the spoken answer on the original card. In `_data/deep_dives.yml`, add a list under `questions` using the same permanent ID. Use plain paragraphs and `heading` entries. Reuse an `example` by its key in the examples collection when it illustrates several questions. Give each question its own lead and follow-up. The player reads the displayed question and guide in order. Separate reference material stays in the expandable study notes. Distinguish an illustrative scenario from something that actually happened and keep students anonymous.

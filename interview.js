@@ -64,98 +64,67 @@ function questionLink(id) {
   return a;
 }
 // Keep topic filters for rehearsal and old links. Here each choice opens its answer directly.
-function buildQuestionMenu(domain,select,list) {
+function renderQuestionMenu(domain, cards) {
+  const aside=byElementId("topics");
+  const heading=document.createElement("strong");
+  heading.textContent=domain.label;
+  const list=document.createElement("nav");
+  const select=document.createElement("select");
+  select.setAttribute("aria-label","Choose a question");
+  aside.setAttribute("aria-label",domain.label+" questions");
+  list.setAttribute("aria-label",domain.label+" questions");
+  const choose=id=>{
+    if(!id)return showDomain(domain.key);
+    const q=questionById.get(id);
+    goToQuestion(q);
+    const panel=byElementId(id+"-answer");
+    panel.querySelector('.deep-dive-toggle[aria-expanded="true"]')?.click();
+    if(q.answer.length)displayRecallMode(panel,"paragraphs");
+  };
+  select.onchange=()=>choose(select.value);
   const all=document.createElement("button");
   all.type="button";
   all.textContent="All questions";
   all.dataset.question="";
-  const count=document.createElement("small");
-  count.dataset.topic="";
-  all.append(count);
+  all.append(document.createElement("small"));
+  all.onclick=()=>choose("");
   list.append(all);
   select.add(new Option("All questions",""));
-  select.setAttribute("aria-label","Choose a question");
-  list.setAttribute("aria-label",domain.label+" questions");
-  const choose=id=>{
-    if(!id)return showDomain(domain.key);
-    if(selectedTopic || search.value)showDomain(domain.key);
-    const q=questionById.get(id);
-    goToQuestion(q);
-    const panel=byElementId(id+"-answer");
-    if(q.answer.length && !q.starOnly)displayRecallMode(panel,"paragraphs");
-  };
-  all.onclick=()=>choose("");
-  select.onchange=()=>choose(select.value);
-  const numbered=byElementId("number-cues").checked;
-  const rows=orderedEntries().filter(({question:q})=>q.domain===domain.key);
-  rows.forEach(({question:q},i)=>{
-    const label=shortCue(q);
+  for(const card of cards){
+    const q=questionById.get(card.id);
+    const title=card.querySelector(".question-title");
     const button=document.createElement("button");
     button.type="button";
     button.dataset.question=q.id;
     button.setAttribute("aria-controls",q.id+"-answer");
     button.title=q.question;
     button.onclick=()=>choose(q.id);
-    if(numbered){
-      const num=document.createElement("span");
-      num.className="question-index";
-      num.textContent=i+1;
-      button.append(num);
-    }
+    const num=document.createElement("span");
+    num.className="question-index";
+    num.textContent=title.dataset.number;
     const check=document.createElement("span");
     check.className="question-check";
-    button.append(label,check);
+    button.append(num,title.textContent,check);
     list.append(button);
-    const option=new Option((numbered?(i+1)+". ":"")+label,q.id);
+    const option=new Option(num.textContent+". "+title.textContent,q.id);
     option.dataset.label=option.textContent;
     select.add(option);
-  });
+  }
+  aside.replaceChildren(heading,select,list);
 }
 function syncQuestionMenu(id="") {
   const aside=byElementId("topics");
-  if(!aside.hasAttribute("data-questions"))return;
-  for(const button of aside.querySelectorAll("button[data-question]"))
-    button.setAttribute("aria-current",String(button.dataset.question===id));
-  aside.querySelector("select").value=id;
-}
-function renderTopics(name) {
-  const aside=byElementId("topics"), domain=interviewMap.find(d=>d.key===name);
-  aside.replaceChildren();
-  aside.hidden=!domain;
-  aside.toggleAttribute("data-questions",!!domain?.questionMenu);
-  aside.setAttribute("aria-label",domain?.questionMenu?domain.label+" questions":"Subdomains");
-  byElementId("number-control").hidden=name==="Applications";
-  if(!domain) return;
-  const heading=document.createElement("strong");
-  heading.textContent=domain.label;
-  const select=document.createElement("select");
-  select.setAttribute("aria-label","Choose subdomain");
-  select.onchange=()=>showDomain(name,select.value);
-  const list=document.createElement("nav");
-  list.setAttribute("aria-label",domain.label+" topics");
-  if(domain.questionMenu)buildQuestionMenu(domain,select,list);
-  else for(const title of ["",...domain.topics.map(t=>t.title)]) {
-    const n=questions.filter(q=>q.domain===name && (!title||q.topic===title)).length;
-    if(!n)continue;
-    const label=title||"All questions";
-    const button=document.createElement("button");
-    button.textContent=label;
-    button.setAttribute("aria-current",String(title===selectedTopic));
-    button.onclick=()=>showDomain(name,title);
-    const count=document.createElement("small");
-    count.dataset.topic=title;
-    count.textContent=n;
-    button.append(count);
-    list.append(button);
-    select.add(new Option(label+" ("+n+")",title,false,title===selectedTopic));
+  if(aside.hidden)return;
+  for(const button of aside.querySelectorAll("button[data-question]")){
+    const current=button.dataset.question===id && (id || (!search.value && !selectedTopic));
+    button.setAttribute("aria-current",String(!!current));
+    if(current && button.offsetHeight){
+      const box=button.getBoundingClientRect(), bounds=aside.getBoundingClientRect();
+      if(box.top<bounds.top)aside.scrollTop+=box.top-bounds.top;
+      else if(box.bottom>bounds.bottom)aside.scrollTop+=box.bottom-bounds.bottom;
+    }
   }
-  aside.append(heading,select,list);
-  const related={
-    teaching:["literacy","exceptionally-able"],inclusion:["working-in-a-special-class","referral"],
-    safeguarding:["reluctant","gdpr"],assessment:["differentiating-upwards"],
-    cpd:["collegiality","studentvoice"],experience:["development","effectiveness"]
-  }[domain.slug];
-  if(related) for(const id of related) if(questionById.has(id)) aside.append(questionLink(id));
+  aside.querySelector("select").value=id;
 }
 function addInterviewTools(panel,q) {
   const box=document.createElement("div");
@@ -219,19 +188,14 @@ function addInterviewTools(panel,q) {
 }
 
 function setupInterview() {
+  setSignpostEmphasis(readPreference("boldSignposts",true));
   byElementId("resume-reading").onclick=()=>jumpToUnread();
   const numbers=byElementId("number-cues");
   numbers.checked=readPreference("numbers",true);
   numbers.onchange=()=>{
-    area.classList.toggle("numbered",numbers.checked);
+    area.classList.toggle("numbered",!!selectedDomain || numbers.checked);
     savePreference("numbers",numbers.checked);
-    if(byElementId("topics").hasAttribute("data-questions")){
-      renderTopics(selectedDomain);
-      paintReview();
-      syncQuestionMenu(openCardPosition?.card.id);
-    }
   };
-  numbers.onchange();
   byElementId("rehearse").onclick=()=>startRehearsal(selectedDomain==="Applications"?{school:true}:
     {id:openCardPosition?.card.id,domain:selectedDomain,topic:selectedTopic});
   const prep=byElementId("school-prep");
@@ -277,48 +241,61 @@ function setupRehearsal() {
     : bank.filter(q=>!domain.value||q.domain===domain.value);
   const available=()=>scope().filter(q=>!topic.value||q.topic===topic.value);
   const previous=ui("previous-set"),next=ui("next-set");
+  const showAll=ui("show-all-signposts");
+  addEmphasisControl(dialog.querySelector(".rehearsal-top"));
+  const emphasis=dialog.querySelector(".signpost-emphasis");
+  const isMap=q=>headings && q.signposts.length>0;
+  const partCount=q=>isMap(q)?q.signposts.length:q.answer.length;
   function paint() {
     const q=deck[index];
     if(!q)return;
-    const map=headings && q.rows.length>0;
-    const lines=q.answer;
-    const first=index===0 && part===0;
-    const last=(map || part===lines.length-1) && index===deck.length-1;
+    const map=isMap(q);
+    const total=partCount(q);
+    const lastPart=part===total-1;
     markStudied(q.id);
     ui("set-label").textContent=domainNames.get(q.domain)+"   /   "+(q.kind||q.topic||"");
     ui("set-title").textContent=reveal?q.question:shortCue(q);
-    const text=ui("set-text");text.replaceChildren();
-    if(map) {
-      for(const [i,[heading]] of q.rows.entries()){
+    const text=ui("set-text");
+    text.replaceChildren();
+    if(map){
+      for(const [i,mark] of q.signposts.slice(0,part+1).entries()){
         const span=document.createElement("span");
-        span.textContent=(i+1)+". "+heading;text.append(span);
+        span.textContent=(i+1)+". "+mark.text;
+        if(i===part)span.setAttribute("aria-current","step");
+        text.append(span);
       }
-    } else text.textContent=lines[part];
-    text.classList.toggle("heading-list",!!map);
-    ui("slide-body").scrollTop=0;
+    }else{
+      text.textContent=q.answer[part];
+      renderSignpostedLine(text,q.answer[part],q.signposts.filter(mark=>mark.paragraph===part));
+    }
+    text.classList.toggle("heading-list",map);
+    const body=ui("slide-body");
+    body.scrollTop=map?body.scrollHeight:0;
     ui("set-count").textContent="Question "+(index+1)+" / "+deck.length+" · "+
-      (map?"Signposts":"Paragraph "+(part+1)+" / "+lines.length);
-    ui("set-progress").firstElementChild.style.width=(100*(index+(map?1:(part+1)/lines.length))/deck.length)+"%";
+      (map?"Signpost ":"Paragraph ")+(part+1)+" / "+total;
+    ui("set-progress").firstElementChild.style.width=(100*(index+(part+1)/total)/deck.length)+"%";
     ui("show-question").textContent=reveal?"Hide question":"Show question";
     ui("show-question").setAttribute("aria-pressed",String(reveal));
     ui("set-mode").textContent=map?"Show answer":"Show signposts";
-    ui("set-mode").disabled=!q.rows.length;
-    ui("set-mode").setAttribute("aria-pressed",String(!!map));
-    previous.disabled=first;
-    next.textContent=last?"Finish ✓":map||part===lines.length-1?"Next question →":"Next →";
+    ui("set-mode").disabled=!q.signposts.length;
+    ui("set-mode").setAttribute("aria-pressed",String(map));
+    showAll.hidden=!map;
+    showAll.disabled=lastPart;
+    emphasis.hidden=map || !q.signposts.length;
+    previous.disabled=index===0 && part===0;
+    next.textContent=!lastPart?(map?"Reveal next →":"Next →"):index===deck.length-1?"Finish ✓":"Next question →";
   }
   function move(step) {
     const q=deck[index];
-    if(!headings || !q.rows.length) {
-      if(part+step>=0 && part+step<q.answer.length){part+=step;paint();return;}
-    }
+    if(part+step>=0 && part+step<partCount(q)){part+=step;paint();return;}
     if(index+step<0)return;
-    if(step>0 && !headings)setRead(q,true);
+    if(step>0 && !isMap(q))setRead(q,true);
     if(index+step===deck.length){dialog.close();return;}
     index+=step;
-    part=step<0 && (!headings||!deck[index].rows.length)?deck[index].answer.length-1:0;
+    part=step<0?partCount(deck[index])-1:0;
     paint();
   }
+  showAll.onclick=()=>{part=partCount(deck[index])-1;paint();next.focus({preventScroll:true});};
   function reset(){
     deck=available().filter(q=>!picker.value||q.id===picker.value);
     index=part=0;paint();
@@ -343,7 +320,7 @@ function setupRehearsal() {
   domain.onchange=()=>chooseTopic();
   topic.onchange=()=>chooseQuestion();
   picker.onchange=reset;
-  ui("restart-set").onclick=reset;
+  ui("restart-set").onclick=()=>{part=0;paint();};
   previous.onclick=()=>move(-1);
   next.onclick=()=>move(1);
   ui("show-question").onclick=()=>{reveal=!reveal;paint();};
@@ -355,7 +332,7 @@ function setupRehearsal() {
     const key=event.key.toLowerCase();
     if(["arrowright","pagedown"].includes(key))move(1);
     else if(["arrowleft","pageup"].includes(key))move(-1);
-    else if(key==="home")reset();
+    else if(key==="home")ui("restart-set").click();
     else if(key==="q")ui("show-question").click();
     else if(key==="h")ui("set-mode").click();
     else return;
@@ -378,7 +355,7 @@ function setupRehearsal() {
     chooseTopic(title,id);
     if(!deck.length){domain.value="";chooseTopic();}
     if(!dialog.open)dialog.showModal();
-    ui("set-mode").focus({preventScroll:true});
+    next.focus({preventScroll:true});
   };
 }
 
@@ -406,10 +383,8 @@ function paintReview() {
     button.title=domainNames.get(button.dataset.domain)+" · "+count+" read";
     button.setAttribute("aria-label",button.title);
   }
-  for(const counter of byElementId("topics").querySelectorAll("small")) {
-    const t=counter.dataset.topic;
-    counter.textContent=reviewTally(questions.filter(q=>q.domain===selectedDomain&&(!t||q.topic===t)));
-  }
+  const counter=byElementId("topics").querySelector("small");
+  if(counter)counter.textContent=reviewTally(questions.filter(q=>q.domain===selectedDomain));
   for(const check of byElementId("topics").querySelectorAll(".question-check")){
     const read=!!reviewed[check.parentElement.dataset.question];
     check.textContent=read?"✓":"";
@@ -420,8 +395,7 @@ function paintReview() {
       opt.textContent=opt.dataset.label+(reviewed[opt.value]?" ✓":"");
       continue;
     }
-    const members=questions.filter(q=>q.domain===selectedDomain&&(!opt.value||q.topic===opt.value));
-    opt.textContent=(opt.value||"All questions")+" · "+reviewTally(members)+" read";
+    opt.textContent="All questions · "+counter.textContent+" read";
   }
   for(const {card,question:q} of entries) {
     const checked=!!reviewed[q.id];
