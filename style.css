@@ -556,3 +556,47 @@ dialog.cue-notes{width:min(36rem,94vw);max-height:90dvh;overflow:auto;overscroll
 }
 @media print{dialog.cue-notes,#inspection-reading{display:none!important}}
 @media(min-width:1100px){.domain-nav{gap:3px}.domain-nav .domain{padding-inline:5px;font-size:13px}}
+
+/* Curriculum and Planning · subject specifications and assessment guidance */
+#jc-assessment, #senior-subjects{margin-bottom:1.15rem;line-height:1.45;font-size:.93rem;overflow-wrap:anywhere}
+#jc-assessment-title{scroll-margin-top:.55rem}
+#senior-subjects-title{margin:0;font-size:1.15rem}
+.jc-grid,.jc-dates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;margin-top:.55rem}
+.jc-grid article,.jc-shared{background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:.85rem 1rem}
+.jc-shared{margin-top:.7rem}
+.jc-grid h3,.jc-shared h3{margin:0;font-size:1.08rem}
+.jc-grid h4{margin:0 0 .1rem;font-size:1rem}
+.jc-intro{display:grid;grid-template-columns:5.7rem minmax(0,1fr);align-items:start;gap:1rem}
+.jc-cover img{display:block;width:100%;height:auto;aspect-ratio:5/7;object-fit:contain;box-shadow:0 1px 5px #183a5033}
+.jc-cover>a{display:block}
+.jc-links{display:flex;flex-wrap:wrap;column-gap:1rem;align-items:baseline}
+.jc-links a,.jc-dates a{color:var(--blue);text-underline-offset:.18em}
+.jc-links a{display:inline-block;padding:.28rem 0;font-size:.9rem}
+.jc-links a:hover,.jc-dates a:hover{background:#fffae0}
+.jc-key{font-weight:650;text-decoration:underline solid #ffdc15 3px;text-decoration-skip-ink:none}
+.jc-task,.jc-more,.jc-shared details{border-top:1px solid var(--line);margin-top:.55rem;padding-top:.55rem}
+.jc-grid p,.jc-shared p{margin:.35rem 0}
+.jc-grid summary,.jc-shared summary{cursor:pointer;color:var(--blue);font-weight:600;padding:.24rem 0}
+.jc-grid summary:hover,.jc-shared summary:hover{text-decoration:underline}
+.jc-task dl{margin:.6rem 0;border-left:3px solid var(--line);padding-left:.8rem}
+.jc-task dt{font-weight:650;margin-top:.45rem}
+.jc-task dd{margin:0}
+.jc-task .jc-guidance,.jc-shared .jc-guidance{font-size:.87rem;color:#425969}
+.jc-dates{margin-top:0}
+.jc-dates a{font-weight:650}
+#senior-subjects h3{font-size:1rem}
+#senior-subjects .jc-links+h3{margin-top:.6rem}
+.domain-heading:has(.ty-jump){display:flex;align-items:baseline;flex-wrap:wrap;gap:.45rem .8rem}
+.domain-heading .ty-jump{margin:0}
+@media(max-width:850px){
+  .jc-grid,.jc-dates{grid-template-columns:minmax(0,1fr)}
+  .jc-grid article,.jc-shared{padding:.75rem}
+  .jc-intro{gap:.75rem}
+  .jc-links{column-gap:.8rem}
+  .jc-links a,.jc-grid summary,.jc-shared summary{padding:.43rem 0}
+}
+@media(max-width:460px){
+  .jc-intro{grid-template-columns:5.4rem minmax(0,1fr)}
+  .jc-intro .jc-links a{padding:.28rem 0}
+  .jc-intro .jc-links{column-gap:.55rem}
+}

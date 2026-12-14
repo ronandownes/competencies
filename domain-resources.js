@@ -2,8 +2,8 @@
 
 const resources = (() => {
   const subjects = document.getElementById("subjects-panel");
-  const links = subjects.querySelector("nav");
-  const catalogue = new URL(subjects.querySelector("a").href);
+  const links = subjects.querySelector(".subject-links");
+  const catalogue = new URL(document.getElementById("outcomes-catalogue").href);
   let loading = false;
 
   // The TY site owns the list, cover images, local copies and highlighted pages.

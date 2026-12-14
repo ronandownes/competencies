@@ -260,7 +260,7 @@ function questionReadings(question){
     return [{...ref,index,href:studyUrl(index,ref.page)}];
   });
 }
-// Keep cover interaction and local notes consistent across the two catalogues.
+// All resource collections share the same private Read and Note controls.
 function readingTile(a, cover, name, documentKey) {
   a.append(cover);
   const align=()=>{
@@ -270,6 +270,11 @@ function readingTile(a, cover, name, documentKey) {
   a.onmouseenter=a.onfocus=align;
   const tile=document.createElement("div");
   tile.style.minWidth="0";
+  tile.append(a,readingControls(name,documentKey));
+  return tile;
+}
+
+function readingControls(name,documentKey) {
   const key="competencies.reading."+documentKey;
   const controls=document.createElement("div");
   controls.className="reading-actions";
@@ -302,8 +307,11 @@ function readingTile(a, cover, name, documentKey) {
     document.body.append(dialog);
     dialog.showModal();
   };
-  tile.append(a,controls);
-  return tile;
+  return controls;
+}
+
+for (const cover of document.querySelectorAll(".jc-cover[data-reading]")) {
+  cover.append(readingControls(cover.querySelector("img").alt, "spec." + cover.dataset.reading));
 }
 
 function showStudyMaterial(domain, entry){
@@ -525,6 +533,15 @@ function arrangeCards() {
       backToDomain.title = "Return to the " + label + " questions";
       backToDomain.addEventListener("click", () => showDomain(domain));
       heading.append(backToDomain);
+      if (["planning", "assessment"].includes(domainSlug(domain))) {
+        const cbas = document.createElement("a");
+        cbas.className = "ty-jump";
+        cbas.href = "#/planning/cbas";
+        cbas.textContent = "Maths & Science · CBAs";
+        cbas.title = "Specifications, Classroom-Based Assessments and Features of Quality";
+        cbas.onclick = () => { if (location.hash === cbas.hash) focusCBAs(); };
+        heading.append(cbas);
+      }
       if (domainSlug(domain) === "planning") {
         const ty = document.createElement("a");
         ty.className = "ty-jump";
@@ -596,6 +613,12 @@ function focusTY() {
   document.getElementById("ty-reading").scrollIntoView({block:"start"});
 }
 
+function focusCBAs() {
+  const title = document.getElementById("jc-assessment-title");
+  title.focus({preventScroll:true});
+  title.scrollIntoView({block:"start"});
+}
+
 function openLinkedQuestion() {
   // Legacy ?subjects=1 links now lead straight to the curriculum links.
   const here = new URL(location.href);
@@ -631,11 +654,12 @@ function openLinkedQuestion() {
     readingRoute = false;
   }
   updateLocationTrail();
-  if (section === "planning" && id === "ty" && !entry) {
+  if (section === "planning" && ["ty", "cbas"].includes(id) && !entry) {
     history.replaceState(history.state, "", hash);
-    focusTY();
+    if (id === "ty") focusTY();
+    else focusCBAs();
   }
-  if (wantsSubjects) document.querySelector("#subjects-panel a").focus();
+  if (wantsSubjects) document.getElementById("outcomes-catalogue").focus();
 }
 
 function appendPostQuestions(group, title, references) {

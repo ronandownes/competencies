@@ -1,0 +1,118 @@
+{% assign descriptors = "Yet to meet expectations|In line with expectations|Above expectations|Exceptional" | split: "|" %}
+<section id="jc-assessment" aria-labelledby="jc-assessment-title">
+  <div class="resource-heading">
+    <h2 id="jc-assessment-title" tabindex="-1">Junior Cycle · Specifications, CBAs and Features of Quality</h2>
+    <a href="/specs/#originals" target="_blank" rel="noopener">All specifications ↗</a>
+  </div>
+  <div class="jc-grid">
+    {% for subject in site.data.jc_assessment %}
+    <article aria-labelledby="{{ subject.course }}-heading">
+      <div class="jc-intro">
+        <div class="jc-cover" data-reading="{{ subject.course }}">
+          <a href="{{ subject.specification }}" target="_blank" rel="noopener">
+            <img src="{{ subject.cover }}" alt="Junior Cycle {{ subject.subject }} specification" width="90" height="126" loading="lazy">
+          </a>
+        </div>
+        <div>
+          <h3 id="{{ subject.course }}-heading">{{ subject.subject }}</h3>
+          <div class="jc-links">
+            <a class="jc-key" href="{{ subject.specification }}" target="_blank" rel="noopener">Specification PDF</a>
+            <a class="jc-key" href="{{ subject.guide }}" target="_blank" rel="noopener">Assessment guidelines PDF</a>
+          </div>
+          <div class="jc-links">
+            <a href="/learning-outcomes/?from=competencies&amp;subject={{ subject.course }}" data-key="{{ subject.course }}">Learning outcomes</a>
+            <a href="{{ subject.specification }}#page={{ subject.overview }}" target="_blank" rel="noopener">Strands</a>
+            <a href="{{ subject.specification }}#page={{ subject.verbs }}" target="_blank" rel="noopener">Action verbs</a>
+          </div>
+          <div class="jc-links">
+            <a href="{{ subject.specification }}#page=21" target="_blank" rel="noopener">Assessment and reporting</a>
+            <a href="{{ subject.official }}" target="_blank" rel="noopener">Curriculum Online ↗</a>
+          </div>
+        </div>
+      </div>
+      {% for task in subject.tasks %}
+      <section class="jc-task" aria-labelledby="{{ subject.course }}-cba-{{ forloop.index }}">
+        <h4 id="{{ subject.course }}-cba-{{ forloop.index }}">CBA {{ forloop.index }} · {{ task.title }}</h4>
+        <div class="jc-links">
+          <a href="{{ subject.guide }}#page={{ task.brief }}" target="_blank" rel="noopener">Brief · p. {{ task.brief }}</a>
+          <a class="jc-key" href="{{ subject.guide }}#page={{ task.quality }}" target="_blank" rel="noopener">Features of Quality · pp. {{ task.quality }}–{{ task.quality | plus: 1 }}</a>
+          <a href="{{ subject.official }}examples-of-student-work/{{ task.samples }}/" target="_blank" rel="noopener">Student work ↗</a>
+        </div>
+        <p>{{ task.focus }}</p>
+        <details>
+          <summary>Classroom example and four descriptors</summary>
+          <p>{{ task.example }}</p>
+          <p class="jc-guidance">Illustrative evidence for discussion. Use the full Features of Quality to judge the work as a whole.</p>
+          <dl>
+            {% for point in task.evidence %}
+            <dt>{{ descriptors[forloop.index0] }}</dt>
+            <dd>{{ point }}</dd>
+            {% endfor %}
+          </dl>
+          <div class="jc-links">
+            <a href="{{ subject.guide }}#page={{ task.support_page }}" target="_blank" rel="noopener">{{ task.support }} · p. {{ task.support_page }}</a>
+            <a href="{{ subject.guide }}#page={{ task.quality | plus: 1 }}" target="_blank" rel="noopener">Second page of criteria · p. {{ task.quality | plus: 1 }}</a>
+          </div>
+        </details>
+      </section>
+      {% endfor %}
+      <details class="jc-more">
+        <summary>{{ subject.subject }} planning and sample questions</summary>
+        <div class="jc-links">
+          {% for item in subject.supports %}
+          <a href="{% if item.page %}{{ subject.guide }}#page={{ item.page }}{% elsif item.spec_page %}{{ subject.specification }}#page={{ item.spec_page }}{% else %}{{ item.url }}{% endif %}" target="_blank" rel="noopener">{{ item.label }}</a>
+          {% endfor %}
+        </div>
+      </details>
+    </article>
+    {% endfor %}
+  </div>
+  <div class="jc-shared">
+    {% assign dates = "https://ncca.ie/media/piedw5ij/key-dates-for-cbas-2026-2027_en.pdf" %}
+    <div class="resource-heading">
+      <h3>Classroom-Based Assessments · 2026/27</h3>
+      <div class="jc-links">
+        <a href="{{ dates }}" target="_blank" rel="noopener">NCCA arrangements and dates</a>
+        <a href="https://oide.ie/wp-content/uploads/2023/09/Circular-Number-0062-2026-Arrangements-for-the-implementation-for-Junior-Cycle-2026-2027.pdf#page=17" target="_blank" rel="noopener">Circular 0062/2026 · §3.4</a>
+      </div>
+    </div>
+    <p>For the 2027 and 2028 examinations, schools choose one or both CBAs in each of these subjects. Each student must complete at least one per subject. There is no separate Assessment Task for these cohorts.</p>
+    <details>
+      <summary>Second and third year deadlines</summary>
+      <div class="jc-dates">
+        <p><a href="{{ dates }}#page=3" target="_blank" rel="noopener">Second year · CBA 1</a><br>Complete between 19 October 2026 and 30 April 2027. Award provisional descriptors by 12 May and complete SLAR and final descriptors by 19 May 2027.</p>
+        <p><a href="{{ dates }}#page=2" target="_blank" rel="noopener">Third year · CBA 2</a><br>Complete by 9 April 2027. Award provisional descriptors by 16 April and complete SLAR and final descriptors by 23 April 2027.</p>
+      </div>
+      <p>Allow three weeks for each investigation. Schedule the SLAR meeting within a month of completion and by the relevant deadline.</p>
+    </details>
+    <details>
+      <summary>Features of Quality, on-balance judgement and SLAR</summary>
+      <p><strong>Before the CBA</strong> I share the Features of Quality and use an example to discuss what counts as evidence. Where students collaborate, I plan how each student will demonstrate their own learning.</p>
+      <p><strong>Before the review</strong> I compare the whole piece of work with the Features of Quality, select a provisional descriptor and identify the evidence for my judgement. Where possible, I bring a sample for each descriptor.</p>
+      <p><strong>At the Subject Learning and Assessment Review (SLAR) meeting</strong> we compare samples against the same criteria. If colleagues differ, I ask which evidence best supports each judgement. Afterwards I revisit my provisional decisions, record final descriptors and give students specific feedback.</p>
+      <div class="jc-links">
+        <a href="https://ncca.ie/en/junior-cycle/assessment-and-reporting/slar-meetings/" target="_blank" rel="noopener">NCCA SLAR guidance</a>
+        <a href="https://ncca.ie/en/junior-cycle/assessment-and-reporting/reporting/" target="_blank" rel="noopener">Reporting</a>
+        <a href="./assessment-resources.html">Assessment resources</a>
+      </div>
+      <p class="jc-guidance">NCCA student work is for teacher professional development. Examples marked TCA require a teacher account.</p>
+    </details>
+  </div>
+</section>
+<section id="senior-subjects" aria-labelledby="senior-subjects-title">
+  <h2 id="senior-subjects-title">Senior Cycle · Mathematics and Science</h2>
+  <div class="jc-grid">
+    <article>
+      <h3>Leaving Certificate Mathematics</h3>
+      <div class="jc-links"><a href="https://www.curriculumonline.ie/getmedia/f6f2e822-2b0c-461e-bcd4-dfcde6decc0c/SCSEC25_Maths_syllabus_examination-2015_English.pdf" target="_blank" rel="noopener">Mathematics syllabus</a> <a href="https://www.curriculumonline.ie/getmedia/46931efd-8fa6-4c31-9ec3-dfb9e870fa1a/Leaving-Certificate-Specification-Applied-Mathematics_EN_1.pdf" target="_blank" rel="noopener">Applied Mathematics specification</a> <a href="https://www.curriculumonline.ie/getmedia/8f2d896c-d95f-47a6-b41a-af045cffc851/21042-Leaving-Cert-Applied-Maths-Guidance-for-Modelling-v3.pdf" target="_blank" rel="noopener">Modelling project</a></div>
+      <h3>Leaving Certificate Applied</h3>
+      <div class="jc-links"><a href="https://www.curriculumonline.ie/getmedia/e24dde0f-8fce-456a-bfd9-705f1473b8c2/LCA-Mathematical-Applications.pdf" target="_blank" rel="noopener">Mathematical Applications</a> <a href="https://www.curriculumonline.ie/getmedia/b000c9cc-cfd8-4009-ad4b-592668163925/Science.pdf" target="_blank" rel="noopener">Science modules</a></div>
+    </article>
+    <article>
+      <h3>Leaving Certificate Sciences</h3>
+      <div class="jc-links"><a href="https://www.curriculumonline.ie/getmedia/04e86311-7225-4cf3-a723-675e33154daf/SC-BIOLOGY-Spec-ENG.pdf" target="_blank" rel="noopener">Biology specification</a> <a href="https://www.curriculumonline.ie/getmedia/fc6493fa-f5d7-4c8e-9c82-3fcd268ce1ba/AAC_Guidelines_Biology_Final.pdf" target="_blank" rel="noopener">Biology in Practice Investigation</a></div>
+      <div class="jc-links"><a href="https://www.curriculumonline.ie/getmedia/aa7e3dd7-c156-49d2-9b2e-51cbc49c9d7e/SC-Chemistry-Specification-EN.pdf" target="_blank" rel="noopener">Chemistry specification</a> <a href="https://www.curriculumonline.ie/getmedia/fbcaa25e-596b-4269-a9ed-cdfcd281ee9c/AAC_Guidelines_Chemistry_Final.pdf" target="_blank" rel="noopener">Chemistry in Practice Investigation</a></div>
+      <div class="jc-links"><a href="https://www.curriculumonline.ie/getmedia/aec702a9-4818-45f1-917e-497c3a9a2466/SC-PHYSICS-Spec-EN.pdf" target="_blank" rel="noopener">Physics specification</a> <a href="https://www.curriculumonline.ie/getmedia/661fe09e-2b93-4f55-b548-ff87d7e38331/AAC_Guidelines_Physics_Final.pdf" target="_blank" rel="noopener">Physics in Practice Investigation</a></div>
+    </article>
+  </div>
+</section>

@@ -61,10 +61,11 @@ layout: null
     <div id="question-area"></div>
     <p id="no-matches" hidden><span id="empty-label"></span> <button type="button" id="clear-search">Clear filter</button></p>
     <section id="posts-panel" aria-label="Teaching posts" hidden></section>
-    <section id="subjects-panel" hidden aria-labelledby="subjects-title">
+    <section id="subjects-panel" hidden aria-label="Curriculum and planning resources">
+      {% include jc-assessment.html %}
       <div class="resource-heading">
         <h2 id="subjects-title">Subjects</h2>
-        <a href="/learning-outcomes/?from=competencies">Learning outcomes</a>
+        <a id="outcomes-catalogue" href="/learning-outcomes/?from=competencies">Learning outcomes</a>
       </div>
       <nav class="subject-links" aria-label="Subject learning outcomes"></nav>
       <section aria-labelledby="jc-programmes">

@@ -21,6 +21,7 @@ Each entry in `_data/posts.yml` takes a `title`, a quoted ISO `advertised` date,
 ## Domain resources
 
 - **Curriculum and Planning** reads the selected courses from the Learning Outcomes catalogue. Manage the courses there. The direct link remains available when the catalogue cannot be loaded.
+- **Maths and Science** at `#/planning/cbas` uses `_data/jc_assessment.yml` for the specifications, CBA page references, teaching examples and planning supports. Check PDF page numbers against the published guidelines when changing editions. Update the cohort rules, annual dates and Senior Cycle links in `_includes/jc-assessment.html`. Examples illustrate evidence and the linked NCCA tables provide the official criteria.
 - **Posts**, **Jobs** and **CPD** use dedicated panels. CPD uses the same highlighted documents and saved notes as the question pages. Edit the shared reading notes in `_includes/cpd-notes.html`.
 - **Phrase Wall** brings together the current card’s phrases, the prompts in `_data/word_walls.yml`, shared phrases tagged by domain in `_includes/practice-phrases.html` and the other cards in that domain. A shared phrase can use several space-separated route names in `data-domains`. The original Phrase Wall page uses the same list.
 - **Definitions** come from `_includes/definitions.html`, the CPD notes and each card’s `glossary` entries. Select a dotted term to see its meaning. Escape returns to the answer.

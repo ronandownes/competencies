@@ -1,0 +1,90 @@
+# The specifications and their covers live in /specs/. All page numbers are PDF pages.
+- subject: Mathematics
+  course: jc-maths
+  specification: /specs/JC_Mathematics_Specification_Optimized.pdf
+  cover: /specs/thumbnails/jc-mathematics-specification-optimized.png
+  official: https://www.curriculumonline.ie/junior-cycle/junior-cycle-subjects/mathematics/
+  guide: https://www.curriculumonline.ie/getmedia/f5af815d-5916-4dc9-bfda-4f3d73bc4787/Assessment_Guidelines_Mathematics.pdf
+  overview: 9
+  verbs: 25
+  tasks:
+    - title: Mathematical Investigation
+      brief: 12
+      quality: 20
+      samples: cba-1
+      support: Formative questions
+      support_page: 38
+      focus: "Can the student justify a strategy and check that the solution makes sense in context?"
+      example: "How many tables will fit in the school hall? Look for a scale plan, explicit assumptions about access and a comparison of layouts. Ask what changes if the aisle must be wider."
+      evidence:
+        - "The student follows a supplied method and carries out some calculations."
+        - "The student breaks the problem into steps, selects a suitable method and relates the result to the question."
+        - "The student justifies the strategy, checks the result and revises assumptions where necessary."
+        - "The student argues precisely, evaluates the model’s limitations and extends the reasoning where appropriate."
+    - title: Statistical Investigation
+      brief: 24
+      quality: 30
+      samples: cba-2
+      support: Formative questions
+      support_page: 39
+      focus: "How do sampling, variability and the choice of summary statistics affect the conclusion?"
+      example: "Do students who take the bus have longer journeys to school? Compare distributions of journey times. Ask whether a survey at the bus stop would give a fair comparison."
+      evidence:
+        - "The student collects and displays data but leaves the original question unanswered."
+        - "The student identifies variables, describes a pattern and answers the question for the sample."
+        - "The student explains the sampling plan and interprets both centre and spread."
+        - "The student considers confounding factors, justifies the summaries and explains how far the findings generalise."
+  supports:
+    - label: Unifying strand and problem solving
+      page: 35
+    - label: Choosing a topic
+      page: 37
+    - label: Geometry · Appendix B
+      spec_page: 27
+    - label: Sample questions
+      url: https://www.curriculumonline.ie/getmedia/969e43ee-5bc1-4604-9de9-6cb7fc34da18/Assesments_Items_Maths_EN.pdf
+    - label: Assessment supports
+      url: https://www.curriculumonline.ie/junior-cycle/junior-cycle-subjects/mathematics/assessment-supports/
+
+- subject: Science
+  course: jc-science
+  specification: /specs/Specification-for-Junior-Cycle-Science.pdf
+  cover: /specs/thumbnails/specification-for-junior-cycle-science.png
+  official: https://www.curriculumonline.ie/junior-cycle/junior-cycle-subjects/science/
+  guide: https://www.curriculumonline.ie/getmedia/19b09ccd-6a02-495e-b7a0-cd7276e5dd5b/Assessment-guidelines_Science_Oct_2018.pdf
+  overview: 10
+  verbs: 24
+  tasks:
+    - title: Extended Experimental Investigation
+      brief: 12
+      quality: 19
+      samples: cba1-extended-experimental-investigation
+      support: Investigation plan
+      support_page: 36
+      focus: "Is the prediction testable, the method reproducible and the conclusion supported by primary data?"
+      example: "How does the length of a pendulum affect its period? Look for control of the release angle and repeated timings. Ask how an anomalous reading affected the conclusion."
+      evidence:
+        - "The student needs direction to collect data and leaves gaps in the method or results."
+        - "The student makes a prediction, records measurements and draws a conclusion from them."
+        - "The student justifies the prediction, describes the variables and proposes a specific improvement."
+        - "The student explains anomalies, evaluates reliability and uses scientific reasoning to assess the prediction."
+    - title: Science in Society Investigation
+      brief: 23
+      quality: 31
+      samples: cba-2
+      support: Choosing a topic
+      support_page: 37
+      focus: "How does the student evaluate sources, weigh competing claims and justify a personal conclusion?"
+      example: "Should the school replace its outdoor lighting to reduce light pollution? Ask the student to compare a supplier’s claims with independent research and explain the effects on wildlife."
+      evidence:
+        - "The student relies on a supplied question and offers little traceable evidence."
+        - "The student outlines contrasting views and gives a reason for a personal position."
+        - "The student considers source credibility, explains the science and supports a position with research."
+        - "The student evaluates bias and accuracy across sources and reconciles conflicting evidence in a reasoned argument."
+  supports:
+    - label: Nature of Science
+      spec_page: 16
+    - label: Sample questions
+      url: https://www.curriculumonline.ie/getmedia/9215115d-fe70-4e37-9fdc-b1280b61b494/Junior-Cycle-Science-Questions-6.pdf
+    - label: Planning, teaching and assessment
+      url: https://www.curriculumonline.ie/junior-cycle/junior-cycle-subjects/science/planning-teaching-and-assessment/
