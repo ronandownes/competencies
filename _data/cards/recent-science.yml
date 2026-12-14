@@ -1,0 +1,27 @@
+{
+  "cue": "Science",
+  "question": "How have you been getting on with teaching Science in the last few years?",
+  "domain": "Ethos and School Community",
+  "created_at": "2026-12-14",
+  "practice_order": -8,
+  "headingPrompts": true,
+  "answer": [
+    "I’ve taught Science, although Maths and learning support have taken up more of my recent timetable. My own background is in Physics and engineering, and I particularly enjoy getting students to test their predictions.",
+    "For example, I’d ask whether a longer pendulum swings faster or slower. I’d give everyone time to commit to a prediction, then ask what we’d need to keep the same to make it a fair test.",
+    "I’d finish by asking each student which measurement helped them decide whether their prediction held up."
+  ],
+  "headings": [
+    {
+      "heading": "Recent experience",
+      "recall": "I’ve taught Science, although Maths and learning support have taken up more of my recent timetable. My own background is in Physics and engineering, and I particularly enjoy getting students to test their predictions."
+    },
+    {
+      "heading": "Predict and test",
+      "recall": "For example, I’d ask whether a longer pendulum swings faster or slower. I’d give everyone time to commit to a prediction, then ask what we’d need to keep the same to make it a fair test."
+    },
+    {
+      "heading": "Explain the evidence",
+      "recall": "I’d finish by asking each student which measurement helped them decide whether their prediction held up."
+    }
+  ]
+}
