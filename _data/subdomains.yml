@@ -173,7 +173,8 @@
         "title": "Transition Year",
         "cards": [
           "ty-programme-statement",
-          "dimensions"
+          "dimensions",
+          "ty-maths-plan"
         ]
       },
       {
@@ -729,7 +730,8 @@
       {
         "title": "Collegiality",
         "cards": [
-          "collegiality"
+          "collegiality",
+          "subject-department"
         ]
       },
       {
