@@ -97,5 +97,21 @@
     "overlapping educational needs",
     "targeted individual interventions"
   ],
-  "kind": "Classroom example · STAR"
+  "kind": "Classroom example · STAR",
+  "highlightedReading": [
+    {
+      "document": "Community-School-SEN-Policy",
+      "page": 22,
+      "source": "A Community School SEN Policy",
+      "heading": "Organisation and study skills",
+      "focus": "Look across the row from a visual schedule to a personal checklist and support for independence."
+    },
+    {
+      "document": "Community-School-SEN-Policy",
+      "page": 25,
+      "source": "A Community School SEN Policy",
+      "heading": "Literacy in class",
+      "focus": "Consider how a writing frame, key words or co-teaching could help a student show their mathematical reasoning."
+    }
+  ]
 }

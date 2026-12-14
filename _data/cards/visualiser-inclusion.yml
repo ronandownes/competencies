@@ -33,5 +33,22 @@
     "Visual scaffolding",
     "Reducing the cognitive demands of transcription",
     "Scaffold the process without removing the mathematical challenge."
+  ],
+  "highlightedReading": [
+    {
+      "document": "Community-School-SEN-Policy",
+      "page": 17,
+      "source": "A Community School SEN Policy",
+      "heading": "Classroom resources",
+      "focus": "The school lists visualisers among its classroom resources. Explain why modelling on the identical sheet helps a student follow each step.",
+      "printed": 16
+    },
+    {
+      "document": "Community-School-SEN-Policy",
+      "page": 22,
+      "source": "A Community School SEN Policy",
+      "heading": "Organisation and study skills",
+      "focus": "Look across the row from a visual schedule to a personal checklist and support for independence."
+    }
   ]
 }

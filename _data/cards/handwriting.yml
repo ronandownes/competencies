@@ -42,5 +42,22 @@
   ],
   "sourceHref": "https://ncseproductionsa.blob.core.windows.net/assets/2026/09/08211-NCSE-Handwriting-Booklet-Proof16.pdf#page=30",
   "sourceLabel": "NCSE handwriting guide · printed pages 28–29 (primary; transferable prompts)",
-  "showSourcesInPractice": true
+  "showSourcesInPractice": true,
+  "highlightedReading": [
+    {
+      "document": "Community-School-SEN-Policy",
+      "page": 12,
+      "source": "A Community School SEN Policy",
+      "heading": "Access to equipment",
+      "focus": "Check the agreed support for writing and typing. Decide which response format allows the student to show their reasoning.",
+      "printed": 11
+    },
+    {
+      "document": "Community-School-SEN-Policy",
+      "page": 25,
+      "source": "A Community School SEN Policy",
+      "heading": "Literacy in class",
+      "focus": "Consider how a writing frame, key words or co-teaching could help a student show their mathematical reasoning."
+    }
+  ]
 }

@@ -5,21 +5,51 @@
   "domain": "Inclusion and Student Support",
   "created_at": "2026-12-14",
   "answer": [
-    "I start with the student and what I see in class. I check the support already in place and agree a manageable target with the student and support team.",
-    "We try a specific change and review the evidence together. The response determines whether we maintain, increase or gradually reduce support."
+    "I use the Continuum of Support. I look at how much the difficulty affects learning, how long it’s been evident and what’s helped so far.",
+    "Support for All means effective teaching in every classroom. School Support for Some adds targeted teaching. School Support Plus for a Few adds intensive, individualised support.",
+    "I review progress with the student, parents and colleagues. We use that evidence to decide what to keep, change or step up."
   ],
   "headings": [
     {
-      "heading": "Identify the barrier",
-      "recall": "I start with the student and what I see in class. I check the support already in place…"
+      "heading": "All",
+      "recall": "Whole-school and classroom provision."
     },
     {
-      "heading": "Agree a target",
-      "recall": "We try a specific change and review the evidence together. The response determines…"
+      "heading": "Some",
+      "recall": "Targeted teaching for an identified need."
     },
     {
-      "heading": "Review progress",
-      "recall": "Review progress"
+      "heading": "A few",
+      "recall": "Intensive, individualised support."
+    },
+    {
+      "heading": "Review",
+      "recall": "How has the student responded?"
+    }
+  ],
+  "headingPrompts": true,
+  "highlightedReading": [
+    {
+      "document": "Community-School-SEN-Policy",
+      "page": 20,
+      "source": "A Community School SEN Policy",
+      "heading": "All, some, a few",
+      "focus": "Read the three headings across the provision map. Cover the headings and say them aloud in order."
+    },
+    {
+      "document": "Community-School-SEN-Policy",
+      "page": 26,
+      "source": "A Community School SEN Policy",
+      "heading": "Numeracy provision",
+      "focus": "Read across the three columns. Pick one universal approach, one targeted intervention and one individualised support."
+    },
+    {
+      "document": "Community-School-SEN-Policy",
+      "page": 14,
+      "source": "A Community School SEN Policy",
+      "heading": "Student voice and support",
+      "focus": "Students help to set and review their targets. Notice how the school gives priority to the greatest level of need.",
+      "printed": 13
     }
   ]
 }

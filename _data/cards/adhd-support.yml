@@ -26,5 +26,21 @@
       "recall": "Review independence"
     }
   ],
-  "kind": "Specific support"
+  "kind": "Specific support",
+  "highlightedReading": [
+    {
+      "document": "Community-School-SEN-Policy",
+      "page": 22,
+      "source": "A Community School SEN Policy",
+      "heading": "Organisation and study skills",
+      "focus": "Look across the row from a visual schedule to a personal checklist and support for independence."
+    },
+    {
+      "document": "Community-School-SEN-Policy",
+      "page": 21,
+      "source": "A Community School SEN Policy",
+      "heading": "Communication and tasks",
+      "focus": "A short, clearly defined first step can help the student start. Ask what helps this particular student."
+    }
+  ]
 }

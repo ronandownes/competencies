@@ -25,12 +25,16 @@ function questionIndex(q) {
 }
 const schoolSet = [
   "tell-us-about-yourself","why-st-caimins","living-school-ethos","school-community","recent-science-maths","active-learning","lab-safety",
-  "differentiation","aen","adhd-support","adhd","working-in-a-special-class","formative",
+  "differentiation","aen","sen-policy","continuum","support-for-all","school-support-for-some","school-support-plus","complex-needs","adhd-support","adhd","working-in-a-special-class","formative",
   "entry-routine","safeguarding","disclosure","bi-cinealta","ai-plan","contribution-school","effectiveness"
 ];
 const relatedQuestions = {
   "living-school-ethos":["school-community","working-in-a-special-class","differentiating-upwards"],
   "visualiser-teaching":["visualiser-inclusion","visualiser-assessment"],
+  "continuum":["support-for-all","school-support-for-some","school-support-plus"],
+  "support-for-all":["continuum","school-support-for-some","visualiser-inclusion"],
+  "school-support-for-some":["continuum","school-support-plus","student-support-file"],
+  "school-support-plus":["continuum","complex-needs","collaboration"],
   "aen":["adhd-support","working-in-a-special-class","literacy"],
   "adhd-support":["aen","adhd"], "adhd":["adhd-support","aen"],
   "working-in-a-special-class":["autism-strengths-and-needs","aen","joint-attention","collaboration"],

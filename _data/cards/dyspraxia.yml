@@ -53,5 +53,22 @@
   "sourceHref": "https://www.dyspraxia.ie/Educational-Supports",
   "sourceLabel": "Dyspraxia/DCD Ireland classroom guidance",
   "studyHref": "https://www.ncse.ie/teachers/resources-for-teachers/therapy-resources/occupational-therapy-resources-for-teachers/",
-  "showSourcesInPractice": true
+  "showSourcesInPractice": true,
+  "highlightedReading": [
+    {
+      "document": "Community-School-SEN-Policy",
+      "page": 22,
+      "source": "A Community School SEN Policy",
+      "heading": "Organisation and study skills",
+      "focus": "Look across the row from a visual schedule to a personal checklist and support for independence."
+    },
+    {
+      "document": "Community-School-SEN-Policy",
+      "page": 13,
+      "source": "A Community School SEN Policy",
+      "heading": "Accessible assessment",
+      "focus": "Which part of the task assesses mathematical understanding? Which part depends on organising the page?",
+      "printed": 12
+    }
+  ]
 }

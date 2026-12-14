@@ -1,0 +1,67 @@
+{
+  "cue": "School Support Plus for a Few",
+  "cardTitle": "School Support Plus for a Few",
+  "question": "How do you provide School Support Plus for a Few?",
+  "domain": "Inclusion and Student Support",
+  "created_at": "2026-12-14",
+  "headingPrompts": true,
+  "answer": [
+    "School Support Plus for a Few is intensive, individualised support for students with the greatest needs. I plan with the student, family, special education team and relevant professionals.",
+    "We agree a priority in the Student Support Plan. For example, the student might use a visual guide to find a value on a graph and communicate it by pointing.",
+    "I record how much prompting is needed. We review progress together and check whether the student can use that skill in Science."
+  ],
+  "headings": [
+    {
+      "heading": "Intensive support",
+      "recall": "Coordinate teaching with the student, family and team."
+    },
+    {
+      "heading": "Individual target",
+      "recall": "Agree what the student will communicate and how."
+    },
+    {
+      "heading": "Independence",
+      "recall": "Check the level of prompting and transfer across settings."
+    }
+  ],
+  "highlightedReading": [
+    {
+      "document": "Community-School-SEN-Policy",
+      "page": 26,
+      "source": "A Community School SEN Policy",
+      "heading": "Numeracy provision",
+      "focus": "Read across the three columns. Pick one universal approach, one targeted intervention and one individualised support."
+    },
+    {
+      "document": "Community-School-SEN-Policy",
+      "page": 15,
+      "source": "A Community School SEN Policy",
+      "heading": "Student Support Plans",
+      "focus": "Find the priority, target, teaching strategies and review date. For more complex needs, notice the additional Behavioural Care Needs Plan.",
+      "printed": 14
+    },
+    {
+      "document": "Community-School-SEN-Policy",
+      "page": 6,
+      "source": "A Community School SEN Policy",
+      "heading": "Individual planning and inclusion",
+      "focus": "Read the plan and review section. Look for meaningful access to lessons, peers and wider school life.",
+      "printed": 5
+    },
+    {
+      "document": "Community-School-SEN-Policy",
+      "page": 20,
+      "source": "A Community School SEN Policy",
+      "heading": "All, some, a few",
+      "focus": "Read the three headings across the provision map. Cover the headings and say them aloud in order."
+    },
+    {
+      "document": "Continuum-of-Support",
+      "page": 57,
+      "printed": 52,
+      "source": "NEPS · Continuum of Support",
+      "heading": "School Support Plus",
+      "focus": "Read the opening of section 4.1 on complex needs."
+    }
+  ]
+}

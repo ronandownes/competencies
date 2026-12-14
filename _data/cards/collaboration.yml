@@ -21,5 +21,31 @@
       "heading": "Build independence",
       "recall": "Build independence"
     }
+  ],
+  "highlightedReading": [
+    {
+      "document": "Community-School-SEN-Policy",
+      "page": 6,
+      "source": "A Community School SEN Policy",
+      "heading": "Care and access",
+      "focus": "Distinguish support for care, access and regulation from teaching and assessment.",
+      "printed": 5
+    },
+    {
+      "document": "Community-School-SEN-Policy",
+      "page": 11,
+      "source": "A Community School SEN Policy",
+      "heading": "Special education teacher",
+      "focus": "Look for joint planning, co-teaching and the review of interventions.",
+      "printed": 10
+    },
+    {
+      "document": "Community-School-SEN-Policy",
+      "page": 12,
+      "source": "A Community School SEN Policy",
+      "heading": "Mainstream teacher",
+      "focus": "Read the final lines. What learning opportunity in your next lesson would address a target in the student’s file?",
+      "printed": 11
+    }
   ]
 }

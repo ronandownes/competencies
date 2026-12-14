@@ -6,25 +6,49 @@
   "created_at": "2026-12-12",
   "headingPrompts": true,
   "answer": [
-    "I have supported students with complex and severe educational needs. I review the Student Support Plan and agree a specific learning priority with the student and the team.",
-    "We coordinate communication, routines and individual supports. In Mathematics, I might use a visual cue to initiate a familiar task and an agreed signal for requesting a break.",
-    "I record participation and independent performance. We use that evidence to review the intensity and type of support."
+    "In my work in a special class, I’ve learned to start with what the student can already do and how they communicate. I agree one learning priority with the student, family and team.",
+    "I’d follow the Student Support Plan and the agreed care arrangements. In my Paying for a snack activity, the target might be choosing the right coins. We’d agree when to prompt and when to wait.",
+    "I’d record what the student manages independently and check whether they can use that skill in the school canteen."
   ],
   "headings": [
     {
-      "heading": "Individual priorities",
-      "recall": "Consult the student and review the Student Support Plan."
+      "heading": "Student and team",
+      "recall": "Start with communication and one agreed priority."
     },
     {
-      "heading": "Coordinated provision",
-      "recall": "Agree responsibilities, communication and routines."
+      "heading": "Teaching",
+      "recall": "Model the choice of coins and allow time for a response."
     },
     {
-      "heading": "Progress review",
-      "recall": "Record participation and independent performance."
+      "heading": "Transfer",
+      "recall": "Check whether the skill carries over to another setting."
     }
   ],
   "highlightedReading": [
+    {
+      "document": "Community-School-SEN-Policy",
+      "page": 15,
+      "source": "A Community School SEN Policy",
+      "heading": "Student Support Plans",
+      "focus": "Find the priority, target, teaching strategies and review date. For more complex needs, notice the additional Behavioural Care Needs Plan.",
+      "printed": 14
+    },
+    {
+      "document": "Community-School-SEN-Policy",
+      "page": 6,
+      "source": "A Community School SEN Policy",
+      "heading": "Meaningful inclusion",
+      "focus": "Check the student’s own curriculum, communication and regulation supports. A special class placement does not determine the programme.",
+      "printed": 5
+    },
+    {
+      "document": "Community-School-SEN-Policy",
+      "page": 8,
+      "source": "A Community School SEN Policy",
+      "heading": "Level 1 and Level 2",
+      "focus": "Notice the student’s own starting point, generalisation of skills and opportunities for mainstream teaching.",
+      "printed": 7
+    },
     {
       "document": "Mainstream-Support",
       "page": 46,

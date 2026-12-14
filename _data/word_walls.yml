@@ -16,7 +16,10 @@ inspection:
   Follow-through: "We agree an action, name who will take it and set a date to review the impact on learning."
 
 inclusion:
-  Continuum of Support: "I match the support to the student’s needs and review it as those needs change."
+  Continuum of Support: "All, some, a few. Support for All. School Support for Some. School Support Plus for a Few."
+  Support for All: "Whole-school and classroom support for all. I anticipate barriers, teach explicitly and check everyone’s understanding."
+  School Support for Some: "Targeted support for some. We agree a specific target, teach the skill and review progress."
+  School Support Plus for a Few: "Intensive, individualised support for a few. We coordinate the plan and check what the student can now do independently."
   Severity: "From mild to severe. How much does the difficulty affect this student’s learning or participation?"
   Duration: "From transient to long term. A difficulty can be temporary and still have a considerable impact."
   AEN: "Additional educational needs. I ask the student what helps them learn and what gets in the way."
@@ -25,9 +28,6 @@ inclusion:
   Enrichment: "Can you find a second way to solve the problem and explain why both methods work?"
   Extension: "Would your argument still work for any fixed perimeter?"
   Reluctant Learner: "I ask privately what makes it hard to get started. A student can be reluctant because the work feels too easy as well as too difficult."
-  Support for All: "Clear instructions and a worked example can help the whole class get started."
-  School Support: "For some students, I agree a specific target with the student and the support team and check progress against it."
-  School Support Plus: "A few students need more intensive, individualised support, planned and reviewed with the people involved."
   Student Support File: "The file records supports tried and progress over time."
   Student Support Plan: "The current plan sets out priority needs, agreed targets, strategies, responsibilities and a review date."
   Baseline: "What can the student do independently now, and when do they need a prompt?"

@@ -6,30 +6,22 @@
   "created_at": "2026-12-10",
   "headingPrompts": true,
   "answer": [
-    "A whole-school SEN policy promotes equitable access, participation and progress. I translate those aims into clear learning intentions, targeted support and appropriate challenge.",
-    "For example, I might ask a student to explain a relationship diagrammatically before expressing it algebraically. I give specific feedback discreetly to protect self-esteem.",
-    "I review progress with the student, parents and colleagues and adapt provision accordingly."
+    "A whole-school SEN policy supports students’ academic, social and emotional development. I particularly value the emphasis here on giving students regular opportunities to succeed and protecting their self-esteem.",
+    "As a subject teacher, I know the agreed targets and build them into my lessons and assessment. That includes appropriate challenge for exceptionally able students.",
+    "I ask students what’s helping, share evidence with parents and colleagues, and review progress together."
   ],
   "headings": [
     {
-      "heading": "Equity",
-      "recall": "Ensure access, participation and progress."
+      "heading": "Aims",
+      "recall": "Learning, participation and wellbeing."
     },
     {
-      "heading": "Targeted support",
-      "recall": "Match the representation to the learning need."
+      "heading": "Responsibility",
+      "recall": "Teach towards agreed targets and provide challenge."
     },
     {
-      "heading": "Challenge",
-      "recall": "Extend reasoning through justification and generalisation."
-    },
-    {
-      "heading": "Self-esteem",
-      "recall": "Recognise progress discreetly."
-    },
-    {
-      "heading": "Collaborative review",
-      "recall": "Evaluate provision with the student, family and team."
+      "heading": "Partnership",
+      "recall": "Bring classroom evidence to the review."
     }
   ],
   "mediumAnswer": [
@@ -60,6 +52,40 @@
         "Set a clear learning intention and give a pupil an accessible first step. For a pupil who already sees the pattern, ask them to justify why it works rather than giving them more of the same.",
         "Recognise progress without drawing unwanted attention. Give feedback that helps the pupil see their next attainable step and experience success again."
       ]
+    }
+  ],
+  "highlightedReading": [
+    {
+      "document": "Community-School-SEN-Policy",
+      "page": 4,
+      "source": "A Community School SEN Policy",
+      "heading": "Policy aims",
+      "focus": "Look for regular opportunities to succeed, self-esteem and parents’ involvement.",
+      "printed": 3
+    },
+    {
+      "document": "Community-School-SEN-Policy",
+      "page": 12,
+      "source": "A Community School SEN Policy",
+      "heading": "Mainstream teacher",
+      "focus": "Read the final lines. What learning opportunity in your next lesson would address a target in the student’s file?",
+      "printed": 11
+    },
+    {
+      "document": "Community-School-SEN-Policy",
+      "page": 13,
+      "source": "A Community School SEN Policy",
+      "heading": "Mainstream teaching",
+      "focus": "Notice the expectation that colleagues share differentiated resources.",
+      "printed": 12
+    },
+    {
+      "document": "Community-School-SEN-Policy",
+      "page": 14,
+      "source": "A Community School SEN Policy",
+      "heading": "Student voice and support",
+      "focus": "Students help to set and review their targets. Notice how the school gives priority to the greatest level of need.",
+      "printed": 13
     }
   ]
 }
