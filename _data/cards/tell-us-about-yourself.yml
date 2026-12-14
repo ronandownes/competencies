@@ -7,17 +7,27 @@
   "headingPrompts": true,
   "answer": [
     "I’m an experienced Maths and Science teacher. I started out in the classroom, spent a number of years in telecommunications engineering and returned to teaching in 2017.",
-    "Most recently, at Glenstal Abbey School, I’ve been teaching Maths and providing learning support. I’m ambitious for my students. One of the things I enjoy most is seeing a student who used to wait for me to start a problem make that first move independently.",
+    "Most recently, I stepped in mid-term at Glenstal Abbey School to teach Maths and provide learning support. Expectations were high. My first priority was to get to know the students and find out where each class had got to.",
+    "I earned their trust by making it easy to say, “This is where I’m stuck.” One of the things I enjoy most is seeing a student who used to wait for me to start a problem make that first move independently.",
+    "For me, the privilege was being part of the learning community we built together. I couldn’t have done it without the students. That’s what brings me into work every day, determined to help every student enjoy learning and reach their potential.",
     "I’ve taught here in St Caimin’s before on short-term cover, and I’d be very happy to come back. I can take a Higher Level Maths class, bring practical experience to Science and work with the learning support team from the outset."
   ],
   "headings": [
     {
-      "heading": "Maths and Physics",
+      "heading": "My background",
       "recall": "I’m an experienced Maths and Science teacher. I started out in the classroom, spent a number of years in telecommunications engineering and returned to teaching in 2017."
     },
     {
-      "heading": "Independence at Glenstal",
-      "recall": "Most recently, at Glenstal Abbey School, I’ve been teaching Maths and providing learning support. I’m ambitious for my students. One of the things I enjoy most is seeing a student who used to wait for me to start a problem make that first move independently."
+      "heading": "Joining mid-term",
+      "recall": "Most recently, I stepped in mid-term at Glenstal Abbey School to teach Maths and provide learning support. Expectations were high. My first priority was to get to know the students and find out where each class had got to."
+    },
+    {
+      "heading": "Building trust",
+      "recall": "I earned their trust by making it easy to say, “This is where I’m stuck.” One of the things I enjoy most is seeing a student who used to wait for me to start a problem make that first move independently."
+    },
+    {
+      "heading": "The privilege",
+      "recall": "For me, the privilege was being part of the learning community we built together. I couldn’t have done it without the students. That’s what brings me into work every day, determined to help every student enjoy learning and reach their potential."
     },
     {
       "heading": "Why return?",
