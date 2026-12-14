@@ -1,0 +1,19 @@
+{
+  "domain": "Teaching and Learning",
+  "created_at": "2026-12-14",
+  "cue": "Numeracy in Maths · In Depth",
+  "kind": "Independent study",
+  "guideFor": "maths-numeracy",
+  "question": "How would you take a pattern in the times tables into estimation, problem-solving and algebra?",
+  "answer": [
+    "I’d ask students to predict the answer, show why the pattern holds and use it to make a decision about a rectangular garden. There’s an opportunity to generalise as soon as somebody asks, “Does that always work?”"
+  ],
+  "searchAliases": [
+    "numeracy in depth",
+    "area and perimeter",
+    "difference of two squares",
+    "mental strategies",
+    "fencing",
+    "generalisation"
+  ]
+}

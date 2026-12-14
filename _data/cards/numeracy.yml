@@ -5,21 +5,36 @@
   "domain": "Teaching and Learning",
   "created_at": "2026-12-14",
   "answer": [
-    "Before measuring, I ask for a sensible estimate and a unit. If we time ten swings of a pendulum, why might that help?",
-    "Students work out the time for one swing, compare results and decide whether a difference is big enough to support their claim."
+    "I build estimation into the practical before anyone picks up a stopwatch. With a pendulum, I demonstrate one complete oscillation and ask the class to estimate how long it takes in seconds.",
+    "Then I ask, “Would you rather time one oscillation or ten?” I show them how a slight delay in starting or stopping the watch has less effect on the time per oscillation when we time ten together.",
+    "Suppose ten take sixteen seconds. Before we divide, I ask, “Could one take two seconds?” Ten lots of two would take twenty seconds, so we know the answer has to be less. That gives us a check on the 1.6 seconds.",
+    "I put repeated timings side by side and ask, “How much do our own readings vary? Is the difference between the two pendulums convincing?”"
   ],
   "headings": [
     {
-      "heading": "Estimate",
-      "recall": "Before measuring, I ask for a sensible estimate and a unit. If we time ten swings of a…"
+      "heading": "Estimation",
+      "recall": "Agree what counts as an oscillation and ask for an estimate in seconds."
     },
     {
-      "heading": "Measure",
-      "recall": "Students work out the time for one swing, compare results and decide whether a difference…"
+      "heading": "Measurement",
+      "recall": "How can timing ten oscillations reduce the effect of reaction time on the period?"
     },
     {
-      "heading": "Interpret",
-      "recall": "Interpret"
+      "heading": "Reasonableness",
+      "recall": "Use twenty seconds as a reference before working out the period."
+    },
+    {
+      "heading": "Interpretation",
+      "recall": "Compare the observed difference with the spread of repeated readings."
     }
+  ],
+  "searchAliases": [
+    "numeracy in science",
+    "pendulum",
+    "estimation",
+    "period",
+    "measurement",
+    "reliability",
+    "repeated readings"
   ]
 }

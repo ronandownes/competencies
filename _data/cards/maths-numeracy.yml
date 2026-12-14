@@ -1,0 +1,54 @@
+{
+  "domain": "Teaching and Learning",
+  "created_at": "2026-12-14",
+  "cue": "Numeracy in Maths",
+  "cardTitle": "Numeracy in Maths",
+  "kind": "General approach",
+  "headingPrompts": true,
+  "question": "How do you develop numeracy in your Maths classroom?",
+  "answer": [
+    "I love numbers. One of the great pleasures of teaching Maths is helping students discover patterns in the tables they’ve known for years.",
+    "I might ask, “What’s seven times seven? And six times eight?” Forty-nine and forty-eight. “Is it a coincidence that the second answer is one less? Try eight times eight and seven times nine.”",
+    "I make a seven-by-seven square of tiles under the visualiser. I take off the bottom row and ask a student to use those tiles to make an extra column. There are only six rows left, so one tile is left over.",
+    "Then I put the tiles away. “What’s nineteen times twenty-one?” If a student says, “Twenty squared is 400, so it must be 399,” and can tell me where the missing one went, that’s the number sense I’m trying to develop."
+  ],
+  "phraseWall": [
+    "I love numbers. One of the great pleasures of teaching Maths is helping students discover patterns in the tables they’ve known for years.",
+    "Can you show me why there’s one tile left over?",
+    "Which calculation do you already know that would help you work this one out?"
+  ],
+  "searchAliases": [
+    "numeracy",
+    "maths numeracy",
+    "number sense",
+    "mental arithmetic",
+    "times tables",
+    "multiplication tables",
+    "number patterns",
+    "difference of two squares",
+    "mental maths",
+    "numerical fluency",
+    "estimation",
+    "rectangular arrays"
+  ],
+  "sourceLabel": "NCCA · Junior Cycle Mathematics · N.4, U.13 and AF.1",
+  "sourceHref": "https://curriculumonline.ie/junior-cycle/junior-cycle-subjects/mathematics/expectations-for-students/",
+  "headings": [
+    {
+      "heading": "Number sense",
+      "recall": "Start with a fact the class knows by heart."
+    },
+    {
+      "heading": "Conjecture",
+      "recall": "Why should six eights be one less than seven sevens?"
+    },
+    {
+      "heading": "Explanation",
+      "recall": "Use six of the seven tiles to complete a new column. Account for the last tile."
+    },
+    {
+      "heading": "Mental calculation",
+      "recall": "Can they use twenty squared to calculate nineteen times twenty-one and explain why?"
+    }
+  ]
+}

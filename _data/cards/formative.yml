@@ -1,31 +1,36 @@
 {
   "cue": "Formative Assessment",
   "cardTitle": "Formative Assessment",
-  "question": "How do you use formative assessment during a lesson?",
+  "question": "How do you use formative assessment in your teaching?",
   "domain": "Assessment, Reporting and Feedback",
   "created_at": "2026-12-14",
   "answer": [
-    "I use formative assessment to establish what students understand and to adapt my teaching as the lesson unfolds. In Maths, a correct calculation can conceal a misconception.",
-    "Take percentage change. I ask everyone to respond on mini-whiteboards. “A price goes up by 10% and then down by 10%. Are we back to the original price? Explain your reasoning.”",
-    "If several students say yes, I draw two bars representing the original price of €80 and the increased price of €88. I ask, “Which amount represents 100% when the price comes down?”",
-    "Students revise their answers and explain why the increase is €8 and the reduction is €8.80. I know they’ve understood when they can identify and justify the correct base independently in a new problem."
+    "Formative assessment allows me to adapt my teaching and allows my students to adapt their learning.",
+    "I check prior learning through classwork, relevant standardised test scores and a short question at the start of the lesson.",
+    "I share the learning intention, agree the success criteria and use explicit instruction to model a worked example. Then we get straight into a differentiated worksheet with problem-solving and extension tasks.",
+    "As I circulate, I ask students to explain their reasoning. Suppose €80 goes up by 10% and then down by 10%. If several students predict €80, I draw two bars, one for €80 and one for €88. “Which amount represents 100% the second time?”",
+    "I give them time to revise their work. I want to hear, “I’m taking 10% of €88 now, so I subtract €8.80.” I use their next independent attempt to plan the following lesson."
   ],
   "headings": [
     {
-      "heading": "Purpose",
-      "recall": "Use evidence of understanding to adapt the lesson."
+      "heading": "Adaptation",
+      "recall": "How does evidence change my teaching and the student’s approach?"
     },
     {
-      "heading": "Question",
-      "recall": "Ask the whole class to justify a prediction about two percentage changes."
+      "heading": "Prior learning",
+      "recall": "Check the picture from classwork and standardised scores against an opening question."
     },
     {
-      "heading": "Response",
-      "recall": "Compare the original and increased prices using two bars."
+      "heading": "Instruction",
+      "recall": "Share the intention and criteria, model the thinking and provide practice, problems and extension."
     },
     {
-      "heading": "Independent application",
-      "recall": "Ask students to justify their choice of base on a fresh problem."
+      "heading": "Misconception",
+      "recall": "Listen for the assumption that the two percentages refer to the same amount. Draw the two bars."
+    },
+    {
+      "heading": "Student response",
+      "recall": "Allow time to revise and explain. Use the independent attempt to plan the next lesson."
     }
   ],
   "kind": "General approach",
@@ -42,7 +47,10 @@
     "How do you assess learning during a lesson?",
     "percentage change",
     "hinge question",
-    "changing percentage base"
+    "changing percentage base",
+    "explicit instruction",
+    "differentiated worksheet",
+    "How do you use formative assessment during a lesson?"
   ],
   "glossary": {
     "Formative assessment": "Teachers and students interpret evidence while learning is under way and use it to adapt teaching and improve learning.",

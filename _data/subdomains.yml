@@ -71,6 +71,9 @@
         "title": "Literacy and Numeracy",
         "cards": [
           "literacy-numeracy",
+          "maths-numeracy",
+          "maths-numeracy-star",
+          "maths-numeracy-study",
           "numeracy"
         ]
       },

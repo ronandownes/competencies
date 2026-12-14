@@ -1,47 +1,45 @@
 {
-  "cue": "Numeracy in Second Year",
-  "cardTitle": "Numeracy in Second Year",
-  "question": "Is the Drumcondra Post-Primary Maths Test an IQ test? How would you follow up a low score?",
+  "cue": "Drumcondra Maths",
+  "cardTitle": "Drumcondra Maths",
+  "question": "How would you use the results of the Drumcondra Post-Primary Maths Test to inform your teaching?",
   "domain": "Assessment, Reporting and Feedback",
   "created_at": "2026-12-14",
   "answer": [
-    "No. The Drumcondra Post-Primary Maths Test measures achievement in the Maths curriculum towards the end of Second Year. It tells me how a student performed on that content. It doesn’t give me an IQ score.",
-    "I look at the four content areas, what we’ve taught and how many questions the student attempted. I ask the student to talk me through a similar problem.",
-    "If Number and Measure stood out, I might ask, “Which is more, three quarters of a litre or 700 millilitres?” I’d listen for whether the difficulty was with the fraction, the units or the comparison.",
-    "I’d teach the missing step and check it again in Science with a different volume, without a prompt."
+    "The Drumcondra Post-Primary Maths Test is a standardised measure of attainment towards the end of Second Year. I’d use the results to decide what to investigate further with the student.",
+    "I’d compare the four content scores with their classwork, check what we’d covered and see how many questions they’d attempted. I’d also ask the student how they’d found the test.",
+    "Suppose Number and Measure stood out as a difficulty. I’d give them a one-litre measuring jug. “Show me three quarters of a litre. Would that fit into a bottle that holds 700 millilitres?”",
+    "If they can mark three quarters but hesitate over the conversion, I’d use the scale to build up from 250 to 500 to 750 millilitres. In Science, I’d check whether they could make a similar judgement independently with different quantities."
   ],
   "headings": [
     {
-      "heading": "Achievement",
-      "recall": "No. The Drumcondra Post-Primary Maths Test measures achievement in the Maths curriculum towards the end of Second Year. It tells me how a student performed on that content. It doesn’t give me an IQ score."
+      "heading": "Attainment",
+      "recall": "Where does this report suggest I should look more closely?"
     },
     {
-      "heading": "Four content areas",
-      "recall": "I look at the four content areas, what we’ve taught and how many questions the student attempted. I ask the student to talk me through a similar problem."
+      "heading": "Context",
+      "recall": "Compare the four areas with classwork, coverage, attempts and the student’s account."
     },
     {
-      "heading": "Questions the student attempted",
-      "recall": "I look at the four content areas, what we’ve taught and how many questions the student attempted. I ask the student to talk me through a similar problem."
+      "heading": "Practical check",
+      "recall": "Can the student show the fraction and compare it with the bottle’s capacity?"
     },
     {
-      "heading": "Talk me through",
-      "recall": "I look at the four content areas, what we’ve taught and how many questions the student attempted. I ask the student to talk me through a similar problem."
-    },
-    {
-      "heading": "The fraction, the units or the comparison",
-      "recall": "If Number and Measure stood out, I might ask, “Which is more, three quarters of a litre or 700 millilitres?” I’d listen for whether the difficulty was with the fraction, the units or the comparison."
-    },
-    {
-      "heading": "Without a prompt",
-      "recall": "I’d teach the missing step and check it again in Science with a different volume, without a prompt."
+      "heading": "Targeted teaching",
+      "recall": "Build the conversion from quarters, then change the quantities in a Science practical."
     }
   ],
   "longAnswer": [
     {
-      "heading": "If asked for more detail",
+      "heading": "Is it an IQ test?",
       "paragraphs": [
-        "The online report separates Number and Measure, Algebra and Functions, Geometry, and Statistics and Probability. A small gap between scores may mean very little.",
-        "If Number and Measure stands out, I’d check whether the student can estimate, choose a unit and convert it. I’d teach the missing step and revisit it in a different context. A single score cannot establish dyscalculia."
+        "No. It measures achievement in curriculum mathematics. A standard score compares performance with that of other Second Year students. The Drumcondra Reasoning Test is a separate instrument."
+      ]
+    },
+    {
+      "heading": "Would you act on the lowest score?",
+      "paragraphs": [
+        "In the ERC sample, the standard score for Number and Measure is 112 and the score for Geometry is 120. Both are above the mean of 100. An eight-point difference alone gives me little reason to target Number and Measure for intervention.",
+        "I’d look for a consistent difficulty in classwork and listen to the student’s explanation before deciding what support would help. A single score cannot establish dyscalculia."
       ]
     }
   ],
@@ -51,7 +49,13 @@
     "Drumcondra Reasoning Test",
     "DPPT-Maths",
     "attainment",
-    "Drumcondra IQ"
+    "Drumcondra IQ",
+    "Drumcondra Maths",
+    "Is the Drumcondra Post-Primary Maths Test an IQ test?",
+    "How would you follow up a low score?",
+    "Numeracy in Second Year"
   ],
-  "guideParagraph": 1
+  "guideParagraph": 1,
+  "sourceHref": "https://www.erc.ie/erc-drumcondra-tests/information-for-schools/post-primary/maths/",
+  "sourceLabel": "Educational Research Centre · Drumcondra Post-Primary Maths Test"
 }

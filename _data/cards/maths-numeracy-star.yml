@@ -1,0 +1,45 @@
+{
+  "domain": "Teaching and Learning",
+  "created_at": "2026-12-14",
+  "cue": "Numeracy in Maths · STAR",
+  "kind": "STAR · Illustrative scenario",
+  "exampleFor": "maths-numeracy",
+  "headingPrompts": true,
+  "question": "How would you help students use a number pattern to make sense of a real purchase?",
+  "answer": [
+    {
+      "heading": "Situation",
+      "paragraphs": [
+        "Suppose I put two offers on the board. A €50 sweatshirt has 12% off. A €12 T-shirt has 50% off. Which saves you more money?"
+      ]
+    },
+    {
+      "heading": "Task",
+      "paragraphs": [
+        "I’d want students to distinguish the percentage discount from the amount saved in euro and find a way to check it mentally."
+      ]
+    },
+    {
+      "heading": "Action",
+      "paragraphs": [
+        "I’d take a vote first. Then I’d ask, “What’s half of €12? Can we get 12% of €50 by finding 10% and 2%?” I’d write the two calculations side by side. Both save €6. “Is that a coincidence?”",
+        "I’d show how both calculations multiply twelve by fifty and divide by a hundred. “Same saving. What about the prices at the till?” One is €44, the other €6."
+      ]
+    },
+    {
+      "heading": "Result I would look for",
+      "paragraphs": [
+        "I’d try a fresh offer. “You’ve €20. Can you afford a €25 book with 16% off?” I’d listen for, “A quarter of sixteen is four. That brings it down to €21. I’m a euro short.”"
+      ]
+    }
+  ],
+  "searchAliases": [
+    "numeracy STAR",
+    "shopping",
+    "percentage discount",
+    "financial maths",
+    "value for money",
+    "mental percentages",
+    "commutative property"
+  ]
+}

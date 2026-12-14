@@ -274,6 +274,25 @@ questions:
   - heading: What happens when the game ends?
   - Offer a sketch of a different cuboid. Ask for a prediction before the blocks come back out to check it. Later see whether they start a new volume question, stay with it after an error and use layers without your prompt. Those are signs of growing confidence you can actually observe.
   - If the invitation falls flat, find out why and change the route in. Your purpose is to help this student experience themselves as someone who can do Maths. Keep the interview answer with that student.
+  maths-numeracy:
+  - {"heading":"What would the class see?"}
+  - "I’d put three pairs of calculations on the board, one pair at a time. Five fives make 25 and four sixes make 24. Six sixes make 36 and five sevens make 35. I’d leave the next pair unfinished. “If seven sevens make 49, what do you expect six eights to make? Why?”"
+  - "I’d give everyone thinking time, then ask partners to describe the pattern. If someone says, “It always goes down by one,” I’d ask, “Which two numbers did I change, and by how much?” I want the condition as well as the prediction."
+  - {"heading":"Can you account for the missing tile?"}
+  - "I’d start with a square of seven rows of seven tiles. I’d slide the bottom row away. We now have six rows of seven and seven loose tiles. I’d ask a student to put one extra tile on the end of each row. Six rows of eight use 48 tiles. The last tile is still in the student’s hand."
+  - "If keeping track of the movement is difficult, I’d leave a second square intact beside the new rectangle and use a contrasting colour for the moved tiles. I’d ask the student to point to each of the six new positions and tell me why there’s no seventh."
+  - {"heading":"What makes this useful mental arithmetic?"}
+  - "Before multiplying nineteen by twenty-one I’d ask for an estimate. Both numbers are close to twenty, so the answer is close to 400. “Would you expect a little more or a little less?” The rectangle explains why it is exactly one less. Now try 49 times 51. A student who uses 50 squared to get 2,499 has chosen a useful starting point independently."
+  - {"heading":"Where would you use it outside a Maths lesson?"}
+  - "Suppose the school has 80 metres of fencing to enclose all four sides of a rectangular garden. I’d sketch a square measuring 20 metres by 20 metres and a rectangle measuring 19 metres by 21 metres. “Does the same amount of fencing give us the same growing area?”"
+  - "Both perimeters are 80 metres. The square encloses 400 square metres and the rectangle encloses 399. I’d ask students to recommend a layout if the priority is growing space, then explain the difference between metres of fencing and square metres of ground."
+  - {"heading":"How would you extend the learning?"}
+  - "“What if we move two away from twenty on either side?” The 18 by 22 rectangle has area 396. The loss is four square metres. At 17 by 23 the loss is nine. I’d ask for a prediction for 16 by 24 before anyone calculates."
+  - "On squared paper, cut a strip two units deep from a 20 by 20 square. Rotate it and fit it along the side of the remaining 18 by 20 rectangle. The part that overhangs is a two-by-two square. That accounts for all four missing units of area."
+  - "Now there is a reason to write the difference of two squares. For a square of side n, shortening one side by d and lengthening the other by d gives a rectangle of area (n − d)(n + d) = n² − d², where 0 < d < n. The square of side d is the piece we set aside."
+  - {"heading":"How would you check whether the idea transfers?"}
+  - "“We’ve 900 tiles, each one centimetre square. Are there enough to cover a rectangle measuring 29 cm by 31 cm? What if we make it 29 cm by 32 cm?”"
+  - "The first rectangle needs 899 tiles. A further column takes 29 tiles, bringing the second total to 928. I’d listen for the point at which the student changes strategy and the reason they give for doing so."
   numeracy:
   - heading: What counts as one swing?
   - Imagine two students standing beside a pendulum with stopwatches. One counts each time the bob crosses the middle. The other waits for it to come back to the same side. Both are concentrating and their answers can differ by a factor of two. Agree what one complete oscillation looks like before anyone presses start.
@@ -282,7 +301,7 @@ questions:
   - The period is one point six seconds. Why bother with ten? A small delay in starting or stopping has less influence on the average time per swing when you spread it over ten. Repeats let you see how much the timings vary.
   - heading: Would you trust the difference?
   - Offer three timings of sixteen, seventeen and sixteen seconds for one length. Another group gets sixteen and a half seconds for a different length. Ask whether that one reading is enough to convince them the lengths have different periods. What should they measure again?
-  - That is the numeracy you want the panel to hear. The students estimate, choose and use a unit, then judge what the measurements allow them to say. The calculation leads to a decision.
+  - "I’d repeat the timings for the second pendulum under the same conditions. A single reading of 16.5 seconds lies within the first set’s range of 16 to 17 seconds. I’d ask the class what further evidence they would want before making a claim about the effect of length."
   teaching-evolution:
   - heading: What changed in your decisions?
   - Think of a student who could follow a worked example but waited for help on the next one. Where did you pause? What did you let them decide? Describe what you saw in their next attempt and how it affected the support you offered.
@@ -1087,8 +1106,12 @@ questions:
   formative:
   - heading: "What makes a classroom check formative?"
   - "The purpose lies in how we use the evidence. I might collect thirty correct calculations and still have no indication that students understand the underlying relationship. A prediction with a reason lets me identify the assumption a student has made. I then adapt the teaching and students reconsider their own reasoning."
+  - heading: "How do you use standardised test scores?"
+  - "I use them alongside recent work to decide what to check. A broad score for Number and Measure cannot tell me whether a student understands percentage change. Their explanation of a short opening problem tells me much more about that particular idea."
   - heading: "What would you ask the whole class?"
   - "Suppose the learning intention is to explain percentage change. Agree a success criterion with the class. “I can identify the amount that represents 100% at each step and explain why.” Ask everyone to find 10% of 80, then predict whether a 10% increase followed by a 10% decrease brings them back to 80."
+  - heading: "What would you put on the differentiated worksheet?"
+  - "I’d model how to identify the original amount and calculate a single percentage increase. On the worksheet, I’d make a bar divided into tenths available to anyone who needs it. Everyone tackles the claim that the two changes cancel out. For extension, ask what percentage reduction would actually bring €88 back to €80. The €8 reduction is one eleventh of €88, or about 9.09%."
   - heading: "Where is the barrier?"
   - "A student who gets 8 for the first calculation may still predict 80. Ask them to show you what the second 10% is a percentage of. If one student is unsure, work alongside them. If several use 80 twice, draw two bars, one representing 80 and the other 88. Mark each as the whole for its own calculation."
   - heading: "What does the student do with your feedback?"

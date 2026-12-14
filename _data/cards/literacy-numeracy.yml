@@ -6,19 +6,44 @@
   "created_at": "2026-12-14",
   "headingPrompts": true,
   "answer": [
-    "In Maths, I get students to put a problem into their own words, use the numbers to make a decision and explain why it makes sense.",
-    "I teach the language explicitly. We build our word wall together. Take the phrase ‘at least’. A club needs at least twelve players and nine have signed up. I’d ask, ‘Would eleven do? Would twelve? What about thirteen?’",
-    "In pairs, I’d ask them to decide how many more players the club needs. If one says three and the other says four, that’s a lovely discussion. Four would do, but three is the fewest. I want them to explain why.",
-    "Then I’d change the phrase to ‘more than twelve’ and ask each student to decide again. If they can explain why we now need four more, I know they’ve understood how the language changes the maths."
+    "I teach students to read a mathematical problem closely and to use numbers to justify a decision. A small change in the wording can change the answer.",
+    "Take the phrase ‘at least’. I put it on our word wall and ask the class to express it in their own words. “A club needs at least twelve players. Would eleven do? Would twelve? Would thirteen?” I mark their answers on a number line.",
+    "Nine have signed up. If someone suggests finding four more, I ask, “That would get us to thirteen. Could we manage with fewer?” I want them to explain why three is enough and two would leave us short.",
+    "Then I change just the wording to ‘more than twelve’. I ask each student to write a message to the organiser explaining why we now need at least four more players."
   ],
   "headings": [
-    {"heading": "Word wall", "recall": "The class puts ‘at least’ into everyday language. Twelve or more."},
-    {"heading": "Does twelve count?", "recall": "Try eleven, twelve and thirteen players. Which groups qualify?"},
-    {"heading": "Three or four?", "recall": "Nine have signed up. Four more would work, but three is the minimum."},
-    {"heading": "Change the words", "recall": "Ask each student why ‘more than twelve’ changes the minimum to four more."}
+    {
+      "heading": "Language",
+      "recall": "Show how changing a phrase changes a decision."
+    },
+    {
+      "heading": "Boundary",
+      "recall": "Ask whether twelve counts. Mark the possible totals on a number line."
+    },
+    {
+      "heading": "Minimum",
+      "recall": "Use nine sign-ups to distinguish a possible answer from the least number needed."
+    },
+    {
+      "heading": "Communication",
+      "recall": "Change the rule. Ask for the new minimum and the reason in a message to the organiser."
+    }
   ],
-  "highlightPhrases": ["into their own words", "word wall", "three is the fewest", "more than twelve"],
-  "searchAliases": ["at least", "word wall", "vocabulary", "reading", "minimum", "numeracy in maths"],
+  "highlightPhrases": [
+    "justify a decision",
+    "word wall",
+    "number line",
+    "Could we manage with fewer?",
+    "more than twelve"
+  ],
+  "searchAliases": [
+    "at least",
+    "word wall",
+    "vocabulary",
+    "reading",
+    "minimum",
+    "numeracy in maths"
+  ],
   "sourceHref": "https://curriculumonline.ie/junior-cycle/junior-cycle-subjects/mathematics/expectations-for-students/",
   "sourceLabel": "NCCA · Junior Cycle Maths · U.4, U.7, U.9 and U.13"
 }
