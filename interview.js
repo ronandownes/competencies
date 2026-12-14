@@ -241,6 +241,17 @@ function renderQuestionMenu(domain, cards) {
     const option=new Option(questionTitle(q),q.id);
     option.dataset.label=option.textContent;
     (group || select).append(option);
+    if(domain?.slug==="ethos" && q.id==="secure"){
+      const story=questionById.get("bullying-star");
+      if(story){
+        const link=questionLink(story.id);
+        link.title=story.question;
+        list.append(link);
+        const shortcut=new Option(questionTitle(story),story.id);
+        shortcut.dataset.label=shortcut.textContent;
+        (group || select).append(shortcut);
+      }
+    }
   }
   // IQ belongs to Support. Keep the literacy assessment shortcuts for PPAD-E.
   if(domain?.slug==="inclusion"){

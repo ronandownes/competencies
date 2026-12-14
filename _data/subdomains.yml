@@ -9,8 +9,6 @@
         "cards": [
           "tell-us-about-yourself",
           "teaching-evolution",
-          "safeguarding",
-          "disclosure",
           "gdpr",
           "secure"
         ]
@@ -299,6 +297,13 @@
     "key": "Safeguarding and Child Protection",
     "topics": [
       {
+        "title": "Safeguarding and Child Protection",
+        "cards": [
+          "safeguarding",
+          "disclosure"
+        ]
+      },
+      {
         "title": "Pastoral Care",
         "cards": [
           "pastoral"
@@ -309,6 +314,7 @@
         "cards": [
           "bi-cinealta",
           "bullying",
+          "bullying-star",
           "bi-cinealta-flowchart"
         ]
       },

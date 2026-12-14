@@ -1,0 +1,22 @@
+cue: Bullying STAR
+kind: Classroom example
+question: Tell us about a time you responded to bullying. How did you know your intervention had helped?
+domain: Safeguarding and Child Protection
+created_at: '2026-12-14'
+exampleFor: bullying
+headingPrompts: true
+answer:
+- heading: Situation
+  paragraphs:
+  - A student came to me because a friend was being mocked on the stairs. What struck me was that it was the friend who spoke up.
+- heading: Task
+  paragraphs:
+  - I wanted to make sure the student could move around the school without worrying about what would happen on the stairs.
+- heading: Action
+  paragraphs:
+  - I listened and recorded what I’d been told, where and when it was happening and how often. I reported the concern through the school’s procedures.
+  - Two weeks later, I went back to check how things were going.
+- heading: Result
+  paragraphs:
+  - The student felt safer. For me, that was the important question to come back to. What had changed for that student on the stairs?
+searchAliases: [stairs, staircase, mocking, friend, bullying story, Bí Cineálta]
