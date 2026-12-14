@@ -185,6 +185,10 @@ for(const topic of ["assessment","teaching","planning","safeguarding","experienc
 }
 documentsByTopic["digital"]=[aiV2,aiV1];
 documentsByTopic.assessment.splice(1,0,aiV1);
+const senPolicy=studyFiles.length;
+studyFiles.push("Community-School-SEN-Policy-Highlighted-V1.pdf");
+markedPages.push([3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,20,21,22,23,24,25,26]);
+documentsByTopic.inclusion.unshift(senPolicy);
 const studyIndex = new Map(studyFiles.map((file,i)=>[file.split("-Highlighted")[0],i]));
 const studyUrl = (i,page) => "./reading/"+studyFiles[i]+"#page="+page;
 function questionReadings(question){
@@ -332,6 +336,13 @@ function showStudyMaterial(domain, entry){
     ? [...new Set(readings.map(ref=>ref.index))]
     : matches.find(([pattern])=>pattern.test(cue))?.[1] ??
       (topic && topic !== "cpd" ? documentsByTopic[topic] : (!search.value.trim() ? studyFiles.map((_,i)=>i) : []));
+  if(topic==="inclusion"){
+    // Keep the existing national readings alongside the school policy.
+    if(readings.length && readings.every(ref=>ref.index===senPolicy)){
+      ids=matches.find(([pattern])=>pattern.test(cue))?.[1] ?? documentsByTopic.inclusion;
+    }
+    ids=[...new Set([senPolicy,...(ids||[])])];
+  }
   if(topic==="assessment" || /\bai\b|genai|artificial intelligence|chatgpt/i.test(cue))
     ids=[...new Set([aiV2,aiV1,...(ids||[])])];
   if(!ids?.length)return;
@@ -355,6 +366,7 @@ function showStudyMaterial(domain, entry){
   const voicePages={0:3,3:21,13:11,10:79};
   const chosen=i=>readings.find(ref=>ref.index===Number(i));
   const first = i => {
+    if(Number(i)===senPolicy && !chosen(i)) return 20;
     if(Number(i)===aiV2 && !chosen(i)) return ({planning:6,teaching:16,inclusion:17})[topic] || 29;
     const reading=chosen(i);
     if (reading) return reading.page;
@@ -374,11 +386,11 @@ function showStudyMaterial(domain, entry){
     cover.style.backgroundPosition=(i%5*25)+"% "+Math.floor(i/5)*50+"%";
     if(i>=15)cover.style.background="white url("+studyUrl(i,1).split("#")[0].replace(".pdf",".png")+") center/contain no-repeat";
     const tile = readingTile(a,cover,name,studyFiles[i].split("-Highlighted")[0]);
-    if(i===aiV1 || i===aiV2){
+    if(i===aiV1 || i===aiV2 || i===senPolicy){
       const label=document.createElement("strong");
-      label.textContent=i===aiV2?"V2 · AI in Schools":"V1 · AI in Schools";
+      label.textContent=i===senPolicy?"SEN Policy":i===aiV2?"V2 · AI in Schools":"V1 · AI in Schools";
       label.style.cssText="display:block;font-size:.84rem;line-height:1.2;padding:.35rem 0;color:#183a50";
-      a.title=label.textContent+" · Guidance on Artificial Intelligence in Schools";
+      if(i!==senPolicy) a.title=label.textContent+" · Guidance on Artificial Intelligence in Schools";
       tile.insertBefore(label,a.nextSibling);
     }
     grid.append(tile);
