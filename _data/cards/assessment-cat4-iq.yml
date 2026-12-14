@@ -1,8 +1,8 @@
 {
-  "cue": "IQ",
+  "cue": "IQ General",
   "kind": "General knowledge and approach",
-  "question": "What is IQ, how is it measured and what would you do with the result?",
-  "domain": "Assessment, Reporting and Feedback",
+  "question": "What is IQ, how is it measured and how would you use a report to support a student?",
+  "domain": "Inclusion and Student Support",
   "created_at": "2026-12-14",
   "searchAliases": [
     "IQ general",
@@ -20,7 +20,7 @@
     "IQ stands for intelligence quotient. It’s an estimate of general cognitive ability based on a range of tasks. The comparison is with children of the same age.",
     "A psychologist works one-to-one with the child. They might ask them to explain how two things are alike, build a pattern with blocks or repeat numbers backwards.",
     "One assessment is the Wechsler Intelligence Scale for Children, Fifth Edition, or WISC-V. The psychologist converts the marks to age-based scores and uses the sum of seven scaled scores to look up the Full Scale IQ. The average is 100.",
-    "I’d read the psychologist’s recommendations with the special education teacher and ask the student what helps. If they can see a solution but struggle to record it, I’d let them sketch it, then ask them to explain their reasoning on a fresh problem."
+    "I’d start with the student. “What helps you show what you know?” I’d read the psychologist’s recommendations with the special education teacher. If a student can see a solution but struggles to record it, I’d let them sketch it, then ask them to explain their reasoning on a fresh problem."
   ],
   "headingPrompts": true,
   "headings": [
@@ -38,7 +38,7 @@
     },
     {
       "heading": "Teaching decision",
-      "recall": "Try the recommendation and check independent reasoning."
+      "recall": "Ask the student, discuss the recommendations and check independent reasoning."
     }
   ]
 }

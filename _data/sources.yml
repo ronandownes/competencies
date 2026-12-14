@@ -536,7 +536,7 @@
           "page": 20,
           "label": "Disciplinary procedures and referral",
           "phrase": "online incident referral system",
-          "note": "Subject teachers deal with minor breaches. For persistent or more serious incidents, the code describes referral to the Year Head using an incident sheet or the online system."
+          "note": "The subject teacher handles minor breaches. A parent countersigns a journal note. If the note and sanction do not resolve the problem, or the incident is more serious, refer to the Year Head by incident sheet or online."
         },
         {
           "page": 27,
@@ -1504,7 +1504,20 @@
       "issuer": "NEWB",
       "date": "2008",
       "url": "https://www.tusla.ie/uploads/content/guidelines_school_codes_eng.pdf",
-      "passages": [],
+      "passages": [
+        {
+          "page": 56,
+          "label": "Additional support",
+          "phrase": "setting targets for behaviour",
+          "note": "Involve the student in choosing a target. Agree who will monitor it and when the team will review it."
+        },
+        {
+          "page": 59,
+          "label": "Using sanctions fairly",
+          "phrase": "Sanctions are proportionate",
+          "note": "Explain the link to the behaviour. Take account of its seriousness, frequency and impact. Follow up with help to change it."
+        }
+      ],
       "localPath": null
     },
     "locker-investigation": {
@@ -1553,6 +1566,24 @@
           "label": "Equality · 4(i), 4(m) and 4(n)",
           "phrase": "high expectations",
           "note": "Keep the mathematical challenge. If reading is the barrier, offer a diagram and let the student explain their reasoning aloud."
+        },
+        {
+          "page": 7,
+          "label": "Framework overview",
+          "phrase": "7 Domains",
+          "note": "The five values sit between Centrality of Ethos and the Patron’s Curriculum. Each domain has standards and examples of practice."
+        },
+        {
+          "page": 17,
+          "label": "Respect · 6(f), 6(i) and 6(j)",
+          "phrase": "making mistakes",
+          "note": "Listen to a wrong answer, protect the speaker’s dignity and apply the code of behaviour fairly."
+        },
+        {
+          "page": 20,
+          "label": "Applications of the framework",
+          "phrase": "Recruitment of Staff",
+          "note": "The framework helps panels and applicants understand what the school expects of staff. It also supports induction and school self-evaluation."
         }
       ]
     },
@@ -2556,6 +2587,10 @@
       "caimins-code": [
         0,
         6
+      ],
+      "newb-code": [
+        0,
+        1
       ]
     },
     "code-values": {
@@ -2599,7 +2634,9 @@
         8,
         9
       ],
-      "newb-code": []
+      "newb-code": [
+        1
+      ]
     },
     "why-st-caimins": {
       "caimins-admission": [
@@ -2624,6 +2661,54 @@
       ],
       "etbi-ethos": [
         2
+      ]
+    },
+    "etbi-ethos": {
+      "etbi-ethos": [
+        1,
+        3,
+        0,
+        2,
+        4,
+        5
+      ]
+    },
+    "relate": {
+      "caimins-code": [
+        10,
+        5
+      ],
+      "newb-code": [
+        0,
+        1
+      ]
+    },
+    "low": {
+      "newb-code": [
+        1
+      ],
+      "caimins-code": [
+        1,
+        3
+      ]
+    },
+    "challenging": {
+      "caimins-code": [
+        5,
+        6
+      ],
+      "newb-code": [
+        0,
+        1
+      ]
+    },
+    "persistent-disruption": {
+      "caimins-code": [
+        5,
+        4
+      ],
+      "newb-code": [
+        1
       ]
     }
   },

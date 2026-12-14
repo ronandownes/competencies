@@ -27,11 +27,16 @@ const schoolSet = [
   "tell-us-about-yourself","teaching-evolution","why-st-caimins","living-school-ethos","teaching-philosophy","school-community","recent-science-maths","scientific-literacy","physics-investigation","active-learning","lab-safety",
   "differentiation","aen","sen-policy","continuum","support-for-all","school-support-for-some","school-support-plus","complex-needs","adhd-support","adhd","working-in-a-special-class","formative","formative-star",
   "assessment-recognise-maths-potential","sse-numeracy","sse-reading","digital-tools","digital-tools-star","digital-responsibilities",
-  "entry-routine","code-values","code-expectations","code-homework","code-recognition","code-disruption",
+  "relate","relate-star","entry-routine","challenging","code-values","code-expectations","code-homework","code-recognition","code-disruption",
   "safeguarding","disclosure","bi-cinealta","sip-evolution","ai-plan","digital-ai-classroom","digital-ai-current","contribution-school","whole-school-guidance","effectiveness"
 ];
 const relatedQuestions = {
-  "cob":["code-values","code-expectations","code-homework","code-recognition","code-disruption"],
+  "etbi-ethos":["living-school-ethos","teaching-philosophy","relate"],
+  "relate":["relate-star","relate-study","low","challenging","backfire"],
+  "relate-star":["relate-study","low","code-disruption"],
+  "low":["relate","challenging","code-disruption"],
+  "challenging":["relate-study","code-disruption","referral"],
+  "cob":["relate","code-values","code-expectations","code-homework","code-recognition","code-disruption"],
   "code-values":["cob","living-school-ethos"],
   "code-expectations":["entry-routine","names","lab-safety"],
   "code-homework":["homework","code-disruption"],
@@ -58,13 +63,13 @@ const relatedQuestions = {
   "contribution-school":["whole-school-guidance"],
   "pastoral":["whole-school-guidance"],
   "teaching-philosophy":["living-school-ethos","teaching-evolution","why-st-caimins"],
-  "living-school-ethos":["school-community","working-in-a-special-class","differentiating-upwards"],
+  "living-school-ethos":["etbi-ethos","school-community","working-in-a-special-class","differentiating-upwards"],
   "visualiser-teaching":["visualiser-inclusion","visualiser-assessment"],
   "continuum":["support-for-all","school-support-for-some","school-support-plus"],
   "support-for-all":["continuum","school-support-for-some","visualiser-inclusion"],
   "school-support-for-some":["continuum","school-support-plus","student-support-file"],
   "school-support-plus":["continuum","complex-needs","collaboration"],
-  "aen":["adhd-support","working-in-a-special-class","literacy"],
+  "aen":["assessment-cat4-iq","adhd-support","working-in-a-special-class","literacy"],
   "dyslexia":["dyslexia-star"],
   "dyslexia-star":["dyslexia"],
   "dyspraxia":["dyspraxia-star","handwriting","visualiser-inclusion"],
@@ -85,7 +90,7 @@ const relatedQuestions = {
   "formative":["formative-star","reassessment","school-systems","self-assessment"],
   "formative-star":["formative","questioning","effectiveness"],
   "school-community":["living-school-ethos","ai-plan","school-systems"],
-  "digital-tools":["visualiser-teaching","school-systems"],
+  "digital-tools":["visualiser-teaching","school-systems","relate-study"],
   "digital-tools-star":["formative-star","visualiser-assessment"],
   "assessment-cat4-iq":["assessment-iq-star","assessment-iq-study","cat4","assessment-ppad-e","exceptionally-able"],
   "assessment-iq-star":["assessment-cat4-iq","assessment-iq-study","visualiser-inclusion"],
@@ -207,10 +212,9 @@ function renderQuestionMenu(domain, cards) {
     option.dataset.label=option.textContent;
     (group || select).append(option);
   }
-  // Support links to the same numbered Assessment cards, including on phones.
+  // IQ belongs to Support. Keep the literacy assessment shortcuts for PPAD-E.
   if(domain?.slug==="inclusion"){
-    const related=["assessment-cat4-iq","assessment-iq-star","assessment-iq-study",
-      "assessment-ppad-e","assessment-ppad-e-star","assessment-ppad-e-study"]
+    const related=["assessment-ppad-e","assessment-ppad-e-star","assessment-ppad-e-study"]
       .map(id=>questionById.get(id)).filter(Boolean);
     if(related.length){
       const label=document.createElement("strong");
@@ -300,7 +304,7 @@ function addInterviewTools(panel,q) {
   }
   const go=document.createElement("button");
   go.type="button"; go.className="primary-action";
-  go.textContent="Rehearse this answer";
+  go.textContent=q.summarySizes ? "Rehearse Small" : "Rehearse this answer";
   go.onclick=()=>startRehearsal({id:q.id});
   if(q.answer.length && !q.guideFor)box.append(go);
   panel.querySelector(".question-heading").after(box);

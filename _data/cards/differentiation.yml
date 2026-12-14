@@ -6,7 +6,8 @@
   "headingPrompts": true,
   "answer": [
     "I use formative assessment to identify who needs support and who is ready for greater challenge.",
-    "In Science, we might investigate how pendulum length affects the period. Some students start with a labelled diagram and a results table. Others design the fair test and decide how to check the claim that doubling the length doubles the period.",
+    "In Science, we might investigate how pendulum length affects the period. I make a labelled diagram available to everyone. One student may need it to get started. Another might use it to spot that we’ve measured the length from the wrong place.",
+    "I might provide a results table for some students and ask others to design the fair test. Does doubling the length double the period?",
     "I ask everyone to explain what the results show independently. That tells me what support to withdraw and what to teach next."
   ],
   "headings": [
@@ -125,5 +126,9 @@
   ],
   "sourceHref": "https://ronandownes.github.io/competencies/expectations.html",
   "sourceLabel": "Classroom expectations — three visual access modes",
-  "cardTitle": "Differentiation"
+  "cardTitle": "Differentiation",
+  "searchAliases": [
+    "UDL",
+    "Universal Design for Learning"
+  ]
 }

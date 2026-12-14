@@ -1,0 +1,97 @@
+{
+  "cue": "ETBI Ethos",
+  "question": "What does the ETBI framework say an ETB school should look and feel like?",
+  "kind": "ETBI Patrons’ Framework on Ethos · 2022",
+  "domain": "Ethos and School Community",
+  "created_at": "2026-12-14",
+  "answer": [
+    "Five values guide life in an ETB school. They are excellence in education, care, equality, community and respect. Students should feel they belong, have a say and get a fair chance to learn."
+  ],
+  "headingPrompts": true,
+  "headings": [
+    {
+      "heading": "Five values",
+      "recall": "Excellence in education, care, equality, community and respect."
+    },
+    {
+      "heading": "Student experience",
+      "recall": "Belonging, participation and opportunity."
+    }
+  ],
+  "summarySizes": true,
+  "searchAliases": [
+    "ETBI Ethos Small",
+    "ETBI Ethos Medium",
+    "ETBI Ethos Large",
+    "characteristic spirit",
+    "Education and Training Boards Ireland",
+    "ETB ethos"
+  ],
+  "mediumAnswer": [
+    "ETB schools are state schools. They educate girls and boys together and welcome students of all religions and beliefs. The framework calls the values that shape school life its ethos, or characteristic spirit.",
+    "The five values are excellence in education, care, equality, community and respect. A student should encounter them in ordinary moments. Can I ask a question without embarrassment? Does someone notice when I struggle? Can I help shape a decision that affects me?",
+    "The framework sets out seven domains. Five cover the values. The other two ask how ethos guides decisions across the school and how students explore it through the patron’s curriculum."
+  ],
+  "longAnswer": [
+    {
+      "heading": "What does ethos mean?",
+      "paragraphs": [
+        "Education and Training Boards Ireland (ETBI) uses ethos to mean the school’s characteristic spirit. Its 2022 framework describes what a student should experience in a co-educational, multi-denominational state school. Families of different religions and beliefs should feel equally welcome."
+      ]
+    },
+    {
+      "heading": "How do five values become seven domains?",
+      "paragraphs": [
+        "The framework gives each value its own domain. Centrality of Ethos comes first and the Patron’s Curriculum comes last. Each domain has standards and examples of effective practice. The standards describe what the school aims to achieve. The examples help the school recognise it in daily life."
+      ]
+    },
+    {
+      "heading": "1. Centrality of Ethos",
+      "paragraphs": [
+        "The board and school leaders use the ethos when making decisions. A useful test is whether students, families and staff can explain how the values influenced a recent change to a school rule."
+      ]
+    },
+    {
+      "heading": "2. Excellence in Education",
+      "paragraphs": [
+        "Teaching should stretch every learner. In a Science investigation, that means every student gets to interpret evidence and defend a conclusion, including the student who needs help recording the results."
+      ]
+    },
+    {
+      "heading": "3. Care",
+      "paragraphs": [
+        "Staff get to know students well enough to notice a change. When a regular contributor goes quiet, a private conversation and a later check-in give care a practical meaning."
+      ]
+    },
+    {
+      "heading": "4. Equality",
+      "paragraphs": [
+        "Access continues after enrolment. A school can ask who takes part in a subject, trip or activity, who misses out and what obstacle could be removed."
+      ]
+    },
+    {
+      "heading": "5. Community",
+      "paragraphs": [
+        "Students and families help shape school life. When the student council proposes a change, the response should explain what happened to the proposal and why."
+      ]
+    },
+    {
+      "heading": "6. Respect",
+      "paragraphs": [
+        "Students can disagree, ask questions and make mistakes in safety. A teacher protects the speaker’s turn, listens to both accounts and applies the code of behaviour fairly."
+      ]
+    },
+    {
+      "heading": "7. Patron’s Curriculum",
+      "paragraphs": [
+        "Students also explore the ethos through planned learning. The framework describes how schools timetable this work, support teachers, plan together and report progress to families."
+      ]
+    },
+    {
+      "heading": "How can a school use the framework?",
+      "paragraphs": [
+        "It guides recruitment, induction and school self-evaluation. A school might ask students whether they feel safe giving a wrong answer, agree one change to classroom practice and ask again. That gives the school evidence of whether students experience the respect it promises."
+      ]
+    }
+  ]
+}

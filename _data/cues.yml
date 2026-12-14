@@ -87,7 +87,7 @@
   "self-assessment": "Self-Assessment",
   "assessment-diagnostic-choice": "Test Selection",
   "cat4": "CAT4",
-  "assessment-cat4-iq": "IQ",
+  "assessment-cat4-iq": "IQ General",
   "assessment-iq-star": "IQ STAR",
   "assessment-iq-study": "IQ in Depth",
   "assessment-ppad-e": "PPAD-E",
@@ -148,7 +148,7 @@
   "reasons": "Reasons",
   "low": "Low-Level Disruption",
   "persistent-disruption": "Spectrum",
-  "challenging": "Persistent Disruption",
+  "challenging": "When to Refer",
   "safety": "Safety",
   "backfire": "Backfire",
   "homework": "Homework",
@@ -185,5 +185,9 @@
   "sse-reading": "SSE Reading",
   "assessment-confidence": "Confidence Bands",
   "sip-2026": "SIP 2026",
-  "sip-evolution": "SIP Evolution"
+  "sip-evolution": "SIP Evolution",
+  "etbi-ethos": "ETBI Ethos",
+  "relate": "Relate General",
+  "relate-star": "Relate STAR",
+  "relate-study": "Relate in Depth"
 }

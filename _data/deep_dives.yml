@@ -1089,6 +1089,9 @@ questions:
   digital-tools:
   - heading: "What would you see the students doing?"
   - "I might put a height–time graph for a ball under the visualiser. I trace across from six metres to the first crossing and ask, “Have I finished?” I leave the pen down. A student can point to the second crossing and explain that the ball passes six metres again on the way down."
+  - heading: "Where does playfulness come into digital learning?"
+  - "NCSE Relate describes playfulness as a way to draw on students’ interests. A digital graph can make that concrete. For a class interested in rugby, plot distance against time for two wingers. One starts five metres ahead. Does being in front make that runner faster?"
+  - "Let pairs choose the speeds, test their predictions and challenge the graph. To win the argument, they have to distinguish a head start from a steeper slope. That moment when a student says, ‘I can make the other runner catch up,’ is part of the joy of teaching Maths."
   - heading: "What does the slider add?"
   - "Start with a line of slope two and intercept two. Ask everyone to sketch what they expect if the intercept changes to five. Try the slider only after they’ve committed to a prediction."
   - {heading: "Will the line get steeper?", graph: intercept}
@@ -1176,6 +1179,23 @@ questions:
   - "Suppose a student usually explains graphs well but struggled on a recent paper. Look at what was assessed, the work attempted and the student’s explanation. A missed topic, greater reading demand or a changed marking scheme could alter the result."
   - heading: "What would the student see?"
   - "Return one precise instruction privately in Teams. Ask the student to annotate where the slope changes and explain what that means. Review the next independent attempt and record the agreed follow-up securely. A tracking system can flag the question. The work helps answer it."
+  relate:
+  - {"heading": "What does regulation first change in the moment?"}
+  - "It changes the timing of the conversation. Stop an interruption promptly. If the student is distressed, reduce the audience, slow your voice and leave time for a response. Save the longer conversation for when they can take part. If anyone is at risk, act immediately and get assistance."
+  - {"heading": "What if the student is simply enjoying the attention?"}
+  - "A student can understand the work and still be distracting someone. Give the direction quietly. “I need you to let her finish. I’ll hear your idea next.” Give the other student the floor and keep the promise. If the behaviour continues, apply the appropriate consequence under the code. A second reminder cannot become the whole response."
+  - {"heading": "How do you find the barrier without guessing?"}
+  - "Describe the change you saw. “You were happy collecting the data. What happened when we got to the graph?” Listen. Ask the student to show you the first point. If they can plot it, look again at your explanation of the disruption. They may need a clearer role, a harder question or a reminder about taking turns."
+  - {"heading": "Where does playfulness fit?"}
+  - "A playful question can invite a student back into the work. For a class interested in sport, show two distance–time graphs. “Which runner would you pick for the relay?” Give the pair a chance to change your mind. The aim is to enjoy the argument about the evidence. When a student is distressed, give them space. Avoid making them the joke."
+  - {"heading": "What would you change for the class?"}
+  - "If several pairs lose their way at the same transition, change how you teach it. Leave one instruction and a sample set of axes in view. Let everyone rehearse the first step with a partner. This is Universal Design for Learning in practice. Ask next time whether students can make the transition with fewer reminders."
+  - {"heading": "What do the national guidelines add?"}
+  - "The national guidelines describe additional support when the ordinary classroom response is insufficient. A sanction needs to be timely, fair and proportionate. Explain the link between the action and its consequence, hear the student’s account and teach a better way of handling the situation."
+  - {"heading": "When would you involve the Year Head at St Caimin’s?"}
+  - "I deal with minor breaches. For an incident that warrants a journal note, I seek a parent’s countersignature. If the note and appropriate sanction have not brought about improvement, or if the incident is more serious, I send the Year Head an incident sheet or use the online referral system. A serious incident can require a direct referral."
+  - {"heading": "What happens after referral?"}
+  - "I record what I saw and heard, the effect on others, the support and consequence, and the response. I agree a target with the student and colleagues, involve home through the agreed route and set a review point. For example, can each partner finish explaining one result without being interrupted? I welcome the student at the next lesson and follow up on that target."
   entry-routine:
   - heading: What have you actually taught them to do?
   - A routine works when a new student could learn it by watching and listening. Teach it explicitly. Show where the starter is, how long the class has to think and what to do if they are unsure. Practise it with the group.

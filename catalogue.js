@@ -379,6 +379,7 @@ function domainBooks(topic,domain,q) {
   const members=questions.filter(item=>item.domain===domain);
   const links=new Map();
   const guide=topic==="ethos" ? Object.keys(sourceRegistry.ethosGuide) : [];
+  if(q?.summarySizes)guide.sort((a,b)=>Number(b===q.id)-Number(a===q.id));
   const keys=new Set([...guide,...(sourceRegistry.domainPdfs[topic]||[]),
     ...members.flatMap(item=>Object.keys(sourceRegistry.references[item.id]||{}))]);
   const school=[], covered=new Set();
@@ -463,17 +464,19 @@ for (const cover of document.querySelectorAll(".jc-cover[data-reading]")) {
   cover.append(readingControls(cover.querySelector("img").alt, "spec." + cover.dataset.reading));
 }
 
-function ethosNotes(){
+function ethosNotes(selected){
   const section=document.createElement("section");
   section.className="ethos-notes";
   section.innerHTML="<h3>Ethos in practice</h3>";
-  for(const [id,indices] of Object.entries(sourceRegistry.ethosGuide)){
+  const notes=Object.entries(sourceRegistry.ethosGuide);
+  if(selected?.summarySizes)notes.sort(([a],[b])=>Number(b===selected.id)-Number(a===selected.id));
+  for(const [id,indices] of notes){
     const doc=sourceRegistry.documents[id];
     const item=document.createElement("article");
     const title=document.createElement("h4");
     title.textContent=doc.localPath ? doc.issuer+" · "+doc.title : doc.title;
     item.append(title);
-    for(const index of indices){
+    for(const index of (selected?.id===id && sourceRegistry.references[id]?.[id]) || indices){
       const p=doc.passages[index];
       const row=document.createElement("p");
       const link=referenceLink(readingUrl(doc)+"#page="+p.page,"p. "+p.page,p.label);
@@ -510,7 +513,7 @@ function showStudyMaterial(domain, entry){
   // Cross-domain links are study resources, separate from the numbered questions.
   const related={
     teaching:["literacy","exceptionally-able"],inclusion:["working-in-a-special-class","referral"],
-    safeguarding:["reluctant","gdpr"],assessment:["differentiating-upwards"],
+    safeguarding:["reluctant","gdpr"],assessment:["differentiating-upwards","assessment-cat4-iq"],
     cpd:["effectiveness","collegiality","studentvoice"],experience:["development","effectiveness"]
   }[topic];
   if(related && !entry){
@@ -673,7 +676,7 @@ function showStudyMaterial(domain, entry){
     study.append(node);
   }
   // Keep the entire cover collection first, including reports on the SSE pages.
-  if(topic==="ethos")study.append(ethosNotes());
+  if(topic==="ethos")study.append(ethosNotes(selected));
   study.append(notes,picker);
   if(citations.childElementCount){
     const heading=document.createElement("h3");
@@ -1005,6 +1008,9 @@ function openLinkedQuestion() {
   const route = aliases[section] || section;
   const entry = id === "topic" || section === "rehearsal" ? null : entries.find(item => item.question.id === id);
   const domain = entry?.question.domain || [...domainNames.keys()].find(name => domainSlug(name) === route);
+  if (section==="assessment" && entry && domainSlug(domain)==="inclusion") {
+    history.replaceState(history.state,"","#/inclusion/"+entry.question.id);
+  }
   if (section === "rehearsal") {
     readingRoute=true;
     try { selectView("domains", id === "caimins" ? "Applications" : questionById.get(id)?.domain || interviewMap[0].key); }

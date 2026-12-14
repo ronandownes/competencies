@@ -7,25 +7,26 @@
   "headingPrompts": true,
   "answer": [
     "As the subject teacher, I take responsibility for every student’s learning. I ask what helps them learn and what gets in the way.",
+    "Universal Design for Learning runs through my lessons. What’s essential for one student can benefit the whole class. For example, I can put a diagram beside a written question so everyone can see the relationship we’re discussing.",
     "I review their Student Support File and agree practical strategies with the student and support team, using the Continuum of Support.",
     "I keep the learning challenging and check what the student can now do independently. We review the support together."
   ],
   "headings": [
     {
       "heading": "Know the student",
-      "recall": "As the subject teacher, I take responsibility for every student’s learning. I ask what…"
+      "recall": "Ask what helps and what gets in the way."
     },
     {
-      "heading": "Identify the barrier",
-      "recall": "I review their Student Support File and agree practical strategies with the student and…"
+      "heading": "Plan for everyone",
+      "recall": "Place a diagram beside the question."
     },
     {
-      "heading": "Agree support",
-      "recall": "I keep the learning challenging and check what the student can now do independently. We…"
+      "heading": "Agree the support",
+      "recall": "Review the file and plan with the student and support team."
     },
     {
-      "heading": "Review independence",
-      "recall": "Review independence"
+      "heading": "Check independence",
+      "recall": "Review what the student can now do."
     }
   ],
   "phraseWall": [

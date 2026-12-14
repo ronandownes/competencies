@@ -6,7 +6,8 @@
   "created_at": "2026-12-14",
   "answer": [
     "I start by identifying the **mathematical concepts** or key ideas that underpin the learning outcome. Then I decide what I want students to be able to explain and do independently by the end of this lesson.",
-    "Take expanding brackets. I want students to understand why 3(x + 4) and 3x + 12 have the same value for every x. The distributive law explains why. An area model is one way of showing it.",
+    "Take expanding brackets. I want students to understand why 3(x + 4) and 3x + 12 have the same value for every x. The distributive law explains why.",
+    "I plan for different ways of seeing that idea from the outset. An area model may be essential for one student. It also gives the whole class a way to show why the 4 has to be multiplied by 3.",
     "I’d ask, “Someone got 3x + 4. How would you convince them that something’s missing?” I’d finish with a different example, without prompts, and use their explanations to plan the next lesson."
   ],
   "headings": [
@@ -68,6 +69,8 @@
     "expanding brackets",
     "area model",
     "AF.3",
-    "success criteria"
+    "success criteria",
+    "UDL",
+    "Universal Design for Learning"
   ]
 }

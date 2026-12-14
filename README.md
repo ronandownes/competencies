@@ -27,6 +27,8 @@ For a new interview topic, default to three consecutive entries in this order.
 
 See [ICT in use](_data/cards/digital-tools.yml), [its STAR example](_data/cards/digital-tools-star.yml) and [the study card](_data/cards/digital-tools-study.yml). List all three IDs in the priority map and give them distinct cues.
 
+For a single document summary such as [ETBI Ethos](_data/cards/etbi-ethos.yml), set `summarySizes` to true. Use `answer`, `mediumAnswer` and `longAnswer` for Small, Medium and Large respectively. The three lengths share one question number, one set of notes and one reading record. Play and Print use the selected size. Rehearsal and Signposts use Small.
+
 ## Adding a card
 
 Keep one YAML file per chosen question in `_data/cards/`. The filename is its permanent ID. Use a brief cue and put the complete wording in the question. The fields follow the original Interview bank, including `cue`, `question`, `domain`, `answer`, `headings`, `longAnswer` and `sourceHref`. Jekyll builds the question bank from these files. Assign the ID once in `_data/subdomains.yml` to set its domain, topic and priority. The key on the map overrides historical domain names. Keep the existing slug for inbound links. Use the same ID for the school selection and cross-links in `interview.js`. Write the answer once. The opening paragraph is available on the Phrase Wall. Keep explanatory headings and recall notes on the card for further study.

@@ -5,21 +5,22 @@
   "domain": "Teaching and Learning",
   "created_at": "2026-12-14",
   "answer": [
-    "I start with a question they can have an opinion about. Which phone plan would you choose?",
-    "I change the monthly usage so the cheaper option changes. Now they have a reason to draw the two graphs and explain what the point of intersection means."
+    "I start with a decision students care about. “Which phone plan would you choose?” I take a vote and ask a pair to convince me I’ve chosen the wrong one.",
+    "I change the monthly usage on screen until the cheaper option changes. Now they have a reason to draw both graphs and explain the point of intersection.",
+    "That’s where I see the joy in digital learning. A student who backs one plan gets to change my mind with evidence."
   ],
   "headings": [
     {
-      "heading": "A familiar context",
-      "recall": "I start with a question they can have an opinion about. Which phone plan would you…"
+      "heading": "Interest",
+      "recall": "Take a vote on the two plans."
     },
     {
-      "heading": "A prediction",
-      "recall": "I change the monthly usage so the cheaper option changes. Now they have a reason to draw…"
+      "heading": "Playfulness",
+      "recall": "Invite a pair to prove me wrong."
     },
     {
-      "heading": "An explanation",
-      "recall": "An explanation"
+      "heading": "Evidence",
+      "recall": "Explain where the bills agree and when the choice changes."
     }
   ]
 }

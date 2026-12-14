@@ -5,17 +5,16 @@ practice_order: 2
 position: 6
 created_at: "2026-12-08"
 answer:
-  - "I address low-level disruption discreetly through proximity, a quiet reminder or an agreed signal. That protects the student’s dignity and maintains the pace of the lesson."
-  - "If disengagement persists, I speak privately with the student, clarify the first step and acknowledge re-engagement. I address recurring behaviour under the Code of Behaviour."
+  - "I use the least intrusive response that works. I move closer, use an agreed non-verbal signal and give the student time to respond."
+  - "If they’re still distracting a partner, I say quietly, “Let your partner finish. I’ll come back to you.” Then I do. I acknowledge the change and let the lesson continue."
+  - "If it happens again, I speak privately with the student, listen and explain the impact on the other person. We agree what to do next time. I follow through with a proportionate consequence under the code and record any recurring pattern."
 headings:
-  - heading: "Discreet intervention"
-    recall: "Use proximity, a quiet reminder or an agreed signal."
-  - heading: "Continuity"
-    recall: "Maintain the pace of learning."
-  - heading: "Re-engagement"
-    recall: "Clarify the first step and acknowledge participation."
-  - heading: "Recurrence"
-    recall: "Address the pattern under the Code of Behaviour."
+  - heading: "Proximity"
+    recall: "Move closer and allow time for a response."
+  - heading: "Quiet direction"
+    recall: "Tell the student what to do and keep the promise."
+  - heading: "Follow-through"
+    recall: "Listen, explain the impact, agree a change and follow the code."
 mediumAnswer:
   - "I distinguish delayed task initiation from disruption to others. A brief, discreet intervention usually allows the lesson to continue. Where the whole class needs to refocus, I use an established hand signal or countdown."
   - "I discuss recurring behaviour privately, explain its impact and agree a specific change with the student. I recognise improvement, record persistent difficulties and follow the school’s Ladder of Referral where appropriate."

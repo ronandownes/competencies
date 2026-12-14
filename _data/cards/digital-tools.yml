@@ -7,7 +7,8 @@
   "answer": [
     "Yes, you would. You’d see me using ICT to model my thinking and the students using it to test theirs.",
     "I often put my copy of the worksheet under the visualiser. We’re all looking at the same page. I’ll do the first step, stop and ask, “What would you do next?”",
-    "With a straight-line graph, I might ask, “If I change the constant from two to five, will the line get steeper?” Everyone sketches a prediction before anyone moves the slider. Then they test it and explain why the line moves up three units but the slope stays the same.",
+    "Digital learning leans into students’ strengths and interests and realises the joy in teaching and learning. I like giving them a chance to prove me wrong.",
+    "On a straight-line graph I might say, “I think changing the constant from two to five makes the line steeper. Am I right?” Everyone sketches a prediction before anyone moves the slider. They test it and explain why the line moves up three units but the slope stays the same.",
     "I close the app and give them a fresh example. Can they sketch it and explain it independently? That’s how I judge whether the ICT helped."
   ],
   "headings": [
@@ -18,6 +19,10 @@
     {
       "heading": "Visualiser",
       "recall": "Use the same page and stop at the decision."
+    },
+    {
+      "heading": "Playfulness",
+      "recall": "Invite the class to prove me wrong."
     },
     {
       "heading": "Predict",
@@ -38,7 +43,10 @@
     "When does technology improve a lesson?",
     "graphing software",
     "HoverCam",
-    "student devices"
+    "student devices",
+    "playfulness",
+    "NCSE Relate",
+    "joy in teaching and learning"
   ],
   "kind": "General approach"
 }

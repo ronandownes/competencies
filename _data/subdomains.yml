@@ -20,7 +20,8 @@
         "cards": [
           "living-school-ethos",
           "teaching-philosophy",
-          "why-st-caimins"
+          "why-st-caimins",
+          "etbi-ethos"
         ]
       },
       {
@@ -231,6 +232,14 @@
         ]
       },
       {
+        "title": "IQ and learning support",
+        "cards": [
+          "assessment-cat4-iq",
+          "assessment-iq-star",
+          "assessment-iq-study"
+        ]
+      },
+      {
         "title": "SEN Team and SNA Collaboration",
         "cards": [
           "collaboration"
@@ -417,9 +426,6 @@
         "cards": [
           "assessment-diagnostic-choice",
           "cat4",
-          "assessment-cat4-iq",
-          "assessment-iq-star",
-          "assessment-iq-study",
           "assessment-ppad-e",
           "assessment-ppad-e-star",
           "assessment-ppad-e-study",
@@ -555,6 +561,14 @@
     "label": "Relationships and Behaviour",
     "key": "Relationships and Behaviour",
     "topics": [
+      {
+        "title": "NCSE Relate",
+        "cards": [
+          "relate",
+          "relate-star",
+          "relate-study"
+        ]
+      },
       {
         "title": "Entry Routines",
         "cards": [

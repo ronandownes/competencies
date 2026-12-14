@@ -3,14 +3,15 @@
 # Ethos
 teaching-philosophy: ["independent learners", "learning community", "cooling fastest", "biggest drop in one minute", "care and respect", "a fresh graph"]
 living-school-ethos: ["Care", "Respect", "community", "inclusion", "equality", "Justice", "Fairness"]
+etbi-ethos: ["excellence in education", "care", "equality", "community", "respect", "belong", "have a say", "a fair chance to learn"]
 school-community: ["breadth of the job specification", "curricular versatility", "inclusive education", "community", "care, respect and inclusion", "equality, fairness and justice", "School Self-Evaluation", "hit the ground running"]
 
 # Teaching
 pedagogy: ["students doing the thinking", "two different solutions", "a fresh problem"]
 visualiser-teaching: ["slides", "same page", "extraneous cognitive load", "first intersection", "independently"]
-differentiation: ["formative assessment", "a labelled diagram", "design the fair test", "what support to withdraw"]
+differentiation: ["formative assessment", "a labelled diagram", "available to everyone", "design the fair test", "what support to withdraw"]
 needs: ["prior knowledge", "spatial organisation", "compare methods", "independent application"]
-motivation: ["Which phone plan", "change the monthly usage", "point of intersection"]
+motivation: ["Which phone plan", "take a vote", "change the monthly usage", "point of intersection", "joy in digital learning", "evidence"]
 reluctant: ["ask privately", "interests them", "count the cubes", "without the blocks", "follow up"]
 literacy-numeracy: ["their own words", "word wall", "at least", "three is the fewest", "more than twelve"]
 numeracy: ["a sensible estimate", "ten swings", "one swing", "compare results"]
@@ -26,7 +27,7 @@ metacognition: ["What’s your plan", "if it’s working", "differently next tim
 differentiating-upwards: ["enrichment and extension", "target grouping", "curriculum compacting", "vary the constant term", "compare approaches"]
 
 # Curriculum and Planning
-planning-learning: ["key ideas", "explain and do independently", "distributive law", "area model", "without prompts"]
+planning-learning: ["key ideas", "explain and do independently", "distributive law", "area model", "essential for one student", "the whole class", "without prompts"]
 primary-to-post-primary-maths: ["work back", "Making Connections", "check what this class can do", "distributive law", "a fresh example"]
 subject-planning: ["every student to understand", "mathematical concepts", "an expansion frame", "a common question", "compare how students explain it"]
 maths-reform-current: ["deferred", "proposed model", "independent scrutiny", "no final specification"]
@@ -42,7 +43,7 @@ dimensions: ["Personal Growth", "Being a Learner", "Civic and Community Engageme
 lca: ["a decision the students care about", "Travel and Recreation", "per person", "a short itinerary", "justify a choice"]
 
 # Support
-aen: ["what helps", "Student Support File", "agree practical strategies", "do independently"]
+aen: ["what helps", "Universal Design for Learning", "essential for one student", "the whole class", "a diagram", "Student Support File", "agree practical strategies", "do independently"]
 sen-policy: ["academic, social and emotional development", "self-esteem", "agreed targets", "appropriate challenge", "review progress"]
 continuum: ["Support for All", "School Support for Some", "School Support Plus for a Few", "review progress"]
 support-for-all: ["Support for All", "anticipate barriers", "appropriate challenge", "model", "check understanding"]
@@ -100,7 +101,7 @@ assessment-confidence: ["bell curve", "standard deviation", "confidence band", "
 self-assessment: ["independently", "success criteria", "the slope", "their own correction", "a fresh question"]
 assessment-diagnostic-choice: ["ability test", "attainment test", "diagnostic assessment", "what to teach next"]
 cat4: ["four CAT4 reasoning scores", "Standard Age Score", "quantitative and spatial", "classroom tasks"]
-assessment-cat4-iq: ["intelligence quotient", "same age", "one-to-one", "build a pattern", "Wechsler Intelligence Scale for Children", "age-based scores", "seven scaled scores", "Full Scale IQ", "100", "psychologist’s recommendations", "fresh problem"]
+assessment-cat4-iq: ["intelligence quotient", "same age", "one-to-one", "build a pattern", "Wechsler Intelligence Scale for Children", "age-based scores", "seven scaled scores", "Full Scale IQ", "100", "start with the student", "psychologist’s recommendations", "fresh problem"]
 assessment-iq-star: ["strong visual reasoning", "slower processing speed", "middle term", "reduce copying", "two-by-two grid", "Where can you see the 5x?", "2x and 3x", "justify the 7x", "without a prompt"]
 assessment-iq-study: ["seven scaled scores", "IQ of 100", "95% confidence interval"]
 assessment-ppad-e: ["Post-Primary Assessment and Diagnosis – English", "English literacy", "word reading individually", "spelling", "reading speed", "reading comprehension", "samples of writing", "results separately", "explain a new graph"]
@@ -117,7 +118,7 @@ assessment-recognise-maths-potential: ["spot the assumption", "thinking time", "
 exceptionally-able: ["the whole class", "40 students", "100 lockers", "locker 36", "prove why", "Five lockers tie", "independently", "change your mind"]
 
 # ICT, AI and Digital Learning
-digital-tools: ["Yes, you would.", "model my thinking", "test theirs", "visualiser", "What would you do next?", "sketches a prediction", "slope stays the same", "independently"]
+digital-tools: ["Yes, you would.", "model my thinking", "test theirs", "visualiser", "What would you do next?", "strengths and interests", "joy in teaching and learning", "prove me wrong", "sketches a prediction", "slope stays the same", "independently"]
 digital-tools-star: ["Second Years", "two different patterns", "recognise the pattern", "their own device", "odd one out", "sat beside one student", "On the next set", "every student"]
 ai-approach: ["Department guidance", "what I want the student to learn", "check the content myself", "a fresh problem"]
 ai-approach-star: ["different questions", "another go", "I selected", "draft variations", "checked the solutions", "targeted reassessment"]
@@ -142,6 +143,9 @@ school-systems-star: ["drop", "what had changed", "speak privately", "labelling 
 
 # Classroom
 entry-routine: ["teach the entry routine", "greet them at the door", "first task ready", "acknowledge a good start"]
+relate: ["positive relationships", "teaching the routines", "Why is it happening now?", "The student isn’t the barrier", "quiet signal", "time to settle", "something I can teach", "check back", "Code of Behaviour"]
+relate-star: ["cooling data", "partner’s right to learn", "Let your partner finish", "first reading", "choose a scale", "ask for help", "Did the partner get to finish?", "fresh graph"]
+relate-study: ["stop the disruption", "get back to work", "follow through", "what to teach or change"]
 names: ["check the pronunciation", "a useful idea", "noticed their contribution"]
 positive: ["strong relationships", "explicit routines", "regulate their own responses", "acknowledge effort", "graduated sanctions"]
 cob: ["shared expectations", "fair procedures", "high expectations", "rapport builds", "offer a hint", "co-constructed standards", "We all own them", "intervene early", "individual circumstances", "involve parents", "review their impact"]
@@ -152,9 +156,9 @@ code-recognition: ["what the student did", "a quiet word", "positive note", "cla
 code-disruption: ["intervene promptly", "Level 2", "record the facts", "Year Head", "listen to their account", "follow up next lesson"]
 behaviours: ["missing materials", "calling out", "refuse a clear instruction", "recurrence", "bullying", "physical aggression"]
 reasons: ["prior knowledge", "pace and distractions", "turn-taking", "grouping", "frustration or anxiety", "perceived unfairness", "wellbeing", "immediate assistance", "document patterns"]
-low: ["proximity", "a quiet reminder", "speak privately", "acknowledge re-engagement", "recurring behaviour"]
+low: ["least intrusive response", "move closer", "non-verbal signal", "Let your partner finish", "acknowledge the change", "speak privately", "proportionate consequence"]
 persistent-disruption: ["redirect the student discreetly", "establish the pattern", "proportionate consequence", "refer persistent concerns", "prioritise safety"]
-challenging: ["restore the learning routine", "barrier to participation", "proportionate consequences", "monitor the response", "referral"]
+challenging: ["minor breaches", "consistent response", "record what happened", "journal note", "Year Head", "immediate danger", "stay involved", "review date"]
 safety: ["immediate safety", "summon staff assistance", "first aid", "notify school leadership", "document my observations"]
 backfire: ["corrected a pupil publicly", "sought assistance", "reviewed the incident", "correct discreetly", "appropriate supervision"]
 homework: ["consolidates learning", "differentiate the challenge", "specific feedback", "individual follow-up", "supporting materials digitally"]

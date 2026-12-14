@@ -1,0 +1,51 @@
+{
+  "cue": "Relate General",
+  "question": "What is your approach to classroom management, and what does regulation first mean in practice?",
+  "kind": "General approach",
+  "domain": "Relationships and Behaviour",
+  "created_at": "2026-12-14",
+  "answer": [
+    "I start by building positive relationships and teaching the routines I expect. I greet students by name and have something ready that they can start straight away.",
+    "NCSE Relate has helped me move from asking “What’s happening?” to asking “Why is it happening now?” I look for a barrier in the task, the room or the interaction. The student isn’t the barrier.",
+    "If a student is distracting a partner, I step closer and give a quiet signal. If they’re upset, I lower my voice, use fewer words and give them time to settle. I come back to the behaviour when they can listen.",
+    "I treat behaviour as something I can teach. We agree what to do differently, practise it and check back. If the behaviour persists or the incident is serious, I record it and follow the school’s Code of Behaviour."
+  ],
+  "headingPrompts": true,
+  "headings": [
+    {
+      "heading": "Prevention",
+      "recall": "Teach the routine and make the first task clear."
+    },
+    {
+      "heading": "Regulation first",
+      "recall": "Look for the barrier and help the student settle."
+    },
+    {
+      "heading": "Teaching behaviour",
+      "recall": "Practise an alternative and check back."
+    },
+    {
+      "heading": "Accountability",
+      "recall": "Record and follow the code when required."
+    }
+  ],
+  "searchAliases": [
+    "regulation-first approach",
+    "relationships and behaviour general",
+    "relational pedagogy",
+    "supporting behaviour",
+    "classroom management general",
+    "behaviour is communication",
+    "regulation first",
+    "NCSE Relate"
+  ],
+  "highlightedReading": [
+    {
+      "document": "Relate",
+      "page": 9,
+      "source": "NCSE Relate",
+      "heading": "Introduction",
+      "focus": "Read how regulation, relationships and the environment can help a student return to learning."
+    }
+  ]
+}

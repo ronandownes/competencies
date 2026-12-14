@@ -1,22 +1,24 @@
 cue: Persistent
-question: "How do you respond to challenging behaviour if a student continues to disrupt learning despite clear reminders and support?"
+question: "When would you move from individual classroom support to a whole-school response at St Caimin’s?"
 domain: Relationships and Behaviour
 practice_order: 3
 position: 4
 created_at: "2026-12-08"
 # Code of Behaviour wording for reference: acting in loco parentis.
 answer:
-  - "I restore the learning routine and address the pattern privately. I listen to the student, identify any barrier to participation and agree a specific change in behaviour."
-  - "I apply proportionate consequences under the Code of Behaviour, record the intervention and monitor the response. Persistent disruption warrants referral through the school’s agreed procedure. Immediate risk requires immediate assistance."
+  - "I deal with minor breaches myself. If the same disruption keeps happening despite support, I need a consistent response across the school. A more serious incident can warrant referral straight away."
+  - "For example, if a student repeatedly prevents others from speaking, I record what happened, what I tried and the student’s response. Where the code calls for a journal note, I ask a parent to countersign it."
+  - "If the note and an appropriate sanction haven’t worked, or the incident is more serious, I refer to the Year Head through the incident sheet or online system. If there’s immediate danger, I get help straight away."
+  - "I stay involved. We agree one change with the student, involve home as appropriate and set a review date. I want to know whether the other students can finish speaking and whether this student is contributing in turn."
 headings:
-  - heading: "Pattern"
-    recall: "Establish frequency, context and impact."
-  - heading: "Participation"
-    recall: "Identify barriers and restore the learning routine."
-  - heading: "Accountability"
-    recall: "Agree a specific change and a proportionate consequence."
-  - heading: "Referral"
-    recall: "Record interventions and follow the school’s referral procedure."
+  - heading: "Threshold"
+    recall: "Minor, persistent or serious. Act immediately on danger."
+  - heading: "Evidence"
+    recall: "Record the facts, intervention and response."
+  - heading: "Procedure"
+    recall: "Use the journal and Year Head referral procedures as appropriate."
+  - heading: "Review"
+    recall: "Keep supporting the student and check the agreed change."
 mediumAnswer:
   - "I distinguish difficulty initiating a task from deliberate refusal. I restate the expectation, provide a brief prompt where necessary and check that the student can proceed independently."
   - "In private, I explain the impact on learning, listen to the student and agree a specific change. I acknowledge improvement and document repeated disruption."

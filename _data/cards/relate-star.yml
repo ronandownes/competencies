@@ -1,0 +1,62 @@
+{
+  "cue": "Relate STAR",
+  "question": "A student is messing during a Science practical and distracting a partner. What would you actually say and do?",
+  "kind": "Illustrative STAR · Science",
+  "domain": "Relationships and Behaviour",
+  "created_at": "2026-12-14",
+  "answer": [
+    {
+      "heading": "Situation",
+      "paragraphs": [
+        "Suppose a pair have collected their cooling data. As soon as it’s time to draw the graph, one student starts joking and keeps interrupting the other."
+      ]
+    },
+    {
+      "heading": "Task",
+      "paragraphs": [
+        "I need to protect the partner’s right to learn and get both students working on the graph."
+      ]
+    },
+    {
+      "heading": "Action",
+      "paragraphs": [
+        "I’d move beside them, point to the table and give them a moment. If that didn’t work, I’d say quietly, “Let your partner finish. Show me where you’d put the first reading.”",
+        "Suppose the student can read the table but can’t choose a scale. I’d help them mark the first two intervals and leave them to plot the point. In private, I’d explain the effect on their partner and agree a way to ask for help next time."
+      ]
+    },
+    {
+      "heading": "Result",
+      "paragraphs": [
+        "I’d check two things. Did the partner get to finish? On a fresh graph, could the student start independently or ask for help without interrupting? If the disruption continued, I’d follow through under the code."
+      ]
+    }
+  ],
+  "headingPrompts": true,
+  "headings": [
+    {
+      "heading": "Situation",
+      "recall": "The disruption starts as the task changes."
+    },
+    {
+      "heading": "Task",
+      "recall": "Protect both students’ learning."
+    },
+    {
+      "heading": "Action",
+      "recall": "Set a boundary, check the scale and teach how to ask for help."
+    },
+    {
+      "heading": "Result",
+      "recall": "Check that both students can work independently."
+    }
+  ],
+  "exampleFor": "relate",
+  "searchAliases": [
+    "messing in class",
+    "playing around",
+    "low-level disruption STAR",
+    "classroom management STAR",
+    "behaviour STAR",
+    "relationships STAR"
+  ]
+}

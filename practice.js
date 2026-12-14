@@ -140,6 +140,7 @@ function practiceStatus(id) {
 }
 const defaultModeSelect=document.getElementById("default-answer-mode");
 const recallModes = new Map([["paragraphs","Answer"],["headings","Signposts"],["blank","Blank"],["star","STAR/R"],["sentences","Sentences"],["medium","Further detail"],["long","Long notes"],["summary","Summary"]]);
+const summaryLabels = {paragraphs:"Small",medium:"Medium",long:"Large"};
 const mainModes = new Set(["paragraphs","headings"]);
 const stepUnits = {headings: "heading", sentences: "sentence", medium: "paragraph", star: "step"};
 let defaultRecallMode = "paragraphs";
@@ -167,7 +168,7 @@ function quickTargets(panel){
  if(!panel)return {};
  const mode=panel.dataset.recallMode;
  const button=panel.querySelector('[data-mode="'+mode+'"]');
- if(stepUnits[mode])return {advance:button,prev:panel.querySelector(".step-prev"),reset:panel.querySelector(".step-reset")};
+ if(stepUnits[mode] && !button?.hasAttribute("data-size"))return {advance:button,prev:panel.querySelector(".step-prev"),reset:panel.querySelector(".step-reset")};
  if(mode==="blank")return {advance:panel.querySelector(".blank-next"),reset:panel.querySelector(".blank-reset")};
  return {advance:button};
 }
@@ -274,7 +275,7 @@ function makeQuestionCard(question) {
   if (opening && !question.promptOnly) {
    if(defaultRecallMode==="headings" && panel.dataset.recallMode==="headings")
     panel.dispatchEvent(new CustomEvent("start-recall-steps",{detail:"headings"}));
-   else displayRecallMode(panel,defaultRecallMode);
+   else displayRecallMode(panel,question.guideFor || question.summarySizes ? "paragraphs" : defaultRecallMode);
   }
   syncQuickPractice();
   if (!opening) {
@@ -466,11 +467,19 @@ function addEmphasisControl(parent){
  label.append(input,"Bold signposts");
  parent.append(label);
 }
-function renderTypesetAnswer(container, question) {
+function renderTypesetAnswer(container, question, size="short") {
  container.classList.add("answer-sheet");
  const kicker=document.createElement("p");kicker.className="sheet-kicker";kicker.textContent="COMPETENCIES  /  "+(domainNames.get(question.domain)||question.domain||"").toUpperCase();
  const heading=document.createElement("h2");heading.className="sheet-title";heading.append(questionIndex(question),question.cardTitle||question.cue);
+ if(question.summarySizes) heading.append(" · "+summaryLabels[size==="short" ? "paragraphs" : size]);
  container.append(kicker,heading);
+ if(size!=="short"){
+  const body=document.createElement("div");
+  body.className="sheet-body";
+  renderAnswer(body,question.blocks[size]);
+  container.append(body);
+  return;
+ }
  if(question.signposts.length){
   const cues=document.createElement("ul");cues.className="sheet-cues";cues.setAttribute("aria-label","Headings");
   for(const mark of question.signposts){
@@ -1033,11 +1042,14 @@ function prepareAnswer(card, question) {
   modes.after(reading);
  }
  const conciseBullying=question.id==="bullying";
- const cardModeOrder=recallModes;
+ const cardModeOrder=question.summarySizes
+   ? new Map([...Object.entries(summaryLabels),...[...recallModes].filter(([mode])=>!summaryLabels[mode])])
+   : recallModes;
  for (const [mode, label] of cardModeOrder) {
   const button = document.createElement("button");
   button.type = "button";
   button.dataset.mode = mode;
+  if(question.summarySizes && summaryLabels[mode])button.dataset.size=mode;
   button.textContent = label;
   button.title = "Open " + label;
   modes.querySelector(".step-modes").append(button);
@@ -1101,7 +1113,17 @@ function prepareAnswer(card, question) {
  panel.querySelector('[data-mode="summary"]').hidden=conciseBullying||!question.documentSummary?.length;
  const long=panel.querySelector(".long-answer");
  const detailed=question.longAnswer.length?question.blocks.long:question.rows.map(([heading,recall])=>heading+": "+recall);
- renderAnswer(long, detailed.length?detailed:question.blocks.short, question.phraseWall || []);
+ if(question.summarySizes){
+  const medium=document.createElement("div");
+  medium.className="medium-answer answer-text";
+  medium.hidden=true;
+  shortAnswer.dataset.sheet="paragraphs";
+  medium.dataset.sheet="medium";
+  long.dataset.sheet="long";
+  renderTypesetAnswer(medium,question,"medium");
+  renderTypesetAnswer(long,question,"long");
+  shortAnswer.before(medium,long);
+ }else renderAnswer(long, detailed.length?detailed:question.blocks.short, question.phraseWall || []);
  if(!detailed.length)long.querySelectorAll("[data-answer-line]").forEach((line,i)=>renderSignpostedLine(line,question,i,[]));
  if(!conciseBullying&&Array.isArray(question.phraseWall)&&question.phraseWall.length){
   const wall=document.createElement("details");
@@ -1196,7 +1218,7 @@ function prepareAnswer(card, question) {
   button.addEventListener("click", () => {
    const openDive=panel.querySelector('.deep-dive-toggle[aria-expanded="true"]');
    if(openDive)openDive.click();
-   if (mode === panel.dataset.recallMode && stepUnits[mode] && !openDive) advanceStep();
+   if (mode === panel.dataset.recallMode && stepUnits[mode] && !button.hasAttribute("data-size") && !openDive) advanceStep();
    else displayRecallMode(panel, mode);
   });
  }
@@ -1235,7 +1257,7 @@ function prepareAnswer(card, question) {
  const practiseStar = (question.starOnly || question.id==="exceptionally-able") && question.star?.length;
  for(const button of modes.querySelectorAll("[data-mode]")) {
   if (practiseStar && button.dataset.mode === "star") continue;
-  if (!mainModes.has(button.dataset.mode)) button.hidden = true;
+  if (!mainModes.has(button.dataset.mode) && !button.hasAttribute("data-size")) button.hidden = true;
  }
  modes.querySelector(".reading-modes").hidden=true;
  if(!question.promptOnly) {
@@ -1246,7 +1268,7 @@ function prepareAnswer(card, question) {
   actions.setAttribute("aria-label","Print and download");
   const print=document.createElement("button");
   print.type="button";print.className="print-answer-link";print.textContent="Print";
-  print.addEventListener("click",()=>printAnswerSheet(shortAnswer));
+  print.addEventListener("click",()=>printAnswerSheet(panel.querySelector("[data-sheet]:not([hidden])") || shortAnswer));
   actions.append(print);
   if(question.printHref){
    const download=document.createElement("a");
@@ -1257,7 +1279,8 @@ function prepareAnswer(card, question) {
   }
   modes.append(actions);
  }
- setupExtraReading(panel,question);
+ if(question.summarySizes)domain.remove();
+ else setupExtraReading(panel,question);
  resources.linkTerms(panel, question);
  if(question.promptOnly)for(const x of panel.querySelectorAll(".mode-group,[data-mode],.audio-row,.deep-dive-toggle"))x.hidden=true;
 }
@@ -1462,20 +1485,26 @@ function displayRecallMode(panel, mode) {
   button.title = "Open " + button.textContent;
  }
  panel.querySelector(".short-answer").hidden = mode !== "paragraphs";
+ const sized=panel.querySelector("[data-sheet]");
+ if(sized){
+  for(const sheet of panel.querySelectorAll("[data-sheet]"))sheet.hidden=sheet.dataset.sheet!==mode;
+  const emphasis=panel.querySelector(".signpost-emphasis");
+  if(emphasis)emphasis.hidden=mode!=="paragraphs" && mode!=="headings";
+ }
  const extras=panel.querySelector(".extra-reading");
  if(extras)extras.hidden=true;
  panel.querySelector(".deep-dive-toggle")?.setAttribute("aria-expanded","false");
  const shortcut=panel.querySelector(".answer-source-shortcut");
  if(shortcut)shortcut.hidden=mode!=="paragraphs";
  const printActions=panel.querySelector(".answer-print-actions");
- if(printActions)printActions.hidden=mode!=="paragraphs";
+ if(printActions)printActions.hidden=mode!=="paragraphs" && !requested?.hasAttribute("data-size");
  const source=panel.querySelector(".policy-source");
  if(source)source.hidden=false;
  const blankCue=panel.querySelector(".blank-cue");
  blankCue.hidden=mode!=="blank";
  if(!blankCue.hidden)blankCue.dispatchEvent(new Event("reset-blank-cue"));
  const steps=panel.querySelector(".step-recall");
- steps.hidden=!stepUnits[mode];
+ steps.hidden=!stepUnits[mode] || !!requested?.hasAttribute("data-size");
  if(!steps.hidden)panel.dispatchEvent(new CustomEvent("start-recall-steps",{detail:mode}));
  syncQuickPractice(panel);
  syncAudioControls();
@@ -1499,12 +1528,12 @@ function paintAudioPosition(state=activePlayback||suspendedPlayback){
  const card=document.getElementById(state.questionId);if(!card)return;
  const panel=card.querySelector(".answer");
  const stepMode=speechStepModes[state.mode];
- if(stepMode&&panel?.dataset.recallMode===stepMode){
+ if(stepMode&&panel?.dataset.recallMode===stepMode && !(stepMode==="medium" && panel.querySelector("[data-sheet]"))){
   const index = ["medium","star"].includes(stepMode) ? state.paragraphIndex : state.readingIndex;
   panel.dispatchEvent(new CustomEvent("recall-speech-position",{detail:{mode:stepMode,index}}));
   return;
  }
- const selector = {dive:"[data-guide-line]",answer:".short-answer [data-answer-line]",long:".long-answer [data-answer-line]",summary:".summary-answer [data-summary-speech]"}[state.mode];
+ const selector = {dive:"[data-guide-line]",answer:".short-answer [data-answer-line]",medium:".medium-answer [data-answer-line]",long:".long-answer [data-answer-line]",summary:".summary-answer [data-summary-speech]"}[state.mode];
  if (selector) card.querySelectorAll(selector)[state.paragraphIndex]?.classList.add("being-read");
 }
 function syncAudioControls() {
@@ -1517,7 +1546,8 @@ function syncAudioControls() {
   const number=p?.kind==="take"?(recordings.get(p.questionId)||[]).findIndex(take=>take.id===p.takeId)+1:0;
   const title=p&&recordingLabel(p.questionId,number);
   const answerMode = document.getElementById(p?.questionId)?.querySelector(".answer")?.dataset.recallMode;
-  const mode=p?.kind==="take"?"":({dive:"In Depth",headings:"Signposts",medium:"Further detail",long:"Long notes",summary:"Summary",star:"STAR/R",answer:answerMode==="sentences"?"Sentences":"Paragraphs"})[p?.mode]||"Answer";
+  const size=questionById.get(p?.questionId)?.summarySizes && summaryLabels[p?.mode==="answer"?"paragraphs":p?.mode];
+  const mode=p?.kind==="take"?"":size||({dive:"In Depth",headings:"Signposts",medium:"Further detail",long:"Long notes",summary:"Summary",star:"STAR/R",answer:answerMode==="sentences"?"Sentences":"Paragraphs"})[p?.mode]||"Answer";
   dock.querySelector("#audio-caption").textContent=p?[title,mode,activePlayback?"Playing":"Paused"].filter(Boolean).join(" · "):"";
  }
  for(const group of document.querySelectorAll('#audio-dock,[data-audio-kind]')){
@@ -1640,7 +1670,7 @@ function listenAnswer(question,mode,playButton,position=0) {
  if(playButton&&pausedAudio?.kind==="speech"&&pausedAudio.questionId===question.id&&pausedAudio.mode===mode){continueListening(playButton.closest(".audio-row"));playButton.focus({preventScroll:true});return;}
  const panel=document.getElementById(question.id)?.querySelector(".answer");
  const view=mode==="answer"?"paragraphs":mode;
- const matchingStep=speechStepModes[mode];
+ const matchingStep=question.summarySizes && mode==="medium" ? null : speechStepModes[mode];
  if(mode!=="dive"&&panel&&panel.dataset.recallMode!==matchingStep&&panel.dataset.recallMode!==view)displayRecallMode(panel,view);
  let text,ranges;
  if(mode==="headings"){
@@ -1648,7 +1678,10 @@ function listenAnswer(question,mode,playButton,position=0) {
   let cursor=0;ranges=parts.map((part,paragraph)=>{const start=cursor;cursor+=part.length+1;return{start,end:cursor-1,paragraph};});
   text=parts.join(" ");
  }else{
-  const parts=mode==="dive"?readGuide(question):mode==="star"?(question.star||[]).map(({heading,recall})=>heading+". "+recall):mode==="medium"?question.mediumAnswer:mode==="long"?(question.longAnswer?.length?question.longAnswer:question.rows.map(([h,r])=>h+": "+r)):mode==="summary"?question.documentSummary?.flatMap(section=>[section.heading,...section.points]):question.answer;
+  const parts=question.summarySizes && mode==="long"
+    ? question.blocks.long.flatMap(block=>blockLines(block).map((text,index)=>
+       index===0 && block.heading ? block.heading.replace(/([^.!?])$/,"$1.")+" "+text : text))
+    : mode==="dive"?readGuide(question):mode==="star"?(question.star||[]).map(({heading,recall})=>heading+". "+recall):mode==="medium"?question.mediumAnswer:mode==="long"?(question.longAnswer?.length?question.longAnswer:question.rows.map(([h,r])=>h+": "+r)):mode==="summary"?question.documentSummary?.flatMap(section=>[section.heading,...section.points]):question.answer;
   ({text,ranges}=sentenceRanges({answer:parts||[]}));
  }
  if(!ranges.length)return;
