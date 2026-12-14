@@ -1,0 +1,52 @@
+{
+  "cue": "Maths reform · 3 Main objections",
+  "cardTitle": "Maths reform · 3 Main objections",
+  "question": "What are the principal objections to the proposed Mathematics specification?",
+  "domain": "Curriculum and Planning",
+  "created_at": "2026-12-14T08:42:00Z",
+  "practice_order": -28,
+  "headingPrompts": true,
+  "answer": [
+    "There are three broad concerns: content, assessment and process. On content, the proposed omission of complex numbers and reductions in proof and other foundational material raise questions about progression, particularly into STEM.",
+    "On assessment, the 40% AAC and the proposed move from two written papers to one may distort teaching priorities and limit sampling of the full curriculum. There are also concerns about authentication, workload and equity.",
+    "On process, professional bodies and subject experts are calling for transparent evidence, independent scrutiny and international benchmarking. I would want a precise comparison of current and proposed learning outcomes before drawing conclusions about individual mathematical errors."
+  ],
+  "headings": [
+    {
+      "heading": "Content",
+      "recall": "Breadth, depth, accuracy, proof and progression."
+    },
+    {
+      "heading": "Assessment",
+      "recall": "Curricular alignment, sampling, authentication and equity."
+    },
+    {
+      "heading": "Process",
+      "recall": "Subject expertise, consultation and independent benchmarking."
+    }
+  ],
+  "longAnswer": [
+    {
+      "heading": "Evidence and nuance",
+      "paragraphs": [
+        "ASTI's 9 December statement identifies narrowing of content, complex numbers and the disproportionate weighting of an investigation concentrated in one strand. On 10 December, RTÉ reported concerns from university STEM departments and mathematicians.",
+        "The NCCA's stated rationale includes easing overcrowding, improving basic skills and allowing greater space for reasoning and application. A sound review must consider that rationale as well as the objections.",
+        "The bonus-points incentive for Higher Level Mathematics is another disputed policy issue; it is separate from the specification and should be evaluated on evidence. Do not claim that it has been abolished."
+      ]
+    }
+  ],
+  "sourceLabel": "ASTI · concerns about draft Mathematics",
+  "sourceHref": "https://www.asti.ie/news-campaigns/latest-news/concerns-over-new-leaving-cert-mathematics-curriculum-must-be/",
+  "phraseWall": [
+    "Curricular breadth",
+    "Depth of treatment",
+    "International benchmarking",
+    "Progression to STEM",
+    "Subject-matter expertise"
+  ],
+  "searchAliases": [
+    "Leaving Certificate Mathematics reform",
+    "Maths reform",
+    "Maths reform · 3 Main objections"
+  ]
+}

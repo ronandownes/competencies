@@ -1,0 +1,51 @@
+{
+  "cue": "Maths reform · 7 Modelling and investigation",
+  "cardTitle": "Maths reform · 7 Modelling and investigation",
+  "question": "How would you incorporate mathematical modelling and investigation into your teaching?",
+  "domain": "Curriculum and Planning",
+  "created_at": "2026-12-14T08:42:00Z",
+  "practice_order": -24,
+  "headingPrompts": true,
+  "answer": [
+    "I want students to move beyond executing a procedure to choosing and justifying an appropriate mathematical method. I introduce a scaffold, then gradually remove it as students develop independence.",
+    "For example, in trigonometry, students may begin with a prompt to use the sine or cosine rule. Later I remove that prompt and give them a problem where they must identify the available information, select a method and justify their choice.",
+    "In a modelling investigation I would have students identify variables, make assumptions, build and test a model, interpret their results and discuss limitations. I would check independent transfer using a fresh problem."
+  ],
+  "headings": [
+    {
+      "heading": "Scaffold",
+      "recall": "Support initial method and understanding."
+    },
+    {
+      "heading": "Fade",
+      "recall": "Remove the rule prompt; require independent selection and justification."
+    },
+    {
+      "heading": "Model and review",
+      "recall": "Variables, assumptions, model, validation, interpretation, limitations."
+    }
+  ],
+  "longAnswer": [
+    {
+      "heading": "Example task",
+      "paragraphs": [
+        "Give students a scale drawing or numerical measurements for two sides and their included angle. Ask them to determine the missing distance and explain why the cosine rule is appropriate. Then change the available information to a side and its opposite angle together with another known angle so that students have to reconsider the method.",
+        "A classroom modelling project could compare two pricing plans using linear functions, find the break-even point, test assumptions and explain limitations. Provide extension through sensitivity analysis and ask each student to explain or solve a changed version independently."
+      ]
+    }
+  ],
+  "sourceLabel": "NCCA · Mathematics redevelopment",
+  "sourceHref": "https://ncca.ie/en/senior-cycle/curriculum-developments/mathematics/",
+  "phraseWall": [
+    "Prompt fading",
+    "Independent method selection",
+    "Mathematical modelling",
+    "Transfer of learning",
+    "Justification"
+  ],
+  "searchAliases": [
+    "Leaving Certificate Mathematics reform",
+    "Maths reform",
+    "Maths reform · 7 Modelling and investigation"
+  ]
+}

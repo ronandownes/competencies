@@ -1,0 +1,57 @@
+{
+  "cue": "Maths reform · 1 Current position",
+  "cardTitle": "Maths reform · 1 Current position",
+  "question": "What is happening with the redevelopment of Leaving Certificate Mathematics?",
+  "domain": "Curriculum and Planning",
+  "created_at": "2026-12-14T08:42:00Z",
+  "practice_order": -30,
+  "headingPrompts": true,
+  "answer": [
+    "Leaving Certificate Mathematics is being redeveloped as part of the wider Senior Cycle programme. It was originally in Tranche 3 for September 2027, but introduction has been deferred until at least September 2028. The proposed model includes a 40% Additional Assessment Component and changes to the written examination.",
+    "The consultation closed on 18 November 2026. Since then, objections from mathematicians, teachers and STEM stakeholders have intensified. ASTI has called for a pause and independent scrutiny, and experts raised concerns before the Oireachtas Education Committee on 10 December.",
+    "The Minister has indicated that no final specification has been agreed. I am following developments closely, but I distinguish draft proposals, confirmed decisions and professional recommendations."
+  ],
+  "headings": [
+    {
+      "heading": "Context",
+      "recall": "Senior Cycle Redevelopment; Tranche 3 deferred to at least September 2028."
+    },
+    {
+      "heading": "Consultation and scrutiny",
+      "recall": "18 November closure; 9 December ASTI; 10 December committee."
+    },
+    {
+      "heading": "Current position",
+      "recall": "No approved final specification; continue teaching current syllabus."
+    }
+  ],
+  "longAnswer": [
+    {
+      "heading": "Timeline and evidence",
+      "paragraphs": [
+        "Open the linked dated timeline below. Learn the sequence: development group, background consultation, draft consultation, deferral, professional opposition, parliamentary scrutiny and NCCA response.",
+        "The NCCA subject page still mentions September 2027 in its introductory text; the published overall schedule explicitly defers Mathematics until at least September 2028. Do not describe this as a formal transfer to Tranche 4 or as cancellation of reform."
+      ]
+    },
+    {
+      "heading": "What is not settled",
+      "paragraphs": [
+        "No revised specification or revised AAC weighting was confirmed in the sources checked on 14 December 2026. A call for a pause is not a ministerial decision to pause. The timeline is dated and should be updated as decisions emerge."
+      ]
+    }
+  ],
+  "sourceLabel": "Study timeline · dated sources and current decision status",
+  "sourceHref": "https://ronandownes.github.io/competencies/maths-reform-timeline.html",
+  "phraseWall": [
+    "Senior Cycle Redevelopment",
+    "Draft specification",
+    "Subject development group",
+    "Professional consultation",
+    "Distinguish confirmed decisions from proposals."
+  ],
+  "searchAliases": [
+    "Leaving Certificate Mathematics reform",
+    "Maths reform",
+    "Maths reform · 1 Current position"
+  ]
+}

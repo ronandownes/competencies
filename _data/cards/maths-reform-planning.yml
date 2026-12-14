@@ -1,0 +1,51 @@
+{
+  "cue": "Maths reform · 6 Department planning",
+  "cardTitle": "Maths reform · 6 Department planning",
+  "question": "How would you prepare your department for curriculum change?",
+  "domain": "Curriculum and Planning",
+  "created_at": "2026-12-14T08:42:00Z",
+  "practice_order": -25,
+  "headingPrompts": true,
+  "answer": [
+    "I would engage collaboratively with the Mathematics department, keep up to date with NCCA, Oide and SEC publications, and distinguish consultation drafts from approved requirements.",
+    "Once the final specification and assessment guidelines are available, I would map learning outcomes against our current subject plan, identify changes in content and progression, and agree sequencing, resources and common assessments. I would identify CPD needs and ensure provision is accessible at all levels.",
+    "I would maintain the current programme for existing cohorts and use student work, assessment data and collegial review to evaluate the new approach."
+  ],
+  "headings": [
+    {
+      "heading": "Stay informed",
+      "recall": "Official NCCA, Oide and SEC documents; subject department."
+    },
+    {
+      "heading": "Map and plan",
+      "recall": "Learning outcomes, content, depth, sequencing and resources."
+    },
+    {
+      "heading": "Review",
+      "recall": "Cohort transition, assessment evidence, inclusion and CPD."
+    }
+  ],
+  "longAnswer": [
+    {
+      "heading": "Planning checklist",
+      "paragraphs": [
+        "Compare current and final specifications; clarify depth of treatment, examination structure and AAC guidance; map dependencies across fifth and sixth year; plan differentiation for Foundation, Ordinary and Higher Level; develop common resources and moderated assessments.",
+        "Do not implement speculative changes for current examination cohorts. Use departmental meetings and professional development to share practice, track student learning and refine the subject plan."
+      ]
+    }
+  ],
+  "sourceLabel": "NCCA · Mathematics redevelopment and development group notes",
+  "sourceHref": "https://ncca.ie/en/senior-cycle/curriculum-developments/mathematics/",
+  "phraseWall": [
+    "Collaborative subject planning",
+    "Curriculum mapping",
+    "Continuity and progression",
+    "Evidence-informed review",
+    "Continuing professional development"
+  ],
+  "searchAliases": [
+    "Leaving Certificate Mathematics reform",
+    "Maths reform",
+    "Maths reform · 6 Department planning"
+  ]
+}

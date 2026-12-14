@@ -1,34 +1,37 @@
 {
-  "cue": "Curriculum reform",
-  "cardTitle": "Curriculum reform",
-  "question": "What is your opinion on the proposed Leaving Certificate Maths curriculum?",
-  "domain": "Assessment and Feedback",
+  "cue": "Maths reform · 2 Professional opinion",
+  "cardTitle": "Maths reform · 2 Professional opinion",
+  "question": "What is your professional opinion of the proposed Leaving Certificate Mathematics specification?",
+  "domain": "Curriculum and Planning",
   "created_at": "2026-12-11T22:17:00Z",
-  "headingPrompts": false,
+  "headingPrompts": true,
   "answer": [
-    {
-      "heading": "Independent mathematical reasoning",
-      "paragraphs": [
-        "I support mathematical investigation. Assessment should reward independent method selection and justification. If I specify the cosine rule, I have already made the critical mathematical decision for the student.",
-        "I would retain both written papers and pilot the investigation. A 40% weighting would require convincing evidence of validity, reliability and equity."
-      ]
-    }
+    "I support evidence-informed curriculum reform, mathematical investigation and problem-solving. However, Mathematics is cumulative. We must protect mathematical breadth, depth, rigour and progression to further study.",
+    "My concern is that the requirement for a 40% Additional Assessment Component may be driving the curriculum rather than the curriculum driving assessment. Assessment must measure independent mathematical reasoning.",
+    "For example, if I tell a student to use the cosine rule, I have already made a critical mathematical decision for them. I would retain both written papers while independently reviewing the content and piloting any alternative assessment. I would need evidence of validity, reliability and equity before supporting that weighting."
   ],
   "headings": [
     {
-      "heading": "Independent reasoning",
-      "recall": "Can students select and justify a method?"
+      "heading": "Principle",
+      "recall": "Support reform; protect breadth, depth, rigour and progression."
     },
     {
-      "heading": "Curricular breadth",
-      "recall": "Retain both written papers during the pilot."
+      "heading": "Assessment",
+      "recall": "Curriculum should drive assessment; assess independent reasoning."
     },
     {
-      "heading": "Assessment validity",
-      "recall": "Specify criteria for fair assessment and authentication in advance."
+      "heading": "Constructive proposal",
+      "recall": "Retain two papers, independent scrutiny and pilot an alternative."
     }
   ],
   "longAnswer": [
+    {
+      "heading": "Professional position",
+      "paragraphs": [
+        "I support the aims of reducing excessive examination pressure, improving problem-solving and developing deeper understanding. The question is whether the specific design achieves those aims without narrowing essential mathematics.",
+        "I would distinguish a mathematically false statement from a disputed choice of content, sequencing or depth. Any claimed mathematical error should be demonstrated precisely and independently reviewed before approval."
+      ]
+    },
     {
       "heading": "How would you evaluate a pilot?",
       "paragraphs": [
@@ -39,6 +42,18 @@
       ]
     }
   ],
-  "sourceLabel": "University of Reading blind trial (PLOS ONE)",
-  "sourceHref": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0305354"
+  "sourceLabel": "ASTI statement · 9 December 2026",
+  "sourceHref": "https://www.asti.ie/news-campaigns/latest-news/concerns-over-new-leaving-cert-mathematics-curriculum-must-be/",
+  "practice_order": -29,
+  "phraseWall": [
+    "Curriculum should determine assessment, not the reverse.",
+    "Mathematical breadth, depth and rigour",
+    "Independent mathematical reasoning",
+    "Validity, reliability and equity"
+  ],
+  "searchAliases": [
+    "Leaving Certificate Mathematics reform",
+    "Maths reform",
+    "Maths reform · 2 Professional opinion"
+  ]
 }

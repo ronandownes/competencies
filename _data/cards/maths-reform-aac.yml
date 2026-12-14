@@ -1,0 +1,51 @@
+{
+  "cue": "Maths reform · 4 The 40% AAC",
+  "cardTitle": "Maths reform · 4 The 40% AAC",
+  "question": "What is your opinion of the proposed 40% Additional Assessment Component in Mathematics?",
+  "domain": "Curriculum and Planning",
+  "created_at": "2026-12-14T08:42:00Z",
+  "practice_order": -27,
+  "headingPrompts": true,
+  "answer": [
+    "I value mathematical investigations and modelling as teaching approaches. My concern is whether the proposed 40% weighting is justified for high-stakes certification. The assessment needs to represent the full mathematical curriculum, not disproportionately reward one type of task.",
+    "I would examine validity, reliability, authenticity, manageability and equity, including differences in access to technology and external assistance.",
+    "I would retain both written papers while piloting a subject-appropriate alternative, with explicit success criteria and independent evaluation before deciding on a weighting."
+  ],
+  "headings": [
+    {
+      "heading": "Value",
+      "recall": "Investigation and modelling have educational value."
+    },
+    {
+      "heading": "Validity",
+      "recall": "Does the grade represent independent mathematical competence across the curriculum?"
+    },
+    {
+      "heading": "Pilot",
+      "recall": "Retain two papers; compare alternative assessment designs using evidence."
+    }
+  ],
+  "longAnswer": [
+    {
+      "heading": "Key distinctions",
+      "paragraphs": [
+        "Validity: does the assessment measure the intended mathematics? Reliability: would comparable performance receive comparable marks? Authenticity: is it the student's own work? Equity: can students demonstrate learning without unequal external advantage? Manageability: can schools deliver it fairly with available time and resources.",
+        "An AAC is an additional externally assessed certification component, not simply teacher-awarded classroom marks. Its format and weighting in the draft are not final. Consider a supervised investigation or oral defence as possible design alternatives, not announced policy."
+      ]
+    }
+  ],
+  "sourceLabel": "ASTI submission · assessment concerns",
+  "sourceHref": "https://www.asti.ie/news-campaigns/latest-news/concerns-over-new-leaving-cert-mathematics-curriculum-must-be/",
+  "phraseWall": [
+    "Assessment validity",
+    "Reliability",
+    "Authenticity",
+    "Equity",
+    "Manageability"
+  ],
+  "searchAliases": [
+    "Leaving Certificate Mathematics reform",
+    "Maths reform",
+    "Maths reform · 4 The 40% AAC"
+  ]
+}

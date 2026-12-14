@@ -1,0 +1,51 @@
+{
+  "cue": "Maths reform · 5 AI and assessment",
+  "cardTitle": "Maths reform · 5 AI and assessment",
+  "question": "How does generative AI affect the proposed assessment arrangements?",
+  "domain": "Curriculum and Planning",
+  "created_at": "2026-12-14T08:42:00Z",
+  "practice_order": -26,
+  "headingPrompts": true,
+  "answer": [
+    "Generative AI can support learning, but it can also produce convincing mathematical explanations, code and reports. The quality of a finished report is not sufficient evidence that the student independently understands the mathematics.",
+    "I would distinguish permitted learning support from unauthorised assistance in certification, and teach students to verify mathematical outputs. For high-stakes assessment I would favour evidence from supervised work and, where permitted, a short oral explanation or unseen follow-up.",
+    "I would not rely on AI detection scores to establish misconduct. Any model must be piloted and evaluated for authentication, false accusations, fairness and workload."
+  ],
+  "headings": [
+    {
+      "heading": "Learning versus certification",
+      "recall": "AI can support learning but must not substitute for independent competence."
+    },
+    {
+      "heading": "Evidence",
+      "recall": "Supervised work, unseen transfer task, oral explanation where authorised."
+    },
+    {
+      "heading": "Fairness",
+      "recall": "No detector-only accusations; evaluate safeguards."
+    }
+  ],
+  "longAnswer": [
+    {
+      "heading": "Research and limitations",
+      "paragraphs": [
+        "A University of Reading blind trial reported that 94% of AI-written submissions went undetected in five undergraduate psychology modules. That is evidence about the limitations of detection in that particular study, not a Leaving Certificate detection rate.",
+        "An oral explanation can show reasoning: Why did you choose that method? What assumptions did you make? How would your solution change if this value changed? Such classroom questioning supports learning; any formal certification must follow SEC rules."
+      ]
+    }
+  ],
+  "sourceLabel": "PLOS ONE · University of Reading blind trial",
+  "sourceHref": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0305354",
+  "phraseWall": [
+    "Assessment integrity",
+    "Independent performance",
+    "Authentication",
+    "Viva voce",
+    "Human oversight"
+  ],
+  "searchAliases": [
+    "Leaving Certificate Mathematics reform",
+    "Maths reform",
+    "Maths reform · 5 AI and assessment"
+  ]
+}

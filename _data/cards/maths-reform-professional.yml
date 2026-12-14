@@ -1,0 +1,50 @@
+{
+  "cue": "Maths reform · 8 Professional responsibility",
+  "cardTitle": "Maths reform · 8 Professional responsibility",
+  "question": "How would you respond professionally if a specification were introduced with which you disagreed?",
+  "domain": "Curriculum and Planning",
+  "created_at": "2026-12-14T08:42:00Z",
+  "practice_order": -23,
+  "headingPrompts": true,
+  "answer": [
+    "I have a professional responsibility to deliver the approved curriculum effectively and to prepare students for the agreed assessment arrangements. My students should never be disadvantaged by my personal disagreement with policy.",
+    "I would engage constructively through my subject department, professional associations and legitimate consultation channels. I would raise specific evidence-based concerns and propose alternatives, rather than criticising individuals.",
+    "Once a decision is made, I would adapt my planning, engage in CPD, collaborate with colleagues and evaluate student learning. I can support educational improvement while maintaining independent professional judgement."
+  ],
+  "headings": [
+    {
+      "heading": "Duty",
+      "recall": "Deliver approved curriculum; protect students' interests."
+    },
+    {
+      "heading": "Professional voice",
+      "recall": "Evidence-based concerns through appropriate channels."
+    },
+    {
+      "heading": "Adapt",
+      "recall": "Collaborative planning, CPD and evaluation."
+    }
+  ],
+  "longAnswer": [
+    {
+      "heading": "Interview stance",
+      "paragraphs": [
+        "Acknowledge the aims of reform and distinguish policy disagreement from refusal to implement an approved curriculum. Frame objections around standards, progression, fairness and independent student performance.",
+        "The 2026 draft is not final. At interview, avoid implying that a pause, withdrawal or revised AAC has already been approved. Keep concerns specific and professional."
+      ]
+    }
+  ],
+  "sourceLabel": "NCCA · official subject development information",
+  "sourceHref": "https://ncca.ie/en/senior-cycle/curriculum-developments/mathematics/",
+  "phraseWall": [
+    "Professional responsibility",
+    "Constructive engagement",
+    "Evidence-based professional judgement",
+    "Student learning and welfare"
+  ],
+  "searchAliases": [
+    "Leaving Certificate Mathematics reform",
+    "Maths reform",
+    "Maths reform · 8 Professional responsibility"
+  ]
+}
