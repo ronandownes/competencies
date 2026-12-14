@@ -1,0 +1,26 @@
+{
+  "cue": "School Avoidance",
+  "question": "How would you support a student who is finding it difficult to come to school?",
+  "domain": "Inclusion and Student Support",
+  "created_at": "2026-12-14",
+  "headingPrompts": true,
+  "answer": [
+    "I’d speak to the student privately and ask, ‘When you think about coming in tomorrow, what part of the day feels hardest?’ I’d listen without assuming I knew the reason.",
+    "I’d share any patterns I’d noticed with the year head and work with the student, family and student support team on an agreed plan. If the worry was falling behind in Maths, I’d agree one manageable starting task and make sure they knew how I’d welcome them back.",
+    "I’d check in privately afterwards, ask what helped and review attendance and participation with the team."
+  ],
+  "headings": [
+    {
+      "heading": "Listen",
+      "recall": "I’d speak to the student privately and ask, ‘When you think about coming in tomorrow, what part of the day feels hardest?’ I’d listen without assuming I knew the reason."
+    },
+    {
+      "heading": "Agree a first step",
+      "recall": "I’d share any patterns I’d noticed with the year head and work with the student, family and student support team on an agreed plan. If the worry was falling behind in Maths, I’d agree one manageable starting task and make sure they knew how I’d welcome them back."
+    },
+    {
+      "heading": "Review together",
+      "recall": "I’d check in privately afterwards, ask what helped and review attendance and participation with the team."
+    }
+  ]
+}
