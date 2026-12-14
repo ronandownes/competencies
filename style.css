@@ -545,9 +545,29 @@ dialog.cue-notes{width:min(36rem,94vw);max-height:90dvh;overflow:auto;overscroll
 .inspection-documents small{display:block;margin-top:.12rem;color:#486172;font-size:.8rem;font-weight:450}
 .inspection-documents>div>div{display:flex;flex-wrap:wrap;gap:.55rem 1.1rem}
 .inspection-documents a{text-decoration:underline #ffdb21 3px;text-decoration-skip-ink:none}
-.inspection-reports>div{grid-template-columns:8rem minmax(14rem, 34%) 1fr;font-size:.87rem}
+.school-reading{scroll-margin-top:calc(var(--lookup-offset,0px) + .5rem)}
+.school-reading .inspection-head{margin-bottom:.55rem}
+.school-reading input{min-width:0;width:min(100%,17rem);font:inherit;font-size:.94rem;color:var(--ink);padding:.45rem .65rem;background:var(--paper);border:1px solid #becfd8;border-radius:7px}
+.report-filters,.report-caption{display:flex;align-items:center;gap:.32rem;flex-wrap:wrap}
+#inspection-reading .report-filters a{display:inline-flex;align-items:center;gap:.38rem;padding:.45rem .62rem;text-decoration:none}
+#inspection-reading .report-filters a[aria-current]{background:var(--blue);color:white;border-color:var(--blue)}
+.report-filters span{font-size:.77rem;font-variant-numeric:tabular-nums;opacity:.86}
+.report-caption{justify-content:space-between;margin:.86rem 0 .4rem;font-size:.94rem;font-weight:650}
+.report-caption a{font-weight:450}
+.report-note{font-size:.87rem;line-height:1.55;color:#455c69;margin:0 0 .65rem}
+.report-note:empty{display:none}
+.inspection-reports>div{grid-template-columns:minmax(8rem,18%) minmax(14rem,32%) 1fr;font-size:.87rem;overflow-wrap:anywhere}
+.shannon-reports>div{grid-template-columns:4rem minmax(14rem,32%) 1fr}
+.report-links{display:grid;justify-items:start;gap:.32rem;line-height:1.48}
+#inspection-reading .report-links a+a{font-size:.8rem}
 .inspection-reports span{color:#455c69}
 @media(max-width:720px){
+ .school-reading input{width:100%;font-size:1rem}
+ .report-links a{padding:.1rem 0}
+ .inspection-reports>div{padding:.8rem 0}
+ .inspection-reports.shannon-reports>div{grid-template-columns:3rem 1fr}
+ .shannon-reports span{grid-column:1/-1}
+ .school-reading{scroll-margin-top:.5rem}
  .inspection-documents>div,.inspection-reports>div{grid-template-columns:1fr;gap:.35rem}
  .inspection-documents small{display:inline-block;margin-left:.5rem}
  .inspection-documents a{padding:.2rem 0}

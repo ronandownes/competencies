@@ -533,6 +533,14 @@ function arrangeCards() {
       backToDomain.title = "Return to the " + label + " questions";
       backToDomain.addEventListener("click", () => showDomain(domain));
       heading.append(backToDomain);
+      if (domainSlug(domain) === "inspection") {
+        const reports = document.createElement("a");
+        reports.className = "ty-jump";
+        reports.href = "#/inspection/reports/caimins";
+        reports.textContent = "School reports";
+        reports.onclick = () => { if (location.hash === reports.hash) inspectionReading.openReports("caimins"); };
+        heading.append(reports);
+      }
       if (["planning", "assessment"].includes(domainSlug(domain))) {
         const cbas = document.createElement("a");
         cbas.className = "ty-jump";
@@ -654,6 +662,10 @@ function openLinkedQuestion() {
     readingRoute = false;
   }
   updateLocationTrail();
+  if (section === "inspection" && id === "reports" && !entry) {
+    history.replaceState(history.state, "", hash);
+    inspectionReading.openReports(path[2]);
+  }
   if (section === "planning" && ["ty", "cbas"].includes(id) && !entry) {
     history.replaceState(history.state, "", hash);
     if (id === "ty") focusTY();
