@@ -24,7 +24,7 @@ function questionIndex(q) {
   return num;
 }
 const schoolSet = [
-  "tell-us-about-yourself","teaching-evolution","why-st-caimins","living-school-ethos","teaching-philosophy","school-community","recent-science-maths","abstract-maths","planning-learning","planning-science","scientific-literacy","scientific-literacy-star","physics-investigation","active-learning","lab-safety",
+  "tell-us-about-yourself","teaching-evolution","why-st-caimins","living-school-ethos","teaching-philosophy","school-community","recent-science-maths","abstract-maths","planning-learning","planning-science","atom-model-star","scientific-literacy","scientific-literacy-star","physics-investigation","active-learning","lab-safety",
   "differentiation","aen","sen-policy","continuum","support-for-all","school-support-for-some","school-support-plus","complex-needs","adhd-support","adhd","working-in-a-special-class","formative","formative-star","feedback","reassessment","parent-teacher-meeting",
   "assessment-recognise-maths-potential","sse-numeracy","sse-reading","digital-tools","digital-tools-star","digital-responsibilities",
   "relate","relate-star","names-star","entry-routine","challenging","code-values","code-expectations","code-homework","code-recognition","code-disruption",
@@ -34,7 +34,9 @@ const relatedQuestions = {
   "pedagogy":["abstract-maths","visualiser-teaching"],
   "abstract-maths":["planning-learning","planning-science","scaffolding","visualiser-teaching"],
   "planning-learning":["abstract-maths","primary-to-post-primary-maths","planning-science"],
-  "planning-science":["abstract-maths","scientific-literacy-star","scientific-literacy","planning-learning"],
+  "planning-science":["scientific-literacy-star","atom-model-star","atom-model-study","scientific-literacy","planning-learning","abstract-maths"],
+  "atom-model-star":["atom-model-study","formative","scientific-literacy-star"],
+  "atom-model-study":["planning-science","atom-model-star","scientific-literacy-star"],
   "scientific-literacy":["scientific-literacy-star","planning-science"],
   "scientific-literacy-star":["planning-science","physics-investigation"],
   "etbi-ethos":["living-school-ethos","teaching-philosophy","relate"],

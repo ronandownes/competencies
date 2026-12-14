@@ -6,10 +6,10 @@
   "created_at": "2026-12-14",
   "headingPrompts": true,
   "answer": [
-    "I work back from what I want students to explain. If ice melts and a reaction produces a gas, does either change destroy any matter? I want every student to make a prediction and give me a reason.",
-    "I’d start with something they can see. We weigh a sealed bag of ice and weigh it again when the ice has melted. I ask them to draw what they think has happened to the water molecules.",
-    "Then I give pairs four hydrogen counters and two oxygen counters. Can they turn two hydrogen molecules and one oxygen molecule into two water molecules using exactly the same six counters? Now they can explain the difference. Melting keeps the molecules intact. A reaction rearranges the atoms.",
-    "Finally, I show them a fizzy drink losing mass on a balance after opening. “Where is the missing mass?” If someone says the gas weighs nothing, I ask them to draw a boundary around everything we’d need to weigh. Then they try a fresh example on their own."
+    "I start with the Junior Cycle learning outcome and work back. In CW2 the important words for me are “develop and use models”. By the end, I want students to use their own drawing to explain where every atom went.",
+    "I’d ask everyone to make a prediction. “Will the reading on the balance change when this sealed bag of ice melts?” We weigh it and students sketch the water molecules before and after.",
+    "Then I give pairs four hydrogen counters and two oxygen counters. Can they turn two hydrogen molecules and one oxygen molecule into two water molecules using the same six counters? Melting keeps each water molecule intact. The reaction rearranges the atoms.",
+    "I’d show the model in Inside the atom, then hide it. “If three molecules became two, did we lose any mass?” I’d ask each student to convince me with a drawing. If they’re counting molecules, I ask them to count the hydrogen and oxygen atoms separately, revise their drawing and try a fresh example."
   ],
   "headings": [
     {
@@ -39,23 +39,42 @@
     "chemical building blocks",
     "mass and buoyancy",
     "physics fair test",
-    "science lesson planning"
+    "science lesson planning",
+    "CW1",
+    "CW3",
+    "Inside the atom",
+    "balloon",
+    "upthrust",
+    "lesson planning science"
   ],
   "deepDiveTitle": "Lesson plan",
   "lessonPlan": [
     {
       "heading": "A 35-minute lesson · Where did the mass go?"
     },
-    "Success means I can draw a before-and-after model, account for each kind of atom and explain what the balance measured. I prepare a small amount of crushed ice in a dry sealed bag, an earlier reading for comparison, a balance, labelled counters and two images of an open fizzy drink on a balance.",
+    "CW2 is my starting point. I use CW3 for atomic structure and CW1 to investigate conservation of mass. Success means I can draw a before-and-after model, account for each kind of atom and explain what the balance measured. I prepare a small amount of crushed ice in a dry sealed bag, an earlier reading for comparison, a balance, labelled counters and two images of an open fizzy drink on a balance.",
     "0–5 min. Take a private prediction for melting and for a reaction in a closed system. Invite two reasons. Keep the predictions for the end.",
     "5–12 min. Weigh the bag and let the ice melt. Keep the outside dry. Draw water molecules in ice and liquid water. Let students point, draw or explain aloud. Ask what the balance can tell us and what we infer from the model.",
-    "12–22 min. Use counters only for the reaction. Compare H₂ + H₂ + O₂ with H₂O + H₂O. Show the particle model in the app, then hide it and ask partners to reconstruct it. Count the atoms of each element before writing 2H₂ + O₂ → 2H₂O.",
+    "12–22 min. Use counters only for the reaction. Compare H₂ + H₂ + O₂ with H₂O + H₂O. In Inside the atom, select Matter and then Reaction. Ask students to sketch the product before selecting Show after. Hide the model and ask partners to reconstruct it. Count the atoms of each element before writing 2H₂ + O₂ → 2H₂O.",
     "22–28 min. Reweigh the bag when the ice has melted. Compare the readings within the resolution of the balance. Contrast this with carbon dioxide leaving an open drink. Gas escaping from the drink can be a physical change. Bubbles alone do not establish that a reaction took place.",
     "28–35 min. Return to the predictions. Ask each student to explain why the mass of an iron sample can increase as it rusts. Look for oxygen entering from the air and a boundary that includes the oxygen. If they say new mass appeared, have them add the oxygen to their first drawing and try the explanation again.",
     {
       "heading": "What if a sealed balloon seems lighter?"
     },
     "Draw the boundary around the container and everything inside it. If the balloon expands, the whole apparatus displaces more air. The larger upthrust can reduce the balance reading even when no matter has escaped. Use a constant external volume for a clean comparison. The melting bag is a classroom approximation, so compare only within the precision of the balance.",
-    "For a follow-up, use diagrams of a gas-producing reaction. In an open vessel, gas leaving takes mass with it. In a closed system, count the gas as well. In both cases ask the class to point to every atom."
-  ]
+    "For a follow-up, use diagrams of a gas-producing reaction. In an open vessel, gas leaving takes mass with it. In a closed system, count the gas as well. In both cases ask the class to point to every atom.",
+    {
+      "heading": "A physics lesson from the same starting point"
+    },
+    "For a fair test I work back from NS3. Can each student explain why a proposed comparison is fair? I would put a lighter bob on a longer string and a heavier bob on a shorter string, then let the class challenge the set-up. In Science Fair Test · STAR I take that question through to the independent check.",
+    {
+      "heading": "An assessment question for the next lesson"
+    },
+    "A student says, “The balance went down, so we lost gas.” I ask them to separate the observation from the explanation. In Inside the atom, choose Matter and then Buoyancy. The expanded balloon displaces an extra half litre of air. At about 1.2 grams per litre, the increased upthrust can account for a fall of about 0.6 grams in the reading. What other evidence would we need to establish a leak?"
+  ],
+  "sourceLabel": "NCCA · Chemical world · p. 18",
+  "sourceHref": "https://www.curriculumonline.ie/getmedia/f668d804-6283-4d4a-84ab-c71e5b37d198/Specification-for-Junior-Cycle-Science.pdf#page=18",
+  "resourceLabel": "Open Inside the atom",
+  "resourceHref": "https://ronandownes.github.io/science-book-pretext/external/atom.html",
+  "showSourcesInPractice": true
 }

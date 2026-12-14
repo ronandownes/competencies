@@ -638,7 +638,8 @@ function factorTiles() {
 
 function guideLines(question) {
  const base=deepDives?.questions?.[question.guideFor || question.exampleFor || question.id];
- const entries=question.lessonPlan ? [...question.lessonPlan,...(base||[])] : base;
+ const plan=question.lessonPlan || (question.guideFor && cardData[question.guideFor]?.lessonPlan);
+ const entries=plan ? [...plan,...(base||[])] : base;
  if(!entries?.length)return [];
  const sections=entries.flatMap(part=>part.example ? deepDives.examples[part.example]||[] : [part]);
  const lead=question.answer[question.guideParagraph ?? 0];

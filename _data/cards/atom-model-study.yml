@@ -1,0 +1,26 @@
+{
+  "cue": "Inside the Atom · In Depth",
+  "cardTitle": "Inside the Atom · In Depth",
+  "question": "How would you move from a model of one atom to an explanation of conservation of mass?",
+  "domain": "Curriculum and Planning",
+  "created_at": "2026-12-14",
+  "headingPrompts": true,
+  "answer": [
+    "I ask students to count the atoms of each element before and after a reaction. Then they have to explain why the number of molecules can change while the total mass stays the same."
+  ],
+  "sourceLabel": "NCCA · Chemical world · p. 18",
+  "sourceHref": "https://www.curriculumonline.ie/getmedia/f668d804-6283-4d4a-84ab-c71e5b37d198/Specification-for-Junior-Cycle-Science.pdf#page=18",
+  "resourceLabel": "Open Inside the atom",
+  "resourceHref": "https://ronandownes.github.io/science-book-pretext/external/atom.html",
+  "showSourcesInPractice": true,
+  "kind": "Independent study",
+  "guideFor": "planning-science",
+  "searchAliases": [
+    "CW1",
+    "CW2",
+    "CW3",
+    "closed system",
+    "buoyancy",
+    "conservation of mass"
+  ]
+}

@@ -14,14 +14,14 @@
     {
       "heading": "Task",
       "paragraphs": [
-        "I want them to measure the period, the time for one complete oscillation, and to change one variable at a time."
+        "I’d work back from NS3, planning and conducting an investigation. I want them to explain what makes their comparison fair, measure the period of one complete oscillation and change one variable at a time."
       ]
     },
     {
       "heading": "Action",
       "paragraphs": [
-        "I’d show them two pendulums. One is longer and heavier. “If the times differ, which change caused it?” I let the students fix my test. They compare bobs of the same size and shape but different mass, keeping the length to the centre of the bob and the small release angle constant.",
-        "They release without pushing, time ten oscillations and divide by ten. They repeat the test and compare the spread of their readings. Then they test length separately using the same bob."
+        "I’d show them two pendulums. One is longer and heavier. “If the times differ, which change caused it?” I let the students fix my test. They compare bobs of the same size and shape but different mass, keeping the length from the pivot to the centre of the bob and the small release angle constant.",
+        "They release without pushing, time ten oscillations and divide by ten. They repeat the test and compare the spread of their readings. Then they plan a separate test of length using the same bob."
       ]
     },
     {
@@ -48,10 +48,14 @@
     {
       "heading": "A 35-minute physics lesson · Does a heavier bob swing faster?"
     },
+    "NS2 gives us the testable question. NS3 is the focus for planning a fair investigation. We use PW1–3 to choose equipment, measure time and look for a relationship. NS4 comes in as students justify their conclusion from repeated measurements.",
     "0–5 min. Collect a prediction and a reason. Agree that one complete oscillation ends at the starting point moving in the same direction. Define the period in seconds.",
     "5–10 min. Show the unfair comparison. Ask each pair to name what they will change, what they will measure and what they will keep the same. Measure length from pivot to centre of the bob.",
-    "10–23 min. With a secure stand, clear swing path and small release angle, pairs time ten oscillations three times for each mass. Swap timer and counter. Calculate each period and compare the means and spread.",
+    "10–23 min. With a secure stand, clear swing path and small release angle, pairs time ten oscillations three times for each mass. Swap timer and counter. Give each pair a sketch of a full oscillation and a table with units. Ask each student to explain one control. Calculate each period and compare the means and spread.",
     "23–30 min. Two sets of periods in seconds might be 1.41, 1.43, 1.42 and 1.42, 1.41, 1.43. Ask what that evidence permits them to say. If they claim mass never matters, ask what they can say about the two masses they actually tested.",
     "30–35 min. Each student plans how to test length. Check that they keep the same bob and angle and describe repeated measurements. Use their plans for the next practical."
-  ]
+  ],
+  "resourceLabel": "Open the pendulum investigation",
+  "resourceHref": "https://ronandownes.github.io/science-book-pretext/pw-pendulum-fair-test.html",
+  "showSourcesInPractice": true
 }

@@ -1,0 +1,51 @@
+{
+  "cue": "Inside the Atom · STAR",
+  "cardTitle": "Inside the Atom · STAR",
+  "question": "How would you use an interactive model to find out what students understand about atoms?",
+  "domain": "Curriculum and Planning",
+  "created_at": "2026-12-14",
+  "headingPrompts": true,
+  "answer": [
+    {
+      "heading": "Situation",
+      "paragraphs": [
+        "Suppose I ask a first year to draw oxygen. They draw eight protons and eight electrons. I ask, “If I take away one electron, have I changed the element?” That’s where I find out what the drawing means to them."
+      ]
+    },
+    {
+      "heading": "Task",
+      "paragraphs": [
+        "I want each student to distinguish what identifies an element from what makes an atom neutral. Then I want them to use the model to explain a change."
+      ]
+    },
+    {
+      "heading": "Action",
+      "paragraphs": [
+        "Everyone predicts first. In Inside the atom we compare hydrogen and helium. I stop before lithium. “Where will the third electron go?” In pairs they build oxygen-16, with one student directing and the other checking. Then they swap.",
+        "If a student changes the proton count to fix a charge, I ask, “Which element have you made now?” I give them time to correct it and explain their decision."
+      ]
+    },
+    {
+      "heading": "Result I would look for",
+      "paragraphs": [
+        "I close the app and give them a new example. “An atom has six protons and gains an electron. Is it still carbon?” I’m listening for “Yes, it still has six protons. It now has one more electron than proton, so its charge is minus one.”"
+      ]
+    }
+  ],
+  "sourceLabel": "NCCA · Chemical world · p. 18",
+  "sourceHref": "https://www.curriculumonline.ie/getmedia/f668d804-6283-4d4a-84ab-c71e5b37d198/Specification-for-Junior-Cycle-Science.pdf#page=18",
+  "resourceLabel": "Open Inside the atom",
+  "resourceHref": "https://ronandownes.github.io/science-book-pretext/external/atom.html",
+  "showSourcesInPractice": true,
+  "kind": "STAR · Proposed Junior Cycle lesson",
+  "exampleFor": "planning-science",
+  "searchAliases": [
+    "atom app",
+    "oxygen",
+    "protons",
+    "CW3",
+    "assessment for learning",
+    "formative assessment",
+    "ICT in science"
+  ]
+}
