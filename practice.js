@@ -1104,7 +1104,7 @@ function prepareAnswer(card, question) {
    const passage=doc?.passages?.[i];
    if(!passage?.shortcut) continue;
    const source=document.createElement("a");
-   source.href=doc.url.split("#")[0]+"#page="+passage.page;
+   source.href=doc.url.split("#")[0]+"#page="+(passage.originalPage ?? passage.page);
    source.target="_blank";source.rel="noopener";
    source.textContent=passage.shortcut;
    source.title=doc.issuer+" · "+doc.title+" · "+passage.label;
