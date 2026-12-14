@@ -636,6 +636,65 @@ function factorTiles() {
  return figure;
 }
 
+// The second floor plan turns the figure through 180° and changes the dimensions.
+// Derive the labels and both solutions from the same four lengths.
+function cat4FloorPlan(){
+ const figure=document.createElement("figure");
+ figure.className="score-model";
+ figure.innerHTML=`<figcaption></figcaption>
+ <svg role="img" viewBox="0 0 440 320"></svg>
+ <div class="view-switch" role="group" aria-label="Explore the floor plan">
+  <button type="button">Question</button>
+  <button type="button">Complete the rectangle</button>
+  <button type="button">Subtract</button>
+  <button type="button">Split</button>
+  <button type="button">New plan</button>
+ </div>
+ <output aria-live="polite"></output>`;
+ const svg=figure.querySelector("svg"),caption=figure.querySelector("figcaption"),answer=figure.querySelector("output");
+ const buttons=[...figure.querySelectorAll("button")];
+ let fresh=false;
+ function draw(step){
+  const [width,height,top,side]=fresh?[10,7,6,4]:[8,6,5,4];
+  const dx=width-top,dy=height-side,area=width*height-dx*dy;
+  const unit=320/width,w=width*unit,h=height*unit,a=top*unit,b=dy*unit;
+  const sign=fresh?-1:1;
+  const x=n=>220+sign*(n-w/2),y=n=>160+sign*(n-h/2);
+  const label=(u,v,t,c="#193e50")=>`<text x="${x(u)}" y="${y(v)}" text-anchor="middle" dominant-baseline="central" fill="${c}" font-size="21" font-weight="600">${t}</text>`;
+  const showCorner=step===1||step===2;
+  const split=step===3;
+  const known=step===2||split;
+  let shape=`<path d="M0 0H${a}V${b}H${w}V${h}H0Z" fill="#d2eee8" stroke="#154d53" stroke-width="3"/>`;
+  if(showCorner)shape+=`<path d="M${a} 0H${w}V${b}" fill="none" stroke="#985219" stroke-width="3" stroke-dasharray="7 5"/>`;
+  if(step===2)shape+=`<rect x="${a+2}" y="2" width="${w-a-4}" height="${b-4}" fill="#fce4b5"/>`;
+  if(split)shape+=`<path d="M${a} ${b}V${h}" stroke="#154d53" stroke-width="3" stroke-dasharray="7 5"/>`;
+  let labels=label(w/2,h+22,width+" m")+label(-30,h/2,height+" m")+label(a/2,-21,top+" m")+label(w+30,(h+b)/2,side+" m");
+  if(step)labels+=label((a+w)/2,showCorner?-21:b-21,known?dx+" m":"? m","#90420e");
+  if(showCorner)labels+=label(w+30,b/2,known?dy+" m":"? m","#90420e");
+  if(step===2)labels+=label((a+w)/2,b/2,dx*dy+" m²","#743b09");
+  if(split)labels+=label(a/2,h/2,top*height+" m²")+label((a+w)/2,(b+h)/2,dx*side+" m²");
+  svg.innerHTML=`<g transform="translate(${x(0)} ${y(0)}) scale(${sign})">${shape}</g>${labels}`;
+  caption.textContent=(fresh?"New plan":"Floor plan")+" · How many square metres of carpet do you need?";
+  const description=fresh
+   ? "L-shaped floor with the bottom left corner missing. Top 10 m, right 7 m, bottom 6 m, left 4 m."
+   : "L-shaped floor with the top right corner missing. Bottom 8 m, left 6 m, top 5 m, right 4 m.";
+  const prompts=[
+   fresh?"Try this one independently. Which lengths do you need?":"A student says 48 m². Ask them to trace the rectangle they measured.",
+   `Which length goes with ${top} m to make ${width} m? Which goes with ${side} m to make ${height} m?`,
+   `Missing lengths are ${width} − ${top} = ${dx} m and ${height} − ${side} = ${dy} m. Floor area = ${width} × ${height} − ${dx} × ${dy} = ${area} m².`,
+   `Add both areas. ${top} × ${height} + ${dx} × ${side} = ${area} m². How do you know they cover the floor exactly once?`
+  ];
+  svg.setAttribute("aria-label",description+" "+prompts[step]);
+  answer.textContent=prompts[step];
+  buttons.slice(0,4).forEach((button,i)=>button.setAttribute("aria-pressed",String(i===step)));
+  buttons[4].textContent=fresh?"Original plan":"New plan";
+ }
+ buttons.slice(0,4).forEach((button,i)=>{button.onclick=()=>draw(i);});
+ buttons[4].onclick=()=>{fresh=!fresh;draw(0);};
+ draw(0);
+ return figure;
+}
+
 function guideLines(question) {
  const base=deepDives?.questions?.[question.guideFor || question.exampleFor || question.id];
  const plan=question.lessonPlan || (question.guideFor && cardData[question.guideFor]?.lessonPlan);
@@ -961,6 +1020,7 @@ function addGuide(extras,question,dive) {
   }
   guide.append(node);
   if(line.graph==="factor-tiles")guide.append(factorTiles());
+  else if(line.graph==="cat4-plan")guide.append(cat4FloorPlan());
   else if(line.graph==="standard-score")guide.append(scoreModel(100));
   else if(line.graph==="number-sense")guide.append(numberSenseLine());
   else if(line.graph==="intervals")guide.append(intervalScale());
@@ -990,7 +1050,7 @@ function addGuide(extras,question,dive) {
    source.rel="noopener";
    guide.append(source);
   }
-  if(line.lead && ["assessment-confidence","assessment-cat4-percentile","cat4"].includes(question.id))guide.append(scoreModel());
+  if(line.lead && ["assessment-confidence","assessment-cat4-percentile"].includes(question.id))guide.append(scoreModel());
  }
  const back=document.createElement("button");
  back.type="button";back.className="dive-back";back.textContent=question.report ? "Open the interview answer" : "Back to answer";

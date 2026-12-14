@@ -145,7 +145,7 @@ sse-reading: ["six months", "average gain of 6.39 months", "who completed both a
 assessment-confidence: ["bell curve", "standard deviation", "confidence band", "lower and upper bounds", "reasons in class"]
 self-assessment: ["independently", "success criteria", "the slope", "their own correction", "a fresh question"]
 assessment-diagnostic-choice: ["ability test", "attainment test", "diagnostic assessment", "what to teach next"]
-cat4: ["four CAT4 reasoning scores", "Standard Age Score", "quantitative and spatial", "classroom tasks"]
+cat4: ["classwork and assessment results", "strong quantitative reasoning", "spatial ability", "Is all of it floor?", "Where are the other three?", "justify their method", "a table and a graph"]
 assessment-cat4-iq: ["intelligence quotient", "same age", "one-to-one", "Wechsler Intelligence Scale for Children", "seven scaled scores", "Full Scale IQ", "100", "start with the student", "psychologist’s recommendations", "thinking time", "checklist", "sketch", "prepared grid", "untimed task", "fresh problem"]
 assessment-iq-star: ["strong visual reasoning", "slower processing speed", "middle term", "reduce copying", "two-by-two grid", "Where can you see the 5x?", "2x and 3x", "justify the 7x", "without a prompt"]
 assessment-iq-study: ["seven scaled scores", "IQ of 100", "95% confidence interval"]

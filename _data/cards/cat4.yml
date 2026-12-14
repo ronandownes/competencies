@@ -6,57 +6,93 @@
   "created_at": "2026-12-12",
   "headingPrompts": true,
   "answer": [
-    "I interpret the four CAT4 reasoning scores alongside attainment, classroom observation and student work. The Standard Age Score indicates performance relative to pupils of the same age in the reference group.",
-    "A difference between quantitative and spatial scores suggests a question. Does the student reason equally well with numbers, geometric nets and scientific diagrams?",
-    "I test this through classroom tasks. A score alone cannot determine placement or define potential."
+    "I use CAT4 alongside classwork and assessment results to identify strengths and decide where a student may need support.",
+    "Take a student with strong quantitative reasoning and a much lower score for spatial ability. I’d give them an L-shaped floor plan.",
+    "If they multiply eight by six and get forty-eight square metres, I’d ask, “Show me the rectangle you’ve measured. Is all of it floor?”",
+    "If they’ve included the missing corner, I’d draw on their number sense. “The full width is eight metres. This part is five. Where are the other three?”",
+    "I’d ask them to mark both missing lengths and explain which area to subtract. Then I’d change the dimensions and orientation and see if they can justify their method independently.",
+    "In Science, I’d compare how they interpret the same results in a table and a graph."
   ],
   "headings": [
     {
+      "heading": "Evidence",
+      "recall": "Compare the four scores with attainment, classwork and the student’s account."
+    },
+    {
       "heading": "Reasoning profile",
-      "recall": "Consider verbal, non-verbal, quantitative and spatial reasoning."
+      "recall": "Strong numerical reasoning and a lower spatial score suggest a question to investigate."
     },
     {
-      "heading": "Triangulation",
-      "recall": "Compare the profile with attainment, observation and classwork."
+      "heading": "Find the difficulty",
+      "recall": "Ask the student to trace the area counted by eight times six."
     },
     {
-      "heading": "Professional judgement",
-      "recall": "Test a specific hypothesis through a subject task."
+      "heading": "Use the strength",
+      "recall": "Ask where the other three metres belong. Let the student mark the plan."
+    },
+    {
+      "heading": "Check independence",
+      "recall": "Change the orientation and dimensions. Ask for the method and the reason it works."
+    },
+    {
+      "heading": "Science",
+      "recall": "Can they explain the same observation from both a results table and a graph?"
     }
   ],
   "documentSummary": [
     {
       "heading": "Verbal reasoning",
       "points": [
-        "Reasoning with words: classify ideas and identify relationships. In Maths, compare performance on a word problem and a version with less language. Consider English proficiency and access before interpreting a low score."
-      ]
-    },
-    {
-      "heading": "Non-verbal reasoning",
-      "points": [
-        "Reasoning with patterns and relationships in figures. In Maths or Science, ask the student to describe the rule connecting a sequence of diagrams."
+        "How are the words related? Can the student explain the relationship between radius and diameter in words and then show it on a circle? Consider familiarity with the language of instruction."
       ]
     },
     {
       "heading": "Quantitative reasoning",
       "points": [
-        "Reasoning with numerical relationships, for example number analogies and number series. Check how students explain a numerical pattern or compare ratios; don’t infer mastery of syllabus topics from the score."
+        "What relationship connects the numbers? The student may spot a doubling rule quickly. Check separately whether they can use that relationship in the topic being taught."
+      ]
+    },
+    {
+      "heading": "Non-verbal reasoning",
+      "points": [
+        "What rule connects the figures? A student may see that each new diagram contains one extra pair of dots before they can put the rule into words."
       ]
     },
     {
       "heading": "Spatial ability",
       "points": [
-        "Visualising and mentally manipulating shapes, for example figure analysis and recognition. Check in geometry, nets or interpreting a diagram alongside actual classroom performance."
+        "Can they picture a change or recognise a shape within a larger design? Ask them to predict which faces will meet when they fold a net, then let them test it."
       ]
     },
     {
-      "heading": "Reading the scores",
+      "heading": "Reading the report",
       "points": [
-        "SAS is age-standardised, with 100 as the reference mean. The four scores are not percentages; interpret differences cautiously and check against recent work."
+        "In the Irish sample, the Standard Age Score has a mean of 100 among students of the same age. Check the confidence bands and questions attempted. A score of 103 can be much lower than 124 in the same profile and still be close to the age-group mean."
       ]
     }
   ],
   "sourceLabel": "GL Assessment · What is in each CAT4 battery?",
   "sourceHref": "https://support.gl-assessment.co.uk/knowledge-base/assessments/cat4-support/general-information/what-is-in-each-battery",
-  "studyHref": "https://support.gl-assessment.co.uk/knowledge-base/assessments/cat4-support/after-the-test/quick-data-guide"
+  "studyHref": "https://support.gl-assessment.co.uk/knowledge-base/assessments/cat4-support/after-the-test/quick-data-guide",
+  "deepDiveTitle": "Classroom scenarios",
+  "guideParagraph": 1,
+  "searchAliases": [
+    "CAT 4",
+    "Cognitive Abilities Test",
+    "CAT4 profiles",
+    "CAT4 scenarios",
+    "high quantitative low spatial",
+    "spatial layout of a question",
+    "spatial layouts of questions",
+    "spatial reasoning",
+    "L-shaped floor plan",
+    "compound area",
+    "spatial ability"
+  ],
+  "glossary": {
+    "CAT4": "Cognitive Abilities Test, Fourth Edition. It samples verbal, quantitative and non-verbal reasoning and spatial ability. Compare each result with the student’s work and what they tell you.",
+    "quantitative reasoning": "Recognising and using relationships between numbers. A student might quickly see that the missing part of 8 is 3 when one part is 5.",
+    "spatial ability": "Being able to picture a shape, recognise it within a more complex figure or imagine how it would look after a change, such as a fold or turn.",
+    "spatial layout": "Where the information sits and how the student has to connect it. Which side does 5 m label? Which scale gives the temperature? Which cell is at the intersection of this row and column? This is a classroom description, not a CAT4 score."
+  }
 }
