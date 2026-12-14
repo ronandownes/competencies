@@ -294,6 +294,13 @@ function renderQuestionMenu(domain, cards) {
     }
   }
   aside.replaceChildren(heading,select,list);
+  if(domain?.slug==="autism"){
+    const link=document.createElement("a");
+    link.className="autism-wall";
+    link.href="./autism-phrase-wall/";
+    link.textContent="Autism Phrase Wall";
+    select.after(link);
+  }
   if(domain?.slug==="ethos"){
     const link=document.createElement("a");
     link.className="ethos-reading";

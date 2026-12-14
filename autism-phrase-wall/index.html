@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>Autism Phrase Wall · Competencies</title>
+  <link rel="icon" href="../well-connected-mark.svg">
+  <link rel="stylesheet" href="wall.css">
+  <script defer src="highlights.js"></script>
+  <script defer src="wall.js"></script>
+</head>
+<body>
+  <header>
+    <div class="top">
+      <a class="brand" aria-label="Competencies home" href="../"><img src="../well-connected-mark.svg" width="27" height="27" alt="">Competencies</a>
+      <a class="return" href="../#/autism/autism-general">Autism questions</a>
+      <button type="button" class="screen" hidden>Full screen</button>
+    </div>
+  </header>
+  <div class="layout">
+    <aside>
+      <nav id="topics" aria-label="Phrase collections"></nav>
+      <label class="compact">Collection
+        <select id="collection" aria-label="Choose a collection or topic"></select>
+      </label>
+    </aside>
+    <main>
+      <div class="intro">
+        <h1>Autism Phrase Wall</h1>
+        <a class="source" href="../reading/Autism-Highlighted-V2.pdf" target="_blank" rel="noopener">Autism Good Practice Guidance for Schools (PDF)</a>
+      </div>
+      <div class="tools">
+        <input id="search" type="search" autocomplete="off" placeholder="Search all highlights or enter a page…" aria-label="Search all highlights or enter a page number">
+        <label class="full"><input type="checkbox" id="long">Full passages</label>
+        <button id="play" class="primary" type="button" aria-haspopup="dialog">Read as slides</button>
+      </div>
+      <div class="status">
+        <span id="matches" role="status"></span>
+        <button type="button" id="clear" hidden>Clear search</button>
+      </div>
+      <div id="wall"></div>
+      <footer>
+        <p>Department of Education, <cite>Autism Good Practice Guidance for Schools</cite> (2022).</p>
+        <p>The guide has 321 yellow highlights on 180 pages. Two highlights on page 140 form one sentence. Grey text completes a passage where a highlight ends or begins mid-sentence.</p>
+        <a href="#top">Back to top ↑</a>
+      </footer>
+    </main>
+  </div>
+  <dialog id="reader" aria-labelledby="topic">
+    <div class="reader-head">
+      <h2 id="topic"></h2>
+      <button type="button" class="screen" hidden>Full screen</button>
+      <button type="button" id="close" autofocus>Close</button>
+    </div>
+    <div class="stage">
+      <figure aria-live="polite" aria-atomic="true">
+        <blockquote id="quote"></blockquote>
+        <figcaption><a id="page" target="_blank" rel="noopener"></a></figcaption>
+      </figure>
+    </div>
+    <div class="steps">
+      <button type="button" id="prev" aria-label="Previous passage">←</button>
+      <span id="position"></span>
+      <button class="primary" type="button" id="next" aria-label="Next passage">→</button>
+    </div>
+  </dialog>
+  <noscript>Enable JavaScript to read the wall or open the highlighted PDF above.</noscript>
+</body>
+</html>

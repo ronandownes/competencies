@@ -279,7 +279,8 @@ body.plain-signposts .guide-anchor strong{font-weight:inherit}
 .question-files .key-reading{max-width:76ch;background:var(--paper);border-left:3px solid #12675b;padding:.7rem 1rem;margin:0 0 .75rem;font-size:1rem;line-height:1.55}
 .question-files .key-reading a{font-size:.9rem;margin-bottom:.3rem;text-underline-offset:3px}
 .question-files .key-reading mark{background:#fff3af}
-#topics a.ethos-reading{display:block;width:fit-content;margin:.35rem 0;padding:.4rem .55rem;background:#fff3af;color:#183a50;font-weight:650;text-underline-offset:3px}
+#topics a.ethos-reading,#topics a.autism-wall{display:block;width:fit-content;margin:.35rem 0;padding:.4rem .55rem;background:#fff3af;color:#183a50;font-weight:650;text-underline-offset:3px}
+#topics a.autism-wall:after{content:" →"}
 #topics a.ethos-reading:after{content:" ↓"}
 .domain-study{overflow-wrap:anywhere}
 .domain-study .cover-grid span.publisher-cover{display:grid;place-items:center;overflow:hidden;padding:.25rem;font-size:.81rem;font-weight:650;text-align:center;background:white}
