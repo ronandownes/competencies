@@ -18,14 +18,14 @@ glossary:
 answer:
   - "My duty of care extends to student data. I limit access to those who need it, use school-approved systems and contact parents through the school phone."
   - "I return scripts privately. To address a common misconception, I construct a fresh example for the class."
-  - "I report any suspected breach immediately to the principal under school procedures and assist with containment. The data controller assesses risk and notification obligations."
+  - "I report any suspected breach immediately to the principal or designated data protection contact and assist with containment. I prepare a signed and dated factual incident report for secure filing, recording what happened, when, who was affected and the action taken. The school, as data controller, notifies the Data Protection Commission without undue delay and, where feasible, within 72 hours of awareness unless the breach is unlikely to pose a risk to individuals. Where there is a high risk, affected individuals are informed without undue delay, subject to statutory exceptions. I understand that qualifying protected disclosures have separate statutory protections."
 headings:
   - heading: "Follow the policy"
     recall: "Ring parents from the school phone, not my personal mobile."
   - heading: "Protect the information"
     recall: "Hand back scripts privately; use a fresh example on the board."
   - heading: "Report to the Principal"
-    recall: "Report a suspected breach straight away and help contain it."
+    recall: "Report immediately, contain, prepare a signed and dated factual report, and understand the 72-hour notification requirement."
 recallPrompt: How would you protect a pupil’s information when marking, projecting and sending feedback?
 longAnswer:
   - heading: "Digital resources"
