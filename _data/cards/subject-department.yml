@@ -1,0 +1,34 @@
+{
+  "cue": "Subject Department",
+  "cardTitle": "Subject Department",
+  "question": "How do you build good working relationships with colleagues in your subject department?",
+  "domain": "Community and Wider School Contribution",
+  "created_at": "2026-12-14",
+  "headingPrompts": true,
+  "answer": [
+    "When I join a department, I listen first. I look at the subject plan, ask what’s working well and find out what we’ve agreed about teaching, assessment and homework. If I take on a job, I follow it through.",
+    "One thing I can bring to a Maths department is how I use assessment. After a second-year test, I gave each student a short retest on the questions they’d found most difficult, with the numbers changed. I’d bring an anonymised example to the team and ask, ‘Would this help your group? What would you change?’",
+    "If we disagree, I’d take a piece of student work and ask what it tells us. We could try a change in one class, bring the work back to the next meeting and decide together whether to keep it. I’m as interested in what I can learn from a colleague as in what I can contribute."
+  ],
+  "headings": [
+    {
+      "heading": "listen first",
+      "recall": "Learn the agreements and follow through."
+    },
+    {
+      "heading": "a short retest",
+      "recall": "Offer a specific resource and invite colleagues to improve it."
+    },
+    {
+      "heading": "decide together",
+      "recall": "Use evidence from student work to resolve a difference."
+    }
+  ],
+  "searchAliases": [
+    "teamwork",
+    "collegiality",
+    "subject planning",
+    "department meetings",
+    "working with colleagues"
+  ]
+}
