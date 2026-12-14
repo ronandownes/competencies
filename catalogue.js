@@ -404,6 +404,16 @@ function showStudyMaterial(domain, entry){
   };
   book.onchange();
   study.append(bar,grid,picker);
+  if (topic === "teaching") {
+    const source = document.querySelector('#subjects-panel a[href*="/JC-L1-Programme-Statement-"]');
+    if (source) {
+      const link = source.cloneNode(false);
+      link.textContent = "Junior Cycle Level 1 Learning Programmes (L1LP) · Programme Statement (PDF) ↗";
+      link.target = "_blank";
+      link.rel = "noopener";
+      study.append(link);
+    }
+  }
 }
 function updateLocationTrail() {
   const trail = document.getElementById("location-trail");
