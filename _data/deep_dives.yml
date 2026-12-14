@@ -268,6 +268,10 @@ questions:
   - A spring is 12 cm long and stretches to 15 cm under a load of 1.5 N. The extension is 0.03 m. Ask students to predict the length under 3 N if the spring remains in the proportional range. The extension doubles to 6 cm, so the length is 18 cm.
   - heading: What does the sign mean?
   - The slope of applied force against extension is 50 N/m here. At equilibrium the restoring force of the spring acts in the opposite direction. That explains the minus sign in the specification’s restoring force equation.
+  - heading: "What would you say if the graph missed the origin?"
+  - "Inspect the axes first. Is the horizontal variable total length or extension? Check the zero reading, whether the hanger was included and the uncertainty in a reading. Forcing a best-fit line through zero can conceal a systematic error."
+  - heading: "How do I turn a lesson into a genuine STAR answer?"
+  - "Recall the actual prediction or drawing that made you stop. Say what you wanted the student to understand, what you changed and what the student could subsequently explain unaided. Give the observed evidence. Keep the example conditional if you are describing a proposed lesson."
   scientific-literacy:
   - heading: Start with a claim a student could challenge
   - Imagine an advert for a cup that “keeps drinks hot for longer”. Ask students to underline the words that need more information. Longer than what? How hot is hot? A class that can turn a slogan into a question has already begun to read scientifically.
@@ -277,6 +281,8 @@ questions:
   - heading: What would change in Physics?
   - Give older students a predicted cooling curve alongside measured temperatures. Where is the fit poorest? What assumption about the surroundings might need checking? Ask them to propose one further measurement.
   - In both classes, finish with a different claim and fresh data. Listen for a conclusion with a figure, a unit and a limit on what can fairly be claimed. That is a clear way to show the connection between scientific literacy and numeracy.
+  - heading: "What does timing ten swings achieve?"
+  - "Starting and stopping a watch adds uncertainty. Timing ten complete oscillations and dividing by ten reduces the effect of this timing uncertainty on the period. Repeat the measurement to examine the spread. Check that the release angle stays small and that length is measured from the pivot to the centre of the bob."
   active-learning:
   - heading: Who is making the decisions?
   - A class can look very busy timing a pendulum. Ask what every student is thinking about while one person holds the stopwatch. Your lesson becomes much easier to describe once you settle on the idea that a student may have to revise a prediction.
@@ -1630,3 +1636,53 @@ questions:
   - "You have taught here on short cover. Keep that experience distinct from what you would do on return. Agree common language for estimation and graphing, check the learning with a fresh task and share an anonymised example with colleagues."
   - heading: Where do the school’s values enter the answer?
   - "Suppose a student in a group notices an important error but finds writing slow. Give them time to explain the observation and a genuine role in testing it. That is a concrete way to show care, fairness and intellectual challenge in the same lesson."
+  maths-reform-resignations:
+  - heading: "Can you put the events in order?"
+  - "The group first met on 30 September 2024. The NCCA records Mellon’s resignation at meeting 15 on 7 January 2026. Ní Shúilleabháin dates her departure to June in her own account. The consultation ran from 20 August to 18 November. On 10 December Mellon and Ní Shúilleabháin addressed the Oireachtas committee and Kirwan resigned."
+  - heading: "Does that establish what went wrong?"
+  - "The witnesses questioned how objections were heard and recorded. The NCCA says the group works within an agreed brief and government policy. Ask what changed in response to a specific mathematical objection and who checked the revision."
+  - heading: "How many subject specialists were there?"
+  - "Three academic resignations are documented. The published membership also includes teacher representatives. Neither a job title nor a nominating body tells us every member’s subject expertise. The two dated counts cannot establish the original membership or a resignation percentage."
+  maths-reform-probability:
+  - heading: "Which symbol is at issue?"
+  - "The Higher and Ordinary Level draft, section 1.4, prints P(A | B) ≠ P(B | A). The words allow equality. A single counterexample disproves a universal inequality."
+  - heading: "Can you make the probabilities different?"
+  - "Keep A = {2, 4, 6}. Change B to {5, 6}. Among the two outcomes in B only 6 is even, so P(A | B) = 1/2. Among the three even outcomes only 6 exceeds four, so P(B | A) = 1/3."
+  - heading: "When exactly are they equal?"
+  - "Provided both conditioning events have positive probability, the two ratios have the same numerator, P(A ∩ B). They agree if and only if the intersection has probability zero or the two events have the same probability. Independence is unnecessary."
+  maths-reform-geometric:
+  - heading: "Where did the condition enter?"
+  - "Write Sₙ = a + ar + … + arⁿ⁻¹ and subtract rSₙ. The identity (1 − r)Sₙ = a(1 − rⁿ) holds even at r = 1. At that value it says 0 = 0, so it cannot determine the sum."
+  - heading: "What would you write instead?"
+  - "For a positive integer n, use Sₙ = a(1 − rⁿ)/(1 − r) when r ≠ 1. When r = 1, all n terms equal a and Sₙ = na. The restriction |r| < 1 belongs to the usual infinite series with nonzero first term."
+  - heading: "How would you assess reasoning?"
+  - "Ask a student to find the first line of the derivation that would be invalid for a constant sequence. Naming the division and handling the special case give evidence of mathematical judgement."
+  physics-motion:
+  - heading: "What data would you use?"
+  - "Take position and time readings for a trolley and compare them with a second set of published or recorded measurements. An approximately straight displacement–time graph suggests nearly constant velocity. Check the scatter before claiming exact agreement."
+  - heading: "How does a graph become a derivation?"
+  - "For constant acceleration the velocity–time graph is a straight line. Its gradient gives a = (v − u)/t. The signed area under it gives displacement, so s = ut + ½at². Ask what the rectangle and triangle represent and when that construction would fail."
+  - heading: "How would you check understanding?"
+  - "Give two lines on a velocity–time graph, one above the axis and one below, both horizontal. Ask how two objects with opposite velocities can share the same acceleration. The units of the gradient are metres per second squared."
+  physics-waves:
+  - heading: "Where is the limit of the model?"
+  - "The rope models a transverse wave. For a longitudinal sound wave in air the particles oscillate parallel to the direction of propagation. Students can mark compressions and rarefactions on a diagram."
+  - heading: "Can you bring in your Maths?"
+  - "For a periodic wave with frequency 5 Hz and wavelength 0.8 m the wave speed is 4 m/s. Ask whether this is the speed of the ribbon. A student who distinguishes propagation from local oscillation can explain why it is not."
+  physics-induction:
+  - heading: "What would you keep constant?"
+  - "Use the same magnet and coil, orientation and path. Compare peak voltages for different speeds. A voltage sensor can record a short pulse that a slow display may miss."
+  - heading: "What does the sign tell you?"
+  - "Faraday’s law relates the induced emf to the rate of change of flux linkage. Lenz’s law gives the direction. If the circuit is closed, the induced current produces a field opposing the change in flux. An induced emf can exist in an open circuit."
+  physics-half-life:
+  - heading: "What exactly does the model assume?"
+  - "Each remaining coin has the same independent chance of removal each round. Real decays occur continuously. The tosses represent observations separated by one half-life, with no way to identify the next nucleus to decay."
+  - heading: "What can you predict?"
+  - "Start with 160 coins. The expected number left after three rounds is 20. Sixteen remaining would be a reason to compare results across groups and consider random variation. It would not by itself refute the model."
+  - heading: "How would you extend the learning?"
+  - "Contrast the number of undecayed nuclei with activity, the rate of decay measured in becquerels. Ask why both quantities halve in expectation over the same interval for a single radionuclide."
+  physics-assessment:
+  - heading: "How does this differ from the Maths proposal?"
+  - "The Physics specification applies to students entering Fifth Year from September 2025. The Physics component involves research and experimental work. The Mathematics consultation draft proposes two controlled tasks in a single day. Similar percentages can hide very different assessments."
+  - heading: "How would you prepare without directing the assessed work?"
+  - "During normal lessons model how to record units, choose a range, repeat observations, justify exclusions and acknowledge sources. On a fresh task ask the student to explain one decision and its effect on the conclusion. Follow the SEC instructions for the assessed investigation."

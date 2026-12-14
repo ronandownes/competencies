@@ -7,9 +7,9 @@
   "practice_order": -28,
   "headingPrompts": true,
   "answer": [
-    "There are three broad concerns: content, assessment and process. On content, the proposed omission of complex numbers and reductions in proof and other foundational material raise questions about progression, particularly into STEM.",
-    "On assessment, the 40% AAC and the proposed move from two written papers to one may distort teaching priorities and limit sampling of the full curriculum. There are also concerns about authentication, workload and equity.",
-    "On process, professional bodies and subject experts are calling for transparent evidence, independent scrutiny and international benchmarking. I would want a precise comparison of current and proposed learning outcomes before drawing conclusions about individual mathematical errors."
+    "On content, I’d ask what students lose if complex numbers go. Multiplying by i gives a quarter turn on an Argand diagram. That’s a powerful connection between algebra and geometry.",
+    "On assessment, the draft gives 30% of the entire result to investigating with data. I want to see how the rest of the assessment would test reasoning across the full course, including proof.",
+    "On process, I’d ask how the mathematical advice was evaluated. I can show you a specific problem with the probability notation. I’d like the revised document checked independently and the reasons for the changes published."
   ],
   "headings": [
     {
@@ -31,7 +31,8 @@
       "paragraphs": [
         "ASTI's 9 December statement identifies narrowing of content, complex numbers and the disproportionate weighting of an investigation concentrated in one strand. On 10 December, RTÉ reported concerns from university STEM departments and mathematicians.",
         "The NCCA's stated rationale includes easing overcrowding, improving basic skills and allowing greater space for reasoning and application. A sound review must consider that rationale as well as the objections.",
-        "The bonus-points incentive for Higher Level Mathematics is another disputed policy issue; it is separate from the specification and should be evaluated on evidence. Do not claim that it has been abolished."
+        "The bonus-points incentive for Higher Level Mathematics is another disputed policy issue; it is separate from the specification and should be evaluated on evidence. Do not claim that it has been abolished.",
+        "In section 5 of its consultation report the Irish Mathematical Society questions the depth expected in proof. Ask students to investigate the sum of consecutive odd numbers. Checking ten examples supports a conjecture. Showing how the next L-shaped border turns an n by n square into an (n + 1) by (n + 1) square explains the pattern in general."
       ]
     }
   ],

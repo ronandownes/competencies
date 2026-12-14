@@ -1,0 +1,14 @@
+{
+  "cue": "Modelling half-life",
+  "question": "How would you use probability to explain half-life in Physics?",
+  "domain": "Curriculum and Planning",
+  "created_at": "2026-12-14",
+  "headingPrompts": true,
+  "answer": [
+    "I’d ask, “If I know the half-life, can I predict which nucleus will decay next?” That gets us talking about what a model can predict.",
+    "Each group starts with a large collection of coins. They toss the coins, remove the heads and record how many remain after each round. We pool the results and plot the number remaining against the round number.",
+    "One round represents one half-life. We expect about half of the remaining coins to survive each round. I’d ask why the percentage surviving can fluctuate more when only a few coins remain and where the analogy breaks down."
+  ],
+  "sourceLabel": "LC Physics · 4.4 Radioactivity and half-life",
+  "sourceHref": "https://curriculumonline.ie/getmedia/aec702a9-4818-45f1-917e-497c3a9a2466/SC-PHYSICS-Spec-EN.pdf"
+}

@@ -1,0 +1,14 @@
+{
+  "cue": "What travels in a wave?",
+  "question": "How would you help students distinguish a travelling wave from the motion of the medium?",
+  "domain": "Curriculum and Planning",
+  "created_at": "2026-12-14",
+  "headingPrompts": true,
+  "answer": [
+    "I’d tie a coloured ribbon to a stretched rope. Before sending a single transverse pulse along it, I’d ask, “Where will the ribbon be when the pulse reaches the other end?”",
+    "We’d track the ribbon and the crest separately. The ribbon moves up and down about its equilibrium position. The disturbance travels along the rope, transferring energy.",
+    "I’d ask them to draw two arrows, one for the motion of the ribbon and one for the direction of propagation. Then I’d ask what changes for a sound wave in air."
+  ],
+  "sourceLabel": "LC Physics · 2.2 Travelling waves",
+  "sourceHref": "https://curriculumonline.ie/getmedia/aec702a9-4818-45f1-917e-497c3a9a2466/SC-PHYSICS-Spec-EN.pdf"
+}

@@ -1021,6 +1021,16 @@ function openLinkedQuestion() {
     history.replaceState(history.state,"","#/inclusion/"+entry.question.id);
   }
   if (section === "rehearsal") {
+    // Share a whole topic using the same ordered cards as the question menu.
+    const group=interviewMap.find(d=>d.slug===id);
+    const set=group?.topics.find(t=>topicSlug(t.title)===path[2]);
+    if (set) {
+      readingRoute=true;
+      try { selectView("domains",group.key,set.title); }
+      finally { readingRoute=false; }
+      startRehearsal({domain:group.key,topic:set.title,showQuestion:true});
+      return;
+    }
     readingRoute=true;
     try { selectView("domains", id === "caimins" ? "Applications" : questionById.get(id)?.domain || interviewMap[0].key); }
     finally { readingRoute=false; }

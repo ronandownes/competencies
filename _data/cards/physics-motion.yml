@@ -1,0 +1,14 @@
+{
+  "cue": "Motion and forces",
+  "question": "How would you move from describing motion to explaining what causes it?",
+  "domain": "Curriculum and Planning",
+  "created_at": "2026-12-14",
+  "headingPrompts": true,
+  "answer": [
+    "I’d ask, “Can a trolley be moving when the resultant force on it is zero?” I’d get a prediction from everyone before we look at a graph.",
+    "In kinematics we describe the motion. If displacement increases by two metres every second at a steady rate, the gradient gives a velocity of two metres per second. The velocity–time graph is horizontal. The acceleration is zero.",
+    "In dynamics we ask what explains it. For constant mass, zero acceleration means zero resultant force. There can still be several forces acting. I’d ask each student to draw them and explain what would change if the trolley slowed down."
+  ],
+  "sourceLabel": "LC Physics · 1.1 and 1.2 Kinematics and dynamics",
+  "sourceHref": "https://curriculumonline.ie/getmedia/aec702a9-4818-45f1-917e-497c3a9a2466/SC-PHYSICS-Spec-EN.pdf"
+}

@@ -135,16 +135,27 @@
         "title": "Science and Physics",
         "cards": [
           "scientific-literacy",
-          "physics-investigation"
+          "scientific-literacy-star",
+          "physics-investigation",
+          "physics-investigation-star",
+          "physics-investigation-study",
+          "physics-motion",
+          "physics-waves",
+          "physics-induction",
+          "physics-half-life",
+          "physics-assessment"
         ]
       },
       {
         "title": "Mathematics Redevelopment",
         "cards": [
           "maths-reform-current",
+          "maths-reform-resignations",
           "maths-reform-decision",
           "curriculum-reform",
           "maths-reform-objections",
+          "maths-reform-probability",
+          "maths-reform-geometric",
           "maths-reform-aac",
           "maths-reform-ai",
           "maths-reform-modelling",

@@ -1,0 +1,22 @@
+{
+  "cue": "Three resignations",
+  "question": "Who resigned from the Mathematics Development Group, how large was it and why does that matter?",
+  "domain": "Curriculum and Planning",
+  "created_at": "2026-12-14",
+  "headingPrompts": true,
+  "answer": [
+    "Professor Pauline Mellon of UCD resigned in January 2026. Dr Aoibhinn Ní Shúilleabháin of DCU says she resigned in June. Dr Padraig Kirwan of SETU resigned on 10 December.",
+    "In October, the Minister reported 16 members before the departure she referred to. The NCCA’s published list on 14 December had 15, including the chair. Those are two separate counts.",
+    "What concerns me is how the group dealt with objections about the mathematics. I’d ask to see one disputed outcome, the advice the group received and the reason for the final wording. Teachers need to know exactly what students are expected to understand."
+  ],
+  "sourceLabel": "Resignation dates, group membership and sources",
+  "sourceHref": "https://ronandownes.github.io/competencies/maths-reform-timeline.html#membership",
+  "searchAliases": [
+    "NCCA",
+    "subject specialists",
+    "Mellon",
+    "Kirwan",
+    "Ní Shúilleabháin",
+    "group size"
+  ]
+}

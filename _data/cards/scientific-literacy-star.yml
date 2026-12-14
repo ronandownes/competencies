@@ -1,0 +1,37 @@
+{
+  "cue": "Fair test · STAR",
+  "question": "How would you help a Junior Cycle Science class turn a prediction into a fair test?",
+  "domain": "Curriculum and Planning",
+  "created_at": "2026-12-14",
+  "headingPrompts": true,
+  "answer": [
+    {
+      "heading": "Situation",
+      "paragraphs": [
+        "Suppose one student says a heavier pendulum swings faster. Another says it depends on the length. I’d ask them what they mean by faster."
+      ]
+    },
+    {
+      "heading": "Task",
+      "paragraphs": [
+        "I want them to measure the period, the time for one complete oscillation, and to change one variable at a time."
+      ]
+    },
+    {
+      "heading": "Action",
+      "paragraphs": [
+        "I’d ask pairs to compare two bobs of the same size but different mass. Keep the length to the centre of the bob and the small release angle constant. Time ten oscillations, divide by ten and repeat. Then change the length with the same bob."
+      ]
+    },
+    {
+      "heading": "Result I would look for",
+      "paragraphs": [
+        "I’d listen for a conclusion they can defend. “We couldn’t detect a difference when we changed the mass. With the longer pendulum the period increased.” I’d ask which readings support that and how certain they are."
+      ]
+    }
+  ],
+  "kind": "STAR · Proposed Junior Cycle lesson",
+  "exampleFor": "scientific-literacy",
+  "sourceLabel": "Junior Cycle Science · Nature of Science",
+  "sourceHref": "https://curriculumonline.ie/getmedia/f668d804-6283-4d4a-84ab-c71e5b37d198/Specification-for-Junior-Cycle-Science.pdf#page=16"
+}

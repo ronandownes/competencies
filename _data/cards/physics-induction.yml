@@ -1,0 +1,14 @@
+{
+  "cue": "Electromagnetic induction",
+  "question": "How would you teach a difficult idea such as electromagnetic induction?",
+  "domain": "Curriculum and Planning",
+  "created_at": "2026-12-14",
+  "headingPrompts": true,
+  "answer": [
+    "I’d show a coil connected to a sensitive centre-zero voltmeter and a bar magnet. I’d ask for three predictions. What will we see as I move the magnet in, hold it still and pull it out?",
+    "The voltmeter deflects, returns to zero and deflects the other way. The magnetic field is still there while the magnet is stationary. What has stopped changing is the magnetic flux through the coil.",
+    "I’d repeat the same movement more quickly. Students can then relate the size of the induced voltage to the rate of change of flux linkage. I’d ask them to explain why rotating a coil can generate an alternating voltage."
+  ],
+  "sourceLabel": "LC Physics · 3.6 Electromagnetic induction",
+  "sourceHref": "https://curriculumonline.ie/getmedia/aec702a9-4818-45f1-917e-497c3a9a2466/SC-PHYSICS-Spec-EN.pdf"
+}

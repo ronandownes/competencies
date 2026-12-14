@@ -7,8 +7,8 @@
   "practice_order": -26,
   "headingPrompts": true,
   "answer": [
-    "Generative AI can support learning, but it can also produce convincing mathematical explanations, code and reports. The quality of a finished report is not sufficient evidence that the student independently understands the mathematics.",
-    "I would distinguish permitted learning support from unauthorised assistance in certification, and teach students to verify mathematical outputs. For high-stakes assessment I would favour evidence from supervised work and, where permitted, a short oral explanation or unseen follow-up.",
+    "I’d start with the actual proposal. In Maths the two tasks would be completed under controlled conditions. AI could support learning while students prepare, so I’d teach them to question a plausible answer and test it against an example.",
+    "In class, I’d use supervised work and a short oral explanation. If a student says that reversing a conditional probability always changes it, I’d ask them to test that on a fair die. For certification, I’d follow the SEC instructions.",
     "I would not rely on AI detection scores to establish misconduct. Any model must be piloted and evaluated for authentication, false accusations, fairness and workload."
   ],
   "headings": [

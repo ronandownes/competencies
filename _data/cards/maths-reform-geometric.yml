@@ -1,0 +1,20 @@
+{
+  "cue": "Geometric sum",
+  "question": "Can you give another example and distinguish a missing condition from a curriculum disagreement?",
+  "domain": "Curriculum and Planning",
+  "created_at": "2026-12-14",
+  "headingPrompts": true,
+  "answer": [
+    "On printed page 21 I’d add a condition to the formula for a finite geometric sum. We divide by one minus the common ratio, so that formula requires the ratio to differ from one.",
+    "Take five terms, each equal to three. Their sum is fifteen. The printed fraction gives zero over zero. The sum exists. It’s the division that fails.",
+    "That correction is straightforward. How much proof to require at Higher Level is a separate curriculum decision. I’d want students to derive the formula and explain when the division is legitimate."
+  ],
+  "sourceLabel": "NCCA consultation draft · printed p. 21, PDF p. 25",
+  "sourceHref": "https://ncca.ie/media/vdzd5rvk/draft-specification-for-lc-mathematics-hl_ol-for-consultation.pdf#page=25",
+  "searchAliases": [
+    "common ratio",
+    "geometric series",
+    "missing condition",
+    "proof"
+  ]
+}

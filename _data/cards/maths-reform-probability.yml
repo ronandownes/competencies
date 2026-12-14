@@ -1,0 +1,19 @@
+{
+  "cue": "Conditional probability",
+  "question": "Can you show us a mathematical error in the draft and say precisely how you would correct it?",
+  "domain": "Curriculum and Planning",
+  "created_at": "2026-12-14",
+  "headingPrompts": true,
+  "answer": [
+    "On printed page 22 the draft says a conditional probability can change when we reverse the events. That’s right. The symbols beside it say the two probabilities are unequal. That’s too strong.",
+    "Roll a fair die. Let A mean even and B mean greater than three. Of the three even numbers, two exceed three. Of the three numbers above three, two are even. Both answers are two thirds.",
+    "I’d write “need not be equal”. Then I’d change B to greater than four and ask each student which outcomes they’re counting now. The denominator tells me whether they understand the condition."
+  ],
+  "sourceLabel": "NCCA consultation draft · printed p. 22, PDF p. 26",
+  "sourceHref": "https://ncca.ie/media/vdzd5rvk/draft-specification-for-lc-mathematics-hl_ol-for-consultation.pdf#page=26",
+  "searchAliases": [
+    "mathematical error",
+    "conditional probability",
+    "counterexample"
+  ]
+}

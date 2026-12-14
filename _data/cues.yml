@@ -210,5 +210,16 @@
   "etbi-ethos": "ETBI Ethos",
   "relate": "Relate General",
   "relate-star": "Relate STAR",
-  "relate-study": "Relate in Depth"
+  "relate-study": "Relate in Depth",
+  "maths-reform-resignations": "Three resignations",
+  "maths-reform-probability": "Conditional probability",
+  "maths-reform-geometric": "Geometric sum",
+  "scientific-literacy-star": "Fair test · STAR",
+  "physics-investigation-star": "Spring graph · STAR",
+  "physics-investigation-study": "Spring graph · In Depth",
+  "physics-motion": "Motion and forces",
+  "physics-waves": "What travels in a wave?",
+  "physics-induction": "Electromagnetic induction",
+  "physics-half-life": "Modelling half-life",
+  "physics-assessment": "Physics in Practice"
 }

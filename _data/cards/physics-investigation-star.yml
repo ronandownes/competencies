@@ -1,0 +1,37 @@
+{
+  "cue": "Spring graph · STAR",
+  "question": "How would you respond if a student said a straight line proves Hooke’s law?",
+  "domain": "Curriculum and Planning",
+  "created_at": "2026-12-14",
+  "headingPrompts": true,
+  "answer": [
+    {
+      "heading": "Situation",
+      "paragraphs": [
+        "Suppose a student plots applied force against total length and gets a beautifully straight line. They tell me that proves proportionality."
+      ]
+    },
+    {
+      "heading": "Task",
+      "paragraphs": [
+        "I want them to decide what the horizontal axis should represent. I’d ask, “With no load on it, how long is your spring? How much has it stretched?”"
+      ]
+    },
+    {
+      "heading": "Action",
+      "paragraphs": [
+        "I’d sketch the unloaded spring beside the loaded one. They mark the change in length, calculate the extension in metres and replot the same measurements. Then we consider whether the line passes through the origin within experimental uncertainty."
+      ]
+    },
+    {
+      "heading": "Result I would look for",
+      "paragraphs": [
+        "I’d give each student a graph for a different spring. I’d look for them to identify the proportional range, use the gradient to compare stiffness and explain where the model breaks down."
+      ]
+    }
+  ],
+  "kind": "STAR · Proposed Physics lesson",
+  "exampleFor": "physics-investigation",
+  "sourceLabel": "LC Physics · 1.3 Stretching and compressing objects",
+  "sourceHref": "https://curriculumonline.ie/getmedia/aec702a9-4818-45f1-917e-497c3a9a2466/SC-PHYSICS-Spec-EN.pdf"
+}

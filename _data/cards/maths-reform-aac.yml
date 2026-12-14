@@ -7,9 +7,9 @@
   "practice_order": -27,
   "headingPrompts": true,
   "answer": [
-    "I value mathematical investigations and modelling as teaching approaches. My concern is whether the proposed 40% weighting is justified for high-stakes certification. The assessment needs to represent the full mathematical curriculum, not disproportionately reward one type of task.",
-    "I would examine validity, reliability, authenticity, manageability and equity, including differences in access to technology and external assistance.",
-    "I would retain both written papers while piloting a subject-appropriate alternative, with explicit success criteria and independent evaluation before deciding on a weighting."
+    "I value investigation. My question about the proposed 40% weighting is what a student’s final grade would tell us about their mathematics across the course.",
+    "The Higher and Ordinary Level draft proposes 30% for investigating with data, 10% for investigating with pattern and 60% for one written examination. The two tasks would take place on a single controlled day, envisaged for the end of Fifth Year.",
+    "For validity, I’d ask what mathematics the tasks sample. For reliability, I’d ask whether two examiners would recognise the same quality of reasoning. I’d retain both written papers while piloting the alternative and seek independent evaluation of the results, including fairness across schools."
   ],
   "headings": [
     {
@@ -30,12 +30,12 @@
       "heading": "Key distinctions",
       "paragraphs": [
         "Validity: does the assessment measure the intended mathematics? Reliability: would comparable performance receive comparable marks? Authenticity: is it the student's own work? Equity: can students demonstrate learning without unequal external advantage? Manageability: can schools deliver it fairly with available time and resources.",
-        "An AAC is an additional externally assessed certification component, not simply teacher-awarded classroom marks. Its format and weighting in the draft are not final. Consider a supervised investigation or oral defence as possible design alternatives, not announced policy."
+        "The draft anticipates a contextual brief in advance and separate tasks under controlled conditions. The SEC would set and mark both assessment components. An oral defence is an idea for discussion. It is not part of this proposal."
       ]
     }
   ],
-  "sourceLabel": "ASTI submission · assessment concerns",
-  "sourceHref": "https://www.asti.ie/news-campaigns/latest-news/concerns-over-new-leaving-cert-mathematics-curriculum-must-be/",
+  "sourceLabel": "NCCA Higher and Ordinary Level draft · printed pp. 60–61",
+  "sourceHref": "https://ncca.ie/media/vdzd5rvk/draft-specification-for-lc-mathematics-hl_ol-for-consultation.pdf#page=64",
   "phraseWall": [
     "Assessment validity",
     "Reliability",

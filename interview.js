@@ -349,6 +349,15 @@ function addInterviewTools(panel,q) {
   go.textContent=q.summarySizes ? "Rehearse Small" : "Rehearse this answer";
   go.onclick=()=>startRehearsal({id:q.id});
   if(q.answer.length && !q.guideFor)box.append(go);
+  if(q.domain==="Curriculum and Planning" && ["Science and Physics","Mathematics Redevelopment"].includes(q.topic)){
+    const series=document.createElement("button");
+    series.type="button";
+    series.textContent="Rehearse topic";
+    series.title=q.topic;
+    series.setAttribute("aria-haspopup","dialog");
+    series.onclick=()=>startRehearsal({domain:q.domain,topic:q.topic,showQuestion:true});
+    box.append(series);
+  }
   panel.querySelector(".question-heading").after(box);
   const links=document.createElement("div");
   links.className="study-links question-files";
@@ -663,14 +672,14 @@ function setupRehearsal() {
     if(location.hash.startsWith("#/rehearsal"))updateLocationTrail();
     if (!openCardPosition) resumeFocus?.focus({preventScroll:true});
   };
-  startRehearsal=({domain:name,topic:title,id,school}={})=>{
+  startRehearsal=({domain:name,topic:title,id,school,showQuestion=false}={})=>{
     if(activePlayback)pauseListening();
     if(questionScreen)closeQuestionScreen();
     openedFrom=location.hash;
     resumeFocus=document.activeElement;
     const q=questionById.get(id);
     domain.value=school?"school":q?.domain||name||"";
-    headings=false;allSigns=true;reveal=false;filters(false);
+    headings=false;allSigns=true;reveal=showQuestion;filters(false);
     chooseTopic(title,id);
     if(!deck.length){domain.value="";chooseTopic();}
     if(!dialog.open)dialog.showModal();

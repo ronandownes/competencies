@@ -1,0 +1,12 @@
+{
+  "cue": "Spring graph · In Depth",
+  "question": "What does the gradient mean, and why is there a minus sign in Hooke’s law?",
+  "domain": "Curriculum and Planning",
+  "created_at": "2026-12-14",
+  "headingPrompts": true,
+  "answer": [
+    "The gradient of applied force against extension gives the spring constant in newtons per metre. The minus sign describes the direction of the restoring force relative to the displacement."
+  ],
+  "kind": "Independent study",
+  "guideFor": "physics-investigation"
+}
