@@ -3,6 +3,10 @@
     "title": "Next Job",
     "specification": [
       {
+        "label": "Application dates",
+        "detail": "Closing date 9 December 2026 at 4 p.m. Start date 21 December 2026."
+      },
+      {
         "label": "Required subject",
         "detail": "Science."
       },
@@ -37,6 +41,10 @@
       {
         "label": "Appointment conditions",
         "detail": "Medical fitness certificate; valid Statutory Declaration; completed Form of Undertaking on offer; vetting. Post subject to redeployment and hours may change."
+      },
+      {
+        "label": "Further conditions",
+        "detail": "No receipt acknowledgement. Shortlisting possible. Late applications excluded. Canvassing disqualifies. Appointment may not proceed. Department pay and service conditions apply. Equal opportunities employer. Interviews planned promptly after shortlisting."
       },
       {
         "label": "Not specified",
@@ -96,6 +104,54 @@
           "Does my example identify the action I took, the evidence of impact and what I learned?",
           "Which questions should I practise again before the interview?"
         ]
+      }
+    ],
+    "advertised": "2026-11-30",
+    "documents": true
+  },
+  {
+    "title": "Special Needs Assistant",
+    "advertised": "2021-05-24",
+    "specification": [
+      {
+        "label": "Status",
+        "detail": "Deactivated"
+      },
+      {
+        "label": "Level",
+        "detail": "Post Primary"
+      },
+      {
+        "label": "Date Posted",
+        "detail": "Mon May 24 2021"
+      },
+      {
+        "label": "Application Closing Date",
+        "detail": "Thu Jun 10 2021"
+      },
+      {
+        "label": "Commencement Date",
+        "detail": "Thu Aug 26 2021"
+      },
+      {
+        "label": "Status of Post",
+        "detail": "Fixed-term"
+      },
+      {
+        "label": "Number of Vacancies",
+        "detail": "2"
+      },
+      {
+        "label": "Additional Information",
+        "detail": "[School] is a post primary Community School. We are seeking two full time SNAs for standard full time contracts. The position is available from 26th of August 2021. The school has 750 students and 60 staff. We are opening a special class for students with ASD in September. Our SNA Team meet with the SEN Coordinator every week and are very involved in the Student Support Plans and target setting with our students. The position will involve working with a team of SNAs to support the primary and secondary needs of students aged 12-19 years along with a SEN Team of teachers and the SEN Coordinator. It is a requirement to hold a valid Statutory Declaration and to complete the Form of Undertaking for this position upon offer of employment."
+      },
+      {
+        "label": "APPLICATION REQUIREMENTS",
+        "detail": "Referees (name, role, contact no.) · CV (Unbound/Slide Binder) · Copy of Certificates, Diplomas, Degrees"
+      },
+      {
+        "label": "Applications may be submitted by",
+        "detail": "Post"
       }
     ]
   }
