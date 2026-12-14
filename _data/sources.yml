@@ -769,30 +769,37 @@
           "page": 2,
           "label": "Review of previous targets",
           "phrase": "21% to 15.3%",
-          "note": "The share missing at least 20 days fell by 5.7 percentage points. The previous target was 12%."
+          "note": "Healthy food satisfaction rose from 37% to 65%. The share missing 20 days or more fell from 21% to 15.3%. Weekly recycling collections rose from four bins to five."
         },
         {
           "page": 3,
           "label": "Survey findings and the 2026–2027 priority",
           "phrase": "80% of teachers",
-          "note": "The 75% figure refers to students surveyed who were using AI. It does not measure their judgement."
+          "note": "AI use was reported by 80% of teachers and 75% of students surveyed. The final lines distinguish the new AI focus from continued monitoring of wellbeing, attendance and sustainability."
         },
         {
           "page": 4,
-          "label": "Department and classroom actions",
+          "label": "Target 1 · School guidelines and the subject guide for AACs",
           "phrase": "AI Use in AACs",
           "note": "Discuss implementation in departments and prepare a one-page guide."
         },
         {
           "page": 5,
-          "label": "Staff confidence target",
-          "phrase": "50% to 75%+"
+          "label": "Target 2 · Staff confidence",
+          "phrase": "50% to 75%+",
+          "note": "The school plans a staff survey in December 2026. Compare confidence with the 50% baseline. Training attendance measures participation."
         },
         {
           "page": 6,
-          "label": "TY, first-year Leaving Certificate students and parents",
+          "label": "Target 3 · Understanding among TY and LC1 students and parents",
           "phrase": "75%+",
-          "note": "The plan proposes workshops, a check of understanding, support for parents and a subject guide."
+          "note": "The plan sets a target of at least 75%. The March 2027 student check is separate from workshop attendance and feedback from parents."
+        },
+        {
+          "page": 3,
+          "label": "Three areas still being monitored",
+          "phrase": "Wellbeing, Attendance & Sustainability",
+          "note": "These were the three priorities in 2025–26. The progress report is on the preceding page."
         }
       ],
       "localPath": "./reading/SIP-2026-2027.pdf",
@@ -1027,6 +1034,17 @@
           "page": 12,
           "label": "Purpose, planning, policies and practice · printed p. 21",
           "phrase": "4P Approach"
+        },
+        {
+          "page": 29,
+          "label": "Appendix E · Practical checklist · printed pp. 54–55",
+          "phrase": "Assessment, academic integrity and records",
+          "note": "Use this page to check privacy, acknowledgement, assessment and responsibility for the final decision."
+        },
+        {
+          "page": 21,
+          "label": "Data protection and the EU AI Act · printed pp. 38–39",
+          "phrase": "What should schools consider in relation to data protection?"
         }
       ],
       "localPath": null
@@ -2714,7 +2732,9 @@
         1,
         3,
         4,
-        2
+        2,
+        6,
+        5
       ]
     },
     "ai-approach": {
@@ -3379,6 +3399,34 @@
       ],
       "newb-code": [
         1
+      ]
+    },
+    "sse-2026": {
+      "caimins-sse": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "ai-schools-v2": [
+        1,
+        5,
+        0,
+        4,
+        2,
+        6
+      ]
+    },
+    "sse-monitoring": {
+      "caimins-sse": [
+        0,
+        5
+      ],
+      "sse-2025": [
+        1,
+        2,
+        3
       ]
     }
   },

@@ -499,6 +499,49 @@ function ethosNotes(selected){
   return section;
 }
 
+// Put the current school plan and the later national guidance before the archive.
+function currentSseReading(selected){
+  const panel=document.createElement("section");
+  panel.className="current-sse";
+  const title=document.createElement("h3");
+  title.textContent="St Caimin’s · School self-evaluation 2026–27";
+  panel.append(title);
+  const nav=document.createElement("nav");
+  nav.className="study-links";
+  nav.setAttribute("aria-label","Current SSE and AI questions");
+  for(const id of ["sse-2026","sse-monitoring","digital-ai-current","sip-2026"]){
+    if(selected!==id && questionById.has(id))nav.append(questionLink(id));
+  }
+  panel.append(nav);
+  const sources=sourceRegistry.documents;
+  const files=document.createElement("div");
+  files.className="study-links";
+  for(const [id,label,href] of [
+    ["caimins-sse","2026–27 plan · Highlighted PDF",readingUrl(sources["caimins-sse"])+"#page=3"],
+    ["ai-schools-v2","AI V2 · Highlighted PDF",studyUrl(aiV2,3)]
+  ]){
+    const row=document.createElement("div");
+    const link=referenceLink(href,label,sources[id].title);
+    link.dataset.publication=id;
+    row.append(link);
+    files.append(row);
+  }
+  panel.append(files);
+  const pages=document.createElement("nav");
+  pages.className="assessment-links";
+  pages.setAttribute("aria-label","Department AI guidance V2 · PDF pages");
+  const start=document.createElement("strong");
+  start.textContent="Read AI V2";
+  pages.append(start);
+  const doc=sources["ai-schools-v2"];
+  for(const [index,label] of [[0,"What changed"],[1,"Coursework"],[4,"Four Ps"],[2,"Teacher judgement"],[6,"Risk and privacy"],[5,"Checklist"]]){
+    const {page,label:detail}=doc.passages[index];
+    pages.append(referenceLink(readingUrl(doc)+"#page="+page,label+" · p. "+page,detail));
+  }
+  panel.append(pages);
+  return panel;
+}
+
 function showStudyMaterial(domain, entry){
   study.replaceChildren();
   study.hidden=(area.hidden && domain!=="CPD") || (!domain && view!=="cues");
@@ -510,6 +553,11 @@ function showStudyMaterial(domain, entry){
     heading.textContent="Reference files";
     study.append(heading);
     for(const [node] of openCardPosition.reading){node.hidden=false;notes.append(node);}
+  }
+  const currentId=entry?.question.id;
+  if((!currentId && ["assessment","contribution","digital"].includes(topic)) ||
+     ["sse-numeracy","sse-reading","sse-2026","sse-monitoring","inspection-sse","sip-2026","sip-evolution","ai-plan","digital-ai-current","digital-ai-current-study","digital-ai-current-star","ai-approach","ai-assessment"].includes(currentId)){
+    study.append(currentSseReading(currentId));
   }
   if(topic==="assessment"){
     const question=entry?.question;

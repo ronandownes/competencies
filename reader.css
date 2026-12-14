@@ -109,6 +109,13 @@ body:has(#quick-reader[open]){overflow:hidden}
 .assessment-index .other-sources li{margin:.5rem 0}
 .assessment-links{display:flex;align-items:baseline;gap:.45rem 1.05rem;flex-wrap:wrap;font-size:.91rem;line-height:1.5;margin:1rem 0}
 .assessment-links a{font-weight:600}
+.current-sse{padding:.85rem 1rem;margin:.7rem 0 1rem;background:#fff;border:1px solid var(--line);border-left:4px solid #12675a;border-radius:5px}
+.current-sse h3,.current-sse .assessment-links{margin:0}
+.current-sse .study-links{margin:.45rem 0;line-height:1.6}
+.current-sse .study-links a{font-weight:650}
+.current-sse div.study-links>div{display:flex;align-items:center;flex-wrap:wrap;gap:.15rem .35rem;min-width:0}
+.current-sse .assessment-links{padding-top:.55rem;border-top:1px solid var(--line);font-size:.86rem}
+@media print{.current-sse{display:none}}
 .assessment-links a[aria-current]{color:#193548;text-decoration:none}
 .assessment-links a:hover,.assessment-guide li>a:hover{text-decoration:underline}
 .assessment-guide{border-left:4px solid #176a61;margin:0 0 .75rem;line-height:1.45}

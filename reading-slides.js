@@ -1141,6 +1141,9 @@ const readingSlides = {
     [23, "The Board may decide to suspend the student from school during this period."]
   ],
   "caimins-sse": [
+    [3,"","The focus for 2026–27","The school has chosen ethical and effective use of AI in teaching, learning and Additional Assessment Components. It continues to monitor wellbeing, attendance and sustainability."],
+    [2,"","Wellbeing and sustainability","Satisfaction with healthy food options rose from 37% to 65%. Weekly recycling collections increased from four bins to five. What else would tell us whether less waste is being produced?"],
+    [2,"","Attendance","The share of students missing at least 20 days fell from 21% to 15.3%. That is a fall of 5.7 percentage points. The target was 12%."],
     [3, "80% of teachers surveyed are using AI for planning, assessment, differentiation, administration, data analysis, etc."],
     [3, "The main concerns for staff around the use of AI include the accuracy of information, the over-reliance on AI by students, a lack of critical thinking and independent learning and its use in coursework/AACs."],
     [3, "There is a desire for a clear policy or protocols around AI use in our school."],
@@ -1155,7 +1158,9 @@ const readingSlides = {
     [5, "Create a shared digital resource & AI prompt bank, lesson ideas, subject-specific AAC guidance."],
     [5, "Review AI use at subject department meetings and December staff meeting."],
     [6, "Students experience opportunities to develop the skills and attitudes necessary for lifelong learning."],
-    [6, "Build and maintain relationships with parents, with other schools, and with the wider community."]
+    [6, "Build and maintain relationships with parents, with other schools, and with the wider community."],
+    [5,"","Staff confidence","The target is a rise from 50% to at least 75% by December 2026. The staff survey and follow-up clinics should identify where teachers still need support."],
+    [6,"","Student and parent understanding","The school aims for at least 75% understanding among TY students, first-year Leaving Certificate students and parents. A quiz or reflection checks what students have understood."]
   ],
   "dey-testing": [
     [1, "It provides clarification on the administration of assessment instruments, the interpretation and provision of feedback on test scores, and the retention of assessment information."],
@@ -1291,6 +1296,10 @@ const readingSlides = {
     [105, "I would spend time working with various groups allowing equal time for teacher support and independent work."]
   ],
   "ai-schools-v2": [
+    [3,"","What changed in Version 2?","The Department expands the four Ps, introduces a practical checklist and explains which uses of AI need closer scrutiny. St Caimin’s plan cites the earlier 2025 guidance."],
+    [6,"","Can I acknowledge an AI-written conclusion?","The student must write the conclusion. Record any permitted assistance and check the current SEC coursework rules and subject instructions."],
+    [8,"","What did the student learn?","A stronger answer with AI can conceal a gap in understanding. Ask the student to interpret a fresh set of measurements independently."],
+    [12,"","Purpose, Planning, Policies and Practice","Identify the learning need. Plan for the risks, check the school’s agreed approach and review what students can do afterwards."],
     [21, "Teachers, school leaders and other users should not enter personal, confidential or sensitive information into an AI system unless it has been authorised for that purpose and the school is satisfied that appropriate data protection and security arrangements are in place.", "Data protection before use", "School approval must cover this task and this category of information."],
     [9, "Schools should consider the intended purpose, the information the system will access or process, the people who may be affected and the potential impact of its use.", "Start with the educational purpose", "I can test the quality of feedback using a fictional response that contains a familiar error."],
     [21, "What matters is the purpose of the AI system and how it is used, not simply that it uses AI.", "A tool can have several uses", "Generating practice questions and processing a student’s assessment record require separate judgements."],

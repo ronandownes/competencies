@@ -5,9 +5,9 @@
   "domain": "Digital Learning Technologies and AI",
   "created_at": "2026-12-14",
   "answer": [
-    "The Department’s guidance of 10 December starts with the learning need. What do I want students to learn, and how will AI help?",
-    "Teachers weigh the risks, protect student information and retain professional judgement. For coursework, I’d follow the current SEC instructions and explain what help students may use and must acknowledge.",
-    "What struck me was that a better answer doesn’t necessarily mean better learning. Can the student explain it independently?"
+    "Version 2 of the Department’s guidance starts with the learning need. The four Ps are purpose, planning, policies and practice. What do I want students to learn, and how would AI help?",
+    "I weigh the risks, protect student information and retain professional judgement. For certified coursework, I check the current SEC instructions for the subject. Students must acknowledge permitted assistance. AI cannot generate their coursework.",
+    "What struck me was that better performance on a task doesn’t necessarily mean better learning. If a student produces a convincing graph, can they explain it independently? I’d give them fresh data and ask which readings support their conclusion."
   ],
   "headings": [
     {
@@ -39,12 +39,12 @@
       ]
     }
   ],
-  "kind": "10 December 2026 · 35-second synopsis",
+  "kind": "10 December 2026 · Interview answer",
   "searchAliases": [
     "Staying Current",
     "What changed in December?",
     "AI synopsis",
-    "35 seconds",
+    "AI V2",
     "AI in schools",
     "10 December 2026",
     "4Ps",
@@ -56,7 +56,7 @@
       "page": 6,
       "heading": "Coursework and SEC rules",
       "source": "AI in Schools V2",
-      "shortLabel": "Version 2 · Coursework · p. 9"
+      "shortLabel": "Version 2 · Coursework · PDF p. 6 (printed p. 9)"
     }
   ]
 }

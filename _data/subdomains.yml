@@ -542,7 +542,9 @@
         "title": "School Self-Evaluation",
         "cards": [
           "sse-numeracy",
-          "sse-reading"
+          "sse-reading",
+          "sse-2026",
+          "sse-monitoring"
         ]
       },
       {

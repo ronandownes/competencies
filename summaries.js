@@ -277,13 +277,13 @@ const readingSummaries = {
     example: "Students could calculate the percentage of incorrectly sorted items in an anonymous waste audit and propose how they would measure improvement."
   },
   "caimins-sse": {
-    lead: "The 2026–27 plan moves from widespread AI use to a common approach to accuracy, independent thinking and authentic assessment.",
+    lead: "St Caimin’s has one new focus for 2026–27, ethical and effective AI use in teaching, learning and Additional Assessment Components. Wellbeing, attendance and sustainability remain under review.",
     points: [
-      [2, "Review", "The attendance indicator fell from 21% to 15.3%, short of the earlier 12% target.", "The report names the 2025 AI guidance. The later second edition is useful follow-up reading. Keep those dates distinct when discussing the plan."],
-      [3, "Evidence", "80% of surveyed teachers and 75% of surveyed students reported using AI.", "Those percentages describe use. Staff raised concerns about accuracy, dependence and coursework. Families wanted guidance on boundaries and acknowledgement."],
-      [5, "Priorities", "The staff confidence target rises from 50% to at least 75%.", "Pages 4–6 cover shared guidance, staff learning and workshops for TY, first-year Leaving Certificate students and parents. Additional Assessment Components require particular care."]
+      [2, "Review of 2025–26", "Satisfaction with healthy options rose from 37% to 65%. Weekly recycling collections rose from four bins to five.", "The share missing 20 days or more fell from 21% to 15.3%, still above the 12% target. Ask what helps students return to learning."],
+      [4, "Guidance and staff confidence", "The first two targets cover school guidance, a one-page subject guide and a rise in staff confidence from 50% to at least 75%.", "On page 3, 80% of teachers and 75% of students surveyed reported using AI. Page 5 sets out training, shared resources and a December confidence check."],
+      [6, "Students and parents", "The third target is for at least 75% of TY and first-year Leaving Certificate students and parents to understand appropriate AI use.", "A workshop register shows who attended. A scenario, quiz or reflection tests understanding. The plan sets March 2027 for the student check."]
     ],
-    example: "I’d bring two worked solutions to a department meeting, one containing a plausible AI error, and agree how we’ll check whether students can explain their own reasoning."
+    example: "I’d ask whether a student can submit an AI-written conclusion if they declare it. They must write their own conclusion. I’d use the answers to improve our subject guide."
   },
   "autism-guide": {
     lead: "Build an individual picture of how the student communicates, regulates, participates and learns. Change the environment and teaching, then check the effect with the student.",
@@ -481,7 +481,7 @@ const readingSummaries = {
     lead: "Version 2 asks schools to judge risk and learning impact. Better performance with a tool does not automatically mean a student has learned more.",
     points: [
       [6, "Assessment", "Check the current subject instructions and examination rules before allowing AI in assessed work.", "The guidance distinguishes teaching support from generating coursework. A school’s general permission to use a tool cannot override the conditions of an assessment."],
-      [12, "Four Ps", "Consider Purpose, Policies, Planning and Practice together.", "Start with a learning need, check the school’s procedures and plan how to evaluate the effect. Page 19 emphasises human responsibility for decisions."],
+      [12, "Four Ps", "Consider Purpose, Planning, Policies and Practice together.", "Start with a learning need, check the school’s procedures and plan how to evaluate the effect. Page 19 emphasises human responsibility for decisions."],
       [21, "Data protection", "Use personal or confidential information only where the school has authorised that specific use and established adequate safeguards.", "Check what the provider can access, retain and share. Consider whether a DPIA is required. PDF p. 29 covers account conditions, sensitive information and intellectual property."]
     ],
     example: "I’d prepare two explanations of the same error, verify both and ask students to critique them. Later I’d check the idea on an unfamiliar question without AI."
