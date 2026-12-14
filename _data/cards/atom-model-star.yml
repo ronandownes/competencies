@@ -47,5 +47,22 @@
     "assessment for learning",
     "formative assessment",
     "ICT in science"
+  ],
+  "deepDiveTitle": "One-minute demonstration",
+  "lessonPlan": [
+    {
+      "heading": "A one-minute demonstration for the panel"
+    },
+    "I’d ask the class to draw an oxygen atom before opening the app. “Which number made you decide it was oxygen?” I want everyone to commit to an answer.",
+    "Choose oxygen, then Build O. Use eight protons, eight neutrons and eight electrons. Ask a student to remove one electron. The charge changes to plus one. Ask another student to show why the element is still oxygen.",
+    "“What would I have to change to make it nitrogen?” Listen for seven protons. We are choosing a different nucleus in a model. An ordinary chemical reaction leaves the nuclei unchanged.",
+    {
+      "heading": "From the atom to matter"
+    },
+    "Choose Matter, then Reaction. Before revealing the product, give pairs four H counters and two O counters. Have them draw a possible arrangement. Compare their drawings with the model, then cover it and ask them to explain why three molecules became two.",
+    {
+      "heading": "How does this change what I teach next?"
+    },
+    "If students count the molecules, I ask them to mark each H and O in both drawings. If they can account for all six atoms, I ask them to explain why the same argument applies when a product is a gas. I use the first attempt on the exit ticket to decide which question to start with next time."
   ]
 }
