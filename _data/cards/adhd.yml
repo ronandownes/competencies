@@ -5,14 +5,24 @@ domain: Inclusion and Student Support
 created_at: "2026-12-10"
 headingPrompts: true
 answer:
-  - "My provision is student-centred, needs-based and evidence-informed, underpinned by the Continuum of Support. Universal Design for Learning underpins my classroom practice, complemented by targeted individual interventions. I maintain academic challenge and promote learner independence."
-  - "I taught a student with co-occurring ADHD and dyslexia who required support with task initiation, sustained attention, literacy demands and self-regulation."
-  - "My objective was to remove barriers to learning, maintain academic challenge and promote independence."
-  - "I reviewed his Student Support File and consulted him."
-  - "For each new topic, I provide all students with an accessible visual first-step starter, a worked example, a scaffolded example and independent practice."
-  - "I accommodated his preference for a standing desk, which he also used at home. I pinned worked solutions to a corkboard across the classroom. After each question he walked over, checked his answer, marked correct work in red and returned to his desk."
-  - "This embedded purposeful movement, self-assessment and immediate formative feedback. He returned ready for the next question, supporting self-regulation and independence."
-  - "I document effective interventions and progress in the Student Support File and review provision with the student and SET team. Several complementary strategies address overlapping educational needs; many benefit all learners, while others are targeted at individual need."
+  - heading: "Principles"
+    paragraphs:
+      - "My provision is student-centred, needs-based and evidence-informed, underpinned by the Continuum of Support. Universal Design for Learning underpins my classroom practice, complemented by targeted individual interventions. I maintain academic challenge and promote learner independence."
+  - heading: "Situation"
+    paragraphs:
+      - "I taught a student with co-occurring ADHD and dyslexia who required support with task initiation, sustained attention, literacy demands and self-regulation."
+  - heading: "Task"
+    paragraphs:
+      - "My objective was to remove barriers to learning, maintain academic challenge and promote independence."
+  - heading: "Action"
+    paragraphs:
+      - "I reviewed his Student Support File and consulted him. For each new topic, I provide all students with an accessible visual first-step starter, a worked example, a scaffolded example and independent practice. I accommodated his preference for a standing desk, which he also used at home. I pinned worked solutions to a corkboard across the classroom. After each question he walked over, checked his answer, marked correct work in red and returned to his desk."
+  - heading: "Result"
+    paragraphs:
+      - "This embedded purposeful movement, self-assessment and immediate formative feedback. He returned ready for the next question, supporting self-regulation and independence."
+  - heading: "Reflection"
+    paragraphs:
+      - "I document effective interventions and progress in the Student Support File and review provision with the student and SET team. Several complementary strategies address overlapping educational needs; many benefit all learners, while others are targeted at individual need."
 headings:
   - heading: "Principles – optional opening before STAR"
     recall: "My provision is student-centred, needs-based and evidence-informed, underpinned by the Continuum of Support. Universal Design for Learning underpins my classroom practice, complemented by targeted individual interventions. I maintain academic challenge and promote learner independence."
@@ -36,15 +46,6 @@ headings:
     recall: "He checked his own answer and marked each correct response with a red tick."
   - heading: "Independent learning"
     recall: "He returned to his standing desk ready for the next question."
-mediumAnswer:
-  - "My provision is student-centred, needs-based and evidence-informed, underpinned by the Continuum of Support. Universal Design for Learning underpins my classroom practice, complemented by targeted individual interventions. I maintain academic challenge and promote learner independence."
-  - "I taught a student with co-occurring ADHD and dyslexia who required support with task initiation, sustained attention, literacy demands and self-regulation."
-  - "My objective was to remove barriers to learning, maintain academic challenge and promote independence."
-  - "I reviewed his Student Support File and consulted him."
-  - "For each new topic, I provide all students with an accessible visual first-step starter, a worked example, a scaffolded example and independent practice."
-  - "I accommodated his preference for a standing desk, which he also used at home. I pinned worked solutions to a corkboard across the classroom. After each question he walked over, checked his answer, marked correct work in red and returned to his desk."
-  - "This embedded purposeful movement, self-assessment and immediate formative feedback. He returned ready for the next question, supporting self-regulation and independence."
-  - "I document effective interventions and progress in the Student Support File and review provision with the student and SET team. Several complementary strategies address overlapping educational needs; many benefit all learners, while others are targeted at individual need."
 longAnswer:
   - heading: "Before the STAR – general approach"
     points:
@@ -57,17 +58,6 @@ longAnswer:
       - "Review the student’s experience alongside evidence from classwork."
       - "Adapt provision with the student and special education team, maintaining the mathematical challenge."
       - "Protect confidentiality when agreeing peer support."
-star:
-  - heading: "Situation"
-    recall: "I taught a student with co-occurring ADHD and dyslexia who required support with task initiation, sustained attention, literacy demands and self-regulation."
-  - heading: "Task"
-    recall: "My objective was to remove barriers to learning, maintain academic challenge and promote independence."
-  - heading: "Action"
-    recall: "I reviewed his Student Support File and consulted him. For each new topic, I provide all students with an accessible visual first-step starter, a worked example, a scaffolded example and independent practice. I accommodated his preference for a standing desk, which he also used at home. I pinned worked solutions to a corkboard across the classroom. After each question he walked over, checked his answer, marked correct work in red and returned to his desk."
-  - heading: "Result"
-    recall: "This embedded purposeful movement, self-assessment and immediate formative feedback. He returned ready for the next question, supporting self-regulation and independence."
-  - heading: "Reflection"
-    recall: "I document effective interventions and progress in the Student Support File and review provision with the student and SET team. Several complementary strategies address overlapping educational needs; many benefit all learners, while others are targeted at individual need."
 phraseWall:
   - "purposeful movement breaks"
   - "self-assessment"
