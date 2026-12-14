@@ -33,7 +33,7 @@ const questions = Object.entries(cardData || {}).map(([id, fields]) => {
  const signposts=locateSignposts(answer,phrases);
  if(signposts.length!==phrases.length)console.warn("Check signpost wording and order for "+id);
  return {
-  ...fields, domain: fields.domain === "Assessment and Feedback" ? "Assessment, Reporting and Feedback" : fields.domain, id, blocks, answer, mediumAnswer: spokenParagraphs(blocks.medium),
+  ...fields, highlightedReading: fields.highlightedReading ?? cardData[fields.guideFor]?.highlightedReading, domain: fields.domain === "Assessment and Feedback" ? "Assessment, Reporting and Feedback" : fields.domain, id, blocks, answer, mediumAnswer: spokenParagraphs(blocks.medium),
   longAnswer: spokenParagraphs(blocks.long), promptOnly: answer.length === 0,
   signposts,
   rows: (fields.headings || []).map(({heading, recall}) => [heading, recall])
@@ -495,7 +495,7 @@ function printAnswerSheet(sheet) {
 }
 // The reading and its audio use the same ordered paragraphs. Keep the short answer separate.
 function guideLines(question) {
- const entries=deepDives?.questions?.[question.id];
+ const entries=deepDives?.questions?.[question.guideFor || question.id];
  if(!entries?.length)return [];
  const sections=entries.flatMap(part=>part.example ? deepDives.examples[part.example]||[] : [part]);
  const lead=question.answer[question.guideParagraph ?? 0];
@@ -643,6 +643,7 @@ function addGuide(extras,question,dive) {
  const back=document.createElement("button");
  back.type="button";back.className="dive-back";back.textContent="Back to answer";
  back.addEventListener("click",()=>{
+  if(question.guideFor)return goToQuestion(questionById.get(question.guideFor));
   dive.click();
   const panel=extras.closest(".answer");
   displayRecallMode(panel,"paragraphs");

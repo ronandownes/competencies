@@ -228,7 +228,7 @@ function addInterviewTools(panel,q) {
   go.type="button"; go.className="primary-action";
   go.textContent="Rehearse this answer";
   go.onclick=()=>startRehearsal({id:q.id});
-  if(q.answer.length)box.append(go);
+  if(q.answer.length && !q.guideFor)box.append(go);
   panel.querySelector(".question-heading").after(box);
   const links=document.createElement("div");
   links.className="study-links question-files";
@@ -320,6 +320,13 @@ function addInterviewTools(panel,q) {
   if(links.childElementCount) actions.after(links);
   const modes=panel.querySelector(".practice-modes");
   box.after(modes);
+  if(q.guideFor){
+    const guide=panel.querySelector(".dive-guide");
+    guide.querySelector("h3")?.remove();
+    panel.querySelector(".short-answer").replaceChildren(guide);
+    modes.hidden=true;
+    panel.querySelector(".audio-workbench").hidden=true;
+  }
   paintReview();
 }
 
@@ -333,7 +340,7 @@ function setupInterview() {
     savePreference("numbers",numbers.checked);
   };
   byElementId("rehearse").onclick=()=>startRehearsal(selectedDomain==="Applications"?{school:true}:
-    {id:openCardPosition?.card.id,domain:selectedDomain,topic:selectedTopic});
+    {id:openCardPosition?.question.guideFor || openCardPosition?.card.id,domain:selectedDomain,topic:selectedTopic});
   const prep=byElementId("school-prep");
   prep.innerHTML=`
     <h3>St Caimin’s Community School · Shannon</h3>
@@ -372,7 +379,7 @@ let startRehearsal;
 function setupRehearsal() {
   const ui=byElementId, dialog=ui("rehearsal"), domain=ui("set-domain"), topic=ui("set-topic"), picker=ui("set-question");
   let deck=[], index=0, part=0, headings=true, reveal=false, resumeFocus;
-  const bank=questions.filter(q=>q.answer.length).sort(byPriority);
+  const bank=questions.filter(q=>q.answer.length && !q.guideFor).sort(byPriority);
   const scope=()=>domain.value==="school" ? schoolSet.map(id=>questionById.get(id)).filter(q=>q?.answer.length)
     : bank.filter(q=>!domain.value||q.domain===domain.value);
   const available=()=>scope().filter(q=>!topic.value||q.topic===topic.value);

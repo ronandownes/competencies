@@ -43,7 +43,7 @@ function searchableText(q){
   const titles=documents.flatMap(doc=>doc ? [doc.title,doc.issuer+" "+doc.title] : []);
   const readings=(q.highlightedReading||[]).flatMap(r=>[r.label,r.title,r.document?.replaceAll("-"," ")]);
   return cueKey([shortCue(q),q.cue,q.cardTitle,q.question,q.topic,...q.answer,...q.mediumAnswer,...q.longAnswer,
-    ...q.signposts.map(s=>s.text),...(q.searchAliases||[]),q.sourceLabel,q.resourceLabel,
+    ...(q.guideFor ? readGuide(q) : []),...q.signposts.map(s=>s.text),...(q.searchAliases||[]),q.sourceLabel,q.resourceLabel,
     ...(q.documentSummary||[]).map(d=>d.heading),...titles,...documents.flatMap(d=>[d?.focus,...(d?.passages||[]).map(p=>p.label)]),...readings].filter(Boolean).join(" ")).replaceAll("visualiz","visualis");
 }
 for(const {card,question} of entries){
