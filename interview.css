@@ -52,6 +52,9 @@
 .study-links details>div{padding:8px 10px;border-bottom:1px solid var(--line);line-height:1.5}
 .study-links details>div>a{font-weight:650}
 .study-links details p{font:inherit;margin:5px 0}
+.study-links .reading-passage{max-width:76ch;padding:8px 0;line-height:1.55}
+.study-links .reading-passage a{display:block;font-weight:650;margin-bottom:3px}
+.study-links .reading-passage span{display:block;margin-top:3px}
 .study-links mark{background:#fff195;color:#393419}
 #school-prep{background:white;border:1px solid var(--line);border-radius:8px;padding:16px 22px}
 #school-prep h3,#school-prep p{margin:8px 0}

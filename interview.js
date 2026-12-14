@@ -26,9 +26,12 @@ function questionIndex(q) {
 const schoolSet = [
   "tell-us-about-yourself","teaching-evolution","why-st-caimins","living-school-ethos","school-community","recent-science-maths","scientific-literacy","physics-investigation","active-learning","lab-safety",
   "differentiation","aen","sen-policy","continuum","support-for-all","school-support-for-some","school-support-plus","complex-needs","adhd-support","adhd","working-in-a-special-class","formative",
-  "entry-routine","safeguarding","disclosure","bi-cinealta","ai-plan","contribution-school","effectiveness"
+  "entry-routine","safeguarding","disclosure","bi-cinealta","ai-plan","contribution-school","whole-school-guidance","effectiveness"
 ];
 const relatedQuestions = {
+  "whole-school-guidance":["pastoral","continuum","contribution-school"],
+  "contribution-school":["whole-school-guidance"],
+  "pastoral":["whole-school-guidance"],
   "living-school-ethos":["school-community","working-in-a-special-class","differentiating-upwards"],
   "visualiser-teaching":["visualiser-inclusion","visualiser-assessment"],
   "continuum":["support-for-all","school-support-for-some","school-support-plus"],
@@ -175,7 +178,7 @@ function addInterviewTools(panel,q) {
   }
   const sources=document.createElement("details");
   const title=document.createElement("summary");
-  title.textContent="Sources and highlighted passages";
+  title.textContent=q.sourceSummary || "Sources and highlighted passages";
   sources.append(title);
   for(const [id,indices] of Object.entries(sourceRegistry?.references?.[q.id]||{})) {
     const doc=sourceRegistry.documents[id];
@@ -184,19 +187,31 @@ function addInterviewTools(panel,q) {
     const citation=document.createElement("a");
     citation.href=doc.url; citation.target="_blank"; citation.rel="noopener";
     citation.textContent=[doc.title,doc.issuer,doc.date].filter(Boolean).join(" · ");
-    block.append(citation);
+    if(doc.localPath){
+      const highlighted=citation.cloneNode(false);
+      highlighted.href=doc.localPath;
+      highlighted.textContent="Open highlighted PDF · Reading guide";
+      citation.textContent="School original";
+      block.append(highlighted," · ",citation);
+    }else block.append(citation);
     for(const i of indices) {
       const p=doc.passages[i];
       if(!p)continue;
       const row=document.createElement("p");
       const link=document.createElement("a");
       link.textContent="PDF p. "+p.page+" · "+p.label;
-      link.href=doc.url.split("#")[0]+"#page="+p.page;
+      link.href=(doc.localPath || doc.url).split("#")[0]+"#page="+p.page;
       link.target="_blank";link.rel="noopener";
       row.append(link);
       if(p.phrase) {
         const mark=document.createElement("mark");mark.textContent=p.phrase;
         row.append(" ",mark);
+      }
+      if(p.note){
+        row.className="reading-passage";
+        const note=document.createElement("span");
+        note.textContent=p.note;
+        row.append(note);
       }
       block.append(row);
     }

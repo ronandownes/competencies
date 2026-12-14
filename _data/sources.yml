@@ -272,6 +272,98 @@
       ],
       "localPath": null
     },
+    "caimins-guidance": {
+      "title": "Whole School Guidance Plan",
+      "issuer": "St Caimin’s Community School",
+      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_4715195ee99f4c739903994d48930449.pdf",
+      "localPath": "./reading/Whole-School-Guidance-Highlighted-V1.pdf",
+      "passages": [
+        {
+          "page": 18,
+          "label": "My role as a teacher",
+          "phrase": "sharing a common responsibility for pastoral care",
+          "note": "Listen privately, liaise with the Year Head and check back with the student."
+        },
+        {
+          "page": 76,
+          "label": "Who to approach",
+          "phrase": "the Chaplain has the main responsibility for personal counselling",
+          "note": "The Guidance Counsellor leads on educational and vocational guidance. Students can also refer themselves."
+        },
+        {
+          "page": 102,
+          "label": "Check before changing level",
+          "phrase": "Dropping a Science, Dropping their MFL, switching from HL-OL Maths",
+          "note": "The Vice-Principal checks feasibility. The Guidance Counsellor explains the implications. The student and family review course entry requirements before signing."
+        },
+        {
+          "page": 111,
+          "label": "Student feedback in 2025",
+          "phrase": "Around half do not know how to make an appointment with either.",
+          "note": "The September 2025 survey asked about the Guidance Counsellor and the Chaplain. Knowing their names was only the first step."
+        },
+        {
+          "page": 115,
+          "label": "The proposed response",
+          "phrase": "Introduce a \"Who to Go To\" campaign each term",
+          "note": "The plan set a target of at least 90% knowing how to make an appointment by May 2026. It gives no final result."
+        },
+        {
+          "page": 5,
+          "label": "The three areas",
+          "phrase": "Personal and Social Development",
+          "note": "Educational guidance and career development complete the three areas."
+        },
+        {
+          "page": 7,
+          "label": "The continuum",
+          "phrase": "Guidance For All",
+          "note": "Guidance for some adds targeted help, particularly at transitions. A few students need more intensive individual support."
+        },
+        {
+          "page": 46,
+          "label": "Learning to Learn",
+          "phrase": "Checking and Reflecting",
+          "note": "Ask which question was least secure. Agree what to practise and check a fresh example next lesson."
+        },
+        {
+          "page": 74,
+          "label": "Junior and Senior support teams",
+          "phrase": "Each student support team meets once a week.",
+          "note": "The team assigns responsibility for following up and reviews progress."
+        },
+        {
+          "page": 91,
+          "label": "Pathways beyond school",
+          "phrase": "PLCS, Apprenticeships and traineeships",
+          "note": "Give these routes the same attention as CAO options."
+        },
+        {
+          "page": 100,
+          "label": "Subject choice",
+          "phrase": "The Role of Teaching Staff in Subject Choice",
+          "note": "Explain what your subject involves and flag a student’s strengths as well as any concerns."
+        },
+        {
+          "page": 107,
+          "label": "Interpreting CAT4",
+          "phrase": "only form part of the picture of a student’s ability",
+          "note": "Look at classroom work and listen to the student alongside the test results."
+        },
+        {
+          "page": 110,
+          "label": "Local employers",
+          "phrase": "Local employers help with mock interviews",
+          "note": "Ask students to identify a skill from a placement and explain where they used it."
+        },
+        {
+          "page": 116,
+          "label": "A way to contribute",
+          "phrase": "Science Week etc – consult with subject teachers",
+          "note": "One idea for Shannon is to invite a technician to show how measurements inform a decision at work."
+        }
+      ]
+    },
     "caimins-safeguarding": {
       "title": "Child Safeguarding Statement and Risk Assessment",
       "issuer": "St Caimin’s Community School",
@@ -1014,6 +1106,9 @@
         1,
         2
       ]
+    },
+    "whole-school-guidance": {
+      "caimins-guidance": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
     },
     "contribution-school": {
       "caimins-sse": [
