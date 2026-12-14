@@ -5,12 +5,15 @@ practice_order: 2
 position: 6
 created_at: "2026-12-08"
 answer:
-  - "I use the least intrusive response that works. I move closer, use an agreed non-verbal signal and give the student time to respond."
+  - "I begin with the least intrusive intervention. I take a calm, non-confrontational approach to supporting positive behaviour. A low-arousal, well-structured classroom helps students concentrate and learn. It can also reduce anxiety and make behaviours of concern less likely."
+  - "I might move closer or use an agreed non-verbal signal. I give the student time to respond while I keep teaching."
   - "If they’re still distracting a partner, I say quietly, “Let your partner finish. I’ll come back to you.” Then I do. I acknowledge the change and let the lesson continue."
   - "If it happens again, I speak privately with the student, listen and explain the impact on the other person. We agree what to do next time. I follow through with a proportionate consequence under the code and record any recurring pattern."
 headings:
-  - heading: "Proximity"
-    recall: "Move closer and allow time for a response."
+  - heading: "Least intrusive intervention"
+    recall: "Keep the classroom calm and well organised so students can concentrate."
+  - heading: "Discreet cue"
+    recall: "Move closer or use an agreed signal. Give the student time to respond."
   - heading: "Quiet direction"
     recall: "Tell the student what to do and keep the promise."
   - heading: "Follow-through"
@@ -18,3 +21,6 @@ headings:
 mediumAnswer:
   - "I distinguish delayed task initiation from disruption to others. A brief, discreet intervention usually allows the lesson to continue. Where the whole class needs to refocus, I use an established hand signal or countdown."
   - "I discuss recurring behaviour privately, explain its impact and agree a specific change with the student. I recognise improvement, record persistent difficulties and follow the school’s Ladder of Referral where appropriate."
+sourceLabel: "Autism Good Practice Guidance for Schools · Low arousal, p. 51"
+sourceHref: "https://ncseproductionsa.blob.core.windows.net/assets/2026/01/Autism_Good_Practice_Guidance_for_Schools.pdf#page=51"
+showSourcesInPractice: true
