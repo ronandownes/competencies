@@ -672,9 +672,9 @@ const competencyTakeaways = {
   },
   "primary-to-post-primary-maths": {
     "p": [
-      "Start by finding out what First Years already know instead of assuming they all had the same experience.",
-      "Use a short task with space to explain or draw. Listen for their reasoning, not just the answer.",
-      "Build from familiar representations into the new notation, then check transfer on a fresh question."
+      "Use the Primary Mathematics Toolkit to trace the concept back. A progression continuum suggests possible prior learning.",
+      "Ask for an explanation. “Three tens and three fours” shows the distributive law at work.",
+      "Connect the student’s arithmetic to the notation. Check the same idea independently with new numbers."
     ]
   }
 };
@@ -929,13 +929,23 @@ function prepareAnswer(card, question) {
  }
  cueNext.addEventListener("click",()=>{if(blankIndex+1<blankHeadings.length){blankIndex++;paintBlankCue();if(cueNext.disabled)cueReset.focus();}});
  cueReset.addEventListener("click",()=>{blankIndex=-1;paintBlankCue();cueNext.focus();});
- if(question.id==="primary-to-post-primary-maths"&&question.sourceHref){
-  const source=document.createElement("a");
-  source.href=question.sourceHref;source.target="_blank";source.rel="noopener";
-  source.textContent="Oide’s First Year Checkpoints · p. 8";
-  const row=document.createElement("p");row.className="answer-source-shortcut";
-  row.append(source);panel.querySelector(".short-answer").after(row);
+ const shortcuts=document.createElement("p");
+ shortcuts.className="answer-source-shortcut";
+ for(const [id,indices] of Object.entries(sourceRegistry?.references?.[question.id] || {})){
+  const doc=sourceRegistry.documents[id];
+  for(const i of indices){
+   const passage=doc?.passages?.[i];
+   if(!passage?.shortcut) continue;
+   const source=document.createElement("a");
+   source.href=doc.url.split("#")[0]+"#page="+passage.page;
+   source.target="_blank";source.rel="noopener";
+   source.textContent=passage.shortcut;
+   source.title=doc.issuer+" · "+doc.title+" · "+passage.label;
+   if(shortcuts.childElementCount) shortcuts.append(" · ");
+   shortcuts.append(source);
+  }
  }
+ if(shortcuts.childElementCount) panel.querySelector(".short-answer").after(shortcuts);
  const advanceStep = setupStepRecall(panel, question);
  panel.querySelector('[data-mode="blank"]').hidden=!blankHeadings.length;
  cueBox.addEventListener("reset-blank-cue",()=>{blankIndex=-1;paintBlankCue();});

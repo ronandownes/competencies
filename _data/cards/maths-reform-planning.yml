@@ -8,33 +8,33 @@
   "headingPrompts": true,
   "answer": [
     "I’d check the latest NCCA, Oide and SEC guidance with the Maths department. We’d keep teaching the current syllabus to the classes following it.",
-    "Once the specification is final, we’d compare the learning outcomes with our plan for Foundation, Ordinary and Higher Level. We’d agree what to teach when, what resources to share and where we need CPD.",
+    "Once the specification is final, we’d map the outcomes against our plans for Foundation, Ordinary and Higher Level. For each change, I’d ask what new mathematical understanding students need. That guides the sequence of lessons, the resources we share and our CPD.",
     "I’d suggest a common task. If students can draw a graph but can’t explain its slope, we’d compare their answers, adjust how we teach it and check again with a different graph."
   ],
   "headings": [
     {
-      "heading": "Check what’s agreed",
-      "recall": "I’d check the latest NCCA, Oide and SEC guidance with the Maths department. We’d keep…"
+      "heading": "Check the guidance",
+      "recall": "Which syllabus applies to each group?"
     },
     {
       "heading": "Map the changes",
-      "recall": "Once the specification is final, we’d compare the learning outcomes with our plan for…"
+      "recall": "What new understanding does each outcome require?"
     },
     {
       "heading": "Plan together",
-      "recall": "I’d suggest a common task. If students can draw a graph but can’t explain its slope, we’d…"
+      "recall": "Agree the sequence, resources and CPD."
     },
     {
-      "heading": "Check student work",
-      "recall": "Check student work"
+      "heading": "Review student work",
+      "recall": "Can students explain the slope of a different graph?"
     }
   ],
   "longAnswer": [
     {
-      "heading": "Planning checklist",
+      "heading": "Planning together",
       "paragraphs": [
-        "Compare current and final specifications; clarify depth of treatment, examination structure and AAC guidance; map dependencies across fifth and sixth year; plan differentiation for Foundation, Ordinary and Higher Level; develop common resources and moderated assessments.",
-        "Do not implement speculative changes for current examination cohorts. Use departmental meetings and professional development to share practice, track student learning and refine the subject plan."
+        "In the subject plan I separate the mathematical concept, the procedure students need to master and the teaching approaches we can share. For gradient, the idea is rate of change. Calculating the ratio of vertical to horizontal change is a procedure. Drawing a helper triangle is one way of making that ratio visible.",
+        "Compare the approved requirements for each cohort, including assessment arrangements and depth of treatment. Map dependencies across fifth and sixth year and agree where colleagues need support. Use common work samples to check whether the revised sequence is helping students."
       ]
     }
   ],

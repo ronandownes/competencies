@@ -125,6 +125,11 @@
           "page": 6,
           "label": "Statement of learning 14 · Comparing real costs",
           "phrase": "value-for-money calculations and judgements"
+        },
+        {
+          "page": 18,
+          "label": "AF.3 · Algebra and functions",
+          "phrase": "generate equivalent expressions"
         }
       ],
       "localPath": null
@@ -578,6 +583,82 @@
         }
       ],
       "localPath": null
+    },
+    "oide-connections": {
+      "title": "Making Connections · Primary to post-primary mathematics",
+      "issuer": "Oide",
+      "url": "https://oide.ie/wp-content/uploads/2023/09/Making-Connections-Document.pdf",
+      "passages": [
+        {
+          "page": 8,
+          "label": "Assessing prior learning in first year",
+          "phrase": "Checkpoints",
+          "shortcut": "Oide’s First Year Checkpoints · p. 8"
+        },
+        {
+          "page": 9,
+          "label": "Choose a strand unit",
+          "phrase": "sample learning trajectory",
+          "shortcut": "Progression continua · p. 9"
+        },
+        {
+          "page": 10,
+          "label": "Connecting the learning outcomes",
+          "phrase": "mathematical concepts or key ideas that underpin each learning outcome",
+          "shortcut": "Key ideas · p. 10"
+        },
+        {
+          "page": 29,
+          "label": "AF.3(b) · From primary number work to algebra",
+          "phrase": "Sets and operations"
+        },
+        {
+          "page": 30,
+          "label": "AF.3(d) · Moving between expanded and factorised forms",
+          "phrase": "Expressions and equations"
+        }
+      ],
+      "localPath": null
+    },
+    "primary-mathematics-toolkit": {
+      "title": "Primary Mathematics Toolkit · Directory",
+      "issuer": "NCCA",
+      "url": "https://curriculumonline.ie/getmedia/00c7dd32-e75b-43ff-810f-706a45633cd8/PMC_Toolkit_DirectoryENG.pdf",
+      "passages": [
+        {
+          "page": 1,
+          "label": "Choose a strand unit",
+          "phrase": "Sets and operations",
+          "shortcut": "Primary Mathematics Toolkit"
+        }
+      ],
+      "localPath": null
+    },
+    "pmc-sets-concepts": {
+      "title": "Sets and operations · Mathematical concepts",
+      "issuer": "NCCA",
+      "url": "https://www.curriculumonline.ie/getattachment/18cb515c-d429-470c-afb6-8d82dacc8e7b/PMC_MC11_Number_Sets-and-operations.pdf",
+      "passages": [
+        {
+          "page": 1,
+          "label": "Properties of multiplication",
+          "phrase": "distributive properties"
+        }
+      ],
+      "localPath": null
+    },
+    "pmc-sets-continuum": {
+      "title": "Sets and operations · Progression continuum",
+      "issuer": "NCCA",
+      "url": "https://www.curriculumonline.ie/getattachment/f9845858-cdaf-4053-8425-dacda3966fd3/PMC_PC11_Number_Sets-and-operations.pdf",
+      "passages": [
+        {
+          "page": 4,
+          "label": "Applying properties when solving problems",
+          "phrase": "properties of multiplication"
+        }
+      ],
+      "localPath": null
     }
   },
   "references": {
@@ -987,6 +1068,48 @@
     },
     "maths-reform-professional": {
       "maths-minister": []
+    },
+    "primary-to-post-primary-maths": {
+      "oide-connections": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "primary-mathematics-toolkit": [
+        0
+      ],
+      "pmc-sets-concepts": [
+        0
+      ],
+      "pmc-sets-continuum": [
+        0
+      ],
+      "jc-maths": [
+        3
+      ]
+    },
+    "planning-learning": {
+      "oide-connections": [
+        2,
+        3
+      ],
+      "jc-maths": [
+        3
+      ],
+      "pmc-sets-concepts": [
+        0
+      ]
+    },
+    "subject-planning": {
+      "oide-connections": [
+        2,
+        3,
+        4
+      ],
+      "jc-maths": [
+        3
+      ]
     }
   }
 }

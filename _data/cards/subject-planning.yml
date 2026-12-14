@@ -1,0 +1,91 @@
+{
+  "cue": "Subject Planning",
+  "cardTitle": "Subject Planning",
+  "question": "How do you contribute to planning with your Maths department?",
+  "domain": "Curriculum and Planning",
+  "created_at": "2026-12-14",
+  "headingPrompts": true,
+  "answer": [
+    "When I’m working on a subject plan with colleagues, I like to ask, “What do we want every student to understand, whichever one of us teaches them?”",
+    "I give the mathematical concepts that underpin each learning outcome a separate place in the plan. Take multiplying two binomials. The distributive law explains why we get four products. I can show that with an area model, an expansion frame or inline algebra.",
+    "I’d suggest a common question. In (4x + 3)(x + 3), where does the 15x come from? We’d compare how students explain it, agree what needs further teaching and check again with a fresh example."
+  ],
+  "headings": [
+    {
+      "heading": "Agree the idea",
+      "recall": "What should every student understand?"
+    },
+    {
+      "heading": "Share methods",
+      "recall": "How does each approach show the four products?"
+    },
+    {
+      "heading": "Compare work",
+      "recall": "Where did the fifteen x come from?"
+    }
+  ],
+  "longAnswer": [
+    {
+      "heading": "What goes into the shared plan?",
+      "paragraphs": [
+        "Outcome · Junior Cycle AF.3(b). This example focuses on multiplying two linear expressions.",
+        "Key idea · Distributivity preserves equivalence. Each term in one bracket multiplies each term in the other.",
+        "Procedure · Expand the brackets and collect like terms.",
+        "Representations and methods · A partitioned rectangle, inline algebra or my expansion frame with a right-hand margin.",
+        "Common evidence · Can the student account for both cross-products and explain why they combine? Repeat with unfamiliar coefficients and invite the student to choose a method."
+      ]
+    },
+    {
+      "heading": "My expansion frame",
+      "paragraphs": [
+        "(4x + 3)(x + 3) = 4x² + 12x + 3x + 9 = 4x² + 15x + 9.",
+        "The 4x² and 9 come straight down. In the right-hand margin I keep +12x and +3x visible. I call the movement that brings them back together as +15x the chicane. A student can point to exactly where each term came from."
+      ]
+    }
+  ],
+  "phraseWall": [
+    "I ring-fence the mathematical idea in the subject plan and leave room for professional judgement about how to teach it.",
+    "What do we want every student to understand, whichever one of us teaches them?",
+    "Concept, procedure and representation",
+    "We agree what understanding looks like in the students’ work."
+  ],
+  "highlightPhrases": [
+    "mathematical concepts",
+    "distributive law",
+    "common question"
+  ],
+  "glossary": {
+    "Expansion frame": "My layout for keeping the partial products visible when expanding brackets. The two cross-products go in the right-hand margin before I collect like terms.",
+    "Inline algebra": "Writing the algebraic steps in a line. Each equality should preserve the value of the expression.",
+    "Cross-products": "In this expansion they are 4x times 3 and 3 times x. The two products, 12x and 3x, combine to give the middle term, 15x.",
+    "Chicane": "My classroom name for bringing the two cross-products from the right-hand margin back into the expansion as a single middle term."
+  },
+  "searchAliases": [
+    "department planning",
+    "subject department",
+    "subject plan",
+    "collaborative planning",
+    "planning documents",
+    "scheme of work",
+    "mathematical concepts",
+    "key ideas",
+    "learning outcomes",
+    "ring-fence",
+    "ring fence",
+    "ring fencing",
+    "distributive law",
+    "expansion frame",
+    "expanding brackets",
+    "area model",
+    "geometric representation",
+    "inline algebra",
+    "chicane method",
+    "margin",
+    "cross-products",
+    "AF.3",
+    "mathematical concept",
+    "teaching methods",
+    "binomials",
+    "subject planning"
+  ]
+}

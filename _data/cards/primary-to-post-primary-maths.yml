@@ -1,38 +1,87 @@
 {
   "cue": "Primary to Post-Primary Maths",
   "cardTitle": "Primary to Post-Primary Maths",
-  "question": "How do you build on what First Years learned in primary school?",
+  "question": "When planning a first-year Maths lesson, how do you build on what students learned in primary school?",
   "domain": "Curriculum and Planning",
   "created_at": "2026-12-12",
   "headingPrompts": true,
   "answer": [
-    "I use Oide’s First Year checkpoints and a short diagnostic task to elicit prior knowledge.",
-    "If two notebooks cost six euro, what would five cost? I connect students’ diagrams and unit rates to a ratio table and a graph. I then introduce a fixed delivery charge and ask whether the relationship remains directly proportional.",
-    "Their explanations determine who needs consolidation and who is ready for extension."
+    "I start with the Junior Cycle learning outcome and work back. Oide’s Making Connections and the progression continua in the Primary Mathematics Toolkit help me see where students may have met the idea before.",
+    "Then I check what this class can do. Before expanding brackets, I’d ask, “How did you work out 3 × 14?” If someone says, “Three tens and three fours,” they’re already using the distributive law.",
+    "I’d write 3(10 + 4), then 3(x + 4), and ask, “Where does the twelve in 3x + 12 come from?” If they’re unsure, we draw the three groups. If they can explain it, I give them a fresh example to try independently."
   ],
   "headings": [
     {
-      "heading": "Prior knowledge",
-      "recall": "Use Oide’s checkpoints and a diagnostic task."
+      "heading": "Trace it back",
+      "recall": "Where might they have met this idea in primary school?"
     },
     {
-      "heading": "Representation",
-      "recall": "Connect diagrams, unit rates, tables and graphs."
+      "heading": "Ask the class",
+      "recall": "How did you work out three times fourteen?"
     },
     {
-      "heading": "Extension",
-      "recall": "Test direct proportionality with a fixed charge."
+      "heading": "Build on it",
+      "recall": "Change ten to x. Where does the twelve come from?"
     }
   ],
   "longAnswer": [
     {
-      "heading": "Read Oide in this order",
+      "heading": "Where to look in Making Connections",
       "paragraphs": [
-        "Start at page 8 for First Year checkpoints, then use the progression continua on page 9 and the strand-by-strand links from page 10 onward. Use the guide to connect primary and post-primary learning, rather than restarting the course from scratch.",
-        "Keep a classroom diagnostic short and purposeful. A calculation, a representation and an explanation can reveal different difficulties. Use a follow-up when you need to separate a mathematical misconception from the language or layout of the question. Treat the results as evidence for planning, not as standardised scores or diagnoses."
+        "Page 8 links to NCETM Checkpoints selected by Oide. My multiplication question is an example of a short check I could design myself.",
+        "Page 9 links to the progression continua by strand. Page 10 explains how to follow a Junior Cycle outcome back to the primary learning and the mathematical ideas behind it.",
+        "On page 29, follow AF.3(b) across to Sets and operations at Stages 3 and 4. In the Primary Mathematics Toolkit, compare the one-page mathematical concepts sheet with page 4 of the progression continuum. Look for the distributive property of multiplication."
+      ]
+    },
+    {
+      "heading": "A second example if asked about proportion",
+      "paragraphs": [
+        "Two identical notebooks cost €6. What would five cost at the same price per notebook? I connect students’ diagrams and the €3 unit price to a ratio table and a graph. Now add a fixed €2 delivery charge per order. Does doubling the number of notebooks double the total cost? Ask students to show where the delivery charge appears on the graph."
       ]
     }
   ],
-  "sourceLabel": "Oide: Making Connections, First Year checkpoints (page 8)",
-  "sourceHref": "https://oide.ie/wp-content/uploads/2023/09/Making-Connections-Document.pdf#page=8"
+  "sourceLabel": "Oide’s First Year Checkpoints · p. 8",
+  "sourceHref": "https://oide.ie/wp-content/uploads/2023/09/Making-Connections-Document.pdf#page=8",
+  "phraseWall": [
+    "The curriculum tells me where students may have met an idea. Their explanations tell me where to start.",
+    "Progression continua",
+    "Primary Mathematics Toolkit",
+    "Elicit prior knowledge",
+    "What stays the same when I replace ten with x?"
+  ],
+  "highlightPhrases": [
+    "progression continua",
+    "what this class can do",
+    "distributive law"
+  ],
+  "glossary": {
+    "Progression continua": "The plural of progression continuum. Each one illustrates how learning in a strand unit might develop. It helps me choose what to check with this class. There is no single point every pupil must have reached by the end of sixth class.",
+    "Primary Mathematics Toolkit": "The NCCA’s resources for the Primary Mathematics Curriculum include mathematical concepts, progression continua, support materials and examples of children’s learning. Oide’s Making Connections links the primary learning to Junior Cycle Maths.",
+    "Distributive law": "Multiplying a sum by a number gives the same result as multiplying each part by that number and adding the products. For example, 3(10 + 4) = 3 × 10 + 3 × 4."
+  },
+  "searchAliases": [
+    "First year lesson planning",
+    "First years",
+    "First-year planning",
+    "Primary to post-primary transition",
+    "Primary Mathematics Curriculum",
+    "Primary Maths Toolkit",
+    "Primary Mathematics Toolkit",
+    "Oide Making Connections",
+    "First Year Checkpoints",
+    "progression continuum",
+    "progression continua",
+    "prior knowledge",
+    "distributive law",
+    "AF.3",
+    "direct proportion",
+    "NCCA",
+    "first year maths",
+    "primary curriculum",
+    "Oide toolkit",
+    "progression",
+    "First Year",
+    "Primary Mathematics progression continua",
+    "First Year Maths lesson planning"
+  ]
 }

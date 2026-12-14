@@ -5,25 +5,69 @@
   "domain": "Curriculum and Planning",
   "created_at": "2026-12-14",
   "answer": [
-    "I start with what students should be able to do independently. If the aim is to interpret a graph, the final task has to include an explanation.",
-    "I work back from there, choose examples, anticipate misconceptions and decide what evidence would make me adjust the next lesson."
+    "I start by identifying the mathematical concepts or key ideas that underpin the learning outcome. Then I decide what I want students to be able to explain and do independently by the end of this lesson.",
+    "Take expanding brackets. I want students to understand why 3(x + 4) and 3x + 12 have the same value for every x. The distributive law explains why. An area model is one way of showing it.",
+    "I’d ask, “Someone got 3x + 4. How would you convince them that something’s missing?” I’d finish with a different example, without prompts, and use their explanations to plan the next lesson."
   ],
   "headings": [
     {
-      "heading": "Outcome",
-      "recall": "I start with what students should be able to do independently. If the aim is to interpret…"
+      "heading": "Key idea",
+      "recall": "What mathematics underpins the outcome?"
+    },
+    {
+      "heading": "Lesson intention",
+      "recall": "What should students be able to explain and do today?"
     },
     {
       "heading": "Evidence",
-      "recall": "I work back from there, choose examples, anticipate misconceptions and decide what…"
-    },
-    {
-      "heading": "Sequence",
-      "recall": "Sequence"
-    },
-    {
-      "heading": "Review",
-      "recall": "Review"
+      "recall": "Can they spot the error and justify a fresh example?"
     }
+  ],
+  "headingPrompts": true,
+  "longAnswer": [
+    {
+      "heading": "One entry in my lesson plan",
+      "paragraphs": [
+        "Junior Cycle AF.3 is the wider outcome. Today’s focus is one step towards it. We are learning to expand a single bracket and explain why the value stays the same.",
+        "I check prior learning with 3 × 14. I choose a split rectangle or three equal groups if someone needs to see each part. I anticipate the error 3(x + 4) = 3x + 4.",
+        "I ask each student to expand 5(y + 2), explain the ten and show how to recover the original bracket. If they can calculate but can’t explain, I return to what the five groups contain."
+      ]
+    },
+    {
+      "heading": "The same planning decision with graphs",
+      "paragraphs": [
+        "If the intention is to interpret a graph, I ask students to explain what the gradient means in the situation, including its units. Drawing a correct line gives me evidence of a different skill."
+      ]
+    }
+  ],
+  "phraseWall": [
+    "The mathematical concepts or key ideas that underpin each learning outcome",
+    "I distinguish the concept from the procedure and the way I choose to teach it.",
+    "What can students explain and do independently?",
+    "Equivalent expressions"
+  ],
+  "highlightPhrases": [
+    "mathematical concepts or key ideas",
+    "explain and do independently",
+    "distributive law"
+  ],
+  "glossary": {
+    "Equivalent expressions": "Two expressions are equivalent when they have the same value for every permitted value of the variables. One counterexample can disprove equivalence. Agreement at one value cannot establish it.",
+    "Area model": "A way of representing multiplication geometrically. Split a rectangle of height 3 and width x + 4 into two rectangles. For a positive length x, their areas are 3x and 12."
+  },
+  "searchAliases": [
+    "lesson plan",
+    "learning outcomes",
+    "learning intention",
+    "key ideas",
+    "mathematical concepts",
+    "procedure",
+    "representations",
+    "distributive law",
+    "equivalent expressions",
+    "expanding brackets",
+    "area model",
+    "AF.3",
+    "success criteria"
   ]
 }
