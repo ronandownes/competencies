@@ -419,7 +419,7 @@
   },
   {
     "slug": "assessment",
-    "label": "Assessment",
+    "label": "Assessment, Feedback and Reporting",
     "key": "Assessment, Reporting and Feedback",
     "topics": [
       {
@@ -427,6 +427,26 @@
         "cards": [
           "formative",
           "formative-star",
+          "formative-study"
+        ]
+      },
+      {
+        "title": "Reassessment",
+        "cards": [
+          "feedback",
+          "reassessment",
+          "feedback-study"
+        ]
+      },
+      {
+        "title": "Reporting",
+        "cards": [
+          "parent-teacher-meeting"
+        ]
+      },
+      {
+        "title": "Exam Modelling",
+        "cards": [
           "visualiser-assessment"
         ]
       },
@@ -467,18 +487,6 @@
           "assessment-ppad-e-study",
           "assessment-numeracy-interpret",
           "assessment-reading-in-maths"
-        ]
-      },
-      {
-        "title": "Reporting",
-        "cards": [
-          "parent-teacher-meeting"
-        ]
-      },
-      {
-        "title": "Reassessment",
-        "cards": [
-          "reassessment"
         ]
       },
       {

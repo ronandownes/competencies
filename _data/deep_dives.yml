@@ -954,12 +954,16 @@ questions:
   - heading: How would you review progress fairly?
   - Use the prompting example as a possible comparison. In your own story, stay with what you actually observed. Compare similar tasks over time, including the amount of prompting, the student’s comfort and their own view. Agree with the team what to retain and the next step to try.
   formative:
-  - heading: "What did the opening question tell you?"
-  - "Before teaching percentage change, ask the class to find 10% of 80 and to explain the calculation. If students can find 8, ask whether an increase of 10% followed by a decrease of 10% returns to 80. Have everyone commit to an answer before discussion."
-  - heading: "How do you decide whom to help?"
-  - "The increase takes 80 to 88. The decrease is 8.8, leaving 79.2. If one student used 8 both times, ask privately which quantity is now the whole. If several did, show the class both starting amounts in a double number line. The decision to change teaching is what makes the assessment formative."
-  - heading: "How would you check the change?"
-  - "Try 100 mL increased by 20% and then decreased by 20%. Ask for the reason the result is 96 mL. Record who can identify the changing base independently. Your factorising example in Formative STAR illustrates the same decision about whether to support one student or change the task for everyone."
+  - heading: "What would you ask the whole class?"
+  - "Suppose the learning intention is to explain percentage change. Agree a success criterion with the class. “I can identify the amount that represents 100% at each step and explain why.” Ask everyone to find 10% of 80, then predict whether a 10% increase followed by a 10% decrease brings them back to 80."
+  - heading: "Where is the barrier?"
+  - "A student who gets 8 for the first calculation may still predict 80. Ask them to show you what the second 10% is a percentage of. If one student is unsure, work alongside them. If several use 80 twice, draw two bars, one representing 80 and the other 88. Mark each as the whole for its own calculation."
+  - heading: "What does the student do with your feedback?"
+  - "Try this prompt. “You found the increase correctly. Which bar shows the amount you have just before the decrease? Mark one tenth of that bar.” Give the student time to revise their work and explain why they subtract 8.8 from 88 to get 79.2."
+  - heading: "How would you check independently?"
+  - "Ask everyone to increase 100 mL by 20% and then decrease the new volume by 20%. Ask for the working before revealing the answer. The student who explains why the decrease is 24 mL has identified 120 mL as the new whole. The final volume is 96 mL."
+  - heading: "What do you do with that evidence?"
+  - "Ask the student to compare their attempts. “You spotted the new whole yourself. What helped you see it?” If the difficulty persists, let them measure out the volumes in a graduated cylinder and explain each change. Revisit the idea in a price problem next lesson."
   formative-star:
   - heading: What changed when the signs changed?
   - Compare x² + 5x + 6 = (x + 2)(x + 3) with x² − 5x + 6 = (x − 2)(x − 3). The constants in the brackets changed sign. Both brackets still started with x. Success here gave me very little evidence about how students would choose between two different patterns.
@@ -996,13 +1000,20 @@ questions:
   - "A tank contains 6 litres at two minutes and 14 litres at six minutes. One student divides 14 by 6. Ask the partner to mark the interval. The change is 8 litres in 4 minutes, so the rate is 2 litres per minute. Ask each student to explain why the first volume matters."
   - heading: "Where is the evidence of self-assessment?"
   - "The student identifies the error, corrects the working and chooses a check for next time. Close the guide. Ask for the rate on a fresh line with a non-zero intercept. Let the student explain how they now know their answer is reasonable. The Managing Myself plan links this habit to goal setting."
-  reassessment:
-  - heading: "How did you decide what to put on each paper?"
-  - "You used the marked Second Year scripts to identify the questions that cost each student most marks. The changed numbers preserve the method while requiring a fresh solution. Students could study a worked solution and discuss it before attempting the new question individually."
-  - heading: "What can you compare fairly?"
-  - "Suppose a student moves from 1 out of 5 to 4 out of 5 on a comparable item. Identify the recovered step. Did they now use the correct area formula, substitute correctly or include square units? Different students tackled different items, so the personalised totals do not rank the class fairly."
-  - heading: "Would the improvement last?"
-  - "Give a short delayed question that requires the same decision in another setting. A student who now chooses the formula without a heading or hint gives stronger evidence of transfer. Retain the original result separately and follow the school’s agreed reporting arrangements."
+  feedback:
+  - heading: "What does closing the feedback loop look like?"
+  - "There are two responses to look for. The teacher changes the explanation or support in light of the evidence. The student uses the feedback to improve the work. Look at the next attempt together and decide what to do next."
+  - heading: "What would you actually say?"
+  - "Imagine a distance–time graph showing 100 metres at 20 seconds and 160 metres at 30 seconds. The student divides 160 by 30. Ask, “Which part of the journey does that calculation describe? Where were we at the start of the ten seconds we’re looking at?”"
+  - "If needed, sketch a right-angled triangle. Let the student mark the horizontal change of 10 seconds and the vertical change of 60 metres. They calculate an average speed of 6 metres per second and explain why the first 100 metres are excluded."
+  - heading: "How do you check that the learning transfers?"
+  - "Give a different graph without a triangle. A tank holds 40 litres at 2 minutes and 100 litres at 7 minutes. Ask how quickly it filled on average over that interval. Look for the student to choose the changes of 60 litres and 5 minutes, calculate 12 litres per minute and explain the units."
+  - "If they still divide the final readings, ask them to mark the amount already in the tank at the start of the interval. Try a table of readings and let them draw the graph. Check again with another interval. If they succeed, ask them to explain when dividing the final readings would work."
+  - heading: "How does the Second Year reassessment fit in?"
+  - "Use the original script to select the questions that cost each student most marks. A worked solution guide and a discussion with a partner support practice. Changing the numbers while keeping the mathematical demand allows a fresh independent attempt. Return to the same decision in another setting later to check that it has lasted."
+  - heading: "What can you celebrate and report?"
+  - "Compare the same skill across attempts. A move from one mark to four out of five on a comparable question is useful when you can identify the step the student now manages. Each paper covered different questions, so the personalised totals cannot fairly rank the class. Keep the original result separately and follow the school’s reporting arrangements."
+  - "Invite the student to point out the improvement first. A specific response might be, “Last time I drew the triangle. Today you chose the interval and explained the units yourself.” Agree a next challenge and a time to come back to it."
   assessment-confidence:
   - heading: "What does the curve describe?"
   - "Imagine a normal reference distribution centred on 100 with a standard deviation of 15. About 68% lie between 85 and 115. A score of 115 is around the 84th percentile. A class of twenty can have quite a different shape. Use the actual report for a student’s rank."
@@ -1136,11 +1147,12 @@ questions:
   - heading: "How would you check transfer?"
   - "A sample has 60 mL left after losing a quarter of its original volume. Ask for the original 80 mL and an explanation. Use a fresh task and vary one support at a time. Pair the work with the student’s account of the wording before drawing conclusions about reading."
   parent-teacher-meeting:
-  - heading: Choose the piece of work first
-  - Prepare a specific strength and one area to develop. Place two pieces of the student’s own work side by side. Ask what the family notices at home. If a parent asks about a mark, explain the skill behind it in everyday language.
-  - On a distance–time graph, mark 100 metres at 20 seconds and 160 metres at 30 seconds. Can the student read both points? Do they then identify a change of 60 metres over 10 seconds? Record whether they needed a hint to find 6 metres per second.
-  - heading: What would you actually say?
-  - A possible explanation is, “Your child can calculate the rate correctly. We’re working now on explaining exactly what the three means. Here it’s three litres every minute.” Use only examples the work supports. Finish with one action for school and an agreed point to review.
+  - heading: "Which pieces of work would you bring?"
+  - "Choose two pieces of work that show a change in the support needed. Invite the student to name the improvement before the meeting. Check it against classwork and assessment evidence over time."
+  - "On a distance–time graph, a student might need a prompt to find the difference between 100 metres at 20 seconds and 160 metres at 30 seconds. On a fresh graph, can they select the interval, calculate the average speed and explain the units independently?"
+  - heading: "What would you say to a parent?"
+  - "An example, if the work supports it, would be, “Your child now picks the two points and calculates the average speed without my help. We’re working on explaining the result in words. Here, six metres per second means they covered an average of six metres each second over that part of the journey.”"
+  - "Ask what the family notices at home. Agree a manageable action with the student, such as adding one sentence to the next graph question. Set a date to review the explanation together and report back."
   viva:
   - heading: Ask about a real choice
   - Choose a graph or calculation the student submitted. Give them time to find the point you mean. “Which other graph did you consider?” is an invitation to explain a decision. Show interest in the mathematics and avoid turning nerves into a judgement about authorship.

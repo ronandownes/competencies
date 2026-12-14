@@ -6,26 +6,26 @@
   "created_at": "2026-12-12",
   "headingPrompts": true,
   "answer": [
-    "I prepare one demonstrated strength, one priority for development and a sample of the student’s work. I draw on classroom observations and assessment evidence over time.",
-    "A student may read coordinates accurately yet need prompting to determine gradient. I would show the parent that distinction and ask how independently the student approaches similar work at home.",
-    "We agree a practical next step and a review date. I record the agreement securely and follow up."
+    "I report what the student can now do independently, what helped them get there and what we’re working on next. I draw on classwork and assessments over time. I bring a sample of their work and ask the student beforehand, “What are you most pleased with? What still needs work?”",
+    "For example, I might show a parent two graphs side by side. “On the first one, I helped your child mark the interval. On this one, they chose it themselves and worked out the average speed correctly. The next step is to explain what that speed tells us about the journey.”",
+    "I ask what the parent notices at home. We agree one practical next step with the student and a review date. I record the agreement securely and follow up with a fresh example so we can see what has improved."
   ],
   "headings": [
     {
       "heading": "Prepare",
-      "recall": "Compare evidence from more than one source; bring one strength, one priority and a piece of work."
+      "recall": "Use evidence over time and invite the student to identify a strength and an area for development."
+    },
+    {
+      "heading": "Celebrate progress",
+      "recall": "Show the family what the student can now do without prompting."
     },
     {
       "heading": "Listen",
-      "recall": "Explain the evidence clearly; ask purposeful questions about learning at home; use the parent's perspective to inform professional judgement."
-    },
-    {
-      "heading": "Agree",
-      "recall": "One practical next step and how to check progress."
+      "recall": "Ask what the parent observes and agree a manageable next step with the student."
     },
     {
       "heading": "Follow through",
-      "recall": "Record what was agreed and follow up when promised."
+      "recall": "Record the agreement securely and review the next piece of work."
     }
   ],
   "longAnswer": [
@@ -79,5 +79,11 @@
     "Constructive, actionable feedback",
     "Agree a practical action and review its impact",
     "Confidentiality and professional integrity"
+  ],
+  "searchAliases": [
+    "reporting to parents",
+    "parent teacher meeting",
+    "celebrating progress and achievement",
+    "reporting on learning"
   ]
 }

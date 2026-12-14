@@ -1,0 +1,18 @@
+{
+  "domain": "Assessment, Reporting and Feedback",
+  "created_at": "2026-12-14",
+  "cue": "Feedback in Depth",
+  "kind": "Independent study",
+  "question": "How do you tell whether a student has understood the feedback and can use it in a different context?",
+  "guideFor": "feedback",
+  "searchAliases": [
+    "closing the feedback loop in depth",
+    "feedback in depth",
+    "feedforward",
+    "transfer of learning",
+    "reporting progress"
+  ],
+  "answer": [
+    "I look for a correction the student can explain, an independent attempt on a different task and evidence later that they can still use the idea."
+  ]
+}

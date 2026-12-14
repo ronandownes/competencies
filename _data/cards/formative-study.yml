@@ -1,0 +1,16 @@
+{
+  "domain": "Assessment, Reporting and Feedback",
+  "created_at": "2026-12-14",
+  "cue": "Formative in Depth",
+  "kind": "Independent study",
+  "question": "How do you uncover a misconception and decide whether to change the lesson for one student or the whole class?",
+  "guideFor": "formative",
+  "searchAliases": [
+    "Formative Assessment in Depth",
+    "percentage change",
+    "hinge question"
+  ],
+  "answer": [
+    "I ask everyone to commit to an answer, listen to the reasoning and choose a different way to teach the idea if necessary. The next independent attempt tells me whether that helped."
+  ]
+}

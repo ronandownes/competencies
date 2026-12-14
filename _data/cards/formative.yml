@@ -5,27 +5,32 @@
   "domain": "Assessment, Reporting and Feedback",
   "created_at": "2026-12-14",
   "answer": [
-    "I use ongoing formative assessment in every lesson to inform and adapt my teaching. When I plan, I choose an opening question that checks prior learning and helps me establish where to start.",
-    "I observe students working individually and in groups. I ask, “How do you know?” or “Would that always work?” Listening to their reasoning helps me assess their conceptual understanding and pick up misconceptions, even when the answer is correct.",
-    "Mini-whiteboards and digital quizzes give me live feedback from the whole class. I also use exit tickets and responses to homework quizzes to plan the next lesson.",
-    "If one student is unsure, I can sit alongside them. If several students are struggling with the same idea, I change the task or explain it another way. I then check again with a fresh question that everyone tackles independently."
+    "I use formative assessment to make two decisions. What do I need to change in my teaching, and what does the student need to do next?",
+    "I start with a question that checks prior learning. I share the learning intention and we agree what success will look like. I use mini-whiteboards or a quick digital quiz to get an answer from the whole class, then ask, “How do you know?” A correct answer can hide a misconception.",
+    "If one student is unsure, I sit alongside them and ask them to talk me through their thinking. If several hit the same barrier, I change my approach. I might draw a diagram and ask them to show me what each number represents.",
+    "I point out what they’ve done well and give them one specific next step. Then I give them time to act on it. They correct their own work, explain the change and try a fresh question independently.",
+    "We go back to the success criteria and celebrate what they can now do. I can report that progress with a concrete example. If they’re still stuck, I try a different approach and check again. Exit tickets and homework help me plan the next lesson."
   ],
   "headings": [
     {
-      "heading": "Starting point",
-      "recall": "Plan a question that checks the prior learning this lesson depends on."
+      "heading": "Two decisions",
+      "recall": "What will I change? What will the student do next?"
     },
     {
-      "heading": "Question and listen",
-      "recall": "Listen to the reasoning behind an answer, even a correct one."
+      "heading": "Evidence",
+      "recall": "Check prior learning, agree success criteria and listen to the reasoning behind an answer."
     },
     {
-      "heading": "Whole class",
-      "recall": "Use responses from classwork and homework to decide what needs attention."
+      "heading": "Adapt",
+      "recall": "Identify the barrier. Decide who needs a different explanation or representation."
     },
     {
-      "heading": "Adapt and check",
-      "recall": "Choose individual support or change the task. Check again independently."
+      "heading": "Student action",
+      "recall": "Give time for a correction, an explanation and a fresh independent attempt."
+    },
+    {
+      "heading": "Check again",
+      "recall": "Name the achievement, report a specific example and use the evidence to plan the next lesson."
     }
   ],
   "kind": "General approach",
@@ -33,6 +38,14 @@
     "general approach to formative assessment",
     "assessment for learning",
     "effective questioning",
-    "classwork and homework"
-  ]
+    "classwork and homework",
+    "formative assessment cycle",
+    "closing the feedback loop",
+    "adaptive teaching",
+    "success criteria",
+    "assessment for learning AfL"
+  ],
+  "glossary": {
+    "Formative assessment": "Teachers and students use evidence of learning to decide what to do next while there is still time to improve the work."
+  }
 }

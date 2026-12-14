@@ -1,25 +1,65 @@
 {
-  "cue": "Reassessment",
-  "cardTitle": "Reassessment",
-  "question": "How do you give students a chance to act on feedback?",
+  "cue": "Feedback STAR",
+  "cardTitle": "Feedback STAR · Personalised Reassessment",
+  "question": "Can you give us an example of how you helped students act on feedback after a test?",
   "domain": "Assessment, Reporting and Feedback",
   "created_at": "2026-12-14",
   "answer": [
-    "I’ve prepared individual reassessments based on the questions where each student lost most marks. I kept the mathematical demand and changed the numbers.",
-    "Students could study the worked solutions and discuss methods beforehand. The important evidence was what each could then do independently."
+    {
+      "heading": "Situation",
+      "paragraphs": [
+        "After a Second Year Maths test, I could see that different students had lost marks on different questions."
+      ]
+    },
+    {
+      "heading": "Task",
+      "paragraphs": [
+        "I wanted each student to work on the particular step that had caused them difficulty and then have another chance to show what they could do."
+      ]
+    },
+    {
+      "heading": "Action",
+      "paragraphs": [
+        "I went through each script and selected the questions where that student had lost most marks. I gave them a worked solution guide so they could compare their own attempt with the solution and discuss the method with a partner.",
+        "For the individual reassessment, I changed the numbers and kept the mathematical demand the same. Each student had to work through the new questions independently."
+      ]
+    },
+    {
+      "heading": "Result",
+      "paragraphs": [
+        "I could put the two attempts side by side. If a student had needed the guide for a particular step and could now do it independently, that was an achievement to recognise. Where the difficulty remained, I knew what to teach differently."
+      ]
+    }
   ],
   "headings": [
     {
-      "heading": "Find the gap",
-      "recall": "I’ve prepared individual reassessments based on the questions where each student lost…"
+      "heading": "Situation",
+      "recall": "Different questions caused difficulty for different students."
     },
     {
-      "heading": "Practise",
-      "recall": "Students could study the worked solutions and discuss methods beforehand. The important…"
+      "heading": "Task",
+      "recall": "Give each student a chance to tackle their own difficulty."
     },
     {
-      "heading": "Reassess",
-      "recall": "Reassess"
+      "heading": "Action",
+      "recall": "Compare with a worked solution, discuss the method and attempt a fresh version independently."
+    },
+    {
+      "heading": "Result",
+      "recall": "Compare the same skill across attempts. Recognise progress and identify any remaining barrier."
     }
+  ],
+  "kind": "STAR · Second Year Maths",
+  "exampleFor": "feedback",
+  "headingPrompts": true,
+  "searchAliases": [
+    "Feedback STAR",
+    "reassessment",
+    "personalised retest",
+    "individual reassessments",
+    "student response to feedback",
+    "worked solution guide",
+    "second chance",
+    "reassessment STAR"
   ]
 }

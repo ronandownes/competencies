@@ -1,0 +1,51 @@
+{
+  "domain": "Assessment, Reporting and Feedback",
+  "created_at": "2026-12-14",
+  "cue": "Closing the Feedback Loop",
+  "kind": "General approach",
+  "question": "How do you make sure students act on your feedback?",
+  "answer": [
+    "I build time into the lesson for students to use my feedback. I want the student to be able to tell me, “This is what I changed, this is why, and now I can do it on my own.”",
+    "Take a distance–time graph. Suppose I ask for the average speed between 20 and 30 seconds. A student might read both points correctly but divide the total distance by 30. I’d say, “You’ve read both points accurately. Show me the part of the journey we’re interested in. How far did they travel in those ten seconds?”",
+    "If they’re stuck, I’d draw a right-angled triangle using the two points. The student labels the two changes, corrects the calculation and explains what the answer means. Then they try a different graph without my prompt.",
+    "That’s how I close the feedback loop. We compare the two attempts and celebrate the progress. “You chose the right interval yourself this time. How did you spot it?” That gives the student a strategy they can use again and gives me something specific to report."
+  ],
+  "headings": [
+    {
+      "heading": "Time to respond",
+      "recall": "Give the student time to improve the work during the lesson."
+    },
+    {
+      "heading": "Locate the barrier",
+      "recall": "Acknowledge the accurate reading and ask about the interval."
+    },
+    {
+      "heading": "Adapt",
+      "recall": "Sketch a triangle if needed. The student labels, calculates and explains."
+    },
+    {
+      "heading": "Check independently",
+      "recall": "Change the graph. Ask what helped and recognise exactly what improved."
+    }
+  ],
+  "searchAliases": [
+    "formative feedback",
+    "feedback and feedforward",
+    "feed forward",
+    "actionable feedback",
+    "student response to feedback",
+    "student action",
+    "student agency",
+    "feedback loop",
+    "acting on feedback",
+    "celebrating achievement",
+    "reapplying learning",
+    "effective feedback"
+  ],
+  "glossary": {
+    "Feedback loop": "The student acts on feedback and both student and teacher look at the new work to see what has improved and what still needs attention.",
+    "Formative feedback": "Information about what is working and how to improve, given in time for the student to use it."
+  },
+  "sourceLabel": "NCCA · Focus on Learning · Formative Feedback",
+  "sourceHref": "https://ncca.ie/media/1925/assessment-booklet-3_en.pdf#page=27"
+}

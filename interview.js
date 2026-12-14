@@ -25,7 +25,7 @@ function questionIndex(q) {
 }
 const schoolSet = [
   "tell-us-about-yourself","teaching-evolution","why-st-caimins","living-school-ethos","teaching-philosophy","school-community","recent-science-maths","scientific-literacy","physics-investigation","active-learning","lab-safety",
-  "differentiation","aen","sen-policy","continuum","support-for-all","school-support-for-some","school-support-plus","complex-needs","adhd-support","adhd","working-in-a-special-class","formative","formative-star",
+  "differentiation","aen","sen-policy","continuum","support-for-all","school-support-for-some","school-support-plus","complex-needs","adhd-support","adhd","working-in-a-special-class","formative","formative-star","feedback","reassessment","parent-teacher-meeting",
   "assessment-recognise-maths-potential","sse-numeracy","sse-reading","digital-tools","digital-tools-star","digital-responsibilities",
   "relate","relate-star","names-star","entry-routine","challenging","code-values","code-expectations","code-homework","code-recognition","code-disruption",
   "safeguarding","disclosure","bi-cinealta","sip-evolution","ai-plan","digital-ai-classroom","digital-ai-current","contribution-school","whole-school-guidance","effectiveness"
@@ -103,7 +103,10 @@ const relatedQuestions = {
   "school-avoidance":["clare-toolkit","prevention","reluctant"],
   "clare-toolkit":["school-avoidance","prevention"],
   "safeguarding":["disclosure","gdpr","secure"],
-  "formative":["formative-star","reassessment","school-systems","self-assessment"],
+  "formative":["formative-star","formative-study","feedback","reassessment","school-systems","self-assessment"],
+  "feedback":["reassessment","feedback-study","parent-teacher-meeting","self-assessment"],
+  "reassessment":["feedback-study","parent-teacher-meeting","summative"],
+  "parent-teacher-meeting":["feedback","reassessment","self-assessment"],
   "formative-star":["formative","questioning","effectiveness"],
   "school-community":["living-school-ethos","ai-plan","school-systems"],
   "digital-tools":["digital-tools-star","digital-tools-study","handwriting","visualiser-teaching","school-systems","relate-study"],

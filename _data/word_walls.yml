@@ -55,9 +55,13 @@ assessment:
   Diagnostic assessment: "Before adding fractions, I check whether students can recognise equivalent fractions."
   Hinge question: "I ask everyone to choose the fraction equivalent to two thirds. Their answers tell me whether to move on."
   Success criteria: "For a straight-line graph, students check the scale, the labels and the plotted points."
-  Formative feedback: "I point to the first step that needs attention and give the student time to try it again."
-  Independent application: "I change the numbers and check whether the student can solve the problem without a prompt."
-  Reporting: "I give one specific example of progress and identify the next step."
+  Adaptive teaching: "If several students meet the same barrier, I change the way I teach the idea."
+  Formative feedback: "You’ve read both points correctly. How far did they travel between those two times?"
+  Student action: "I give the student time to correct the work and explain what changed."
+  Closing the feedback loop: "What can the student now do independently as a result of that feedback?"
+  Independent application: "I change the context and ask the student to choose the method without a prompt."
+  Celebrating achievement: "Last time I marked the interval. This time you chose it yourself and explained why."
+  Reporting: "I show what the student can now do, agree a next step and check back."
 
 classroom:
   Regulation first: "I stop the disruption promptly and leave the longer conversation until the student can take part."
