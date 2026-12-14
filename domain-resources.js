@@ -336,13 +336,14 @@ const resources = (() => {
     }
     // Start with the open card, then the domain's shared phrases and other cards.
     function fromCard(card) {
+      if (card?.answer?.length) add(card.answer[0]);
       if (Array.isArray(card?.phraseWall)) card.phraseWall.forEach(add);
     }
     fromCard(question);
     if (topic === "inclusion") add(supportPhrase);
     Object.values(domainWordWalls[topic] || {}).forEach(add);
     for (const card of bank.querySelectorAll("li[data-domains]")) {
-      if (card.dataset.domains.split(" ").includes(topic)) add(card.textContent);
+      if (card.dataset.domains.split(" ").some(tag=>tag===topic || (tag==="inspection" && topic==="contribution") || (tag==="posts" && topic==="applications"))) add(card.textContent);
     }
     for (const card of questions) {
       if (card.domain && domainSlug(card.domain) === topic) fromCard(card);

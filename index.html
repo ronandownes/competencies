@@ -10,6 +10,7 @@ layout: null
   <meta name="theme-color" content="#183a50">
   <meta name="description" content="Practise your selected teaching interview questions.">
   <title>Competencies · Well Connected</title>
+  <link rel="stylesheet" href="./interview.css?v={{ build_version }}">
   <link rel="icon" type="image/svg+xml" href="./well-connected-mark.svg">
   <link rel="stylesheet" href="./style.css?v={{ build_version }}">
 </head>
@@ -17,13 +18,11 @@ layout: null
   <header id="lookup-bar">
     <div class="lookup-row">
       <h1 class="site-title"><img src="./well-connected-mark.svg" width="26" height="26" alt="">Competencies</h1>
-      <div id="views" class="view-switch" role="group" aria-label="Catalogue view">
-        <button type="button" data-view="domains" aria-pressed="true">Domains</button>
-        <button type="button" data-view="cues" aria-pressed="false">Cues</button>
-      </div>
-      <a class="site-home" href="/">Home</a>
-      <label id="search-label" for="practice-search" class="visually-hidden">Search by the start of a cue</label>
-      <input id="practice-search" type="search" placeholder="Search cues…" autocomplete="off" spellcheck="false" aria-controls="question-area">
+
+      <button id="rehearse" type="button" class="primary-action" aria-haspopup="dialog">Rehearse</button>
+
+      <label id="search-label" for="practice-search" class="visually-hidden">Search cues, questions and topics</label>
+      <input id="practice-search" type="search" placeholder="Search questions…" autocomplete="off" spellcheck="false" aria-controls="question-area">
       <div id="quick-practice" class="quick-practice" hidden role="group" aria-label="Quick practice controls">
         <div class="quick-mode-switch">
           <button id="quick-advance" type="button"></button>
@@ -32,17 +31,20 @@ layout: null
         <button id="quick-prev" type="button" title="Previous step" aria-label="Previous step" hidden>‹</button>
         <button id="quick-reset" type="button" title="Start over" aria-label="Start over" hidden>↺</button>
       </div>
-      <div class="display-controls">
+      <button id="resume-reading" title="Open the next unread answer" type="button"></button><div class="display-controls">
         <div id="visible-settings" class="visible-settings" hidden aria-label="Practice settings"></div>
         <details id="lookup-tools"><summary>More</summary>
-          <div class="lookup-menu">
+          <div class="lookup-menu">      <div id="views" class="view-switch" role="group" aria-label="Catalogue view">
+        <button type="button" data-view="domains" aria-pressed="true">Domains</button>
+        <button type="button" data-view="cues" aria-pressed="false">All questions</button>
+      </div>      <a class="site-home" href="/">Home</a><label id="number-control"><input type="checkbox" id="number-cues" checked> Numbers</label>
             <label id="sort-label" class="open-answer-mode"><span class="setting-label">Sort</span>
-              <select id="sort-cues" aria-label="Sort cues" title="Sort cues"><option value="az">A–Z</option><option value="recent">Recent</option></select>
+              <select id="sort-cues" aria-label="Sort cues" title="Sort cues"><option value="priority">Interview Priority</option><option value="az">Alphabetical</option><option value="recent">Recently Studied</option></select>
             </label>
             <label id="default-mode-label" class="open-answer-mode"><span class="setting-label">Open in</span>
               <select id="default-answer-mode" aria-label="Default opening answer mode" title="Default opening answer mode">
                 <option value="paragraphs">Answer</option>
-                <option value="headings">Signposts</option>
+                <option value="headings">Headings</option>
                 <option value="blank">Blank</option>
               </select>
             </label>
@@ -56,8 +58,10 @@ layout: null
     <nav id="domain-picker" class="domain-nav" aria-label="Filter by domain" hidden></nav>
     <nav id="location-trail" class="location-trail" aria-label="You are here"></nav>
   </header>
+  <div id="study-layout">
+  <aside id="topics" aria-label="Subdomains" hidden></aside>
   <main>
-    <div class="catalogue-meta"><span id="result-count" role="status"></span><a id="build-stamp" href="https://github.com/ronandownes/competencies/commits/main/" target="_blank" rel="noopener" title="View repository change history. The timestamp is the GitHub Pages build time.">Build {{ site.time | date: "%d %b %Y %H:%M %Z" }}</a></div>
+    <div class="catalogue-meta"><span id="result-count" role="status"></span><a id="open-applications" href="#/applications">Applications and Interviews</a><a id="build-stamp" href="https://github.com/ronandownes/competencies/commits/main/" target="_blank" rel="noopener" title="View repository change history. The timestamp is the GitHub Pages build time.">Build {{ site.time | date: "%d %b %Y %H:%M %Z" }}</a></div>
     <div id="question-area"></div>
     <p id="no-matches" hidden><span id="empty-label"></span> <button type="button" id="clear-search">Clear filter</button></p>
     <section id="posts-panel" aria-label="Teaching posts" hidden></section>
@@ -127,6 +131,8 @@ layout: null
       <p class="ty-status" role="status"></p>
     </section>
   </main>
+  </div>
+  {% include rehearsal.html %}
   <template id="phrase-bank">{% include practice-phrases.html %}</template>
   <template id="term-bank">{% include definitions.html %}</template>
   <dialog id="practice-slide" aria-labelledby="slide-text">
@@ -145,13 +151,14 @@ layout: null
   </dialog>
   <footer>
     <div class="footer-brand"><img src="./well-connected-mark.svg" width="22" height="22" alt="">Well Connected · Ronan Downes</div>
-    <p>Practice progress, notes and recordings are saved in this browser on this device.</p>
+    <p>Reading progress, notes and recordings stay in this browser on this device.</p>
   </footer>
   <div class="audio-dock" id="audio-dock" role="group" aria-label="Audio player" hidden><span id="audio-caption" aria-live="polite"></span><select id="audio-speed" aria-label="Playback speed" title="Playback speed"><option value=".5">0.5×</option><option value=".75">0.75×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select><button type="button" data-action="pause-listening" aria-label="Pause playback" title="Pause playback">Pause</button><button type="button" data-action="continue-listening" aria-label="Resume playback" title="Resume playback">Play</button><button type="button" data-action="stop-listening" aria-label="Stop playback" title="Stop playback">Stop</button></div>
   <script src="./question-bank.js?v={{ build_version }}"></script>
   <script src="./inspection.js?v={{ build_version }}"></script>
   <script src="./practice.js?v={{ build_version }}"></script>
   <script src="./domain-resources.js?v={{ build_version }}"></script>
+  <script src="./interview.js?v={{ build_version }}"></script>
   <script src="./catalogue.js?v={{ build_version }}"></script>
 </body>
 </html>

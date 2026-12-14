@@ -1,0 +1,25 @@
+<dialog id="rehearsal" aria-labelledby="rehearsal-title">
+  <div class="rehearsal-top">
+    <strong id="rehearsal-title">Answer Rehearsal</strong>
+    <button id="set-mode" aria-pressed="true" title="Switch between headings and the answer (H)">Show answer</button><button id="choose-set" aria-controls="rehearsal-filters" aria-expanded="false">Filters</button>
+    <button id="close-set">Close</button>
+  </div>
+  <div id="rehearsal-filters" hidden>
+    <label>Domain<select id="set-domain"></select></label>
+    <label>Subdomain<select id="set-topic"></select></label>
+    <label>Question<select id="set-question"></select></label>
+  </div>
+  <div id="set-progress"><span></span></div>
+  <section id="slide-body" aria-live="polite" aria-atomic="true">
+    <div id="set-label"></div>
+    <h2 id="set-title"></h2>
+    <p id="set-text"></p>
+  </section>
+  <div class="rehearsal-bottom">
+    <span id="set-count"></span>
+    <button id="restart-set" title="Restart (Home)">Restart</button>
+    <button id="show-question" aria-pressed="false" title="Toggle the question (Q)">Show question</button>
+    <button id="previous-set" title="Previous (Left arrow)">← Previous</button>
+    <button class="primary-action" id="next-set" title="Next (Right arrow)">Next →</button>
+  </div>
+</dialog>

@@ -99,9 +99,9 @@ function practiceStatus(id) {
  catch { return "Answer ready"; }
 }
 const defaultModeSelect=document.getElementById("default-answer-mode");
-const recallModes = new Map([["paragraphs","Answer"],["headings","Signposts"],["blank","Blank"],["star","STAR/R"],["sentences","Short"],["medium","Medium"],["long","Long notes"],["summary","Summary"]]);
+const recallModes = new Map([["paragraphs","Answer"],["headings","Headings"],["blank","Blank"],["star","STAR/R"],["sentences","Sentences"],["medium","Further detail"],["long","Long notes"],["summary","Summary"]]);
 const mainModes = new Set(["paragraphs","headings","blank"]);
-const stepUnits = {headings: "signpost", sentences: "sentence", medium: "paragraph", star: "step"};
+const stepUnits = {headings: "heading", sentences: "sentence", medium: "paragraph", star: "step"};
 let defaultRecallMode = "paragraphs";
 const openingModeKey = "competencies-opening-answer-v3";
 try {
@@ -219,7 +219,11 @@ function makeQuestionCard(question) {
   if (opening) {
    const previous = document.querySelector('.question-toggle[aria-expanded="true"]');
    if (previous && previous !== toggle) previous.click();
-   if (!panel.hasChildNodes()) prepareAnswer(card, question);
+   if (!panel.hasChildNodes()) {
+    prepareAnswer(card, question);
+    addInterviewTools(panel, question);
+   }
+   markStudied(question.id);
   }
   panel.hidden = !opening;
   toggle.setAttribute("aria-expanded", String(opening));
@@ -395,9 +399,9 @@ function renderTypesetAnswer(container, question) {
  const heading=document.createElement("h2");heading.className="sheet-title";heading.textContent=question.cardTitle||question.cue;
  container.append(kicker,heading);
  if(question.rows.length){
-  const cues=document.createElement("ul");cues.className="sheet-cues";cues.setAttribute("aria-label","Signposts");
-  for(const [signpost] of question.rows){
-   const item=document.createElement("li");item.textContent=signpost;cues.append(item);
+  const cues=document.createElement("ul");cues.className="sheet-cues";cues.setAttribute("aria-label","Headings");
+  for(const [heading] of question.rows){
+   const item=document.createElement("li");item.textContent=heading;cues.append(item);
   }
   container.append(cues);
  }
@@ -644,7 +648,7 @@ function prepareAnswer(card, question) {
     <div class="mode-group reading-modes" role="group" aria-label="Reading and recall"></div>
     <button type="button" class="notes-toggle" aria-haspopup="dialog" aria-expanded="false" aria-controls="${question.id}-notes">Notes</button>
    </div>
-   <div class="blank-cue" hidden><div class="toolbar"><button type="button" class="blank-next">Show first signpost</button><button type="button" class="blank-reset" hidden>Start over</button></div><p class="blank-current" role="status" aria-live="polite" aria-atomic="true"></p></div>
+   <div class="blank-cue" hidden><div class="toolbar"><button type="button" class="blank-next">Show first heading</button><button type="button" class="blank-reset" hidden>Start over</button></div><p class="blank-current" role="status" aria-live="polite" aria-atomic="true"></p></div>
    <section class="step-recall" aria-label="Step-by-step recall" hidden>
     <div class="step-recall-header">
      <p class="step-position" role="status" aria-atomic="true"><strong class="step-count"></strong><span class="visually-hidden step-announcement"></span></p>
@@ -652,7 +656,7 @@ function prepareAnswer(card, question) {
      <div class="toolbar step-controls" role="group" aria-label="Navigate recall steps">
       <button type="button" class="step-prev" hidden aria-label="Previous step" title="Previous step">‹</button>
       <button type="button" class="step-next" hidden aria-label="Next step" title="Next step">›</button>
-      <button type="button" class="step-all" aria-pressed="false" hidden>Show all signposts</button>
+      <button type="button" class="step-all" aria-pressed="false" hidden>Show all headings</button>
       <button type="button" class="step-reset" aria-label="Reset to first step" title="Reset to first step">Reset</button>
      </div>
     </div>
@@ -848,7 +852,7 @@ function prepareAnswer(card, question) {
  let blankIndex=-1;
  function paintBlankCue(){
   cueCurrent.textContent=blankIndex<0?"":(blankIndex+1)+" of "+blankHeadings.length+": "+blankHeadings[blankIndex];
-  cueNext.textContent=blankIndex<0?"Show first signpost":"Show next signpost";
+  cueNext.textContent=blankIndex<0?"Show first heading":"Show next heading";
   cueNext.disabled=blankIndex>=blankHeadings.length-1;
   cueReset.hidden=blankIndex<0;
   syncQuickPractice(panel);
@@ -986,7 +990,7 @@ function setupStepRecall(panel,question){
  function paint() {
   showAll.hidden=items.length<2;
   showAll.setAttribute("aria-pressed",String(expanded));
-  showAll.textContent=expanded?"Step through":mode==="headings"?"Show all signposts":"Show all";
+  showAll.textContent=expanded?"Step through":mode==="headings"?"Show all headings":"Show all";
   list.style.maxHeight=expanded?"none":"";
   Array.from(list.children).forEach((row, n) => {
    row.hidden = !expanded && n > index;
@@ -999,7 +1003,7 @@ function setupStepRecall(panel,question){
   const last = index === items.length - 1;
   count.textContent = expanded ? label + " · full view" : unit[0].toUpperCase() + unit.slice(1) + " " + (index + 1) + " of " + items.length;
   announcement.textContent = expanded ? "" : ". " + list.children[index].textContent;
-  hint.textContent = expanded ? (mode === "headings" && question.headingPrompts ? "Choose a signpost to reveal your opening words." : "Press " + label + " again to start at the first " + unit + ".") : last ? (items.length === 1 ? "All shown." : "All shown. Press Reset to start over.") : "Press " + label + " for the next " + unit + ".";
+  hint.textContent = expanded ? (mode === "headings" && question.headingPrompts ? "Choose a heading to reveal your opening words." : "Press " + label + " again to start at the first " + unit + ".") : last ? (items.length === 1 ? "All shown." : "All shown. Press Reset to start over.") : "Press " + label + " for the next " + unit + ".";
   panel.querySelector('[data-mode="' + mode + '"]').title = hint.textContent;
   previous.disabled = expanded || index === 0;
   reset.disabled = !expanded && index === 0;
@@ -1140,7 +1144,7 @@ function syncAudioControls() {
   const number=p?.kind==="take"?(recordings.get(p.questionId)||[]).findIndex(take=>take.id===p.takeId)+1:0;
   const title=p&&recordingLabel(p.questionId,number);
   const answerMode = document.getElementById(p?.questionId)?.querySelector(".answer")?.dataset.recallMode;
-  const mode=p?.kind==="take"?"":({headings:"Headings",medium:"Medium",long:"Long notes",summary:"Summary",star:"STAR/R",answer:answerMode==="sentences"?"Short":"Paragraphs"})[p?.mode]||"Answer";
+  const mode=p?.kind==="take"?"":({headings:"Headings",medium:"Further detail",long:"Long notes",summary:"Summary",star:"STAR/R",answer:answerMode==="sentences"?"Sentences":"Paragraphs"})[p?.mode]||"Answer";
   dock.querySelector("#audio-caption").textContent=p?[title,mode,activePlayback?"Playing":"Paused"].filter(Boolean).join(" · "):"";
  }
  for(const group of document.querySelectorAll('#audio-dock,[data-audio-kind]')){

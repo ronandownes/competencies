@@ -1,8 +1,10 @@
 # Competencies
 
-Interview practice grows one chosen cue at a time. Open **Cues** to find a card by its first letter, **Domains** to browse the teaching domains, or **Domains → Posts** to revisit a particular teaching post.
+Start in **Ethos**, move through the domains across the top and the topics down the left. **Read & next** records a review on this device and advances. **Continue** opens the earliest unread question. Opening a card or a rehearsal slide records a study date separately. **More** contains all-question search, numbering and sort options.
 
-The first card is [How do you avoid bullying?](_data/cards/bullying.yml), under **Safeguarding**.
+- [St Caimin’s rehearsal](https://ronandownes.github.io/competencies/#/rehearsal/caimins) opens the school selection. [All domains](https://ronandownes.github.io/competencies/#/rehearsal) starts the full set.
+- In rehearsal, use H for headings or answer, Q for the question, Left and Right for steps, Home to restart, and Escape to close. Advancing past the final answer paragraph marks it read. Skimming headings leaves reading progress unchanged.
+- [Applications and Interviews](https://ronandownes.github.io/competencies/#/applications) includes public research and anonymised examples. Sign in to your own Drive to find private records. Keep private links, application documents, results and identifying student details out of Git.
 
 ## Interview answers
 
@@ -12,16 +14,18 @@ Use the shortest accurate expression. Keep signposts brief and reserve policy de
 
 ## Adding a card
 
-Keep one YAML file per chosen question in `_data/cards/`. The filename is its permanent ID. Each card must have exactly one keyword as its `cue` (for example, `Bullying`, not `Preventing bullying`). The complete question belongs in `question`. Recorded answers use that single keyword plus a sequential number, both on screen and in downloaded filenames (for example, `Bullying 1.webm`). The fields follow the original Interview bank, including `cue`, `question`, `domain`, `answer`, `headings`, `longAnswer` and `sourceHref`. Jekyll builds the question bank from these files.
+Keep one YAML file per chosen question in `_data/cards/`. The filename is its permanent ID. Use a brief cue and put the complete wording in the question. The fields follow the original Interview bank, including `cue`, `question`, `domain`, `answer`, `headings`, `longAnswer` and `sourceHref`. Jekyll builds the question bank from these files. Assign the ID once in `_data/subdomains.yml` to set its domain, topic and priority. The key on the map overrides historical domain names. Keep the existing slug for inbound links. Use the same ID for the school selection and cross-links in `interview.js`. Write the answer once. The opening paragraph is available on the Phrase Wall. Supply an ordered list of headings for verbal recall.
+
+For contextual reading, add one record per source to `_data/sources.yml`. Use a null localPath for externally hosted originals. Reference the source ID and zero-based passage indices under the question ID. Each passage uses the physical PDF page and a brief locator phrase. The yellow highlights appear beside the link on the card. PDFs remain unchanged.
 
 ## Adding a teaching post
 
-Each entry in `_data/posts.yml` takes a `title`, a quoted ISO `advertised` date, and optional `preparation` and `asked` lists. Reference existing card IDs. An item in `asked` can also give an `id` and the panel’s `wording`. Posts appear newest advertised first, and questions asked retain their interview order.
+Each entry in `_data/posts.yml` takes a `title`, a quoted ISO `advertised` date, and optional `preparation` and `asked` lists. Reference existing card IDs. An item in `asked` can also give an `id` and the panel’s `wording`. Posts appear below the school preparation panel, newest advertised first, and questions asked retain their interview order.
 
 ## Domain resources
 
 - **Curriculum and Planning** reads the selected courses from the Learning Outcomes catalogue. Manage the courses there. The direct link remains available when the catalogue cannot be loaded.
 - **Maths and Science** at `#/planning/cbas` uses `_data/jc_assessment.yml` for the specifications, CBA page references, teaching examples and planning supports. Check PDF page numbers against the published guidelines when changing editions. Update the cohort rules, annual dates and Senior Cycle links in `_includes/jc-assessment.html`. Examples illustrate evidence and the linked NCCA tables provide the official criteria.
-- **Posts**, **Jobs** and **CPD** use dedicated panels. CPD uses the same highlighted documents and saved notes as the question pages. Edit the shared reading notes in `_includes/cpd-notes.html`.
+- **Posts** and **Jobs** link to **Applications and Interviews**. **Professional Development** includes reflection and CPD. It uses the same highlighted documents and saved notes as the question pages. Edit the shared reading notes in `_includes/cpd-notes.html`.
 - **Phrase Wall** brings together the current card’s phrases, the prompts in `_data/word_walls.yml`, shared phrases tagged by domain in `_includes/practice-phrases.html` and the other cards in that domain. A shared phrase can use several space-separated route names in `data-domains`. The original Phrase Wall page uses the same list.
 - **Definitions** come from `_includes/definitions.html`, the CPD notes and each card’s `glossary` entries. Select a dotted term to see its meaning. Escape returns to the answer.
