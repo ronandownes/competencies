@@ -8,9 +8,9 @@
     "In the Junior Cycle Level 1 Learning Programme (L1LP), I’d draw on two learning outcomes from Priority Learning Unit 1, Communication, language and literacy, under the element Developing communicative relationships.",
     "1.3 “engage in an activity requiring joint attention with one or more people”",
     "1.4 “demonstrate turn-taking with a communicative partner”",
-    "I developed an app called Together to give two students a chance to practise those skills through play. They share a screen. One chooses a shape and draws their partner’s attention to it. The other matches it. Each match removes a brick from a wall they’re taking down together. Then they swap who leads.",
-    "Once they’re comfortable with the game, I’d gradually introduce short delays between turns. After a pause, one of them might forget whose turn it is. That’s where I’d pause before prompting. Does one student ask, “Whose turn is it?” Does the other point to their partner or use a symbol to say, “Your turn”?",
-    "I’d look for the same exchange away from the screen, perhaps as they roll a ball back and forth. Can they get the game going again between them, with less help from me?"
+    "I developed an app called Together for two students to play on one screen. In Share a choice, one student chooses a shape and draws their partner’s attention to it by pointing, signing, speaking or using their communication aid. They tap “Your turn”. Their partner matches the shape, a brick comes down and they swap who leads.",
+    "I’d start without a delay. Once the students are comfortable, I can introduce a pause of two, five or eight seconds. If they lose track, I’d pause before prompting. Can one ask “Whose turn is it?” and the other respond? They can also tap “Whose turn?” or “Show again”. I’d shorten the pause if it got in the way of the exchange.",
+    "I’d watch for one student drawing the other’s attention to the shape and the other responding. A correct match alone can’t tell me that. I’d try it away from the screen too. Can they get a ball game going again between them?"
   ],
   "headings": [
     {
@@ -60,5 +60,7 @@
     "1.3",
     "1.4"
   ],
-  "headingPrompts": true
+  "headingPrompts": true,
+  "sourceHref": "https://www.curriculumonline.ie/getmedia/b690b568-8de5-4cbe-bf3d-d6e5f8bb7eb7/JC-L1-PLU1-ENG-p1.pdf#page=2",
+  "sourceLabel": "L1LP · PLU 1 · Outcomes 1.3 and 1.4"
 }
