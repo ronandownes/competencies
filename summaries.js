@@ -1,5 +1,53 @@
 // Each point gives the PDF page (0 if unpaged), heading, Medium text and Large expansion.
 const readingSummaries = {
+  "caimins-asiam-student": {
+    "lead": "St Caimin’s invited students in every year to help make the school more autism-friendly. Their job was to suggest changes alongside parents and staff.",
+    "points": [
+      [
+        1,
+        "Who could take part?",
+        "The invitation was open to all year groups.",
+        "A student could approach their year representative or any Student Council member."
+      ],
+      [
+        1,
+        "What would they do?",
+        "Student representatives would meet staff and parents.",
+        "They were asked to offer their own views on how the school could improve."
+      ],
+      [
+        1,
+        "What did the project aim to change?",
+        "The project looked at teaching, inclusion and understanding of autism.",
+        "Students could identify what made participation difficult and help the group think through solutions."
+      ]
+    ],
+    "example": "I’d ask a student to talk me through joining a lab group. If choosing a partner is the difficult part, we could agree pairs in advance and check how that feels."
+  },
+  "caimins-asiam-parent": {
+    "lead": "The school invited parents to work with students and staff to review inclusion, agree targets and put changes into practice.",
+    "points": [
+      [
+        1,
+        "Working group",
+        "Parents would meet online each month with management, staff and student representatives.",
+        "A parent could bring a perspective on what happens before and after the school day."
+      ],
+      [
+        1,
+        "Self-evaluation",
+        "An online toolkit supported reflection on inclusion across school life.",
+        "The areas included teaching and learning, school culture, leadership and staff development. Schools could also share practice with one another."
+      ],
+      [
+        1,
+        "Targets",
+        "The group would set and act on short, medium and long-term priorities.",
+        "The leaflet describes the plan. Ask the school what students and parents found useful afterwards."
+      ]
+    ],
+    "example": "I’d ask what a student finds most tiring about changing rooms. We could try a photo of the destination and check with the student and family whether the change helped."
+  },
   "caimins-sen": {
     lead: "Start with the young person’s strengths and the particular barrier. Match the intensity of support to need and agree how to tell whether it helps.",
     points: [

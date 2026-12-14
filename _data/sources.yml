@@ -1,5 +1,39 @@
 {
   "documents": {
+    "caimins-asiam-student": {
+      "title": "Autism Friendly Schools Project · Student Information",
+      "issuer": "St Caimin’s Community School",
+      "shelfLabel": "AsIAm · Students",
+      "date": "24 January 2022",
+      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_46f53e6977aa4bdeb4c931d7c9a8c243.pdf",
+      "localPath": null,
+      "cover": "./reading/AsIAm-Student.png",
+      "focus": "Student Council and year representatives",
+      "passages": [
+        {
+          "page": 1,
+          "label": "Volunteering",
+          "note": "Students from every year could approach a year representative or any member of the Student Council."
+        }
+      ]
+    },
+    "caimins-asiam-parent": {
+      "title": "Autism Friendly Schools Project · Parent Information",
+      "issuer": "St Caimin’s Community School",
+      "shelfLabel": "AsIAm · Parents",
+      "date": "24 January 2022",
+      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_21df7cc9a5934e128dada4e63c9d1ea2.pdf",
+      "localPath": null,
+      "cover": "./reading/AsIAm-Parent.png",
+      "focus": "School self-evaluation and targets",
+      "passages": [
+        {
+          "page": 1,
+          "label": "Working group",
+          "note": "The invitation describes how parents, management, staff and students would review inclusion together."
+        }
+      ]
+    },
     "gld-overview": {
       "title": "Guidelines for Teachers of Students with General Learning Disabilities · Overview",
       "issuer": "NCCA",
@@ -1831,6 +1865,28 @@
       ],
       "literacy-strategy": [
         1
+      ]
+    },
+    "autism-training": {
+      "autism-indicators": [
+        4
+      ],
+      "caimins-sen": [
+        4
+      ]
+    },
+    "autism-asiam": {
+      "caimins-asiam-student": [
+        0
+      ],
+      "caimins-asiam-parent": [
+        0
+      ],
+      "autism-indicators": [
+        2
+      ],
+      "caimins-sen": [
+        4
       ]
     },
     "autism-general": {

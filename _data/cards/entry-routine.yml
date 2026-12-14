@@ -1,29 +1,40 @@
 {
-  "cue": "Entry Routine",
-  "cardTitle": "Entry Routine",
-  "question": "How do you establish a positive start to a lesson?",
+  "cue": "Routines and Transitions",
+  "cardTitle": "Routines and Transitions",
+  "question": "How do you create a positive classroom from the moment students arrive until they leave?",
   "domain": "Relationships and Behaviour",
   "created_at": "2026-12-14",
   "answer": [
     "I explicitly teach the entry routine and practise it until students can settle and begin learning independently.",
-    "I greet them at the door, have the first task ready and make sure everyone knows what to take out. I acknowledge a good start and follow up quietly where needed."
+    "I greet them at the door, have the first task ready and make sure everyone knows what to take out. I acknowledge a good start and follow up quietly where needed.",
+    "I **plan every transition**. Before students move into pairs I say, “Finish the line you’re on. One of you measures, the other records. Then swap.” I show what a finished result looks like and give warning before we change again.",
+    "I plan the **final transition** just as carefully. I put the **homework up early**, talk through the first question and let them make a start. That gives me time to spot a misunderstanding while I can still help.",
+    "We review what we learned, return the equipment and **leave the room tidy**. Everyone knows where they’re going next. Nobody is trying to copy the homework as the bell goes."
   ],
   "headings": [
     {
-      "heading": "Welcome",
-      "recall": "I explicitly teach the entry routine and practise it until students can settle and begin…"
+      "heading": "Entry",
+      "recall": "Greet them, show the first task and practise the routine."
     },
     {
-      "heading": "Teach the routine",
-      "recall": "I greet them at the door, have the first task ready and make sure everyone knows what to…"
+      "heading": "Change of task",
+      "recall": "Finish, move, take a role and swap."
     },
     {
-      "heading": "Practise",
-      "recall": "Practise"
+      "heading": "Homework",
+      "recall": "Set it early and watch them make a start."
     },
     {
-      "heading": "Independence",
-      "recall": "Independence"
+      "heading": "Exit",
+      "recall": "Review, tidy and move on calmly."
     }
+  ],
+  "searchAliases": [
+    "entry routine",
+    "positive classroom",
+    "final transition",
+    "rushed homework",
+    "end of lesson",
+    "horizontal transitions"
   ]
 }

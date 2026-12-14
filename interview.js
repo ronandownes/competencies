@@ -81,7 +81,11 @@ const relatedQuestions = {
   "low-numeracy-star":["low-numeracy-study","dyscalculia"],
   "general-learning-disability":["general-learning-disability-star","general-learning-disability-study","complex-needs","assessment-cat4-iq"],
   "general-learning-disability-star":["general-learning-disability-study","school-support-plus"],
-  "autism-general":["autism-star","autism-study","autism-strengths-and-needs","autism-review","continuum"],
+  "autism-general":["autism-star","autism-study","autism-strengths-and-needs","autism-learning-environment","autism-training","autism-asiam","autism-review","continuum"],
+  "autism-training":["autism-strengths-and-needs","development","autism-review","autism-asiam"],
+  "autism-asiam":["why-st-caimins","autism-training","working-in-a-special-class","autism-learning-environment"],
+  "autism-learning-environment":["autism-learning-environment-star","autism-learning-environment-study","autism-asiam","entry-routine"],
+  "entry-routine":["relate","positive","autism-learning-environment"],
   "autism-star":["autism-study","autism-review","autism-sensory-needs"],
   "dyslexia-star":["dyslexia"],
   "dyspraxia":["dyspraxia-star","handwriting","visualiser-inclusion"],
@@ -123,14 +127,28 @@ const supportLinks = {
   "School Support Plus for a Few":"school-support-plus"
 };
 const signpostLinks = {
-  aen:supportLinks, continuum:supportLinks, "autism-general":supportLinks,
-  "working-in-a-special-class":{"School Support Plus for a Few":"school-support-plus"},
+  aen:supportLinks, continuum:supportLinks,
+  "autism-general":{
+    ...supportLinks,
+    "find out about sensory difficulties":"autism-sensory-needs",
+    "know their individual learning strengths":"autism-strengths-and-needs",
+    "differentiate the support":"differentiation",
+    "plan transitions":"entry-routine",
+    "special class":"working-in-a-special-class"
+  },
+  "autism-learning-environment":{"Transitions":"entry-routine","gather information":"autism-strengths-and-needs","Sensory sensitivities":"autism-sensory-needs"},
+  "autism-training":{"communication checklist":"autism-communication","sensory differences":"autism-sensory-needs"},
+  "autism-asiam":{"Science practical":"autism-learning-environment"},
+  "why-st-caimins":{"AsIAm project":"autism-asiam"},
+  positive:{"plan every transition":"entry-routine"},
+  relate:{"plan every transition":"entry-routine"},
+  "working-in-a-special-class":{"School Support Plus for a Few":"school-support-plus","discuss sensory difficulties explicitly":"autism-sensory-needs"},
   "dyspraxia-star":{"School Support Plus for a Few":"school-support-plus"},
   dyslexia:{"Low literacy":"literacy"},
   literacy:{Dyslexia:"dyslexia"},
   dyscalculia:{"Low numeracy":"low-numeracy",dyslexia:"dyslexia"},
   "low-numeracy":{dyscalculia:"dyscalculia"},
-  development: {"communication checklist":"autism-communication"}
+  development: {"NCSE autism training":"autism-training","communication checklist":"autism-communication"}
 };
 const readPreference = (key, fallback) => {
   try {return JSON.parse(localStorage.getItem("competencies."+key)) ?? fallback;} catch {return fallback;}

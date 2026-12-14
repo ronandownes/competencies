@@ -390,6 +390,16 @@ body.audio-dock-open footer{padding-bottom:65px}
  padding:.65em .9em .8em;border:0;border-left:4px solid #d6a415;
  background:#fff8d9;color:#162f3d;break-inside:avoid
 }
+.illustrated-answer{display:flow-root;break-inside:avoid}
+.illustrated-answer figure{float:right;width:min(45%,22rem);margin:0 0 .4rem 1.4rem;text-align:center}
+.illustrated-answer img{display:block;width:100%;height:auto;aspect-ratio:1}
+.illustrated-answer figcaption{font-size:.82rem;line-height:1.35;margin-top:.35rem}
+.answer-readings{display:flex;flex-wrap:wrap;gap:.45rem 1.2rem;font-size:.95rem;font-weight:600}
+.answer-readings a{text-underline-offset:.2em;color:var(--blue)}
+@media(max-width:740px){
+ .illustrated-answer figure{float:none;width:min(100%,21rem);margin:.7rem auto 1.1rem}
+ .answer-readings{flex-direction:column}
+}
 .answer-quotation h3{
  font:600 .85rem/1.35 system-ui;color:#41525e;margin:0 0 .45rem
 }

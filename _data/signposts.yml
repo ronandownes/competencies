@@ -100,23 +100,25 @@ clare-toolkit: ["act early", "one adult they trust", "a manageable next step", "
 referral: ["persistent concerns", "consult the student", "confidential referral", "review progress", "immediate risks"]
 
 # Autism
-autism-general: ["one in 127", "mask", "communication", "What works well for you", "wait time", "visual sequence", "noise reduction", "role cards", "communication choices", "Support for All", "School Support for Some", "School Support Plus for a Few", "felt"]
+autism-general: ["What works well for you", "find out about sensory difficulties", "accommodate sensory differences", "know their individual learning strengths", "differentiate the support", "plan transitions", "special class", "wait time", "visual sequence", "noise reduction", "role cards", "communication choices", "Support for All", "School Support for Some", "School Support Plus for a Few", "felt", "one in 127", "mask"]
 autism-star: ["cover their ears", "test their prediction", "noise of moving chairs", "time to respond", "what helped"]
 autism-study: ["participation", "communication"]
 autism-strengths-and-needs: ["what they enjoy", "Student Support File", "sitting beside a pupil", "one clear question", "a fresh task"]
-working-in-a-special-class: ["intensive, individualised teaching", "School Support Plus for a Few", "independent living skills", "learning pathway", "participation in mainstream subjects"]
+working-in-a-special-class: ["intensive, individualised teaching", "School Support Plus for a Few", "independent living skills", "learning pathway", "participation in mainstream subjects", "discuss sensory difficulties explicitly"]
 autism-communication: ["prefer to communicate", "allow time", "Augmentative and Alternative Communication", "honour that message"]
 joint-attention: ["Together", "swap who leads", "pause before prompting", "away from the screen"]
-autism-sensory-needs: ["look for patterns", "reducing the noise at source", "a quieter space", "participate more comfortably"]
+autism-sensory-needs: ["Where is it easiest to concentrate", "sensory profile", "look for patterns", "reducing the noise at source", "a quieter space", "participate more comfortably"]
 autism-emotional-regulation: ["early signs of frustration", "signal that they need support", "reduce the immediate demands", "processing time", "brief and calm", "one manageable next step", "review what helped"]
 autism-positive-behaviour: ["teach routines explicitly", "safety first", "before, during and after", "ask for a break", "reducing distress"]
-autism-learning-environment: ["Quality learning environments", "learning", "communication", "social", "emotional", "wellbeing", "third teacher", "Sensory sensitivities", "social communication difficulties", "comfortable and calm", "Visual timetables", "Visual schedules", "a quieter workspace", "clear roles", "a calming space", "more independently"]
+autism-learning-environment: ["Quality learning environments", "learning", "communication", "social", "emotional", "wellbeing", "positive, supportive and caring relationships", "Physical environment", "Visual supports", "Behavioural and task expectations", "Transitions", "gather information", "student", "parents", "relevant professionals", "observation, interview and checklists", "third teacher", "Sensory sensitivities", "social communication difficulties", "comfortable and calm", "Visual timetables", "Visual schedules", "a quieter workspace", "clear roles", "a calming space", "more independently"]
 autism-learning-environment-star: ["Nenagh College", "Dún Chaoin", "which part", "walk the route", "visual timetable", "visual schedule", "fewer prompts"]
 autism-learning-environment-study: ["Learning Environment", "Language and Communication Development", "asking the student"]
 autism-belonging: ["a shared interest", "passing a ball", "initiating another turn", "choice to stop"]
 autism-daily-living: ["everyday task", "break the task into steps", "a photograph", "reduce my prompts", "a different class"]
 autism-curriculum: ["strengths, interests and current learning", "curriculum outcome", "Together", "Paying for a snack", "another setting"]
 autism-collaboration: ["what works at home", "a practical target", "when to step back", "a review date"]
+autism-training: ["get started", "Autism Good Practice Guidance for Schools", "Navan Education Centre", "four sessions at Thomond", "communication checklist", "Show me where you’d start.", "I wait", "Maths, Science and learning support", "sensory differences"]
+autism-asiam: ["AsIAm", "Autism Friendly Schools Project", "student voice", "Student Council", "parents and staff", "school reflection tool", "Science practical", "Which changes have students found most helpful"]
 autism-review: ["agreed targets", "independence as a priority", "co-regulation", "readiness to re-engage"]
 
 # Assessment
@@ -174,12 +176,12 @@ school-systems: ["Teams", "VSware", "Athena Tracker", "progress over time", "spe
 school-systems-star: ["drop", "what had changed", "speak privately", "labelling axes", "quantities and units", "next graph", "what helped"]
 
 # Classroom
-entry-routine: ["teach the entry routine", "greet them at the door", "first task ready", "acknowledge a good start"]
-relate: ["positive learning environment", "high expectations", "move closer", "non-verbal signal", "Let your partner finish", "Why is it happening now?", "settle first", "follow through", "proportionate consequence", "record the facts", "Year Head", "check back", "act immediately"]
+entry-routine: ["teach the entry routine", "greet them at the door", "first task ready", "acknowledge a good start", "plan every transition", "final transition", "homework up early", "leave the room tidy"]
+relate: ["positive learning environment", "high expectations", "plan every transition", "move closer", "non-verbal signal", "Let your partner finish", "Why is it happening now?", "settle first", "follow through", "proportionate consequence", "record the facts", "Year Head", "check back", "act immediately"]
 relate-star: ["cooling data", "partner’s right to learn", "Let your partner finish", "first reading", "choose a scale", "ask for help", "Did the partner get to finish?", "fresh graph"]
 relate-study: ["stop the disruption", "get back to work", "follow through", "what to teach or change"]
 names: ["high expectations", "risk a wrong answer", "Show me how you got there", "check the pronunciation", "a useful idea", "rapport builds", "time to finish", "co-constructed standards", "We all own them"]
-positive: ["strong relationships", "explicit routines", "regulate their own responses", "acknowledge effort", "graduated sanctions"]
+positive: ["strong relationships", "explicit routines", "plan every transition", "regulate their own responses", "acknowledge effort", "graduated sanctions"]
 cob: ["shared expectations", "fair procedures", "high expectations", "rapport builds", "offer a hint", "co-constructed standards", "We all own them", "intervene early", "individual circumstances", "involve parents", "review their impact"]
 code-values: ["community", "valued equally", "cared for and safe", "tolerance, fairness and respect", "a wrong answer"]
 code-expectations: ["attend regularly", "respect staff and one another", "follow instructions", "allow everyone to learn", "both students"]
@@ -215,7 +217,7 @@ ai-plan: ["evidence of learning", "check the content myself", "test an AI-genera
 studentvoice: ["anonymous feedback", "algebra frame", "make the frame optional", "what I have changed", "evaluate the adjustment"]
 
 # Professional Practice
-why-st-caimins: ["I want to work at St Caimin’s", "teaching Mathematics and Science through Junior and Senior Cycle at higher level", "Transition Year and LCA", "learning-support and special-class experience", "reach their potential", "taught at St Caimin’s on short cover", "care, respect, community, inclusion, equality, justice and fairness"]
+why-st-caimins: ["I want to work at St Caimin’s", "teaching Mathematics and Science through Junior and Senior Cycle at higher level", "Transition Year and LCA", "learning-support and special-class experience", "reach their potential", "AsIAm project", "taught at St Caimin’s on short cover", "care, respect, community, inclusion, equality, justice and fairness"]
 tell-us-about-yourself: ["experienced Maths and Science teacher", "mid-term", "Sport", "first mover", "initiative", "privilege", "learning community", "St Caimin’s"]
 recent-science-maths: ["Science and Maths together", "rainfall investigation", "defend a conclusion", "the whole county"]
 recent-science: ["Science and Physics", "a prediction", "a fair test", "which measurement"]

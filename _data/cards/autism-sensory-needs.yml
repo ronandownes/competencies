@@ -1,20 +1,21 @@
 {
   "cue": "Sensory Needs",
   "cardTitle": "Sensory Needs",
-  "question": "How do you respond to sensory needs?",
+  "question": "How do you find out about sensory difficulties and accommodate sensory differences?",
   "domain": "Autism",
   "practice_order": 7,
   "created_at": "2026-12-12",
   "headingPrompts": true,
   "answer": [
-    "I ask the student what feels comfortable and what makes it hard to concentrate. I look for patterns across the day, compare observations with the family and school team, and take account of any advice from the occupational therapist.",
+    "I ask privately at a calm time. “**Where is it easiest to concentrate?** What changes when the class comes in?” I give the student time to tell me, draw or point. I ask about sound, light, touch, smells and movement, including what helps them feel comfortable.",
+    "I build a **sensory profile** with the student, parents and school team. I look for patterns across the classroom, corridors and canteen at different times of day. I take account of any advice from the occupational therapist.",
     "If chairs scraping on the floor are causing distress, I’d look at reducing the noise at source with suitable chair feet. I’d also agree how the student could access a quieter space when needed.",
     "I’d check with the student whether the change helps and observe whether they can participate more comfortably."
   ],
   "headings": [
     {
       "heading": "Find the trigger",
-      "recall": "I ask the student what feels comfortable and what makes it hard to concentrate. I look…"
+      "recall": "Ask about a real place and time. What helps? What changes?"
     },
     {
       "heading": "Agree adjustments",
@@ -26,5 +27,21 @@
     }
   ],
   "sourceLabel": "Department of Education · Autism Good Practice Guidance for Schools",
-  "sourceHref": "https://ncseproductionsa.blob.core.windows.net/assets/2026/01/Autism_Good_Practice_Guidance_for_Schools.pdf#page=120"
+  "sourceHref": "https://ncseproductionsa.blob.core.windows.net/assets/2026/01/Autism_Good_Practice_Guidance_for_Schools.pdf#page=120",
+  "highlightedReading": [
+    {
+      "document": "Autism",
+      "page": 116,
+      "source": "Department of Education",
+      "heading": "Sensory profile",
+      "focus": "Consider the setting and time of day."
+    },
+    {
+      "document": "Autism",
+      "page": 117,
+      "source": "Department of Education",
+      "heading": "Gathering information",
+      "focus": "What does the student notice? What do others observe?"
+    }
+  ]
 }

@@ -1,7 +1,7 @@
 {
   "cue": "Learning Environment",
   "cardTitle": "Learning Environment",
-  "question": "What can make an ordinary classroom challenging for a student with autism, and how would you adapt it?",
+  "question": "What does an autism-friendly learning environment look like? How would you identify what a student needs?",
   "domain": "Autism",
   "practice_order": 3,
   "created_at": "2026-12-12",
@@ -14,9 +14,46 @@
         "Quality learning environments play a central role in supporting the diverse learning, communication, social, emotional and wellbeing needs of students with autism."
       ]
     },
+    "For me, **positive, supportive and caring relationships** come first. That means relationships between teachers and students and between students and their peers. Can the student tell me something is difficult? Will a classmate make room for them and give them a real part in the practical?",
+    {
+      "heading": "Key aspects of the learning environment",
+      "figure": {
+        "src": "./reading/learning-environment-figure-6.png",
+        "alt": "Learning Environment at the centre, with physical environment above, visual supports on the right, behavioural and task expectations below and transitions on the left.",
+        "caption": "Figure 6 · Autism Good Practice Guidance for Schools, p. 46",
+        "href": "./reading/Autism-Highlighted-V2.pdf#page=46"
+      },
+      "paragraphs": [
+        "**Physical environment**. Can I find my bench and work comfortably there?",
+        "**Visual supports**. Can I see what happens next?",
+        "**Behavioural and task expectations**. Whose turn is it? What do I have to do? How will I know I’m finished?",
+        "**Transitions**. How do I move from listening to working with a partner, then pack up and get to my next class?"
+      ]
+    },
+    {
+      "heading": "How do I identify needs?",
+      "paragraphs": [
+        "My job is to **gather information** with the **student**, their **parents** and the **relevant professionals**. I ask, “Which part of the day works well for you? Which part would you change?” I ask parents what they notice before and after school.",
+        "I use **observation, interview and checklists**. If the student says, “I miss the homework,” I watch the last few minutes. Can they still hear me once the chairs start moving? I put the homework up earlier and ask the student what difference that makes."
+      ],
+      "readings": [
+        [
+          "Resource Box 4 · pp. 47–48",
+          "./reading/Autism-Highlighted-V2.pdf#page=47"
+        ],
+        [
+          "My Thoughts about School · pp. 30–31",
+          "./reading/Continuum-Resource-Pack-Highlighted-V2.pdf#page=30"
+        ],
+        [
+          "Learning Environment Checklist · pp. 8–12",
+          "./reading/Continuum-Resource-Pack-Highlighted-V2.pdf#page=8"
+        ]
+      ]
+    },
     "I think of the learning environment as the **third teacher**. Before I give another instruction, I ask what the room itself tells the student. Where do I go? What do I need? What happens next?",
     "**Sensory sensitivities** and **social communication difficulties** can interact. Imagine trying to work out whose turn it is while chairs scrape and several people speak at once.",
-    "I ask the student what helps them feel **comfortable and calm**. I watch a changeover and compare what I notice with what the student, family and support team tell me.",
+    "I want the student to feel **comfortable and calm**. We agree what to try together.",
     {
       "supports": [
         {
@@ -54,6 +91,18 @@
       "recall": "Learning, communication, social, emotional and wellbeing."
     },
     {
+      "heading": "Relationships",
+      "recall": "Teachers and students, students and their peers."
+    },
+    {
+      "heading": "Figure 6",
+      "recall": "Space, visuals, expectations and transitions."
+    },
+    {
+      "heading": "Resource Box 4",
+      "recall": "Who can tell me? What can I observe? Which checklist would help?"
+    },
+    {
       "heading": "Two possible barriers",
       "recall": "Sensory sensitivities and social communication difficulties."
     },
@@ -74,12 +123,22 @@
   "sourceHref": "https://ncseproductionsa.blob.core.windows.net/assets/2026/01/Autism_Good_Practice_Guidance_for_Schools.pdf#page=45",
   "kind": "General approach",
   "recallLabel": "Test my recall",
-  "recallPrompt": "Finish “Quality learning environments play a central role in …” with the five needs in order. What is the third teacher? Name two possible barriers, then two visual supports.",
+  "recallPrompt": "Say the five needs in order. Which relationships matter? Picture Figure 6. Name the four outer circles, then say who you consult and how you gather information.",
   "phraseWall": [
     "Learning Environment",
     "Language and Communication Development",
     "Quality learning environments",
     "Learning, communication, social, emotional and wellbeing",
+    "positive, supportive and caring relationships",
+    "Physical environment",
+    "Visual supports",
+    "Behavioural and task expectations",
+    "Transitions",
+    "gather information",
+    "student",
+    "parents",
+    "relevant professionals",
+    "observation, interview and checklists",
     "The third teacher",
     "Sensory sensitivities",
     "Social communication difficulties",
@@ -103,6 +162,13 @@
       "source": "Department of Education",
       "heading": "Identifying needs",
       "focus": "Review the physical environment, visual supports, expectations and transitions."
+    },
+    {
+      "document": "Autism",
+      "page": 47,
+      "source": "Department of Education",
+      "heading": "Resource Box 4",
+      "focus": "Open the checklists on page 47 and the interviews on page 48."
     },
     {
       "document": "Autism",
@@ -141,6 +207,13 @@
     "quality learning environments",
     "visual timetables",
     "visual schedules",
-    "structure and sequence"
+    "structure and sequence",
+    "Resource Box 4",
+    "Figure 6",
+    "My Thoughts about School",
+    "learning environment checklist",
+    "student questionnaire",
+    "how do I gather information",
+    "autism-friendly classroom"
   ]
 }

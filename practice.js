@@ -338,6 +338,21 @@ function renderAnswer(container, blocks, phrases = []) {
    if (block.kind === "definition") section.classList.add("answer-definition");
    if (block.kind === "quotation") section.classList.add("answer-quotation");
    section.append(heading);
+   if (block.figure) {
+    const {src, alt, caption, href} = block.figure;
+    const figure = document.createElement("figure");
+    const link = referenceLink(href, "");
+    const image = new Image();
+    image.src = src;
+    image.alt = alt;
+    image.loading = "lazy";
+    const label = document.createElement("figcaption");
+    label.textContent = caption;
+    link.append(image);
+    figure.append(link, label);
+    section.classList.add("illustrated-answer");
+    section.append(figure);
+   }
    container.append(section);
    parent = section;
    if (block.points) {
@@ -350,6 +365,13 @@ function renderAnswer(container, blocks, phrases = []) {
    element.dataset.answerLine = "";
    appendAnswerLine(element, line, phrases);
    parent.append(element);
+  }
+  if (block.readings) {
+   const links = document.createElement("nav");
+   links.className = "answer-readings";
+   links.setAttribute("aria-label", block.heading + " · Reading");
+   for (const [label, href] of block.readings) links.append(referenceLink(href, label));
+   parent.append(links);
   }
  }
 }

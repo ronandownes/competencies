@@ -1,0 +1,61 @@
+{
+  "cue": "Why This Training?",
+  "cardTitle": "Why This Training?",
+  "kind": "Professional learning",
+  "question": "Why did you attend the autism training in Navan, and what difference would it make in this job?",
+  "domain": "Autism",
+  "created_at": "2026-12-14",
+  "headingPrompts": true,
+  "answer": [
+    "I wanted to understand why a student who could do the Maths sometimes found it so hard to **get started**. What could I change in my teaching?",
+    "I did the two-day NCSE course **Autism Good Practice Guidance for Schools** at **Navan Education Centre** in March 2024. We looked at practical ways of making literacy and numeracy tasks accessible. I followed that with **four sessions at Thomond** with the Middletown Centre for Autism and the NCSE.",
+    "A **communication checklist** made me look at my own questioning. I can ask a perfectly good Maths question and spoil it by asking two more before the student has time to think.",
+    "In Dún Chaoin, I’d sit beside a student and say, “**Show me where you’d start.**” Then **I wait**. They might point, draw or explain. I give them a similar problem to see what they can do independently.",
+    "That matters here because the post brings together **Maths, Science and learning support**. Before a practical I’d check for **sensory differences**, make each person’s role clear and agree with the student and the Hub team what would help them participate. Then I’d check whether the student can take that role with less prompting."
+  ],
+  "headings": [
+    {
+      "heading": "Why?",
+      "recall": "A student understands the Maths. What gets in the way of starting?"
+    },
+    {
+      "heading": "What changed?",
+      "recall": "Ask one clear question and wait."
+    },
+    {
+      "heading": "Evidence",
+      "recall": "Give a fresh problem. Who chooses the first step?"
+    },
+    {
+      "heading": "Why here?",
+      "recall": "Apply it to a Science practical with the Hub team."
+    }
+  ],
+  "searchAliases": [
+    "NCSE training",
+    "Navan",
+    "Middletown",
+    "Thomond",
+    "why this course",
+    "professional development",
+    "Dún Chaoin"
+  ],
+  "highlightedReading": [
+    {
+      "document": "Autism",
+      "page": 71,
+      "source": "Department of Education",
+      "heading": "Communication",
+      "focus": "What do I change about my questioning?"
+    },
+    {
+      "document": "Autism",
+      "page": 116,
+      "source": "Department of Education",
+      "heading": "Sensory profile",
+      "focus": "How does the setting affect participation?"
+    }
+  ],
+  "recallLabel": "Test my recall",
+  "recallPrompt": "Why did I go? What changed in my questioning? How would I use that learning in Science here?"
+}

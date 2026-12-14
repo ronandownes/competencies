@@ -1,0 +1,59 @@
+{
+  "cue": "St Caimin’s and AsIAm",
+  "cardTitle": "St Caimin’s and AsIAm",
+  "kind": "School research",
+  "question": "What did you learn about our Autism Friendly Schools Project, and how would you contribute?",
+  "domain": "Autism",
+  "created_at": "2026-12-14",
+  "headingPrompts": true,
+  "answer": [
+    "I read about your work with **AsIAm** on the **Autism Friendly Schools Project** in 2022. What caught my attention was the **student voice**. You invited students from every year to get involved through their year representative or any member of the **Student Council**.",
+    "Students could sit down with **parents and staff** and suggest changes. Your **school reflection tool** asked the school community to help identify priorities.",
+    "I’d start with a **Science practical**. I’d ask a student, “Which part would you change?” If they tell me they lose the instructions when everyone moves, I’d put the steps at the bench before we move. Then I’d ask whether that helped and see if they could start with their partner.",
+    "My question for you would be, “**Which changes have students found most helpful**, and how could I build on them in Maths and Science?”"
+  ],
+  "headings": [
+    {
+      "heading": "Student voice",
+      "recall": "Every year, through year representatives or the Student Council."
+    },
+    {
+      "heading": "Reflection",
+      "recall": "Students, parents and staff identify priorities."
+    },
+    {
+      "heading": "Contribution",
+      "recall": "Ask about a practical, change one thing and check."
+    },
+    {
+      "heading": "Ask the panel",
+      "recall": "Which changes have students found most helpful?"
+    }
+  ],
+  "searchAliases": [
+    "school audit",
+    "school self-evaluation",
+    "autism-friendly schools",
+    "autism initiative",
+    "working group",
+    "student council",
+    "reflection survey",
+    "As I Am",
+    "St Caimins"
+  ],
+  "sourceHref": "https://www.saintcaimins.ie/news",
+  "sourceLabel": "St Caimin’s · 24 January and 8 March 2022",
+  "resourceHref": "https://asiam.ie/what-we-do/training-accreditation-new/autism-friendly-schools-project",
+  "resourceLabel": "AsIAm · Autism Friendly Schools Project",
+  "highlightedReading": [
+    {
+      "document": "Autism",
+      "page": 45,
+      "source": "Department of Education",
+      "heading": "Relationships",
+      "focus": "What would a student change about working with a peer?"
+    }
+  ],
+  "recallLabel": "Test my recall",
+  "recallPrompt": "Which project? How could a student volunteer? What did the reflection tool cover? What would I ask the panel?"
+}

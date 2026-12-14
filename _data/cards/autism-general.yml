@@ -5,8 +5,10 @@
   "domain": "Autism",
   "created_at": "2026-12-14",
   "answer": [
-    "The World Health Organization estimates that about one in 127 people worldwide were autistic in 2021. Some girls mask difficulties by copying their peers. I want to know how much effort it takes that student to get through my lesson.",
-    "Autism can affect communication, social interaction, sensory experience and how someone manages change. I ask, “What works well for you? What gets in the way?” I give the student time to answer in their own way.",
+    "I start by getting to know the student. Autism can affect communication, social interaction, sensory experience and how someone manages change. I ask, “**What works well for you?** What gets in the way?” Then I give the student time to answer in their own way.",
+    "I **find out about sensory difficulties**. I ask privately, “When we move into the lab, what do you notice? Is there a sound, a light or a smell that bothers you? What helps?” I **accommodate sensory differences** by agreeing a change with the student and checking whether it helps.",
+    "I need to **know their individual learning strengths**. A student might spot a pattern immediately but struggle to set out a graph. I **differentiate the support** by giving them labelled axes and asking them to explain the trend.",
+    "I **plan transitions**, including the final few minutes. In a **special class** I can give a student individual time to practise the move to the lab, use an agreed signal for a pause and try the same routine with their mainstream group.",
     {
       "supports": [
         {
@@ -37,7 +39,8 @@
       ]
     },
     "In Science, Support for All could be a demonstration before we move. School Support for Some could include rehearsing the transition in a small group. For School Support Plus for a Few, we might agree an individual way to ask for a pause and rejoin, recorded in the Student Support Plan.",
-    "I’d ask how the lesson felt and check what the student could contribute. The student’s needs and response to teaching guide the level of support."
+    "I’d ask how the lesson felt and check what the student could contribute. The student’s needs and response to teaching guide the level of support.",
+    "The World Health Organization estimates that about one in 127 people worldwide were autistic in 2021. Some girls mask difficulties by copying their peers. I want to know how much effort it takes that student to get through my lesson."
   ],
   "cardTitle": "Autism General",
   "searchAliases": [
@@ -51,9 +54,27 @@
     "all some a few",
     "autism and learning disability",
     "special class",
-    "sensory needs"
+    "sensory needs",
+    "sensory difficulties",
+    "individual learning strengths",
+    "final transition",
+    "sensory differences"
   ],
   "highlightedReading": [
+    {
+      "document": "Autism",
+      "page": 45,
+      "source": "Department of Education",
+      "heading": "Individual strengths and needs",
+      "focus": "Which change would let the student take part?"
+    },
+    {
+      "document": "Autism",
+      "page": 116,
+      "source": "Department of Education",
+      "heading": "Sensory profile",
+      "focus": "Ask what varies with time and place."
+    },
     {
       "document": "Autism",
       "page": 71,
@@ -91,5 +112,7 @@
   "resourceLabel": "HSE · Autism in children and masking",
   "glossary": {
     "Masking": "Concealing or compensating for differences, for example by copying peers. A student may appear at ease while expending considerable effort."
-  }
+  },
+  "recallLabel": "Test my recall",
+  "recallPrompt": "How do I find out what gets in the way? What does the student do well? What could we practise individually in a special class? Give an example at each level of support."
 }
