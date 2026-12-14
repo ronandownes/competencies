@@ -1,42 +1,50 @@
 {
   "cue": "Handwriting",
-  "question": "How do you support a student when handwriting gets in the way of showing what they know in maths?",
+  "question": "How do you tell when handwriting is masking a student’s mathematical understanding, and what do you do about it?",
   "domain": "Inclusion and Student Support",
   "created_at": "2026-12-10",
   "headingPrompts": true,
   "answer": [
-    "I align the response format with the learning intention. If I am assessing graph interpretation, I can supply a completed graph. If I am assessing construction, I teach that skill explicitly.",
-    "Where appropriate, students can type, draw or explain their reasoning orally. I review the adaptation with the student and apply the same mathematical criteria."
+    "I ask the student to talk me through a calculation and then read back what they’ve written. Can they tell their own 1 from a 7? Can they see the minus sign they meant to put in?",
+    "I check writing speed, legibility and fatigue. I ask whether writing is uncomfortable and compare the first few lines with the last. I also check whether the difficulty arises when copying from the board.",
+    "I can print the question, use squared paper or leave space for one step per line. If I’m assessing reasoning, I can take an oral explanation. If the notation matters, I teach it explicitly.",
+    "I try a fresh calculation with the student. Can they record it, read it back and spot their own errors?"
   ],
   "headings": [
     {
-      "heading": "Goal",
-      "recall": "Am I assessing mathematical understanding or teaching a specific recording skill?"
+      "heading": "Read back",
+      "recall": "Listen to the explanation and compare it with the written symbols."
     },
     {
-      "heading": "Student voice",
-      "recall": "Ask what makes written work easier and whether the support helped."
+      "heading": "Speed and legibility",
+      "recall": "Look at the first and last lines and ask about effort and comfort."
     },
     {
-      "heading": "Alternatives",
-      "recall": "Use a prepared graph, a clear layout, familiar visual scaffolding, typing or oral explanation where appropriate."
+      "heading": "Copying",
+      "recall": "Compare working from a printed question with copying from a board."
     },
     {
-      "heading": "Independence",
-      "recall": "Review and reduce the scaffold when the student is ready."
+      "heading": "Recording",
+      "recall": "Agree a format that preserves the skill being assessed."
+    },
+    {
+      "heading": "Review",
+      "recall": "Can the student check their own work?"
     }
   ],
   "mediumAnswer": [
-    "I distinguish the mathematical skill under assessment from the motor demands of recording it. I consult the student and consider whether notation, construction or reasoning is the primary objective.",
-    "I prepare alternative worksheets, with and without graphs. A prepared graph allows me to assess interpretation directly. Where construction is essential, I teach it in stages.",
-    "Students may demonstrate understanding through typing, diagrams or oral explanation. I assess the mathematics consistently and retain necessary accommodations."
+    "I ask the student to explain a calculation and point to each number and sign as they read it back. A symbol I find unclear may make perfect sense to them. I ask how writing feels and when it gets difficult.",
+    "I check the agreed supports with the special education teacher. If copying is taking time, I supply the question. For alignment I offer squared paper. If writing becomes tiring, I break up longer written tasks and agree a suitable alternative where appropriate.",
+    "I judge the method and reasoning against the same criteria. If writing an expression correctly is part of the learning, I model that specific skill and ask the student to try it again."
   ],
   "longAnswer": [
     {
-      "heading": "Where this question fits",
+      "heading": "A useful distinction",
       "points": [
-        "Handwriting is a possible barrier for a student with dyspraxia, but difficulties with handwriting do not establish a diagnosis. Start with what the individual student can do and what the task is asking of them.",
-        "This is a Universal Design for Learning example: plan varied ways to engage with the maths, make ideas accessible and let students demonstrate what they know in a suitable way."
+        "An unclear digit, a missing minus sign and a misunderstanding of negative numbers can look similar on paper. Ask the student to read the line and explain the operation before deciding what to teach.",
+        "Handwriting difficulties alone do not establish dyspraxia. Ask about comfort, check the support plan and discuss persistent difficulties with the special education teacher.",
+        "Test a digital option on the actual task. A keyboard may help with prose while making fractions or powers harder to enter. Ask the student to compare the two formats.",
+        "The NCSE handwriting booklet is written for primary teachers. Its questions about comfort and purpose also make useful starting points for a conversation with a post-primary student."
       ]
     }
   ],
@@ -59,5 +67,14 @@
       "heading": "Literacy in class",
       "focus": "Consider how a writing frame, key words or co-teaching could help a student show their mathematical reasoning."
     }
+  ],
+  "searchAliases": [
+    "writing speed",
+    "legibility",
+    "assistive technology",
+    "hand fatigue",
+    "handwriting support",
+    "DCD",
+    "dyspraxia and handwriting"
   ]
 }

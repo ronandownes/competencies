@@ -53,10 +53,11 @@ collaboration: ["responsible for teaching", "special education teacher", "care n
 adhd-support: ["what helps them concentrate", "first step", "movement break", "fewer prompts"]
 adhd: ["task initiation", "maintain academic challenge", "standing desk", "corkboard", "purposeful movement", "review provision"]
 dyslexia: ["literacy demands", "specific strengths", "audio access", "independent reasoning"]
-dyspraxia: ["motor planning", "consult the student", "graph interpretation", "construction", "independent performance"]
-handwriting: ["learning intention", "type, draw or explain", "same mathematical criteria"]
-literacy: ["where they get stuck", "readability", "listen to it", "mathematical challenge", "word wall", "a new problem"]
-visualiser-inclusion: ["first step", "spatial organisation", "transcription demands", "withdraw prompts"]
+dyspraxia: ["handwriting", "fine motor coordination", "spatial organisation", "fatigue", "sequencing"]
+dyspraxia-star: ["a lot of copying", "same questions", "questions 2 and 4", "partially completed worksheets", "the student’s own working"]
+handwriting: ["read back", "writing speed", "legibility", "fatigue", "copying from the board", "oral explanation", "spot their own errors"]
+literacy: ["in their own words", "read it aloud", "vocabulary", "word wall", "reading supports", "change the context"]
+visualiser-inclusion: ["same layout", "where to start", "horizontal line", "pause", "switch the camera off", "first move"]
 
 # Welfare
 pastoral: ["get to know", "goes quiet", "check in privately", "checking back"]

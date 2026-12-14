@@ -2,37 +2,37 @@
   "created_at": "2026-12-12",
   "headingPrompts": true,
   "cue": "Visual Scaffolding with a Visualiser",
-  "question": "How do you use visual scaffolding to help students get started and organise their work in Mathematics?",
+  "question": "How do you use a visualiser to help a student who knows the Maths but struggles to get started on the page?",
   "domain": "Inclusion and Student Support",
   "answer": [
-    "I use my HoverCam Solo 8 visualiser to model the first step and spatial organisation of a solution directly on the examination paper.",
-    "Students can locate each step on their own copy. This reduces transcription demands while preserving the mathematical challenge. I then withdraw prompts and assess independent application."
+    "I put my copy of the worksheet under the visualiser. The student sees exactly the same layout on the desk and on the screen. I can show where to start, where to write and in what order.",
+    "Take the distance between two points. I draw a horizontal line from the first point and pause. I ask the student where the vertical line needs to go to complete the right-angled triangle. They decide which lengths they need and how to find the distance.",
+    "Then I switch the camera off. On a fresh pair of points, can the student make the first move and explain why it works?"
   ],
   "headings": [
     {
+      "heading": "Same layout",
+      "recall": "The projected copy matches the student’s sheet."
+    },
+    {
       "heading": "First move",
-      "recall": "Make the entry point visible."
+      "recall": "Start the auxiliary triangle."
     },
     {
-      "heading": "Spatial organisation",
-      "recall": "Model working directly in the identical question and answer space."
-    },
-    {
-      "heading": "Visual scaffolding",
-      "recall": "Reduce unnecessary transcription demands; retain mathematical challenge."
+      "heading": "Pause",
+      "recall": "The student locates the other side and explains the method."
     },
     {
       "heading": "Independence",
-      "recall": "Reduce the scaffold and check independent application."
+      "recall": "Use a fresh pair of points without a demonstration."
     }
   ],
-  "studyHref": "https://ronandownes.github.io/competencies/#/contribution/education-care-facilities",
   "phraseWall": [
-    "First move",
-    "Spatial organisation of mathematical solutions",
-    "Visual scaffolding",
-    "Reducing the cognitive demands of transcription",
-    "Scaffold the process without removing the mathematical challenge."
+    "The same layout on the desk and on the screen",
+    "Task initiation",
+    "Spatial organisation",
+    "An auxiliary right-angled triangle",
+    "When do I stop modelling?"
   ],
   "highlightedReading": [
     {
@@ -50,5 +50,15 @@
       "heading": "Organisation and study skills",
       "focus": "Look across the row from a visual schedule to a personal checklist and support for independence."
     }
+  ],
+  "searchAliases": [
+    "HoverCam",
+    "visualizer",
+    "visualiser",
+    "spatial organisation",
+    "task initiation",
+    "auxiliary triangle",
+    "distance formula",
+    "visual scaffolding"
   ]
 }

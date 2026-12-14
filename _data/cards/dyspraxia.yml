@@ -1,52 +1,65 @@
 {
   "cue": "Dyspraxia",
-  "question": "How do you support a student with dyspraxia in your maths classroom?",
+  "question": "What informs your approach to dyspraxia in Maths, and what would you check with the student?",
   "domain": "Inclusion and Student Support",
   "created_at": "2026-12-10",
   "headingPrompts": true,
   "answer": [
-    "I distinguish mathematical understanding from difficulties with motor planning, fine motor coordination or spatial organisation. I review the support plan and consult the student.",
-    "If the objective is graph interpretation, I can supply the graph. If it is construction, I explicitly model scale selection, axes and plotting.",
-    "I review the student’s independent performance with them and adjust provision with the special education team."
+    "I’ve done CPD on positive mental health for children with dyspraxia. I draw on Dyspraxia/DCD Ireland’s guidance and the student’s support plan. I ask privately, “What comes easily to you in Maths? Where do you get stuck?”",
+    {
+      "heading": "Five things I check",
+      "points": [
+        "Is handwriting slow, or do they struggle to read their own figures?",
+        "Does fine motor coordination affect how they use a ruler or calculator?",
+        "Is spatial organisation difficult? Can they line up decimal points or plot coordinates?",
+        "Is fatigue a factor? Does the writing deteriorate as the lesson goes on?",
+        "Is it sequencing? Can they get started and follow the steps in order?"
+      ]
+    },
+    "I agree one change with the student. If copying is the difficulty, I print the question. I review the next piece of independent work with the student and the special education teacher."
   ],
   "headings": [
     {
-      "heading": "Barrier",
-      "recall": "Individual barriers: fine motor coordination, motor planning, handwriting, equipment and spatial organisation."
+      "heading": "Handwriting",
+      "recall": "Can the student read back the figures and symbols they wrote?"
     },
     {
-      "heading": "Learning goal",
-      "recall": "Separate the mathematical thinking from a motor or recording demand that is not the goal."
+      "heading": "Fine motor coordination",
+      "recall": "Watch the student use a ruler, compass or calculator on a familiar task."
     },
     {
-      "heading": "Support",
-      "recall": "Use prepared axes, clear layout, familiar constructions and sequential demonstrations according to need."
+      "heading": "Spatial organisation",
+      "recall": "Look at columns, signs, coordinates and the space available for working."
     },
     {
-      "heading": "Review",
-      "recall": "Check what helped the student show their understanding and work independently."
+      "heading": "Fatigue",
+      "recall": "Ask what changes between the first and last few lines."
+    },
+    {
+      "heading": "Sequencing",
+      "recall": "Can the student identify the first move and keep track of the next one?"
     }
   ],
   "mediumAnswer": [
-    "I identify the specific demands of the task with the student. Difficulties with fine motor coordination, motor planning or spatial organisation can obscure sound mathematical reasoning.",
-    "For graph interpretation, I may provide a completed graph. For construction, I model scale selection, axis labelling and plotting in sequence. An auxiliary triangle can clarify horizontal and vertical displacement.",
-    "Where transcription is incidental, I reduce copying or accept an oral explanation. I review the impact with the student and special education team."
+    "Dyspraxia, or developmental coordination disorder, can affect the planning and execution of movements. My professional learning includes positive mental health for children with dyspraxia. I am conscious of the effect on confidence when effort is mistaken for carelessness.",
+    "I read the Student Support Plan and ask the student to show me a piece of work they are happy with and one they found frustrating. I check handwriting, the use of equipment, spatial organisation, fatigue and the sequence of steps.",
+    "I agree a practical adjustment with the student and the special education teacher. For example, if the aim is to interpret a graph, I can supply the graph. If the aim is to construct one, I teach the steps explicitly. I ask the student to try a fresh example and explain their choices."
   ],
   "longAnswer": [
     {
-      "heading": "Plan for the actual barrier",
+      "heading": "If the panel asks about research",
       "points": [
-        "Check what the student says helps and any support already agreed. Do not equate slow handwriting, difficulty with a ruler, or a busy page with weak maths.",
-        "Choose one change and see whether it lets the student participate and show their understanding. Keep the mathematical success criteria clear.",
-        "In a learning-support session, ask the student to show you where using the calculator, tablet or computer gets difficult. If using the tool is itself the skill, model one step at a time and let the student practise it independently."
+        "Dyspraxia/DCD Ireland’s secondary classroom guide links everyday difficulties to practical adjustments. Its first page covers writing and layout, page three covers organisation and page six covers handling equipment.",
+        "The international recommendations from Blank and colleagues focus on participation in meaningful tasks. In school I can apply that principle by watching the student do the particular task, agreeing one adjustment and reviewing it together.",
+        "The five questions are classroom prompts. They cannot establish a diagnosis. I use the student’s account, their work, the agreed support plan and any relevant occupational therapy advice."
       ]
     },
     {
-      "heading": "Maths example",
+      "heading": "If the panel asks about independence",
       "points": [
-        "When reading a distance–time graph is the goal, provide the graph and ask the same interpretation question as you ask the class.",
-        "When constructing a graph is the goal, model a usable sequence: label the axes, choose a scale, plot the point, then check it. Fade the prompts as the student becomes more independent.",
-        "Use a familiar auxiliary triangle or a clean grid as an accessible entry point when appropriate; assess mathematics separately from unnecessary motor demands and explicitly teach the construction when it is itself the learning goal."
+        "For graph interpretation, I can supply a completed graph. For construction, I model how to label the axes, choose a scale and plot a point. The student takes the next point.",
+        "I distinguish the prompts I can gradually withdraw from the tools the student needs to work independently. I keep an agreed aid available when it helps.",
+        "I ask what helped, review the next piece of work with the special education teacher and feed useful observations into the Student Support Plan."
       ]
     }
   ],
@@ -70,5 +83,24 @@
       "focus": "Which part of the task assesses mathematical understanding? Which part depends on organising the page?",
       "printed": 12
     }
-  ]
+  ],
+  "cardTitle": "Dyspraxia · General approach",
+  "searchAliases": [
+    "DCD",
+    "developmental coordination disorder",
+    "dyspraxia research",
+    "motor planning",
+    "task initiation",
+    "equipment",
+    "organisation",
+    "five checks"
+  ],
+  "glossary": {
+    "DCD": "Developmental coordination disorder, often called dyspraxia. It affects the acquisition and execution of coordinated motor skills. Its impact on school tasks varies from student to student.",
+    "Fine motor coordination": "Using precise hand and finger movements, for example to position the point of a compass.",
+    "Spatial organisation": "Arranging and relating information in space, for example keeping decimal points aligned or finding the correct square on a grid.",
+    "Task initiation": "Getting started on a task. Knowing the first move can help a student begin without waiting for a prompt."
+  },
+  "resourceHref": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6850610/",
+  "resourceLabel": "Blank et al. (2019) · DCD research and recommendations 22–24"
 }

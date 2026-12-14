@@ -1,48 +1,39 @@
 {
   "cue": "Literacy",
   "cardTitle": "Literacy · Reading",
-  "question": "How do you support a student with low literacy skills in your Mathematics classroom?",
+  "question": "How do you support a student who finds it difficult to read a Maths question?",
   "domain": "Inclusion and Student Support",
   "created_at": "2026-12-11",
   "headingPrompts": true,
   "answer": [
-    "As the Maths teacher, I retain overall responsibility for the student’s learning in my class. I ask the student where they get stuck and agree with them and the special education teacher what would help.",
-    "I can adjust the readability of a question, and so can the student. On screen, they can choose simpler wording, enlarge the text or listen to it. For print, either teacher can choose the wording and layout with the student.",
-    "I keep the mathematical challenge the same. On our word wall, I might put ‘12 or more’ beside ‘at least 12’. I ask, ‘Would 11 do? What about 12? And 13?’ Then I give the student a new problem to try independently."
+    "I ask the student to tell me in their own words what the question is asking. Then I read it aloud. If they can now explain the problem, that tells me where to start.",
+    "If the difficulty is the vocabulary, I teach it explicitly. We put ‘at least 12’ beside ‘12 or more’ on our word wall. I ask, ‘Would 11 do? Would 12? How do you know?’",
+    "I agree reading supports with the student and the special education teacher. That might mean shorter sentences, larger print or the option to listen. I keep the mathematical challenge the same.",
+    "Then I change the context. ‘You need at least 15 points. You have 11. What’s the minimum number of extra points you need?’ I listen for the student’s explanation."
   ],
   "headings": [
     {
-      "heading": "Student voice",
-      "recall": "Ask where the student gets stuck. Is it the wording, the layout or the maths?"
-    },
-    {
-      "heading": "Reading",
-      "recall": "I retain responsibility. Agree supports with the student and the special education teacher. Offer simpler wording, larger text or read-aloud on screen, and choose the printed version together."
+      "heading": "In their own words",
+      "recall": "Can they explain the task after hearing it?"
     },
     {
       "heading": "Vocabulary",
-      "recall": "Teach ‘at least’ as ‘that many or more’. Revisit the term on the word wall."
+      "recall": "Find the phrase that changes the mathematical decision."
     },
     {
-      "heading": "Visual scaffolding",
-      "recall": "Model projection lines and auxiliary triangles."
+      "heading": "Reading supports",
+      "recall": "Agree print or audio options. Retain the key term."
     },
     {
-      "heading": "Strategy selection",
-      "recall": "Ask students to justify their approach."
-    },
-    {
-      "heading": "Independent application",
-      "recall": "Assess interpretation as prompts are withdrawn."
+      "heading": "Transfer",
+      "recall": "Give a fresh question and listen to the reasoning."
     }
   ],
   "mediumAnswer": [
     "I consult the student, the support plan and relevant colleagues to distinguish literacy needs from mathematical difficulty. I use uncluttered worksheets, concise instructions and adequate processing time.",
     "I retain overall responsibility for teaching the student in my Maths class. The special education teacher can provide targeted reading support. We agree with the student which supports to use in class and review how well they work.",
     "I can adjust the readability of a question, and on screen the student can too. They can choose plainer wording, enlarge the text or have it read aloud. Either teacher can also prepare a printed version with shorter sentences, clear spacing and a diagram beside the relevant instruction.",
-    "I pre-teach key vocabulary. Students discuss new mathematical terms before adding them to our word wall. Digital resources reinforce pronunciation, meaning and written recall. Our strategy wall prompts students to select and justify a method.",
-    "For example, ‘A club needs at least 12 players. Nine have signed up. How many more must join?’ I ask, ‘Would 11 be enough? Would 12? What about 13?’ That tells me whether the student understands the condition as well as the calculation.",
-    "I model auxiliary triangles for gradient and projection lines for reading graphs. I use individual questioning to identify where further support is needed, then assess independent application on a comparable task."
+    "I teach vocabulary explicitly. We test a boundary case such as exactly twelve before adding ‘at least’ to our word wall. I check the same idea in a new problem with the student’s usual reading supports available."
   ],
   "longAnswer": [
     {
@@ -57,48 +48,10 @@
       ]
     },
     {
-      "heading": "Literacy accessibility",
+      "heading": "Making the word wall useful",
       "points": [
-        "Identify reading, writing and vocabulary demands that are essential to the learning goal.",
-        "Eliminate unnecessary reading, transcription and visual clutter; use clean worksheets with generous white space.",
-        "Maintain mathematical reasoning and appropriate challenge, including the language needed to interpret word problems."
-      ]
-    },
-    {
-      "heading": "Explicit vocabulary instruction and the word wall",
-      "points": [
-        "Pre-teach mathematical terms before they become barriers to a task.",
-        "Make adding a word to the physical word wall a participatory, experiential classroom event.",
-        "Connect words to their meanings, symbols, diagrams and worked examples.",
-        "Use multimodal digital resources to read, listen to pronunciation, type and write; include active retrieval of meaning."
-      ]
-    },
-    {
-      "heading": "Graduated visual and representational scaffolding",
-      "points": [
-        "Use diagrams and colour coding, including rainbow FOIL, to make mathematical structure visible.",
-        "Use an auxiliary right-angled triangle in coordinate geometry to show horizontal and vertical changes for gradient and distance.",
-        "Use horizontal and vertical projection lines when evaluating f(a) from a graph or solving f(x)=k graphically; in the latter case identify every relevant intersection with y=k.",
-        "Provide full visual prompts, partial prompts, and then independent construction according to student need.",
-        "Fade prompts as the student demonstrates competence.",
-        "Use familiar geometric or visual constructions as accessible entry points and external supports for procedural sequencing and working memory."
-      ]
-    },
-    {
-      "heading": "Strategy wall, metacognition and self-regulated learning",
-      "points": [
-        "Display reusable learning strategies, not just vocabulary: what to do, when to use it and why it helps.",
-        "Explicitly discuss the purpose of supports with students to develop metacognitive awareness.",
-        "Encourage students to select an appropriate strategy, monitor their progress and evaluate their understanding."
-      ]
-    },
-    {
-      "heading": "From supported success to independence",
-      "points": [
-        "Use diagnostic questions to identify the precise point of difficulty.",
-        "Give one instruction at a time and allow the student to respond.",
-        "Provide an equivalent independent task after guided practice.",
-        "Review progress with the student and relevant learning support staff; adapt or reduce supports as appropriate."
+        "Invite the student to put the phrase ‘at least’ beside the symbol ≥. Ask for a value that works and one that just misses. Revisit it in a different context.",
+        "Use the strategy wall to ask which reading support helped and why. The student can keep using that support when working independently."
       ]
     }
   ],
@@ -153,12 +106,20 @@
     }
   ],
   "highlightPhrases": [
-    "overall responsibility",
-    "readability",
-    "mathematical challenge",
-    "at least 12"
+    "in their own words",
+    "read it aloud",
+    "vocabulary",
+    "word wall",
+    "reading supports",
+    "change the context"
   ],
   "searchAliases": [
-    "Reading"
+    "Reading",
+    "low literacy",
+    "reading comprehension",
+    "readability",
+    "reading support",
+    "language of maths",
+    "literacy in maths"
   ]
 }

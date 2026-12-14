@@ -1,5 +1,60 @@
 {
   "documents": {
+    "dcd-secondary": {
+      "title": "Dyspraxia – Secondary Classroom Strategies",
+      "issuer": "Dyspraxia/DCD Ireland",
+      "url": "https://www.dyspraxia.ie/userfiles/files/Secondary_Classroom_Strategies.pdf",
+      "passages": [
+        {
+          "page": 1,
+          "label": "Writing, layout and copying",
+          "phrase": "part-prepared handouts",
+          "shortcut": "Dyspraxia/DCD Ireland · Writing (PDF p. 1)"
+        },
+        {
+          "page": 3,
+          "label": "Organisation and getting ready",
+          "phrase": "only necessary equipment",
+          "shortcut": "Organisation (p. 3)"
+        },
+        {
+          "page": 6,
+          "label": "Handling equipment in Maths and Science",
+          "phrase": "holding ruler steady",
+          "shortcut": "Equipment (p. 6)"
+        }
+      ],
+      "localPath": null
+    },
+    "ncse-handwriting": {
+      "title": "Handwriting – Universal Approaches to Supporting Differences",
+      "issuer": "NCSE · Primary teacher resource",
+      "date": "2026",
+      "url": "https://ncseproductionsa.blob.core.windows.net/assets/2026/09/08211-NCSE-Handwriting-Booklet-Proof16.pdf",
+      "passages": [
+        {
+          "page": 30,
+          "label": "Comfort and student voice · printed p. 28",
+          "phrase": "How did your hand feel",
+          "shortcut": "NCSE · Writing comfort (PDF p. 30)"
+        },
+        {
+          "page": 31,
+          "label": "Alternatives to handwriting · printed p. 29",
+          "phrase": "What is the purpose of this task?",
+          "shortcut": "Alternatives (p. 31)"
+        }
+      ],
+      "localPath": null
+    },
+    "dcd-research": {
+      "title": "International clinical practice recommendations on developmental coordination disorder · Recommendations 22–24",
+      "issuer": "Blank et al.",
+      "date": "2019",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6850610/",
+      "passages": [],
+      "localPath": null
+    },
     "neps-attendance": {
       "title": "Managing Reluctant Attendance and School Avoidance Behaviour — A Good Practice Guide for Post-Primary Schools",
       "issuer": "Department of Education · NEPS",
@@ -705,6 +760,29 @@
     }
   },
   "references": {
+    "dyspraxia": {
+      "dcd-secondary": [
+        0,
+        1,
+        2
+      ],
+      "dcd-research": []
+    },
+    "dyspraxia-star": {
+      "dcd-secondary": [
+        0
+      ]
+    },
+    "handwriting": {
+      "dcd-secondary": [
+        0
+      ],
+      "ncse-handwriting": [
+        0,
+        1
+      ],
+      "dcd-research": []
+    },
     "reluctant": {
       "neps-attendance": [
         0,

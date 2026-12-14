@@ -566,29 +566,50 @@ questions:
   - heading: How do you avoid lowering the demand?
   - Give a different context with the same decision to make. Keep audio or an uncluttered layout available where useful. Ask for the student’s reason. They are still responsible for finding the relevant information, using it and defending the decision. Discuss the outcome with the student and support teacher.
   dyspraxia:
-  - heading: Look at what the task asks of the student
-  - Organising a page, aligning a ruler and changing attention between a table and a grid may all take effort. Find out which part affects this particular student. Consult their plan and ask what helps before choosing a format.
-  - example: axes
-  - heading: What would the student notice?
-  - Keeping the table close to the grid might make it easier to find the next pair of values. Ask whether it reduces frustration. Compare a fresh graph with earlier work and invite an oral explanation. Keep the focus on the intended mathematical skill.
+  - heading: What informs my approach?
+  - Dyspraxia, also called developmental coordination disorder or DCD, can affect how a student learns and carries out coordinated movements. A student can know exactly where a line should go and still struggle to draw it. Start with a piece of work the student can talk you through.
+  - Dyspraxia/DCD Ireland’s secondary classroom guide gives you practical options. Blank and colleagues’ international recommendations emphasise working on meaningful activities and participation. My five questions are a way of applying that thinking in Maths. I use them to plan teaching. Diagnosis is a separate matter.
+  - heading: One task, five different possibilities
+  - Imagine a student has plotted only two of six points. Privately ask them to show you what happened. They may already have a solution that works in another subject.
+  - Handwriting. Can they read the coordinates they copied? If the figures are hard to decipher, print the table beside the grid and let them mark each pair as they use it.
+  - Fine motor coordination. Can they point to the correct place but find the ruler slips when they draw? Try a non-slip ruler. If a calculator is involved, ask the student to show you how they enter the values.
+  - Spatial organisation. Can they find the right row in the table and move across the grid without losing their place? Try a larger grid or a tracking line. Ask them to explain which axis they use first.
+  - Fatigue. Is the first point accurate but the last one much harder to mark? Ask how their hand feels. Reduce repeated copying or agree a short pause and compare the next attempt.
+  - Sequencing. Can they describe the method but struggle to initiate it? Model one point, leave a short sequence visible and let the student take the next pair of coordinates.
+  - heading: How do I decide what to keep?
+  - If the aim is graph interpretation, provide the graph. If the aim is construction, teach the construction. Agree one useful change with the student. On the next example, look at accuracy, effort and the number of prompts needed. Ask what they would like to keep and review it with the special education teacher.
+  dyspraxia-star:
+  - heading: What did I change?
+  - In independent practice the class worked from the book. My prepared sheet let a student go directly to the part of the question that called for a decision. Giving it out discreetly mattered. The student could work on the same question alongside everyone else.
+  - heading: How much would I put on the sheet?
+  - Take an equation such as three x plus five equals twenty. I can print the equation, leave space for the next line and ask the student to explain their first operation. If choosing that operation is what I want to assess, I leave that choice open.
+  - If the lesson is about checking a proposed solution, the answer alone may be enough to start a discussion. If I need to assess the method, I leave room for the key steps. Those are two different decisions about the same worksheet.
+  - heading: What can I say about the result?
+  - The immediate change was less copying and a clearer view of the part the student had to supply. A follow-up question is how I would establish progress. I would compare a fresh example, note which steps the student completed without prompting and ask how the change affected the effort involved.
   handwriting:
-  - heading: What did the writing conceal?
-  - Imagine a script with a correct final answer and almost no legible working. Ask the student to talk you through one example privately. A clear explanation gives you a reason to investigate the response format and the organisation of the page.
-  - example: write
-  - heading: What would you assess?
-  - If reasoning is the aim, a typed explanation, diagram or oral account may provide useful classroom evidence. Decide with the student which format communicates their thinking clearly. Check separately what arrangements apply to any formal examination. Avoid making a promise about examination permission.
+  - heading: Start with the student’s own writing
+  - Imagine a student who says “minus seven” while you can only make out a seven. Ask them to read that line back before correcting it. Can they see the sign? Did they leave it out while copying, or do they think the answer is positive? Each possibility calls for a different response.
+  - heading: What changes as the lesson goes on?
+  - Ask which part is slow or uncomfortable. Compare the first two lines with the last two. Look at spacing, the formation of digits, the position of powers and whether a fraction bar is distinguishable from a minus sign. Ask what helps in other classes.
+  - If the student loses their place copying from the board, give a printed question. If columns drift, try squared paper. If writing becomes uncomfortable, agree a pause or another way of recording the explanation. Try one adjustment at a time with the student.
+  - heading: What if they use a laptop?
+  - Try the actual task. A student who types prose readily may find a fraction or an index awkward to enter. The international DCD recommendations discuss keyboarding as a skill that can itself need teaching. Ask the student to demonstrate their usual way of entering the expression.
+  - heading: What counts as evidence?
+  - A spoken explanation can show understanding of negative numbers. If mathematical notation is the target, model how to record the sign and let the student try a new example. Agree the approach with the student and special education teacher. Check formal examination arrangements separately.
   literacy:
-  - heading: Where does the reading become difficult?
-  - Your readability control gives students a discreet choice. Ask what changed when the student listened or used shorter sentences. Could they find the quantities, understand the relationship and say what decision was needed? Retain the important language and put it beside everyday words.
+  - heading: Is it reading the words or interpreting the condition?
+  - Ask the student to tell you what they have to find. Offer to read the question aloud without rephrasing it. If that helps, try the same text with audio. If the phrase “at least” still causes difficulty, teach its meaning explicitly and ask whether exactly twelve qualifies.
   - example: language
   - heading: Put the new phrase to work
-  - Add “at most sixteen” and “sixteen or fewer” to the word wall with the class. Invite a partner to suggest a booking that just fits and another that fails. On a fresh task ask the student to use the phrase independently. A reading choice tells you what helped access. The explanation tells you what was understood.
+  - Add “at most sixteen” and “sixteen or fewer” to the word wall with the class. Invite a partner to suggest a booking that just fits and another that fails. On a fresh task ask the student to use the phrase independently. Keep their usual reading supports available.
   visualiser-inclusion:
-  - heading: Think about the student finding their place
-  - The value of working on the same page as the class is very concrete. A student can locate the table, follow the first line and see where to record an answer without copying a whole diagram from the board.
-  - example: axes
-  - heading: When should the camera stop?
-  - Pause before the second projection line. Let the student decide which direction to move and where to read the scale. On the next page, watch whether they can find a starting point for themselves. Ask which part of the layout made that easier.
+  - heading: Why the same page?
+  - Students can find the exact space for each step on their own copy. There is no need to work out where a diagram on a separate slide fits on the worksheet. This can help with task initiation and spatial organisation.
+  - heading: Where do I stop modelling?
+  - Take the points (2, 1) and (6, 4). Draw a horizontal line from the first point under the visualiser. Ask the student to show where it meets the vertical through the second point. What are the two changes? Four across and three up. Which length is still missing?
+  - The auxiliary triangle makes Pythagoras’ theorem available. Let the student explain why the distance is five. On the next pair of points, pause before drawing anything and ask them to choose a starting move.
+  - heading: What if drawing is itself the difficulty?
+  - The student can indicate the corner on a prepared grid or describe where both lines belong. If accurate construction is the learning intention, demonstrate that action separately and allow time to practise with suitable equipment.
   pastoral:
   - heading: Where does pastoral care happen?
   - You know your students through the ordinary work of teaching. Who takes a risk at the board? Who usually helps a partner? A change in that pattern may be the first reason you have to check in. A single observation is a starting point for listening.

@@ -1,0 +1,78 @@
+{
+  "cue": "Dyspraxia · STAR",
+  "kind": "Classroom example",
+  "question": "Give an example of a change you made in Maths to support a student with dyspraxia. What difference did it make?",
+  "domain": "Inclusion and Student Support",
+  "created_at": "2026-12-14",
+  "headingPrompts": true,
+  "answer": [
+    {
+      "heading": "Situation",
+      "paragraphs": [
+        "I was setting independent work from the textbook. There was a lot of copying before students could begin. For a student with dyspraxia, that can be the most demanding part of the exercise."
+      ]
+    },
+    {
+      "heading": "Task",
+      "paragraphs": [
+        "I wanted everyone tackling the same questions and making the same mathematical decisions."
+      ]
+    },
+    {
+      "heading": "Action",
+      "paragraphs": [
+        "I set questions 2 and 4. As the class got started, I quietly handed out partially completed worksheets to the students who needed them. I’d already laid out the questions. Where I needed to see the method, I left the key steps for them to fill in."
+      ]
+    },
+    {
+      "heading": "Result",
+      "paragraphs": [
+        "That meant the first thing I saw on the page was the student’s own working. I could pick out a particular step and ask, “Talk me through how you got that.”"
+      ]
+    }
+  ],
+  "headings": [
+    {
+      "heading": "Situation",
+      "recall": "Copying before starting the maths."
+    },
+    {
+      "heading": "Task",
+      "recall": "Keep the same questions and mathematical decisions."
+    },
+    {
+      "heading": "Action",
+      "recall": "Set questions 2 and 4. Give the prepared sheet discreetly."
+    },
+    {
+      "heading": "Result",
+      "recall": "The work on the page showed the steps the student had to supply."
+    }
+  ],
+  "longAnswer": [
+    {
+      "heading": "A follow-up for the panel",
+      "points": [
+        "I keep the decision I want to assess in the student’s hands. I can print the question and provide working space while the student still chooses the method.",
+        "If I want to check progress, I ask the student to attempt an equivalent question with the agreed support. I look at which steps they complete without a verbal prompt and ask what helped."
+      ]
+    }
+  ],
+  "searchAliases": [
+    "DCD",
+    "dyspraxia example",
+    "partially completed worksheets",
+    "independent work",
+    "reducing copying"
+  ],
+  "highlightedReading": [
+    {
+      "document": "Community-School-SEN-Policy",
+      "page": 13,
+      "source": "A Community School SEN Policy",
+      "heading": "Accessible assessment",
+      "focus": "Which part of the task assesses mathematical understanding? Which part depends on organising the page?",
+      "printed": 12
+    }
+  ]
+}
