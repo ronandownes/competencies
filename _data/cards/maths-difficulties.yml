@@ -1,0 +1,38 @@
+{
+  "cue": "Maths Difficulties",
+  "cardTitle": "Maths Difficulties",
+  "question": "What do students find most difficult about maths?",
+  "domain": "Teaching and Learning",
+  "created_at": "2026-12-14",
+  "headingPrompts": true,
+  "answer": [
+    "In my experience, the hardest part for many students is deciding how to start when the question looks unfamiliar. They can do the calculation once someone tells them which one to do. I want to find out where they got stuck.",
+    "Take a jacket reduced by 20% to €48. A student might work out 20% of €48 perfectly and add it back on. I ask, “When the shop took 20% off, was the jacket €48 then?”",
+    "I draw a bar with ten equal parts and ask the student to show me what the €48 pays for. Eight parts. So one part is €6 and the original price was €60. Now they can check it by taking 20% off €60.",
+    "Then I change the question. “A price goes up by 20% to €48. Where does the €48 go on your diagram now?” If they can explain why it covers twelve parts and find €40 independently, I know they’ve understood what the percentage refers to."
+  ],
+  "headings": [
+    {
+      "heading": "Choosing a starting point",
+      "recall": "Which part can the student already do?"
+    },
+    {
+      "heading": "Identifying the whole",
+      "recall": "Which price represents 100%?"
+    },
+    {
+      "heading": "Independent application",
+      "recall": "Same €48. Why twelve parts this time?"
+    }
+  ],
+  "phraseWall": [
+    "Which part can the student already do?",
+    "Which price represents 100%?",
+    "Same €48. Why twelve parts this time?"
+  ],
+  "searchAliases": [
+    "difficulty with maths",
+    "maths misconceptions",
+    "reverse percentages"
+  ]
+}

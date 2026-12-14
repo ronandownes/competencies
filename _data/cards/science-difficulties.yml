@@ -1,0 +1,38 @@
+{
+  "cue": "Science Difficulties",
+  "cardTitle": "Science Difficulties",
+  "question": "What do students find most difficult about science?",
+  "domain": "Teaching and Learning",
+  "created_at": "2026-12-14",
+  "headingPrompts": true,
+  "answer": [
+    "I find many students can describe exactly what happened in a practical. The difficult part is explaining why it happened and saying what evidence supports their explanation.",
+    "For example, I put a cold, sealed can on the bench and droplets form on the outside. A student says, “The can is leaking.” I ask, “Which part did you see, and which part is your explanation?”",
+    "We dry two identical sealed cans, one cold and one at room temperature. Before we leave them side by side, I ask what they’d expect to see if the water came from the air. Droplets on the cold can alone would support that idea.",
+    "Then I ask them to draw where the water was a minute earlier. That brings us from the visible drops to invisible water vapour in the air cooling and condensing on the cold surface. I check their understanding with a fresh example. “Why do your glasses mist up when you come indoors on a cold day?”"
+  ],
+  "headings": [
+    {
+      "heading": "Observation and inference",
+      "recall": "What did you see? What have you inferred?"
+    },
+    {
+      "heading": "Using evidence",
+      "recall": "What would you predict for each can?"
+    },
+    {
+      "heading": "Explaining a new example",
+      "recall": "Where was the water before the glasses misted up?"
+    }
+  ],
+  "phraseWall": [
+    "What did you see? What have you inferred?",
+    "What would you predict for each can?",
+    "Where was the water before the glasses misted up?"
+  ],
+  "searchAliases": [
+    "difficulty with science",
+    "science misconceptions",
+    "condensation"
+  ]
+}
