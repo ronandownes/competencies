@@ -597,8 +597,48 @@ function printAnswerSheet(sheet) {
  }
 }
 // The reading and its audio use the same ordered paragraphs. Keep the short answer separate.
+function factorTiles() {
+ const figure=document.createElement("figure");
+ figure.style.cssText="max-width:36rem;margin:1rem auto;text-align:center";
+ figure.innerHTML=`<figcaption><strong>Keep the six squares. What happens to the strips?</strong></figcaption>
+ <div style="display:flex;justify-content:center;gap:.45rem;flex-wrap:wrap;margin:.6rem 0">
+ <button type="button">2 × 3 corner</button><button type="button">1 × 6 corner</button>
+ <button type="button">Hide labels</button></div>
+ <svg role="img" viewBox="0 0 448 305" style="width:100%;max-height:19rem"></svg>
+ <output style="display:block" aria-live="polite"></output>`;
+ const svg=figure.querySelector('svg'),answer=figure.querySelector('output');
+ const [two,one,labels]=figure.querySelectorAll('button');
+ let rows=2,show=true;
+ function draw(){
+  const cols=6/rows,u=32,x=160,w=x+u*cols,h=x+u*rows,left=(448-w)/2+12;
+  let parts='';
+  const text=(a,b,t)=>`<text x="${a}" y="${b}" font-size="17" font-weight="600" fill="#162e40" text-anchor="middle" dominant-baseline="central">${t}</text>`;
+  function tile(a,b,c,d,fill,t){
+   parts+=`<rect x="${a}" y="${b}" width="${c}" height="${d}" fill="${fill}" stroke="#264253" stroke-width="1.5"/>`;
+   if(show)parts+=text(a+c/2,b+d/2,t);
+  }
+  tile(0,0,x,x,"#c6e7ed","x²");
+  for(let i=0;i<cols;i++)tile(x+i*u,0,u,x,"#cde9d5","x");
+  for(let j=0;j<rows;j++){
+   tile(0,x+j*u,x,u,"#cde9d5","x");
+   for(let i=0;i<cols;i++)tile(x+i*u,x+j*u,u,u,"#ffe5b0","1");
+  }
+  if(show)parts+=text(x/2,-19,"x")+text(x+cols*u/2,-19,cols)+text(-20,x/2,"x")+text(-20,x+rows*u/2,rows);
+  svg.innerHTML=`<g transform="translate(${left},38)">${parts}</g>`;
+  svg.setAttribute('aria-label',`One square, ${rows} strips below, ${cols} to the right and a ${rows} by ${cols} corner of six unit squares.`);
+  answer.textContent=show?`x² + ${rows+cols}x + 6 = (x + ${rows})(x + ${cols})`:"How many strips? What are the full side lengths?";
+  labels.textContent=show?"Hide labels":"Show labels";
+  two.setAttribute("aria-pressed",String(rows===2));
+  one.setAttribute("aria-pressed",String(rows===1));
+ }
+ two.onclick=()=>{rows=2;draw();};one.onclick=()=>{rows=1;draw();};labels.onclick=()=>{show=!show;draw();};
+ draw();
+ return figure;
+}
+
 function guideLines(question) {
- const entries=deepDives?.questions?.[question.guideFor || question.exampleFor || question.id];
+ const base=deepDives?.questions?.[question.guideFor || question.exampleFor || question.id];
+ const entries=question.lessonPlan ? [...question.lessonPlan,...(base||[])] : base;
  if(!entries?.length)return [];
  const sections=entries.flatMap(part=>part.example ? deepDives.examples[part.example]||[] : [part]);
  const lead=question.answer[question.guideParagraph ?? 0];
@@ -917,7 +957,8 @@ function addGuide(extras,question,dive) {
    bar.append(jump);
   }
   guide.append(node);
-  if(line.graph==="standard-score")guide.append(scoreModel(100));
+  if(line.graph==="factor-tiles")guide.append(factorTiles());
+  else if(line.graph==="standard-score")guide.append(scoreModel(100));
   else if(line.graph==="number-sense")guide.append(numberSenseLine());
   else if(line.graph==="intervals")guide.append(intervalScale());
   else if(line.graph==="intercept")guide.append(interceptGraph());

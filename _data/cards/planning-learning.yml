@@ -1,14 +1,14 @@
 {
-  "cue": "Lesson Planning",
-  "cardTitle": "Lesson Planning",
-  "question": "How do you plan a lesson from a learning outcome?",
+  "cue": "Lesson Plan Maths",
+  "cardTitle": "Lesson Plan Maths",
+  "question": "How do you plan a Maths lesson?",
   "domain": "Curriculum and Planning",
   "created_at": "2026-12-14",
   "answer": [
-    "I start by identifying the **mathematical concepts** or key ideas that underpin the learning outcome. Then I decide what I want students to be able to explain and do independently by the end of this lesson.",
-    "Take expanding brackets. I want students to understand why 3(x + 4) and 3x + 12 have the same value for every x. The distributive law explains why.",
-    "I plan for different ways of seeing that idea from the outset. An area model may be essential for one student. It also gives the whole class a way to show why the 4 has to be multiplied by 3.",
-    "I’d ask, “Someone got 3x + 4. How would you convince them that something’s missing?” I’d finish with a different example, without prompts, and use their explanations to plan the next lesson."
+    "I start with the Junior Cycle learning outcome and work back. I identify the key idea and decide what students should be able to explain and do independently.",
+    "Oide’s Making Connections and the progression continua in the Primary Mathematics Toolkit give me an idea of what they may have met before. Then I check. “How would you work out three times fourteen in your head?”",
+    "If a student says, “Three tens and three fours,” they’re already using the distributive law. I draw their method as a split rectangle, cover the ten, call it x and ask, “Where can you still see the twelve?”",
+    "If someone writes 3x + 4, I ask them to point to the four they counted. Where are the other two fours? I finish with a fresh example without prompts. What they can explain determines where I start tomorrow."
   ],
   "headings": [
     {
@@ -71,6 +71,20 @@
     "AF.3",
     "success criteria",
     "UDL",
-    "Universal Design for Learning"
+    "Universal Design for Learning",
+    "maths lesson planning",
+    "primary progression",
+    "Making Connections"
+  ],
+  "deepDiveTitle": "Lesson plan",
+  "lessonPlan": [
+    {
+      "heading": "A 35-minute plan for expanding brackets"
+    },
+    "0–5 min. Collect two mental methods for 3 × 14. Check that everyone can describe three equal groups.",
+    "5–12 min. Draw three rows of fourteen dots. Split each row into ten and four. Ask students to point to each part of 3(10 + 4) = 30 + 12.",
+    "12–20 min. Cover the ten dots in each row. Each hidden group has the same unknown number. Name it x. Link the picture to 3(x + 4) = 3x + 12.",
+    "20–28 min. Let pairs decide between 3x + 4 and 3x + 12. One partner sketches, the other explains. Swap with a new example.",
+    "28–35 min. Ask each student to expand 5(y + 2) and explain the ten. Collect the responses. Return to equal groups with anyone who multiplied only the first term. Ask others to work backwards from 5y + 10."
   ]
 }

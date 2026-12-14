@@ -24,13 +24,19 @@ function questionIndex(q) {
   return num;
 }
 const schoolSet = [
-  "tell-us-about-yourself","teaching-evolution","why-st-caimins","living-school-ethos","teaching-philosophy","school-community","recent-science-maths","scientific-literacy","physics-investigation","active-learning","lab-safety",
+  "tell-us-about-yourself","teaching-evolution","why-st-caimins","living-school-ethos","teaching-philosophy","school-community","recent-science-maths","abstract-maths","planning-learning","planning-science","scientific-literacy","scientific-literacy-star","physics-investigation","active-learning","lab-safety",
   "differentiation","aen","sen-policy","continuum","support-for-all","school-support-for-some","school-support-plus","complex-needs","adhd-support","adhd","working-in-a-special-class","formative","formative-star","feedback","reassessment","parent-teacher-meeting",
   "assessment-recognise-maths-potential","sse-numeracy","sse-reading","digital-tools","digital-tools-star","digital-responsibilities",
   "relate","relate-star","names-star","entry-routine","challenging","code-values","code-expectations","code-homework","code-recognition","code-disruption",
   "safeguarding","disclosure","bi-cinealta","sip-evolution","ai-plan","digital-ai-classroom","digital-ai-current","contribution-school","whole-school-guidance","effectiveness"
 ];
 const relatedQuestions = {
+  "pedagogy":["abstract-maths","visualiser-teaching"],
+  "abstract-maths":["planning-learning","planning-science","scaffolding","visualiser-teaching"],
+  "planning-learning":["abstract-maths","primary-to-post-primary-maths","planning-science"],
+  "planning-science":["abstract-maths","scientific-literacy-star","scientific-literacy","planning-learning"],
+  "scientific-literacy":["scientific-literacy-star","planning-science"],
+  "scientific-literacy-star":["planning-science","physics-investigation"],
   "etbi-ethos":["living-school-ethos","teaching-philosophy","relate"],
   "names":["names-star","names-study","cob","relate"],
   "names-star":["names-study","reflection","effectiveness"],

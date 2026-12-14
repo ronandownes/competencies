@@ -39,6 +39,7 @@
         "title": "Teaching Strategies and Pedagogy",
         "cards": [
           "pedagogy",
+          "abstract-maths",
           "visualiser-teaching"
         ]
       },
@@ -127,6 +128,7 @@
         "title": "Planning for Learning",
         "cards": [
           "planning-learning",
+          "planning-science",
           "primary-to-post-primary-maths",
           "subject-planning"
         ]
