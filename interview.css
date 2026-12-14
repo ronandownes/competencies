@@ -114,6 +114,10 @@ body #lookup-bar{padding:7px max(14px,calc((100vw - 1352px)/2))}
 #lookup-bar #practice-search{max-width:230px;flex:1}
 #lookup-bar #resume-reading{font:600 14px/1.3 system-ui;border:none;background:transparent;color:#12675b;cursor:pointer;margin-left:auto}
 #lookup-bar .display-controls{margin-left:3px}
+#lo-link{display:inline-flex;align-items:center;gap:2px;min-height:32px;padding:0 4px;color:var(--blue);font:600 14px/1.2 system-ui;white-space:nowrap;text-decoration:none}
+#lo-link:hover,#lo-link:focus-visible{text-decoration:underline;text-underline-offset:3px}
+#lo-link:focus-visible{outline:2px solid var(--blue);outline-offset:1px}
+@media(max-width:380px){#lo-link span{display:none}#lo-link{padding-inline:2px}}
 #lookup-bar .lookup-menu .site-home,#lookup-bar .lookup-menu #number-control{display:inline-block;margin:10px 12px 10px 0}
 #lookup-bar .lookup-menu #number-control[hidden]{display:none}
 #lookup-bar .lookup-menu .view-switch{display:flex;gap:5px}

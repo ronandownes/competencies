@@ -676,6 +676,13 @@ function updateLocationTrail() {
   reader.classList.toggle("reading-question", Boolean(entry));
   prepareOpenCard(entry);
   const question = entry?.question;
+  const lo = document.getElementById("lo-link");
+  if (lo) {
+    const levelOne = question?.id === "working-in-a-special-class" || question?.id === "autism-curriculum";
+    lo.search = levelOne ? "?subject=jc-l1lp" : "";
+    lo.title = levelOne ? "Learning outcomes · JC L1LP · Opens in a new tab" : "Learning outcomes · Opens in a new tab";
+    lo.setAttribute("aria-label", "LO · " + lo.title);
+  }
   syncQuestionMenu(question?.id);
   const domain = question?.domain || (view === "domains" ? selectedDomain : "");
   inspectionReading.show(domainSlug(domain) === "contribution" ? "inspection" : domainSlug(domain), question);
