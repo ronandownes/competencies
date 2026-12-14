@@ -8,7 +8,11 @@
         "title": "Icebreaker",
         "cards": [
           "tell-us-about-yourself",
-          "teaching-evolution"
+          "teaching-evolution",
+          "safeguarding",
+          "disclosure",
+          "gdpr",
+          "secure"
         ]
       },
       {
@@ -22,14 +26,6 @@
         "title": "School Community",
         "cards": [
           "school-community"
-        ]
-      },
-      {
-        "title": "Safeguarding and Data Protection",
-        "cards": [
-          "safeguarding",
-          "disclosure",
-          "gdpr"
         ]
       }
     ]
@@ -631,12 +627,6 @@
         "title": "Professional Conduct",
         "cards": [
           "professional-conduct"
-        ]
-      },
-      {
-        "title": "GDPR and Confidentiality",
-        "cards": [
-          "secure"
         ]
       },
       {
