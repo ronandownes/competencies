@@ -307,33 +307,35 @@ function addInterviewTools(panel,q) {
       dive.hidden=false;
     }else links.append(nav);
   }
+  // Show one relevant passage without asking the reader to open a PDF.
+  // Keep the remaining passages grouped by document.
   const sources=document.createElement("details");
   const title=document.createElement("summary");
-  title.textContent=q.sourceSummary || "Sources and highlighted passages";
+  title.textContent=q.sourceSummary || "More highlighted passages";
   sources.append(title);
+  let keyReading;
+  function showReading(row,link){
+    row.className="reading-passage key-reading";
+    seen.add(link.href);
+    keyReading=row;
+  }
   for(const [id,indices] of Object.entries(sourceRegistry?.references?.[q.id]||{})) {
     const doc=sourceRegistry.documents[id];
     if(!doc)continue;
     const block=document.createElement("div");
-    const citation=document.createElement("a");
-    citation.href=doc.url; citation.target="_blank"; citation.rel="noopener";
-    citation.textContent=[doc.title,doc.issuer,doc.date].filter(Boolean).join(" · ");
-    if(doc.localPath){
-      const highlighted=citation.cloneNode(false);
-      highlighted.href=doc.localPath+"?v=guide2";
-      highlighted.textContent=doc.title+" · Highlighted PDF";
-      citation.textContent="School original · "+(doc.shelfLabel||doc.title);
-      addFile(highlighted);
+    // The cover and the school source list already link to both editions.
+    if(!doc.localPath){
+      addFile(referenceLink(doc.url,[doc.title,doc.issuer,doc.date].filter(Boolean).join(" · ")));
+    }else{
+      seen.add(new URL(doc.url,document.baseURI).href);
+      seen.add(new URL(doc.localPath+"?v=guide2",document.baseURI).href);
     }
-    addFile(citation);
     for(const i of indices) {
       const p=doc.passages[i];
       if(!p)continue;
       const row=document.createElement("p");
-      const link=document.createElement("a");
-      link.textContent="PDF p. "+p.page+" · "+p.label;
-      link.href=(doc.localPath ? doc.localPath+"?v=guide2" : doc.url).split("#")[0]+"#page="+p.page;
-      link.target="_blank";link.rel="noopener";
+      const url=(doc.localPath ? doc.localPath+"?v=guide2" : doc.url).split("#")[0]+"#page="+p.page;
+      const link=referenceLink(url,"PDF p. "+p.page+" · "+p.label,doc.title);
       row.append(link);
       if(p.phrase) {
         const mark=document.createElement("mark");mark.textContent=p.phrase;
@@ -345,7 +347,12 @@ function addInterviewTools(panel,q) {
         note.textContent=p.note;
         row.append(note);
       }
-      block.append(row);
+      if(!keyReading && (p.phrase || p.note)){
+        link.textContent=(doc.shelfLabel || doc.title)+" · p. "+p.page+" · "+p.label;
+        showReading(row,link);
+        // Keep separate shortcuts when the original has different pagination.
+        if(doc.localPath && p.shortcut && !p.originalPage)seen.add(new URL(doc.url.split("#")[0]+"#page="+p.page,document.baseURI).href);
+      }else block.append(row);
     }
     if(block.childElementCount){
       if(!q.sourceSummary){
@@ -356,12 +363,24 @@ function addInterviewTools(panel,q) {
       sources.append(block);
     }
   }
-  // Keep the files in reach even when the passage list and Deep Dive are closed.
+  if(!keyReading){
+    const ref=questionReadings(q).find(item=>item.focus);
+    if(ref){
+      const row=document.createElement("p");
+      const page="PDF p. "+ref.page+(ref.printed?" (printed p. "+ref.printed+")":"");
+      const link=referenceLink(ref.href,ref.source+" · "+page+" · "+ref.heading);
+      row.append(link,ref.focus);
+      showReading(row,link);
+    }
+  }
+  // Other sites, resources and inspection links stay available below the covers.
   for(const link of panel.querySelectorAll(".policy-source a"))addFile(link.cloneNode(true));
   for(const link of panel.querySelectorAll(".practice-modes a.highlighted-source,.practice-modes a.inspection-link,.answer-source-shortcut a"))addFile(link);
   panel.querySelector(".answer-source-shortcut")?.remove();
-  if(direct.childElementCount)links.prepend(direct);
+  if(!keyReading && !q.sourceSummary)title.textContent="Highlighted passages";
+  if(direct.childElementCount)links.append(direct);
   if(sources.childElementCount>1)links.append(sources);
+  if(keyReading)links.prepend(keyReading);
   const actions=document.createElement("div");
   actions.className="review-actions";
   actions.innerHTML='<button type="button" class="primary-action read-next">Read &amp; next →</button><button type="button" class="toggle-read"></button>';

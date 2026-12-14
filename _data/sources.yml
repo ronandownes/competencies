@@ -481,36 +481,42 @@
           "page": 3,
           "label": "Mission statement · Equality, care and respect",
           "phrase": "Every person is valued equally",
-          "shortcut": "Code of Behaviour · p. 3"
+          "shortcut": "Code of Behaviour · p. 3",
+          "note": "The code links equal treatment with care, safety, fairness and respect. These values shape how I welcome students and how I correct behaviour."
         },
         {
           "page": 7,
           "label": "Standards of Behaviour",
           "phrase": "Good Manners and Respect",
-          "shortcut": "Code of Behaviour · p. 7"
+          "shortcut": "Code of Behaviour · p. 7",
+          "note": "The code asks students to follow staff instructions and treat one another with respect. I explain how both help everyone learn."
         },
         {
           "page": 9,
           "label": "School work and Homework",
           "phrase": "record all homework",
-          "shortcut": "Code of Behaviour · p. 9"
+          "shortcut": "Code of Behaviour · p. 9",
+          "note": "Students bring their journal to every class and record all homework, including oral work. A parent signs the journal at least once a week."
         },
         {
           "page": 12,
           "label": "Acknowledging positive behaviour",
           "phrase": "Verbal praise",
-          "shortcut": "Code of Behaviour · p. 12"
+          "shortcut": "Code of Behaviour · p. 12",
+          "note": "A teacher can praise a student privately or in class. A positive note in the journal lets the family know what went well."
         },
         {
           "page": 15,
           "label": "Level 2 · Disrupting the learning environment",
           "phrase": "Shouting in class",
-          "shortcut": "Code of Behaviour · p. 15"
+          "shortcut": "Code of Behaviour · p. 15",
+          "note": "The code lists shouting and repeatedly refusing to follow classroom routines under Level 2 because they disrupt other students’ learning."
         },
         {
           "page": 20,
           "label": "Disciplinary procedures and referral",
-          "phrase": "online incident referral system"
+          "phrase": "online incident referral system",
+          "note": "Subject teachers deal with minor breaches. For persistent or more serious incidents, the code describes referral to the Year Head using an incident sheet or the online system."
         },
         {
           "page": 27,
@@ -520,7 +526,8 @@
         {
           "page": 8,
           "label": "Punctuality",
-          "phrase": "punctual in arriving at school"
+          "phrase": "punctual in arriving at school",
+          "note": "Students are expected to arrive on time for lessons. Each student has an assigned seat for the class."
         },
         {
           "page": 19,
@@ -531,6 +538,12 @@
           "page": 14,
           "label": "Level 1 · Readiness for learning",
           "phrase": "No Homework"
+        },
+        {
+          "page": 3,
+          "label": "Rationale",
+          "phrase": "Learning, relationships and behaviour are inextricably linked.",
+          "note": "With a starter on the board, I can greet each student by name at the door while those already seated get to work."
         }
       ],
       "localPath": "./reading/Community-Behaviour.pdf",
@@ -1757,7 +1770,7 @@
     },
     "entry-routine": {
       "caimins-code": [
-        0
+        10
       ]
     },
     "assessment-cat4-iq": {

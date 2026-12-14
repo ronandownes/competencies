@@ -329,7 +329,7 @@ function policyLinks(key,doc){
   const block=document.createElement("div");
   block.className="policy-sources";
   // A page on the left opens the school wording. The title opens its source.
-  block.append(referenceLink(doc.url,"School original ↗",doc.title+" · "+doc.issuer));
+  block.append(referenceLink(doc.url,(doc.shelfLabel || doc.title)+" · School original ↗",doc.title+" · "+doc.issuer));
   for(const [index,ref] of refs.entries()){
     const source=publications.get(ref.id);
     if(!source && !ref.note)continue;
@@ -464,17 +464,18 @@ function showStudyMaterial(domain, entry){
   study.hidden=(area.hidden && domain!=="CPD") || (!domain && view!=="cues");
   if(study.hidden)return;
   const topic=domainSlug(domain);
+  const notes=document.createDocumentFragment();
   if(entry && openCardPosition){
     const heading=document.createElement("h2");
     heading.textContent="Reference files";
     study.append(heading);
-    for(const [node] of openCardPosition.reading){node.hidden=false;study.append(node);}
+    for(const [node] of openCardPosition.reading){node.hidden=false;notes.append(node);}
   }
   if(topic==="assessment"){
     const link=document.createElement("a");
     link.href="./assessment-resources.html";
     link.textContent="Official assessment resources";
-    study.append(link);
+    notes.append(link);
   }
   // Cross-domain links are study resources, separate from the numbered questions.
   const related={
@@ -487,7 +488,7 @@ function showStudyMaterial(domain, entry){
     links.className="study-links";
     links.setAttribute("aria-label","Related questions");
     for(const id of related)if(questionById.has(id))links.append(questionLink(id));
-    study.append(links);
+    notes.append(links);
   }
   const relatedAI = {
     "digital":["contribution/ai-plan","St Caimin’s · AI and school improvement"],
@@ -503,30 +504,33 @@ function showStudyMaterial(domain, entry){
     const jump=document.createElement("a");
     jump.href="#/"+relatedAI[0];jump.textContent=relatedAI[1];
     jump.style.cssText="display:block;margin:.6rem 0;font-weight:600";
-    study.append(jump);
+    notes.append(jump);
   }
-  resources.linkTerms(study, entry?.question);
+  resources.linkTerms(notes, entry?.question);
   if (entry?.question.id === "dimensions") {
     const shortcut = document.querySelector(".ty-start").cloneNode(false);
     shortcut.textContent = "Read the four Student Dimensions · PDF p. 6";
-    study.append(shortcut);
+    notes.append(shortcut);
   }
   const selected=entry?.question;
   const readings=questionReadings(selected);
   const cue=cueKey(selected?.cardTitle || selected?.cue || search.value);
   const {sse,other,links}=domainBooks(topic,domain,selected);
   const ids=[...sse,...other];
-  if(domain && topic!=="applications")study.append(nationalDirectory);
-  if(!ids.length)return;
+  if(domain && topic!=="applications")notes.append(nationalDirectory);
+  if(!ids.length){
+    study.append(notes);
+    return;
+  }
   const bar=document.createElement("div");
   bar.className="cover-tools";
   bar.innerHTML='<strong>Highlighted PDFs</strong><button type="button" aria-label="Smaller covers">−</button><button type="button" aria-label="Larger covers">+</button>';
   const grid=document.createElement("div");
   grid.className="cover-grid";
   const reports=document.createElement("div");
-  reports.className="cover-grid policy-grid sse-files";
-  const policies=document.createElement("div");
-  policies.className="cover-grid policy-grid";
+  reports.className="cover-grid sse-files";
+  const citations=document.createElement("div");
+  citations.className="policy-list";
   const size=delta=>{
     coverSize=Math.min(240,Math.max(64,coverSize+delta));
     study.style.setProperty("--cover",coverSize+"px");
@@ -580,11 +584,9 @@ function showStudyMaterial(domain, entry){
       focus.textContent=doc.focus;
       const key=[...bookIndex].find(([,index])=>index===i)[0];
       tile.dataset.book=key;
-      const info=document.createElement("div");
-      info.className="policy-info";
-      info.append(label,focus,policyLinks(key,doc));
-      tile.append(info);
-      (sse.includes(i)?reports:policies).append(tile);
+      label.after(focus);
+      citations.append(policyLinks(key,doc));
+      (sse.includes(i)?reports:grid).append(tile);
     }else{
       const institution=document.createElement("small");
       institution.textContent=coverIssuers.get(i) || "";
@@ -594,8 +596,11 @@ function showStudyMaterial(domain, entry){
   }
   page.onchange=()=>picker.querySelector("a").href=studyUrl(book.value,page.value);
   book.onchange=()=>{
+    const doc=schoolBooks.get(+book.value);
+    const key=[...bookIndex].find(([,index])=>index===+book.value)?.[0];
     page.replaceChildren(...markedPages[book.value].map(p=>{
-      const topic=schoolBooks.get(+book.value)?.passages.find(item=>item.page===p);
+      const topic=sourceRegistry.references[selected?.id]?.[key]?.map(i=>doc.passages[i]).find(item=>item?.page===p)
+        || doc?.passages.find(item=>item.page===p);
       return new Option("Page "+p+(topic ? " · "+topic.label : ""),p);
     }));
     page.value=first(book.value);
@@ -606,20 +611,15 @@ function showStudyMaterial(domain, entry){
   book.onchange();
   const sections=[
     [reports,"School self-evaluation · "+sse.length+" reports and plans"],
-    [policies,"School documents and their sources"],
     [grid,"Highlighted PDFs"]
   ].filter(([node])=>node.childElementCount);
   let firstShelf=true;
   for(const [node,title] of sections){
     if(firstShelf){
-      bar.querySelector("strong").textContent=title;
+      const heading=study.querySelector("h2");
+      if(heading && sections.length===1)bar.querySelector("strong").replaceWith(heading);
+      else bar.querySelector("strong").textContent=title;
       study.append(bar);
-      if(node.classList.contains("policy-grid")){
-        const hint=document.createElement("p");
-        hint.className="sources-hint";
-        hint.textContent="Open a page number for the school’s wording or the link beside it for the source. Related reading is labelled separately.";
-        study.append(hint);
-      }
       firstShelf=false;
     }else{
       const heading=document.createElement("h3");
@@ -628,7 +628,16 @@ function showStudyMaterial(domain, entry){
     }
     study.append(node);
   }
-  study.append(picker);
+  // Keep the entire cover collection first, including reports on the SSE pages.
+  study.append(notes,picker);
+  if(citations.childElementCount){
+    const heading=document.createElement("h3");
+    heading.textContent="School documents and their sources";
+    const hint=document.createElement("p");
+    hint.className="sources-hint";
+    hint.textContent="Page numbers open the school policy. The links beside them open the guidance it cites.";
+    study.append(heading,hint,citations);
+  }
   // Expose the remaining PDFs without repeating a source already next to a policy.
   for(const link of study.querySelectorAll(".policy-sources a,.study-links a")){
     links.delete(link.href.split("#")[0]);

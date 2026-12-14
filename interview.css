@@ -263,14 +263,15 @@ body.plain-signposts .guide-anchor strong{font-weight:inherit}
 #publication-list summary{font-weight:650}
 #publication-list ul,.further-pdfs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:.45rem 1.3rem;list-style:none;padding:0;margin:.5rem 0 1rem}
 .further-pdfs{font-size:.87rem;line-height:1.45}
-.domain-study .policy-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,calc(var(--cover) + 12.6rem)),1fr));gap:1.3rem 1rem}
-.domain-study .policy-grid>div{max-width:none;display:grid;grid-template-columns:min(var(--cover),42%) minmax(0,1fr);grid-template-rows:auto 1fr;gap:0 .85rem;align-items:start}
-.domain-study .policy-grid .reading-actions{grid-column:1;align-self:start;margin-top:.25rem}
-.policy-info{grid-row:1/3;grid-column:2;min-width:0}
-.domain-study .policy-info a.file-title{padding:.05rem 0 .18rem;font-size:.94rem}
-.domain-study .policy-info small{display:block;margin-bottom:.3rem}
-.policy-sources{font-size:.8rem;line-height:1.35;overflow-wrap:anywhere}
-.domain-study .policy-sources a{aspect-ratio:auto;display:inline;color:#115e55;text-underline-offset:2px}
+.reading-question .domain-study .cover-tools h2{margin:0 auto 0 0}
+.reading-question .domain-study .cover-tools:first-child{margin-top:0}
+.policy-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:1rem 1.4rem;margin:1rem 0 1.4rem}
+.policy-sources{font-size:.84rem;line-height:1.45;overflow-wrap:anywhere}
+.domain-study .policy-sources a{color:#115e55;text-underline-offset:2px}
+.domain-study .policy-sources>a{font-weight:650;color:var(--blue)}
+.question-files .key-reading{max-width:76ch;background:var(--paper);border-left:3px solid #12675b;padding:.7rem 1rem;margin:0 0 .75rem;font-size:1rem;line-height:1.55}
+.question-files .key-reading a{font-size:.9rem;margin-bottom:.3rem;text-underline-offset:3px}
+.question-files .key-reading mark{background:#fff3af}
 .policy-sources>div,.policy-sources details>div{display:grid;grid-template-columns:auto 1fr;align-items:baseline;gap:.46rem;margin-top:.32rem}
 .domain-study .policy-sources div>a:first-child:not(:only-child),.policy-sources em{color:#425969;font-size:.77rem;white-space:nowrap;font-variant-numeric:tabular-nums}
 .domain-study .policy-sources summary{padding:.32rem 0;color:var(--blue);font-weight:600}
