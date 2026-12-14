@@ -1,6 +1,6 @@
 cue: Bullying STAR
 kind: Classroom example
-question: Tell us about a time you responded to bullying. How did you know your intervention had helped?
+question: Tell us about a time you picked up on a concern about bullying. What did you do and what happened next?
 domain: Safeguarding and Child Protection
 created_at: '2026-12-14'
 exampleFor: bullying
@@ -8,15 +8,29 @@ headingPrompts: true
 answer:
 - heading: Situation
   paragraphs:
-  - A student came to me because a friend was being mocked on the stairs. What struck me was that it was the friend who spoke up.
+  - "During a routine check-in, a student made what sounded like a throwaway comment. Something about it stayed with me."
 - heading: Task
   paragraphs:
-  - I wanted to make sure the student could move around the school without worrying about what would happen on the stairs.
+  - "I needed to find out what he meant without putting him on the spot in front of other students."
 - heading: Action
   paragraphs:
-  - I listened and recorded what I’d been told, where and when it was happening and how often. I reported the concern through the school’s procedures.
-  - Two weeks later, I went back to check how things were going.
+  - "Later, when I could speak to him privately, I asked him what he’d meant. He told me another student was being bullied in the dormitory at night."
+  - "I listened, took down the details he gave me and completed the school’s electronic bullying report form. I then followed up with the colleague handling the concern."
 - heading: Result
   paragraphs:
-  - The student felt safer. For me, that was the important question to come back to. What had changed for that student on the stairs?
-searchAliases: [stairs, staircase, mocking, friend, bullying story, Bí Cineálta]
+  - "That one comment brought a concern to the school’s attention that could easily have gone unnoticed. Over the next ten days to two weeks, the school kept the parents and me informed as it dealt with the report."
+  - "It reinforced for me the value of going back to a student and asking one simple question. What did you mean by that?"
+searchAliases: [check-in, passing comment, throwaway comment, boarding, dormitory, electronic report, Bí Cineálta]
+sourceLabel: Bí Cineálta · Chapter 6 and Appendix C
+sourceHref: https://oide.ie/wp-content/uploads/2024/06/Bi-Cinealta.pdf#page=43
+phraseWall:
+  - "“what, where, when and why?” (p. 43)"
+  - "“listened to, supported and reassured” (p. 43)"
+  - "“conduct all conversations with sensitivity” (p. 44)"
+  - "“take action in a timely manner” (p. 44)"
+  - "Student voice and agency"
+  - "Privacy for everyone involved"
+  - "Early consultation with parents"
+  - "Record the behaviour and the response"
+  - "Review whether the behaviour has stopped"
+  - "Continued supervision and support"
