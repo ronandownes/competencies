@@ -1440,6 +1440,27 @@
       "url": "https://www.tusla.ie/uploads/content/guidelines_school_codes_eng.pdf",
       "passages": [],
       "localPath": null
+    },
+    "locker-investigation": {
+      "title": "The 100 Lockers Problem",
+      "issuer": "Seven-question worksheet (PDF)",
+      "url": "https://static1.squarespace.com/static/59781d9b197aea7639aaa965/t/5f11e57340637d20cfb72197/1595008372724/CL6-Maths-AC3-The-100-Lockers-Problem.pdf",
+      "localPath": null,
+      "passages": [
+        {
+          "page": 1,
+          "label": "From prime numbers to the five-way tie",
+          "phrase": "Which locker was switched the most times?",
+          "note": "Questions 5–7 explore prime numbers, common factors and the maximum number of factors. This public version includes a starting grid."
+        }
+      ]
+    },
+    "nrich-counting-factors": {
+      "title": "Counting Factors",
+      "issuer": "NRICH · University of Cambridge",
+      "url": "https://nrich.maths.org/problems/counting-factors",
+      "localPath": null,
+      "passages": []
     }
   },
   "references": {
@@ -1842,7 +1863,11 @@
       "ncca-exceptional": [
         0,
         1
-      ]
+      ],
+      "locker-investigation": [
+        0
+      ],
+      "nrich-counting-factors": []
     },
     "digital-ai-current": {
       "ai-schools-v2": [

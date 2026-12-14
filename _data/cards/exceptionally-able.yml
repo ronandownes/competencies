@@ -6,67 +6,78 @@
   "created_at": "2026-12-13",
   "headingPrompts": true,
   "answer": [
-    "I make the most interesting question available to the whole class. If I keep it for early finishers, I may miss a very able student who thinks slowly and deeply.",
-    "At Presentation Secondary School in Thurles, I worked with colleagues on investigations across year groups. One asked which rectangle with a perimeter of 24 centimetres has the greatest area.",
-    "Once a student suggests the square, I’d ask, “How do you know you haven’t missed a better rectangle between two of the ones you tried?” That moves them from a table of results to a proof.",
-    "In Science, I’d ask what evidence would make them change their mind. I also check how they cope with getting stuck. I want students to be willing to revise an idea and able to explain a new case independently."
+    "I give the whole class the most interesting question. If I keep it for early finishers, I can miss a very able student who thinks slowly and deeply.",
+    "At Presentation in Thurles, we had 40 students in the hall working in groups on the 100 lockers problem. I circulated and listened to how they worked together.",
+    "Imagine 100 students. The first opens every locker, the second closes every second one, the third changes every third one, and so on. Which stay open?",
+    "If they’re stuck, I’d ask, “Stand at locker 36. Who comes to you?” Now they’re thinking about factors. Once they spot the squares, I’d ask them to prove why only squares stay open.",
+    "I love the last question. Which locker changed most often? Five lockers tie. If someone suggests 60, I’d ask, “Could another locker match it? How would you know?”",
+    "I check what each student can explain independently. In Science I’d ask, “How would you test that idea? What result would change your mind?”"
   ],
   "headings": [
     {
       "heading": "The whole class",
-      "recall": "I make the most interesting question available to the whole class. If I keep it for early finishers, I may miss a very able student who thinks slowly and deeply."
+      "recall": "I give the whole class the most interesting question. If I keep it for early finishers, I can miss a very able student who thinks slowly and deeply."
     },
     {
-      "heading": "Investigations",
-      "recall": "At Presentation Secondary School in Thurles, I worked with colleagues on investigations across year groups. One asked which rectangle with a perimeter of 24 centimetres has the greatest area."
+      "heading": "40 students",
+      "recall": "At Presentation in Thurles, we had 40 students in the hall working in groups on the 100 lockers problem. I circulated and listened to how they worked together."
     },
     {
-      "heading": "A proof",
-      "recall": "Once a student suggests the square, I’d ask, “How do you know you haven’t missed a better rectangle between two of the ones you tried?” That moves them from a table of results to a proof."
+      "heading": "100 lockers",
+      "recall": "Imagine 100 students. The first opens every locker, the second closes every second one, the third changes every third one, and so on. Which stay open?"
     },
     {
-      "heading": "Change their mind",
-      "recall": "In Science, I’d ask what evidence would make them change their mind. I also check how they cope with getting stuck. I want students to be willing to revise an idea and able to explain a new case independently."
+      "heading": "Locker 36",
+      "recall": "If they’re stuck, I’d ask, “Stand at locker 36. Who comes to you?” Now they’re thinking about factors. Once they spot the squares, I’d ask them to prove why only squares stay open."
     },
     {
-      "heading": "Getting stuck",
-      "recall": "In Science, I’d ask what evidence would make them change their mind. I also check how they cope with getting stuck. I want students to be willing to revise an idea and able to explain a new case independently."
+      "heading": "Five lockers tie",
+      "recall": "I love the last question. Which locker changed most often? Five lockers tie. If someone suggests 60, I’d ask, “Could another locker match it? How would you know?”"
     },
     {
-      "heading": "Independently",
-      "recall": "In Science, I’d ask what evidence would make them change their mind. I also check how they cope with getting stuck. I want students to be willing to revise an idea and able to explain a new case independently."
+      "heading": "Independent reasoning",
+      "recall": "I check what each student can explain independently. In Science I’d ask, “How would you test that idea? What result would change your mind?”"
     }
   ],
   "star": [
     {
       "heading": "Situation",
-      "recall": "At Presentation Secondary School, Thurles, I worked with mathematics colleagues across several year groups."
+      "recall": "At Presentation Secondary School in Thurles, I worked with colleagues to organise maths investigations across year groups. We had 40 students in the hall working in groups on the 100 lockers problem."
     },
     {
       "heading": "Task",
-      "recall": "Our task was to organise rich mathematical investigations for students at different stages of their learning."
+      "recall": "I wanted everyone to have a way in, with enough depth to challenge a student who could already see a pattern. I was also interested in how the groups worked together."
     },
     {
       "heading": "Action",
-      "recall": "We organised group investigations. Students explored which rectangle with a perimeter of 24 cm has the greatest area and which lockers remain open after successive rounds of opening and closing."
+      "recall": "I circulated and listened to the discussions. The task began with opening and closing lockers. By the last question, the students had to decide which locker changed most often and justify their answer."
     },
     {
       "heading": "Result",
-      "recall": "The same two investigations gave students across year groups a common starting point. A group solution, however, tells me only so much about each student’s reasoning."
+      "recall": "The investigation gave me a chance to observe the collaboration as it happened. The final question also gave me a way to challenge a correct answer. Locker 60 changes twelve times, but four other lockers do too."
     },
     {
       "heading": "Reflection",
-      "recall": "I would give everyone individual thinking time before discussion and finish with an individual question. For example, why does locker 36 stay open while locker 35 closes? That would help me identify whose reasoning needs further challenge."
+      "recall": "I’d finish with one question for each student to answer independently. “Student 6 is absent. What happens to locker 36? What about 35?” That would tell me who could apply the reasoning when a rule changed."
     }
   ],
   "mediumAnswer": [
-    "Inclusion requires appropriate intellectual challenge across the full range of ability. I make rich tasks available from the outset. If I reserve them for early finishers, whose mathematical ability might I overlook?",
-    "At Presentation Secondary School, Thurles, I worked with colleagues to organise group investigations across year groups. The rectangle and locker problems allow a student to move from trying examples to constructing a proof.",
-    "My next step would be to ask every student to record a conjecture privately, compare approaches in groups and justify a fresh case independently. I would compare that evidence with the student’s previous work and consult the student, family and colleagues.",
-    "Exceptional ability can coexist with considerable self-doubt. I ask how the student copes with setbacks, how they judge their own progress and what they hope to pursue.",
-    "As a department, I would start by auditing one unit per year group for access to enrichment, extension and higher-order thinking. We could then review samples of individual reasoning and agree the next change to our schemes of work."
+    "One of the best ways I know to spot mathematical ability is to give everybody a question worth thinking about and give them time to think.",
+    "At Presentation Secondary School in Thurles, we had 40 students working in groups in the hall. The problem was simple to explain. A hundred lockers start closed. Student 1 opens them all. Student 2 closes every second locker. Student 3 changes every third one, and so on up to student 100. Which ones are open at the end?",
+    "I circulated and listened to how the students worked together. I’m particularly interested in the quiet suggestion that changes the direction of a group’s thinking.",
+    "For example, you can follow a hundred students down a corridor, or you can stand at one locker and ask who visits it. That change of viewpoint brings you straight to factors. I’d ask one student to explain why 36 stays open and another to explain why 35 closes.",
+    "The last question asks which locker changed most often. If a student says 60, I can ask, “Could another locker tie with it? How would you know you’d found them all?” That’s a substantial challenge for a student who saw the squares straight away.",
+    "If a student is frustrated, I give them time and ask which part they’re sure of. I’d then check what they can explain independently. In Science I’d ask them to design a fair test of their prediction and say what evidence would make them reconsider."
   ],
   "longAnswer": [
+    {
+      "heading": "What would I listen for in the hall?",
+      "points": [
+        "One student might be keeping a tally while a second notices that the same lockers keep turning up. Ask who can predict the visitors to one locker without running through the entire corridor. Listen for a shift from multiples to factors.",
+        "Ask a different student to explain the group’s idea. Then give everyone a fresh case to answer privately. For example, would lockers 48 and 49 end up in the same state? Student 7 visits 49 only once, so 49 has three visits. Locker 48 has ten. Only 49 stays open.",
+        "The last question gives an exceptionally able student a reason to challenge an assumption. Proving a locker has twelve factors, finding another with twelve and proving twelve is the maximum are three different achievements."
+      ]
+    },
     {
       "heading": "When a mathematical error becomes a personal judgement",
       "points": [
@@ -81,20 +92,6 @@
       "points": [
         "Like their peers, exceptionally able students may need support with emotional regulation, self-perception, behaviour and future planning. I ask how they experience the challenge and what they would like to pursue.",
         "The ‘mad genius’ stereotype is inaccurate and can make parents reluctant to describe their child as exceptionally able. I begin with evidence of the student’s reasoning and ask what the family notices at home. We can agree on suitable challenge and support without insisting on a label."
-      ]
-    },
-    {
-      "heading": "Two tasks that reveal mathematical thinking",
-      "points": [
-        "With a perimeter of 24 cm, the sides can be written as 6 + x and 6 − x, where |x| < 6. The area is (36 − x²) cm². Why must the square maximise the area? Can you prove it for any fixed perimeter?",
-        "Start with 100 closed lockers. On pass n, reverse the state of every nth locker. Each locker changes state once per positive divisor. Factor pairs account for an even number of changes except for a square, where the square root is counted once. Ten lockers stay open. How many would remain open out of 250?"
-      ]
-    },
-    {
-      "heading": "Who is doing the thinking?",
-      "points": [
-        "Invite each student to sketch a first idea. Listen for who proposes a conjecture, tests it, finds a counterexample or revises an argument. Ask a different student to explain the group’s reasoning.",
-        "Check individual transfer. Locker 35 has four positive divisors and locker 36 has nine. Ask for an explanation without simulating the passes. Then ask for the general rule."
       ]
     },
     {
@@ -127,6 +124,9 @@
   ],
   "phraseWall": [
     "Intellectual challenge is a form of support.",
+    "Stand at locker 36. Who comes to you?",
+    "A student visits multiples. A locker is visited by its factors.",
+    "Could another locker match it? How would you know?",
     "Speed of completion is a poor proxy for mathematical ability.",
     "If I reserve the most challenging tasks for early finishers, whose ability might I overlook?",
     "What can each student justify independently?",
@@ -186,7 +186,17 @@
     "Exceptionally able",
     "gifted and talented",
     "enrichment",
-    "extension"
+    "extension",
+    "locker problem",
+    "The Lockers Problem",
+    "100 lockers",
+    "100 doors",
+    "hundred lockers",
+    "number theory",
+    "NRICH Counting Factors",
+    "student 6 is absent",
+    "factor pairs",
+    "switched the most times"
   ],
-  "guideParagraph": 2
+  "guideParagraph": 1
 }
