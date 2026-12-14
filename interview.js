@@ -40,7 +40,9 @@ const relatedQuestions = {
   "maths-difficulties":["abstract-maths","science-difficulties","planning-learning"],
   "science-difficulties":["maths-difficulties","scientific-literacy","planning-science"],
   "abstract-maths":["planning-learning","planning-science","scaffolding","visualiser-teaching"],
-  "planning-learning":["abstract-maths","primary-to-post-primary-maths","planning-science"],
+  "planning-learning":["abstract-maths","primary-to-post-primary-maths","venn-diagrams","planning-science"],
+  "primary-to-post-primary-maths":["venn-diagrams","planning-learning"],
+  "venn-diagrams":["primary-to-post-primary-maths","planning-learning","abstract-maths"],
   "planning-science":["scientific-literacy-star","atom-model-star","atom-model-study","scientific-literacy","planning-learning","abstract-maths"],
   "atom-model-star":["atom-model-study","formative","scientific-literacy-star"],
   "atom-model-study":["planning-science","atom-model-star","scientific-literacy-star"],
@@ -204,6 +206,7 @@ function planningOutcomes(){
   const catalogue=byElementId("outcomes-catalogue").href;
   for(const [key,label] of [
     ["","All subjects"],
+    ["primary-maths","Primary Maths"],["primary-science","Primary Science"],["primary-coding","Primary Coding"],
     ["jc-science","Junior Cycle Science"],["physics","LC Physics"],
     ["jc-maths","Junior Cycle Maths"],["lc-higher","LC Maths · Higher"],
     ["lc-ordinary","LC Maths · Ordinary"],["lc-foundation","LC Maths · Foundation"],
@@ -366,6 +369,55 @@ function readingUrl(doc){
   return doc.localPath ? doc.localPath+"?v="+(doc.version || "guide2") : doc.url.split("#")[0];
 }
 
+// One card per number, even when both membership tests succeed.
+function vennExample(){
+  const figure=document.createElement("figure");
+  figure.style.cssText="max-width:35rem;margin:1.2rem auto;color:#183a50";
+  figure.innerHTML=`<figcaption style="font-weight:700">One card for each number from 1 to 12</figcaption>
+  <svg viewBox="0 0 420 268" style="width:100%;display:block" role="img" aria-label="Multiples of 2 only are 2, 4, 8 and 10. Multiples of 3 only are 3 and 9. Both sets contain 6 and 12. Neither contains 1, 5, 7 or 11.">
+    <rect x="2" y="6" width="416" height="255" fill="white" stroke="#516877" stroke-width="1.5" rx="4"/>
+    <g fill="#183a50" font-size="16" font-weight="650" text-anchor="middle">
+      <text x="21" y="30">U</text><text x="122" y="30">A · Multiples of 2</text><text x="299" y="30">B · Multiples of 3</text>
+      <circle cx="142" cy="134" r="92" stroke="#185982" stroke-width="2.5" fill="#eaf4fb"/>
+      <circle cx="278" cy="134" r="92" stroke="#12664f" stroke-width="2.5" fill="#71cba0" fill-opacity=".15"/>
+      <g class="venn-values" font-size="21"></g>
+    </g>
+  </svg>
+  <div class="study-links" role="group" aria-label="Highlight a region"></div>
+  <p aria-live="polite" style="margin:.6rem 0 0"></p>`;
+  const dots=figure.querySelector(".venn-values");
+  const caption=figure.querySelector("p");
+  const controls=figure.querySelector(".study-links");
+  const points=[[56,243],[106,105],[302,105],[149,105],[97,243],[210,112],[323,243],[106,163],[302,163],[149,163],[364,243],[210,156]];
+  const options=[
+    ["All cards",()=>true,"Why does 6 need only one card? Where does 5 belong?"],
+    ["Both · A ∩ B",(a,b)=>a&&b,"6 and 12 satisfy both rules. These two cards form the intersection."],
+    ["At least one · A ∪ B",(a,b)=>a||b,"There are 8 different cards in the union. Adding 6 and 4 would count 6 and 12 twice."],
+    ["Neither",(a,b)=>!a&&!b,"1, 5, 7 and 11 are outside both hoops and still in the universal set."]
+  ];
+  function draw(index){
+    const [,matches,explanation]=options[index];
+    dots.innerHTML=points.map(([x,y],i)=>{
+      const n=i+1, on=index!==0 && matches(n%2===0,n%3===0);
+      return (on?'<circle cx="'+x+'" cy="'+y+'" r="16" fill="#ffdf58" stroke="#634c0d"/>':'')+
+        '<text x="'+x+'" y="'+(y+7)+'" fill="'+(index&&!on?'#596975':'#122636')+'">'+n+'</text>';
+    }).join("");
+    Array.from(controls.children).forEach((b,i)=>{
+      b.setAttribute("aria-pressed",String(index===i));
+      b.style.textDecoration=index===i?"underline 3px #ae8100":"none";
+    });
+    caption.textContent=explanation;
+  }
+  options.forEach(([label],index)=>{
+    const button=document.createElement("button");
+    button.type="button";button.textContent=label;
+    button.onclick=()=>draw(index);
+    controls.append(button);
+  });
+  draw(0);
+  return figure;
+}
+
 function addInterviewTools(panel,q) {
   const box=document.createElement("div");
   box.className="answer-map";
@@ -434,6 +486,7 @@ function addInterviewTools(panel,q) {
     }
   }
   const prevalenceLinks={
+    "venn-diagrams":[["Our connections · N.5","https://ronandownes.github.io/learning-outcomes/primary.html?subject=maths&outcome=N.5"],["Junior Cycle · N.5 · p. 16","https://www.curriculumonline.ie/getmedia/6a7f1ff5-9b9e-4d71-8e1f-6d4f932191db/JC_Mathematics_Speci-fication.pdf#page=16"],["Oide · Making Connections · pp. 16–17","https://oide.ie/wp-content/uploads/2023/09/Making-Connections-Document.pdf#page=16"]],
     "adhd-support":[["ADHD Ireland · Prevalence (p. 12)","https://adhdireland.ie/wp-content/uploads/2024/11/ADHD-Ireland-Annual-Report-2023-2.pdf#page=12"],["NICE · Recognising ADHD in girls","https://www.nice.org.uk/guidance/ng87/chapter/recommendations#recognition-identification-and-referral"]],
     dyslexia:[["Dyslexia Ireland · What is dyslexia?","https://dyslexia.ie/info-hub/about-dyslexia/what-is-dyslexia/"],["Dyslexia Ireland · Second-level factsheets (p. 4)","https://dyslexia.ie/wp-content/uploads/2024/03/Factsheets-for-second-level-school-2024.pdf#page=4"],["Quinn & Wagner · Identifying reading difficulties","https://pubmed.ncbi.nlm.nih.gov/24153403/"]],
     dyspraxia:[["Canadian Paediatric Society · DCD prevalence and co-occurrence","https://cps.ca/en/documents/position/developmental-coordination-disorder"]]
@@ -549,6 +602,7 @@ function addInterviewTools(panel,q) {
   actions.querySelector(".toggle-read").onclick=()=>setRead(q,!reviewed[q.id]);
   panel.querySelector(".short-answer").after(actions);
   if(links.childElementCount) actions.after(links);
+  if(q.id==="venn-diagrams")actions.before(vennExample());
   const modes=panel.querySelector(".practice-modes");
   box.after(modes);
   if(q.guideFor){

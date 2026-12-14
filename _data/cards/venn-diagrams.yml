@@ -1,0 +1,88 @@
+{
+  "cue": "Venn diagrams",
+  "cardTitle": "Venn diagrams",
+  "domain": "Curriculum and Planning",
+  "created_at": "2026-12-14",
+  "question": "When planning a first-year lesson on Venn diagrams, what could you reasonably assume students had learned in primary school?",
+  "answer": [
+    "I’d expect some experience of sorting, but I’d check what students understand about belonging to two sets at once.",
+    "It’s surprisingly difficult to glean that from the curriculum. The heading ‘Sets and operations’ looks promising. By fifth and sixth class, the focus there is on calculating. The example of overlapping Venn diagrams is in the progression continuum for Shape.",
+    "I’d give a pair two hoops and one set of number cards from 1 to 12. One hoop is for multiples of 2 and the other for multiples of 3. “You’ve only got one 6. Where can you put it so that it belongs to both sets?”",
+    "If they know that 6 is a multiple of both but ask for a second card, I’d ask, “Could you move the hoops?” Once they can explain the overlap, I’d introduce the word intersection and ask them to place 12 and 5 independently."
+  ],
+  "headings": [
+    {
+      "heading": "Prior learning",
+      "recall": "What does the heading actually tell me?"
+    },
+    {
+      "heading": "One card",
+      "recall": "Can the same number satisfy two conditions?"
+    },
+    {
+      "heading": "Independent check",
+      "recall": "Where would 12 and 5 go? Why?"
+    }
+  ],
+  "headingPrompts": true,
+  "deepDiveTitle": "Reading the curriculum",
+  "lessonPlan": [
+    {
+      "heading": "Why this is so hard to read as a teacher"
+    },
+    "My planning question is quite specific. Can a student show that one object satisfies two conditions? The most obvious heading takes me to arithmetic. The table gives equal visual weight to several different ideas and I have to work out which, if any, answers my question.",
+    "The Stage 4 outcome asks children to “build upon, select and make use of a range of operation strategies.” A pupil might use 6 × 20 − 6 to calculate 6 × 19. That tells me something useful about their number sense. It tells me very little about whether they can represent an intersection.",
+    "One worked example and a cross-reference to Shape would save teachers having to reconstruct that connection. A useful planning document should make it easy to see what the learning would look like in a pupil’s work.",
+    {
+      "heading": "What the four columns mean"
+    },
+    "Infants split and recombine a collection. In first and second class, children show different ways to add and subtract. In third and fourth, they connect the four operations. In fifth and sixth, they choose methods suited to a calculation, estimate and check. Factors, multiples and primes appear among the Stage 4 concepts.",
+    "There is a useful mathematical distinction here. When I partition a collection, every object goes into exactly one part. When I classify by two properties, an object may satisfy both. The four regions of the completed Venn diagram partition the whole collection.",
+    {
+      "heading": "Where the connection is easy to miss"
+    },
+    "On pages 16 and 17 of Oide’s Making Connections, the table moves from Number outcome N.4 to Geometry and trigonometry GT.1. It leaves the connection for N.5 open. The NCCA’s Shape progression continuum, page 1, gives Venn diagrams as one way of classifying shapes. It describes a possible learning experience. It cannot tell me which representation a particular class has used.",
+    {
+      "heading": "Separate the two difficulties"
+    },
+    "If a student is unsure about multiples, I use the same two hoops with red objects and triangles. Offer a red triangle, a blue triangle, a red square and a blue square. Ask the student to place each one and explain. If that works, I can return to the multiples with a clearer idea of where the difficulty lies.",
+    {
+      "heading": "From language to notation"
+    },
+    "For Junior Cycle N.5(b), I ask students to list the elements of each set. For N.5(c) and (d), we connect both with intersection and at least one with union. Ask why the six multiples of 2 and the four multiples of 3 give eight different cards in the union. Both 6 and 12 were counted twice.",
+    {
+      "heading": "One last question"
+    },
+    "A student says that 5 is outside the set. Which set? It is outside both hoops and still inside the universal set. For a fresh check, change the labels to multiples of 3 and multiples of 4. Ask each student to place 8, 9, 12 and 5 and justify each decision."
+  ],
+  "phraseWall": [
+    "What can I reasonably assume about prior learning?",
+    "What would that understanding look like in a pupil’s work?",
+    "One card can satisfy both conditions.",
+    "Could you move the hoops?"
+  ],
+  "glossary": {
+    "Intersection": "The elements that belong to both sets. Here A ∩ B = {6, 12}.",
+    "Union": "The elements in at least one of the sets, counting each element once. Here A ∪ B = {2, 3, 4, 6, 8, 9, 10, 12}.",
+    "Partition": "A division of a set into non-empty, mutually disjoint subsets that together contain all its elements."
+  },
+  "sourceHref": "https://www.curriculumonline.ie/getattachment/18cb515c-d429-470c-afb6-8d82dacc8e7b/PMC_MC11_Number_Sets-and-operations.pdf",
+  "sourceLabel": "NCCA · Sets and operations",
+  "resourceHref": "https://www.curriculumonline.ie/getmedia/89480cbe-f3cb-4510-bfd0-d20801e6127f/PMC_PC14_ShapeandSpace_Shape.pdf#page=1",
+  "resourceLabel": "NCCA · Shape · Venn diagrams on p. 1",
+  "showSourcesInPractice": true,
+  "searchAliases": [
+    "primary maths",
+    "sets and operations",
+    "glean meaning",
+    "Venn diagrams",
+    "Junior Cycle N.5",
+    "prior learning",
+    "transition",
+    "curriculum language",
+    "multiples",
+    "MC11",
+    "Shape progression continuum",
+    "intersection and union"
+  ]
+}
