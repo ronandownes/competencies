@@ -76,6 +76,9 @@ const relatedQuestions = {
   "assessment-cat4-iq":["cat4","assessment-ppad-e","exceptionally-able"],
   "development":["autism-strengths-and-needs","reflection","effectiveness","digital-ai-current"]
 };
+const signpostLinks = {
+  development: {"communication checklist":"autism-communication"}
+};
 const readPreference = (key, fallback) => {
   try {return JSON.parse(localStorage.getItem("competencies."+key)) ?? fallback;} catch {return fallback;}
 };
@@ -243,6 +246,17 @@ function addInterviewTools(panel,q) {
   for(const key of q.activities || []){
     const activity=document.querySelector('#subjects-panel a[data-activity="'+key+'"]');
     if(activity)links.append(activity.cloneNode(true));
+  }
+  const targets=signpostLinks[q.id];
+  if(targets){
+    for(const phrase of panel.querySelectorAll(".short-answer .sheet-body .signpost-phrase")){
+      const target=questionById.get(targets[phrase.textContent]);
+      if(!target)continue;
+      const link=questionLink(target.id);
+      link.title=target.domain+" · "+questionTitle(target);
+      link.textContent=phrase.textContent;
+      phrase.replaceChildren(link);
+    }
   }
   const related=(relatedQuestions[q.id] || []).filter(id=>questionById.has(id));
   if(related.length){
