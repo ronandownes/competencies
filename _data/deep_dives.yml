@@ -1,4 +1,8 @@
 examples:
+  careerEstimate:
+  - heading: Estimating experience across schools
+  - For a rough estimate, allow six groups of 20 in a 22-hour week. Across nine to ten years that gives 1,080 to 1,200 places. Allowing 30% for repeat students and gaps between posts leaves roughly 800 different students. These assumptions are illustrative. Smaller support groups or longer gaps could reduce the total.
+  - Population rates give a feel for scale. They cannot establish who had a diagnosis or who received individual support. The same student may also appear in more than one group.
   pair:
   - heading: Who gets to explain?
   - Imagine a student who can read a distance graph accurately but is reluctant to read the long question aloud. Offer the text to listen to and let everyone mark the relevant part of the graph first. Give partners a minute to compare. One can point to the horizontal section and the other can explain what is happening to the distance.
@@ -556,6 +560,10 @@ questions:
   - heading: What should colleagues hear afterwards?
   - A colleague might have noticed that the student organised everything when allowed a little longer. That observation can change the timing of your prompts. You and the other teacher review the learning target with the student. Share relevant information privately through the agreed channels.
   adhd-support:
+  - heading: How common is it, and who might I miss?
+  - ADHD Ireland estimates about 5% of children in Ireland. NICE highlights the risk of missing ADHD in girls. Ask about the effort of starting and sustaining a task, even when behaviour appears settled.
+  - example: careerEstimate
+  - Around 40 might have ADHD.
   - heading: 1. Getting started
   - A blank page can mean several things. Ask the student to talk you through the question. If they can explain the method, ask them to write just the first line. If they cannot explain it, model the idea again.
   - heading: 2. Holding a sequence in mind
@@ -584,6 +592,10 @@ questions:
   - heading: How far does the evidence go?
   - Describe the return to work you observed. If asked about attainment, distinguish that observation from a test result. You can describe how you would check independent application next. Finish with what you learned from asking the student about their preferred way of working.
   dyslexia:
+  - heading: How common is it, and who might I miss?
+  - Dyslexia Ireland puts the figure at about one in ten. In a large US study of young readers, schools were less likely to identify girls with reading difficulties than boys with similar needs. This is a reason to check quietly with a student who seems to be coping.
+  - example: careerEstimate
+  - Around 80 might have dyslexia. Even 400 different students would give an expectation of 40. Only use “I’ve had about 40 students with dyslexia in my care” if that reflects your own recollection of students you supported.
   - {"heading": "What does fluent reading make possible?", "source": "dyslexia"}
   - "Imagine reading a sentence accurately but having to work out several words one sound at a time. By the end you may need to go back to recover the question. Accuracy tells you whether the words were read correctly. Fluency also involves how readily and smoothly they can be read. Ask about effort, especially when a student finishes accurately but has no time left to solve the problem."
   - "Phonological awareness involves noticing and working with sounds in spoken words. Decoding involves linking print to those sounds to identify a word. Spelling asks the learner to work back towards a written form. A student might explain evaporation perfectly and hesitate over writing it. Say the word together, connect it to the observation and leave the written word beside the diagram."
@@ -624,6 +636,10 @@ questions:
   - heading: How would you transfer this to Science?
   - Ask the student to mark temperatures of at least 20 °C on a thermometer scale. Then ask what changes for above 20 °C. Let the student choose how to explain the difference.
   dyspraxia:
+  - heading: How common is it, and who might I miss?
+  - The Canadian Paediatric Society reports a higher prevalence in boys. Coordination difficulties and ADHD can occur together. If a student takes time to begin, watch what happens as they organise their equipment before assuming they have lost concentration.
+  - example: careerEstimate
+  - Around 40 to 48 might have developmental coordination disorder.
   - heading: What informs my approach?
   - Dyspraxia, also called developmental coordination disorder or DCD, can affect how a student learns and carries out coordinated movements. A student can know exactly where a line should go and still struggle to draw it. Start with a piece of work the student can talk you through.
   - Dyspraxia/DCD Ireland’s secondary classroom guide gives you practical options. Blank and colleagues’ international recommendations emphasise working on meaningful activities and participation. My seven checks are a way of applying that thinking in Maths. I use them to plan teaching. Diagnosis is a separate matter.

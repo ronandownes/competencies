@@ -270,6 +270,19 @@ function addInterviewTools(panel,q) {
       phrase.replaceChildren(link);
     }
   }
+  const prevalenceLinks={
+    "adhd-support":[["ADHD Ireland · Prevalence (p. 12)","https://adhdireland.ie/wp-content/uploads/2024/11/ADHD-Ireland-Annual-Report-2023-2.pdf#page=12"],["NICE · Recognising ADHD in girls","https://www.nice.org.uk/guidance/ng87/chapter/recommendations#recognition-identification-and-referral"]],
+    dyslexia:[["Dyslexia Ireland · Second-level factsheets (p. 4)","https://dyslexia.ie/wp-content/uploads/2024/03/Factsheets-for-second-level-school-2024.pdf#page=4"],["Quinn & Wagner · Identifying reading difficulties","https://pubmed.ncbi.nlm.nih.gov/24153403/"]],
+    dyspraxia:[["Canadian Paediatric Society · DCD prevalence and co-occurrence","https://cps.ca/en/documents/position/developmental-coordination-disorder"]]
+  };
+  for(const [label,url] of prevalenceLinks[q.guideFor || q.id] || []){
+    const ref=document.createElement("a");
+    ref.textContent=label;
+    ref.href=url;
+    ref.target="_blank";
+    ref.rel="noopener";
+    addFile(ref);
+  }
   const related=(relatedQuestions[q.id] || []).filter(id=>questionById.has(id));
   if(related.length){
     const nav=document.createElement("nav");
