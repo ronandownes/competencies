@@ -1,13 +1,16 @@
 {
   "cue": "Disclosure",
-  "question": "What would you do if a student disclosed abuse or neglect to you?",
+  "question": "What would you do if a student disclosed abuse or neglect and asked you to keep it confidential?",
   "domain": "Safeguarding and Child Protection",
   "created_at": "2026-12-10",
   "headingPrompts": false,
   "answer": [
-    "I would ensure the student’s immediate safety, listen calmly and reassure them that they were right to tell me. I would explain the limits of confidentiality and clarify only what was necessary, without investigation or leading questions.",
-    "I would report without delay to the Designated Liaison Person or, in their absence, the Deputy DLP. I would provide a factual, signed and dated record in the student’s own words wherever possible.",
-    "As a mandated person, I fully comply with my statutory obligation under the Children First Act 2015. I would report the disclosure of harm to Tusla as soon as practicable, jointly with the DLP where possible or independently if necessary. I would maintain ongoing pastoral support."
+    "My first concern is the child’s immediate safety. I would listen calmly, take them seriously and give them time to speak in their own words.",
+    "I fully respect confidentiality requirements. I would explain the limits of confidentiality in language the child understands. “You were right to tell me. I can’t promise to keep this secret. I’ll only tell the people who need to know to help keep you safe. I’ll explain what happens next.”",
+    "I would check that I’d understood them correctly. I would ask only what I needed to clarify, avoid leading questions and leave the investigation to the appropriate authorities.",
+    "I would report without delay to the Designated Liaison Person or, in their absence, the Deputy DLP. As soon as possible, I would give them a factual, signed and dated record of what I observed, when it happened and what the child said, using their own words wherever possible.",
+    "As a mandated person, I fully comply with my statutory obligation under the Children First Act 2015. Where the threshold of harm is met, I must report to Tusla as soon as practicable, jointly with the DLP or independently if necessary.",
+    "I would continue to offer ongoing pastoral support and check that the child feels safe."
   ],
   "headings": [
     {
@@ -79,6 +82,18 @@
   ],
   "documentSummary": [
     {
+      "heading": "What if the child asks me to tell nobody? · pp. 13, 27–28, 37",
+      "points": [
+        "I would explain who needs to know and why. Sharing necessary information with those protecting the child respects confidentiality. A request for secrecy cannot remove my reporting duty."
+      ]
+    },
+    {
+      "heading": "What if a colleague is involved? · §5.1.7 and Chapter 7",
+      "points": [
+        "I would report the child protection concern to the DLP immediately. The DLP informs the employer. Mandated reporting applies when the threshold is met. I would leave any employment action to the employer."
+      ]
+    },
+    {
       "heading": "What if the DLP disagrees? — §5.1.6, p. 49",
       "points": [
         "The DLP must give written reasons. If I consider a report warranted, I may report directly; if a mandated report is required I must fulfil that individual duty. Provide the DLP with a copy."
@@ -127,6 +142,12 @@
       "points": [
         "Mandated assistance to Tusla, where requested in accordance with section 16 of the Children First Act 2015."
       ]
+    },
+    {
+      "heading": "How would I reduce risk? · §9.5, p. 83",
+      "points": [
+        "I would use the risk assessment in the Child Safeguarding Statement to identify the activity, the risk of harm and the precautions. At changeover, I actively supervise the corridor and raise any gaps in supervision."
+      ]
     }
   ],
   "glossary": {
@@ -139,6 +160,16 @@
     "Contemporaneous": "Recorded at the time or as soon as practicable after the disclosure."
   },
   "phraseWall": [
+    "I fully respect confidentiality requirements.",
+    "I cannot promise secrecy.",
+    "Who needs to know, and why?",
+    "I would check that I had understood the child correctly.",
+    "I would explain what happens next.",
+    "I fully comply with my statutory obligation.",
+    "Mandated reporting applies when the threshold of harm is met.",
+    "An allegation against a member of school personnel.",
+    "Procedures and measures in place to mitigate risk.",
+    "I would check that the child feels safe.",
     "The safety and welfare of every child are paramount.",
     "Safeguarding is proactive.",
     "Vigilant, pastorally aware and professionally prepared.",
@@ -165,10 +196,12 @@
   "studyHref": "https://www.saintcaimins.ie/child-protection",
   "highlightPhrases": [
     "immediate safety",
+    "listen calmly",
     "limits of confidentiality",
     "report without delay",
-    "factual, signed and dated record",
-    "individual statutory responsibility",
+    "signed and dated record",
+    "fully comply with my statutory obligation",
+    "Tusla",
     "ongoing pastoral support"
   ]
 }
