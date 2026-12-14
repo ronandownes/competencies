@@ -654,18 +654,32 @@ body.plain-signposts .answer-sheet .sheet-body strong.signpost-phrase,
 body.plain-signposts #set-text strong.signpost-phrase{font-weight:inherit}
 .step-recall[data-step-kind="headings"] .step-controls{gap:6px;flex-wrap:wrap}
 .step-recall[data-step-kind="headings"] .step-controls button{font:600 .88rem/1.3 system-ui;min-height:38px;padding:6px 11px}
-.step-recall .step-controls .step-next{background:#12675b;color:white;border-color:#12675b}
-.step-recall .step-controls .step-next:hover{background:#0d5349}
-.step-recall .step-controls .step-all[aria-pressed="true"]{background:white;color:var(--blue)}
+.step-recall[data-step-kind="headings"]{background:white;border:0;padding:8px 0}
+.step-recall[data-step-kind="headings"] .step-recall-header{color:#626262;border-bottom:1px solid #ddd;padding-bottom:.4rem}
+.step-recall[data-step-kind="headings"] .step-position{color:#222}
+.step-recall[data-step-kind="headings"] .step-controls button{color:#222;background:white;border:1px solid #ccc;border-radius:4px}
+.step-recall[data-step-kind="headings"] .step-controls button:hover{background:#eee}
 .progressive-signposts{counter-reset:signpost;max-height:var(--step-space,60vh)}
 .progressive-signposts li{counter-increment:signpost}
 .progressive-signposts .step-line::before{content:counter(signpost) ".";display:inline-block;width:1.75em;font:500 .85em/1.4 system-ui;font-variant-numeric:tabular-nums}
-.progressive-signposts .step-line:not([aria-current="step"]){color:#53636b}
-.progressive-signposts .step-line:hover{background:#e2eeec}
-.progressive-signposts .step-line[aria-current="step"]{color:#134940;border-color:#12675b;background:#e1f0eb}
+/* A current step exists only during progressive reveal. */
+.step-recall[data-step-kind="headings"] .progressive-signposts .step-line{
+ display:flex;align-items:baseline;border:0;background:transparent;
+ font:500 clamp(1.15rem,1rem + .55vw,1.55rem)/1.4 system-ui;padding:.32em .45em
+}
+.progressive-signposts .step-line::before{flex:none;color:inherit}
+.progressive-signposts .step-line:hover{text-decoration:underline;text-underline-offset:.18em}
+.progressive-signposts .step-line,#set-text.heading-list span{color:#171717}
+.progressive-signposts:has([aria-current="step"]) .step-line:not([aria-current]),
+#set-text.heading-list:has([aria-current="step"]) span:not([aria-current]){color:#858585}
+.step-recall[data-step-kind="headings"] .progressive-signposts .step-line[aria-current],
+#set-text.heading-list span[aria-current]{color:#111;font-weight:650}
+#set-text.heading-list{font-weight:500}
+@media(prefers-reduced-motion:no-preference){
+ .progressive-signposts .step-line,#set-text.heading-list span{transition:color .22s ease}
+}
 .signpost-context{max-width:76ch;margin:.4rem .8rem 1rem 2.7rem;font:400 1.05rem/1.5 system-ui;color:var(--ink)}
-#set-text.heading-list span{color:#53636b}
-#set-text.heading-list [aria-current="step"]{color:#12675b}
+
 @media(max-width:640px){
  .step-recall[data-step-kind="headings"] .step-controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%}
  .step-recall[data-step-kind="headings"] .step-controls button{min-height:42px;padding:4px;font-size:.81rem}
