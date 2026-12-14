@@ -627,6 +627,8 @@ function openLinkedQuestion() {
     return;
   }
   if (!entry && !domain && hash && section !== "cues") return;
+  const rehearsal = document.getElementById("rehearsal");
+  if (rehearsal.open) rehearsal.close();
   readingRoute = true;
   try {
     const topic = section === "inspection" && !entry ? "Inspection" :

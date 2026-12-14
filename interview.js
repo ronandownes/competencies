@@ -305,7 +305,7 @@ function setupRehearsal() {
   });
   dialog.onclose=()=>{
     if(location.hash.startsWith("#/rehearsal"))updateLocationTrail();
-    resumeFocus?.focus({preventScroll:true});
+    if (!openCardPosition) resumeFocus?.focus({preventScroll:true});
   };
   startRehearsal=({domain:name,topic:title,id,school}={})=>{
     if(activePlayback)pauseListening();
