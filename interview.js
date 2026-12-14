@@ -24,7 +24,7 @@ function questionIndex(q) {
   return num;
 }
 const schoolSet = [
-  "tell-us-about-yourself","living-school-ethos","school-community","recent-science-maths","active-learning","lab-safety",
+  "tell-us-about-yourself","why-st-caimins","living-school-ethos","school-community","recent-science-maths","active-learning","lab-safety",
   "differentiation","aen","adhd-support","adhd","working-in-a-special-class","formative",
   "entry-routine","safeguarding","disclosure","bi-cinealta","ai-plan","contribution-school","effectiveness"
 ];
