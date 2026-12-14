@@ -14,6 +14,11 @@
           "example": "For someone who wants to farm, I ask, “How would you know if the fertiliser paid for itself?”"
         },
         {
+          "barrier": "reading or decoding the question prevents them from starting",
+          "support": "literacy support and appropriate assistive technology",
+          "example": "I advocate for school-approved devices when a learning need warrants one, teach the student to use text-to-speech or other accessibility features, and gradually reduce adult prompts."
+        },
+        {
           "barrier": "the formula puts them off",
           "support": "concrete materials",
           "example": "We build a Lego cuboid. How many cubes are hidden in the bottom layer?"
@@ -53,7 +58,7 @@
   ],
   "mediumAnswer": [
     "I would establish whether the barrier is prior knowledge, unclear instructions or anxiety about making a public error. A private conversation and a brief diagnostic task inform that judgement.",
-    "I retain the learning intention and offer an accessible starting point through a familiar construction, an uncluttered worksheet or an interactive task. I model one step if necessary, then recognise the exact decision the student made independently.",
+    "I retain the learning intention and offer an accessible starting point through a familiar construction, an uncluttered worksheet or an interactive task. I model one step if necessary, then recognise the exact decision the student made independently. For a learner with an identified literacy barrier, I advocate for appropriate device access and teach the accessibility features explicitly.",
     "I use a low-stakes exit task to assess transfer and adjust subsequent support. I discuss progress privately with the student."
   ],
   "longAnswer": [
