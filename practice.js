@@ -1053,7 +1053,7 @@ function prepareAnswer(card, question) {
   });
  }
  card.querySelector('[data-action="listen"]').addEventListener("click", event => listenAnswer(question, speechModeForPanel(panel), event.currentTarget));
- if(question.id==="dyslexia"){
+ if(["dyslexia","dyslexia-star"].includes(question.id)){
   const controls=document.createElement("div");
   controls.className="toolbar";
   controls.innerHTML='<button type="button" aria-pressed="false">Larger text</button><button type="button">Read aloud</button><button type="button">Stop reading</button>';

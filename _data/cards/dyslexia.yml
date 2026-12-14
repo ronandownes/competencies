@@ -1,34 +1,49 @@
 cue: Dyslexia
-question: "How do you support a student with dyslexia in Maths?"
+question: How do you identify possible barriers for a student with dyslexia in Maths and agree supports with them?
 domain: Inclusion and Student Support
-created_at: "2026-12-13"
+created_at: '2026-12-13'
 headingPrompts: true
 answer:
-  - "I distinguish literacy demands from mathematical understanding. I consult the student privately, review their support plan and acknowledge specific strengths in their reasoning."
-  - "For a text-heavy problem, I might offer audio access and ask the student to represent the information diagrammatically."
-  - "I then assess independent reasoning on a comparable task, retaining the agreed supports. I ask the student which adjustment was most useful."
+- I start with a piece of work the student has done well. I might say, “You spotted that pattern straight away. Can you show me where the question got difficult?” I ask quietly in class or arrange a private check-in afterwards. I also ask what helps at home and review the Student Support Plan with the special education teacher.
+- I wouldn’t assume any one student experiences all of these barriers. I’d say, “I have a few ways we could tackle that. Let me show you two and you can tell me which suits you.”
+- heading: Seven possible barriers and how I respond
+  points:
+  - If reading the question takes all their energy, I offer a digital copy they can listen to and pause.
+  - For unfamiliar vocabulary, I put a word like “gradient” beside two different slopes and ask which is steeper.
+  - For small words that change the Maths, I model “at least 12” on a number line. Does 12 itself count?
+  - For several instructions together, I separate the steps and let the student tick them off.
+  - If copying from the board gets in the way, we use identical sheets under the visualiser. The student records only their own working.
+  - If spelling slows down an explanation, I invite the student to talk it through, label a diagram or use speech-to-text.
+  - If reading aloud causes anxiety, I give everyone quiet thinking time and let the student rehearse an answer with a partner before volunteering.
+- We co-construct the support. I model it, the student tries it and we decide together what to keep or change. On a fresh problem, with that support available, can the student choose a method and explain why it works without a prompt from me?
 headings:
-  - heading: "Check in privately"
-    recall: "What helps? Is anything I do making it harder?"
-  - heading: "Recognise a strength"
-    recall: "Name the reasoning I saw. I’m in your corner."
-  - heading: "Agree an adaptation"
-    recall: "Listen to the question and sketch it together."
-  - heading: "Review independence"
-    recall: "Try a similar problem. Ask what to keep."
+- heading: Reading the question
+  recall: Listen and pause.
+- heading: Unfamiliar vocabulary
+  recall: Compare two slopes.
+- heading: Small words
+  recall: Does 12 count?
+- heading: Several instructions
+  recall: Tick off one step at a time.
+- heading: Copying from the board
+  recall: Same sheet under the visualiser.
+- heading: Spelling
+  recall: Explain or label.
+- heading: Reading aloud
+  recall: Rehearse with a partner.
 mediumAnswer:
-  - "I ask the student privately which aspects of reading, vocabulary or recording impede their work. I review their support plan with the special education team and identify a mathematical strength to build on."
-  - "I might pre-teach key vocabulary, place concise instructions beside a diagram, reduce copying or offer text-to-speech. The student still selects and justifies the method."
-  - "A comparable problem shows whether the student can apply the reasoning independently. We review the support together."
+- I ask the student privately which aspects of reading, vocabulary or recording impede their work. I review their support plan with the special education team and identify a mathematical strength to build on.
+- I might pre-teach key vocabulary, place concise instructions beside a diagram, reduce copying or offer text-to-speech. The student still selects and justifies the method.
+- A comparable problem shows whether the student can apply the reasoning independently. We review the support together.
 longAnswer:
-  - heading: "How would you adapt a worksheet?"
-    points:
-      - "Use clear language, icons and diagrams. Put short instructions beside the relevant step. Supply axes or a partially completed diagram when drawing them is incidental to the task."
-      - "For a key term such as parallel, use a Frayer diagram with a definition, properties, examples and non-examples. Let the student sketch examples."
-  - heading: "How would you check understanding?"
-    points:
-      - "For a taxi fare problem, let the student listen to the wording. Ask them to identify the fixed charge and the cost per kilometre, then show how the fare changes on a graph."
-      - "Change the fare and ask them to explain what changes on the graph. I want to assess their mathematical understanding without literacy difficulties obscuring it."
+- heading: How would you adapt a worksheet?
+  points:
+  - Use clear language, icons and diagrams. Put short instructions beside the relevant step. Supply axes or a partially completed diagram when drawing them is incidental to the task.
+  - For a key term such as parallel, use a Frayer diagram with a definition, properties, examples and non-examples. Let the student sketch examples.
+- heading: How would you check understanding?
+  points:
+  - For a taxi fare problem, let the student listen to the wording. Ask them to identify the fixed charge and the cost per kilometre, then show how the fare changes on a graph.
+  - Change the fare and ask them to explain what changes on the graph. I want to assess their mathematical understanding without literacy difficulties obscuring it.
 highlightedReading:
 - document: Community-School-SEN-Policy
   page: 25

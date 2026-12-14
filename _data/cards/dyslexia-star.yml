@@ -1,0 +1,40 @@
+cue: Dyslexia STAR
+kind: Classroom scenario
+question: How would you help a student with dyslexia who can explain the Maths orally but leaves a written probability question blank?
+domain: Inclusion and Student Support
+created_at: '2026-12-14'
+headingPrompts: true
+answer:
+- heading: Situation
+  paragraphs:
+  - A student with dyslexia can compare numbers confidently in discussion but leaves a written probability question blank. It asks for the probability of scoring at least 12 points.
+- heading: Task
+  paragraphs:
+  - I’d want to find out where the student was getting stuck and leave the mathematical decision with them.
+- heading: Action
+  paragraphs:
+  - I’d sit beside the student and ask, “Talk me through what you’ve worked out so far.” If they picked out “at least”, I’d ask, “Would listening to it help, or shall we try a number line?”
+  - If they chose the number line, I’d model “at least 5” with 4, 5 and 6. Five counts because it meets the minimum. I’d then go back to their question. “Which scores count? How do you know?” I’d leave them to select the scores from the frequency table and calculate the probability.
+- heading: Result
+  paragraphs:
+  - I’d check the result with a fresh question using “more than 12”. Can the student explain why 12 is now excluded and calculate the new probability independently? I’d ask, “What helped you decide? What would you use next time?” That tells us both what to keep.
+headings:
+- heading: Situation
+  recall: Confident orally, blank on paper.
+- heading: Task
+  recall: Find the sticking point.
+- heading: Action
+  recall: Offer a choice and model a different example.
+- heading: Result
+  recall: Can they explain why the boundary changes?
+highlightedReading:
+- document: Community-School-SEN-Policy
+  page: 24
+  source: A Community School SEN Policy
+  heading: Language in every subject
+  focus: Find the emphasis on explicitly teaching subject language. Try your example of “at least 12”.
+- document: Community-School-SEN-Policy
+  page: 25
+  source: A Community School SEN Policy
+  heading: Literacy in class
+  focus: Consider how a writing frame, key words or co-teaching could help a student show their mathematical reasoning.

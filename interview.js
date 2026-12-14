@@ -52,6 +52,8 @@ const relatedQuestions = {
   "school-support-for-some":["continuum","school-support-plus","student-support-file"],
   "school-support-plus":["continuum","complex-needs","collaboration"],
   "aen":["adhd-support","working-in-a-special-class","literacy"],
+  "dyslexia":["dyslexia-star"],
+  "dyslexia-star":["dyslexia"],
   "dyspraxia":["dyspraxia-star","handwriting","visualiser-inclusion"],
   "dyspraxia-star":["dyspraxia","handwriting"],
   "handwriting":["dyspraxia","dyspraxia-star"],
