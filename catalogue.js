@@ -512,7 +512,7 @@ function showStudyMaterial(domain, entry){
   }
   // Cross-domain links are study resources, separate from the numbered questions.
   const related={
-    teaching:["literacy","exceptionally-able"],inclusion:["working-in-a-special-class","referral"],
+    teaching:["reluctant","literacy","exceptionally-able"],inclusion:["working-in-a-special-class","referral"],
     safeguarding:["reluctant","gdpr"],assessment:["differentiating-upwards","assessment-cat4-iq"],
     cpd:["effectiveness","collegiality","studentvoice"],experience:["development","effectiveness"]
   }[topic];
@@ -1008,7 +1008,11 @@ function openLinkedQuestion() {
   const route = aliases[section] || section;
   const entry = id === "topic" || section === "rehearsal" ? null : entries.find(item => item.question.id === id);
   const domain = entry?.question.domain || [...domainNames.keys()].find(name => domainSlug(name) === route);
-  if (section==="assessment" && entry && domainSlug(domain)==="inclusion") {
+  if (section==="teaching" && id==="topic" && path[2]==="reluctant-learners") {
+    history.replaceState(history.state,"","#/inclusion/topic/reluctant-learners");
+    return openLinkedQuestion();
+  }
+  if ((section==="assessment" || section==="teaching") && entry && domainSlug(domain)==="inclusion") {
     history.replaceState(history.state,"","#/inclusion/"+entry.question.id);
   }
   if (section === "rehearsal") {

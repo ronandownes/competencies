@@ -208,6 +208,41 @@ questions:
   - heading: What keeps them interested after the vote?
   - Change the standing charge and ask the class to predict which way the meeting point moves before calculating. Listen for someone using the saving per minute to defend a prediction. That is the part of the lesson to describe. The familiar context got them talking and now they want to understand a relationship they can use again.
   reluctant:
+  - heading: What changed for the student who wanted to farm?
+  - He had a clear ambition. The barrier was that he could see no connection between Maths and the decisions he expected to make. I took that ambition seriously. His uncle brought practical knowledge, I helped him find a source and he went looking for the figures himself.
+  - The change I saw was in his willingness to investigate. To check his mathematical independence, I would ask him to choose one figure, explain its units and tell me what decision it could change. Then I would change one assumption and ask him to reconsider.
+  - heading: How could I develop that investigation now?
+  - Here is a follow-up I could use in class. The rainfall patterns and prices are examples. The grass yields come from a published Teagasc model. These figures are separate from the student’s own work.
+  - heading: Would the weekly rainfall total be enough?
+    jump: Rainfall
+    graph: rainfall
+    links:
+    - [Met Éireann · Historical weather data, 'https://www.met.ie/climate/available-data/historical-data']
+  - Imagine two weeks with 20 millimetres of rain each. One has all 20 millimetres on a single day. The other has 4 millimetres on each of five days. Which week had the wetter day? Could you tell which week grew more grass?
+  - One millimetre of rain on a square metre is one litre. A hectare is 10,000 square metres. On a two-hectare field, both weeks deliver 400,000 litres. Ask the student to explain why that still leaves the farmer’s question open.
+  - For a spreadsheet investigation, download daily rainfall from one nearby station, add seven days at a time and compare weeks with similar totals. Show the largest daily amount and the number of wet days. A daily total cannot tell you whether it rained in ten minutes or ten hours.
+  - heading: What does the grass actually get?
+    links:
+    - [Teagasc · Dry weather and nitrogen uptake, 'https://teagasc.ie/rural-economy/farm-management/risk-resilience/farming-during-difficult-times/summer-drought-conditions/dry-weather-fertiliser-nitrogen/']
+    - [Teagasc · Leaching and runoff, 'https://teagasc.ie/environment/soil/soil-fertility/crop-nutrition/macronutrients/nitrogen/']
+  - When the soil is very dry, grass growth slows and roots take up less nitrogen. Dry weather alone does not establish that fertiliser scorched the grass. Heavy rain can move nitrate below the roots by leaching, or carry nutrients across the surface in runoff. Soil moisture beforehand, drainage and the timing of the rain all matter.
+  - heading: Did the extra grass cover the cost?
+    jump: Break-even
+    links:
+    - [Teagasc · Grass growth model, 'https://teagasc.ie/wp-content/uploads/media/website/publications/2020/Nitrogen-Report-27112020.pdf#page=17']
+  - In Table 4.2, take the sandy loam example at Moorepark. At 0, 50 and 100 kilograms of fertiliser nitrogen per hectare, the model gives annual grass yields of 8,887, 9,991 and 11,014 kilograms of dry matter per hectare. Dry matter is what remains when you take out the water.
+  - Ask the student to subtract neighbouring yields. The first 50 kilograms of nitrogen give an extra 1,104 kilograms of dry matter. The next 50 give an extra 1,023. Would both increases be worth the same money?
+  - Suppose each extra 50 kilograms of nitrogen costs €105 and each kilogram of extra usable grass dry matter is worth 10 cent. Assume all the extra grass can be used. The break-even point is 1,050 kilograms. The first increase covers its cost by €5.40. The second falls short by €2.70. What happens if the price changes?
+  - These are classroom assumptions. The model compares nitrogen rates under specified conditions. It cannot tell us what happened on a particular farm after one wet week.
+  - heading: Is this a Mathematical Investigation or a Statistical Investigation?
+    jump: Which CBA?
+    links:
+    - [NCCA · Junior Cycle Maths assessment, 'https://www.curriculumonline.ie/junior-cycle/junior-cycle-subjects/mathematics/assessment-and-reporting/']
+  - For CBA 1, the Mathematical Investigation, the central question could be, “How much extra grass would cover the cost?” The student chooses assumptions, works out a break-even point, changes a price and explains the decision. Using data and a spreadsheet is entirely consistent with mathematical modelling.
+  - For CBA 2, the Statistical Investigation, a different question would be, “At similar nitrogen rates, how does rainfall in the following week relate to grass growth over the next three weeks?” That needs repeated observations with dates, nitrogen per hectare, rainfall and measured growth over comparable periods.
+  - A scatter plot might show a bend that a single correlation coefficient misses. Season, temperature, soil and management may affect the pattern. Rainfall records alone cannot measure fertiliser response. To estimate the extra growth due to fertiliser, I would look for comparable plots with and without added nitrogen.
+  - heading: What if they still will not start?
+  - I would ask privately what made the first invitation difficult and offer a smaller choice. “Would you like to sketch the field or put the figures into the spreadsheet?” I watch what the student does next. If the difficulty persists across lessons, I compare observations with colleagues and agree a next step with the student and support team.
   - heading: Think of the student who has already said no
   - “I hate Maths” can be a way of getting out of a public test of confidence. It can also mean boredom, a history of getting stuck, or simply that the student sees little point in today’s work. Start with what you know about this person. A quiet conversation helps. So does giving them something worth having an opinion about straight away.
   - heading: Put the playfulness back in

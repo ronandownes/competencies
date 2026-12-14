@@ -1,6 +1,9 @@
 "use strict";
 
 function blockLines(block) {
+ // Keep each support together as one spoken paragraph and one highlighted row.
+ if (block.supports) return block.supports.map(({barrier, support, example}) =>
+   `If ${barrier}, I use ${support}. ${example}`);
  return typeof block === "string" ? [block] : block.points || block.paragraphs || [];
 }
 
@@ -301,9 +304,32 @@ function appendAnswerLine(element, line, phrases = []) {
  }
 }
 
+function supportTable(rows) {
+ const table = document.createElement("table");
+ table.className = "support-table";
+ table.setAttribute("aria-label", "Classroom barriers and supports");
+ table.innerHTML = '<thead><tr><th scope="col">Barrier</th><th scope="col">Support</th><th scope="col">In my classroom</th></tr></thead>';
+ const body = table.createTBody();
+ for (const {barrier, support, example} of rows) {
+  const row = body.insertRow();
+  row.dataset.answerLine = "";
+  const label = document.createElement("th");
+  label.scope = "row";
+  label.textContent = barrier;
+  row.append(label);
+  row.insertCell().textContent = support;
+  row.insertCell().textContent = example;
+ }
+ return table;
+}
+
 function renderAnswer(container, blocks, phrases = []) {
- container.classList.toggle("structured-answer", blocks.some(block => typeof block !== "string"));
+ container.classList.toggle("structured-answer", blocks.some(block => typeof block !== "string" && !block.supports));
  for (const block of blocks) {
+  if (block.supports) {
+   container.append(supportTable(block.supports));
+   continue;
+  }
   let parent = container;
   if (typeof block !== "string") {
    const section = document.createElement("section");
@@ -437,18 +463,32 @@ function renderSignpostedLine(element, question, i, marks=question.signposts.fil
   }
   parent.append(text.slice(start,end));
  }
- const fragment=document.createDocumentFragment();
- let cursor=0;
- for(const mark of marks){
-  appendRun(fragment,cursor,mark.start);
-  const strong=document.createElement("strong");
-  strong.className="signpost-phrase";
-  appendRun(strong,mark.start,mark.end);
-  fragment.append(strong);
-  cursor=mark.end;
+ function renderRange(target,start,end){
+  const fragment=document.createDocumentFragment();
+  let cursor=start;
+  for(const mark of marks){
+   if(mark.start<start || mark.end>end)continue;
+   appendRun(fragment,cursor,mark.start);
+   const strong=document.createElement("strong");
+   strong.className="signpost-phrase";
+   appendRun(strong,mark.start,mark.end);
+   fragment.append(strong);
+   cursor=mark.end;
+  }
+  appendRun(fragment,cursor,end);
+  target.replaceChildren(fragment);
  }
- appendRun(fragment,cursor,text.length);
- element.replaceChildren(fragment);
+ if(element.tagName==="TR"){
+  // Only the spoken version includes the connecting words between cells.
+  let offset=0;
+  for(const cell of element.cells){
+   const value=parseAnswerBold(cell.textContent).text;
+   const start=text.indexOf(value,offset);
+   if(start<0)continue;
+   offset=start+value.length;
+   renderRange(cell,start,offset);
+  }
+ }else renderRange(element,0,text.length);
 }
 function setSignpostEmphasis(enabled){
  document.body.classList.toggle("plain-signposts",!enabled);
@@ -626,6 +666,38 @@ function interceptGraph(){
   svg.setAttribute("aria-label","Original line y = 2x + 2. "+result.textContent);
  }
  slider.addEventListener("input",draw);
+ draw();
+ return figure;
+}
+
+function rainfallComparison(){
+ const figure=document.createElement("figure");
+ figure.className="score-model";
+ figure.innerHTML=`<figcaption>Same rainfall, different weeks · illustrative data</figcaption>
+  <svg viewBox="0 0 430 183" role="img"></svg>
+  <label>Weekly total (mm) <input type="range" min="5" max="40" step="5" value="20"></label>
+  <output aria-live="polite"></output>`;
+ const svg=figure.querySelector("svg"), total=figure.querySelector("input");
+ function draw(){
+  const mm=Number(total.value);
+  const pattern=[[0,0,mm,0,0,0,0],[mm/5,mm/5,0,mm/5,mm/5,0,mm/5]];
+  const label=(x,y,t)=>`<text x="${x}" y="${y}">${t}</text>`;
+  let bars='<g text-anchor="middle" fill="#183a50" font-size="15">';
+  pattern.forEach((week,w)=>{
+   const left=8+215*w;
+   bars+=label(left+98,18,w?"Week B · five wet days":"Week A · one wet day");
+   bars+=`<path d="M${left} 150h196" stroke="#738e9b"/>`;
+   week.forEach((rain,i)=>{
+    const x=left+14+28*i, h=rain*2.7;
+    bars+=label(x,170,"MTWTFSS"[i]);
+    if(rain)bars+=`<rect x="${x-10}" y="${150-h}" width="20" height="${h}" fill="${w?"#11685b":"#295675"}"/>`+label(x,144-h,rain);
+   });
+  });
+  svg.innerHTML=bars+"</g>";
+  svg.setAttribute("aria-label",`Daily rain in millimetres. Week A, ${pattern[0].join(", ")}. Week B, ${pattern[1].join(", ")}.`);
+  figure.querySelector("output").textContent=`Each week · ${mm} mm on 2 hectares = ${(mm*20000).toLocaleString("en-IE")} litres`;
+ }
+ total.addEventListener("input",draw);
  draw();
  return figure;
 }
@@ -826,7 +898,22 @@ function addGuide(extras,question,dive) {
   else if(line.graph==="number-sense")guide.append(numberSenseLine());
   else if(line.graph==="intervals")guide.append(intervalScale());
   else if(line.graph==="intercept")guide.append(interceptGraph());
+  else if(line.graph==="rainfall")guide.append(rainfallComparison());
   else if(line.graph)guide.append(supportGraph(line.graph));
+  if(line.links){
+   const links=document.createElement("div");
+   links.className="study-links";
+   for(const [label,url] of line.links){
+    if(!url.startsWith("https://"))continue;
+    const link=document.createElement("a");
+    link.href=url;
+    link.textContent=label;
+    link.target="_blank";
+    link.rel="noopener";
+    links.append(link);
+   }
+   guide.append(links);
+  }
   if(line.source==="dyslexia"||line.source==="dcd"){
    const source=document.createElement("a");
    const dys=line.source==="dyslexia";
@@ -1336,7 +1423,7 @@ function prepareAnswer(card, question) {
    const large=size.getAttribute("aria-pressed")!=="true";
    size.setAttribute("aria-pressed",String(large));
    size.textContent=large?"Standard text":"Larger text";
-   for(const el of panel.querySelectorAll(".answer-text,.answer-text p,.answer-text li,.step-current,.blank-current"))
+   for(const el of panel.querySelectorAll(".answer-text,.answer-text p,.answer-text li,.answer-text .support-table,.step-current,.blank-current"))
     el.style.fontSize=large?"1.45rem":"";
   };
   read.onclick=()=>{

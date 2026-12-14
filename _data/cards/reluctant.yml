@@ -1,30 +1,54 @@
 {
-  "cue": "Reluctant",
-  "question": "How would you help a reluctant pupil who says they hate maths and lacks the confidence to start?",
-  "domain": "Teaching and Learning",
-  "position": 3,
+  "cue": "Reluctant Learner General",
+  "question": "How would you support a reluctant learner who says, “I hate Maths” or “I’ll never need this”?",
+  "domain": "Inclusion and Student Support",
   "created_at": "2026-12-08",
   "answer": [
-    "I ask privately what makes it hard to start. I listen, get to know the student and find something that interests them.",
-    "I might use Lego to build a cuboid. They can count the cubes first, then work out the volume of a different cuboid without the blocks.",
-    "If the difficulty is getting into school, I’d follow up with the year head and the support team."
+    "I ask privately, “What’s making it hard to get started?” I listen for the difference between “I can’t do it” and “I can’t see the point of it”. They need different responses.",
+    "I get to know the student, what they can already do and what they want to do after school. Then I match the support to the barrier.",
+    {
+      "supports": [
+        {
+          "barrier": "they see no point in Maths",
+          "support": "real decisions",
+          "example": "For someone who wants to farm, I ask, “How would you know if the fertiliser paid for itself?”"
+        },
+        {
+          "barrier": "the formula puts them off",
+          "support": "concrete materials",
+          "example": "We build a Lego cuboid. How many cubes are hidden in the bottom layer?"
+        },
+        {
+          "barrier": "they fear a public mistake",
+          "support": "paired rehearsal",
+          "example": "They try out their explanation with a partner before I invite them to share."
+        },
+        {
+          "barrier": "they don’t know where to start",
+          "support": "worked examples",
+          "example": "I model the first step under the visualiser. They choose the next one."
+        },
+        {
+          "barrier": "they give up after an error",
+          "support": "specific feedback",
+          "example": "“You counted one layer correctly. How many layers have you got?”"
+        }
+      ]
+    },
+    "I check the next time we meet. Can they start a fresh problem, stick with it and explain a decision without my prompting? If the difficulty persists, I follow up with the student and the support team."
   ],
   "headings": [
     {
-      "heading": "Find the barrier",
-      "recall": "I ask privately what makes it hard to start. I listen, get to know the student and find…"
+      "heading": "Listen",
+      "recall": "Is it confidence, a missing skill or a question of relevance?"
     },
     {
-      "heading": "Build trust",
-      "recall": "I might use Lego to build a cuboid. They can count the cubes first, then work out the…"
+      "heading": "Match the support",
+      "recall": "Start with a decision the student cares about."
     },
     {
-      "heading": "Early success",
-      "recall": "If the difficulty is getting into school, I’d follow up with the year head and the…"
-    },
-    {
-      "heading": "Independence",
-      "recall": "Independence"
+      "heading": "Check independence",
+      "recall": "Who makes the next move?"
     }
   ],
   "mediumAnswer": [
@@ -51,5 +75,12 @@
       ]
     }
   ],
-  "cardTitle": "Reluctant Learners"
+  "cardTitle": "Reluctant Learner General",
+  "kind": "General approach",
+  "searchAliases": [
+    "reluctant learners",
+    "reluctant pupil",
+    "disengagement",
+    "motivation"
+  ]
 }

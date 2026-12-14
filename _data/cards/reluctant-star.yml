@@ -1,0 +1,25 @@
+cue: Reluctant Learner STAR
+kind: Classroom example
+question: Tell us about a student who saw no use for Maths. How did you engage him, and what changed?
+domain: Inclusion and Student Support
+created_at: '2026-12-14'
+exampleFor: reluctant
+headingPrompts: true
+answer:
+- heading: Situation
+  paragraphs:
+  - I remember a student saying something along the lines of, “Sir, I don’t need to do this. I’m going farming.”
+- heading: Task
+  paragraphs:
+  - He’d just given me my starting point. I wanted him to see how Maths could give him more control over the decisions he’d make on the farm.
+- heading: Action
+  paragraphs:
+  - I took his ambition seriously. For his Junior Cycle Maths CBA, we connected his mathematical investigation to a question that mattered to him. What difference might rainfall make to the value he’d get from fertiliser?
+  - He talked it through with his uncle. I gave him a link and he used the computer to get the figures himself.
+- heading: Result
+  paragraphs:
+  - He loved it. The same student who’d asked me why he needed Maths was now looking for figures to answer a question of his own.
+- heading: Reflection
+  paragraphs:
+  - Passing an exam mattered, but I wanted him to be able to look at a bill for fertiliser and ask, “Was that money well spent?” That’s what I mean by empowering a student.
+searchAliases: [farm, farming, fertiliser, fertilizer, rainfall, CBA, Mathematical Investigation]

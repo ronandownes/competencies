@@ -58,12 +58,6 @@
         ]
       },
       {
-        "title": "Reluctant Learners",
-        "cards": [
-          "reluctant"
-        ]
-      },
-      {
         "title": "Literacy and Numeracy",
         "cards": [
           "literacy-numeracy",
@@ -287,6 +281,14 @@
         "title": "Visual Supports",
         "cards": [
           "visualiser-inclusion"
+        ]
+      },
+      {
+        "title": "Reluctant Learners",
+        "cards": [
+          "reluctant",
+          "reluctant-star",
+          "reluctant-study"
         ]
       }
     ]
