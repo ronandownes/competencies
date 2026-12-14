@@ -1,0 +1,55 @@
+{
+  "cue": "Reluctant Learner STAR · Literacy and Assistive Technology",
+  "kind": "Classroom example",
+  "question": "How do you engage a reluctant learner whose literacy difficulties prevent them from working independently?",
+  "domain": "Inclusion and Student Support",
+  "created_at": "2026-12-14",
+  "exampleFor": "reluctant",
+  "headingPrompts": true,
+  "answer": [
+    {
+      "heading": "Situation",
+      "paragraphs": [
+        "Sometimes what presents as reluctance is a genuine barrier to accessing the curriculum. A student may say, “Sir, stand here and help me. What does this say?” In Dún Chaoin at Presentation Secondary School, Thurles, I used picture-based quizzes to give students a meaningful reason to read and respond."
+      ]
+    },
+    {
+      "heading": "Task",
+      "paragraphs": [
+        "My aim was to maintain the learning intention, create achievable experiences of success and reduce dependence on an adult to read every question."
+      ]
+    },
+    {
+      "heading": "Action",
+      "paragraphs": [
+        "I used a short, visual, multiple-choice quiz with immediate feedback. My current version also includes text-to-speech. I advocate for access to an appropriate school-approved device where an identified learning need warrants it, in collaboration with the SEN team. I explicitly teach students how to use the accessibility features and gradually withdraw unnecessary adult prompts.",
+        "Crucially, I distinguish access support from giving away the answer. Hearing a question is not the same as being told the answer. I continue to teach literacy explicitly."
+      ]
+    },
+    {
+      "heading": "Result",
+      "paragraphs": [
+        "The activity provides an opportunity for independent participation and an immediate, visible experience of achievement. I would assess sustained progress by checking whether the learner can initiate and complete familiar tasks with fewer adult prompts, and by revisiting the questions on different days."
+      ]
+    },
+    {
+      "heading": "Reflection",
+      "paragraphs": [
+        "I want the student to move from “Sir, can you read this for me?” to “I know how to access this myself.” The objective is independence, not dependence on a teacher or an SNA."
+      ]
+    }
+  ],
+  "resourceLabel": "Try Familiar Facts · accessible picture quiz",
+  "resourceHref": "https://ronandownes.github.io/science-apps/familiar-facts/",
+  "searchAliases": [
+    "reluctant learner",
+    "literacy barrier",
+    "assistive technology",
+    "text-to-speech",
+    "device",
+    "learning support",
+    "independent learning",
+    "Dún Chaoin",
+    "Familiar Facts"
+  ]
+}
