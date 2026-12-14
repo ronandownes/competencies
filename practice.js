@@ -550,6 +550,56 @@ function scoreModel(){
  return figure;
 }
 
+function supportGraph(kind){
+ const scores=kind==="scores";
+ const figure=document.createElement("figure");
+ figure.className="score-model";
+ const title=document.createElement("figcaption");
+ title.textContent=scores?"Ten players · Who qualifies?":"Distance from the start · A walk in three stages";
+ const canvas=document.createElementNS("http://www.w3.org/2000/svg","svg");
+ canvas.setAttribute("viewBox","0 0 400 240");
+ canvas.setAttribute("role","img");
+ const label=document.createElement("label");
+ const toggle=document.createElement("input");
+ toggle.type="checkbox";
+ toggle.style.flex="none";
+ label.append(toggle,scores?"Change “at least 12” to “more than 12”":"Show the rise and run on the last section");
+ const output=document.createElement("output");
+ output.setAttribute("aria-live","polite");
+ figure.append(title,canvas,label,output);
+ function draw(){
+  const on=toggle.checked;
+  const scale=scores?32:16;
+  let svg='<g font-size="14" fill="#15394c" text-anchor="middle">';
+  const text=(x,y,t)=>'<text x="'+x+'" y="'+y+'">'+t+'</text>';
+  svg+=text(111,19,scores?"Number of players":"Distance (metres)");
+  for(let i=0;i<6;i++){
+   const y=192-i*32;
+   svg+=text(24,y+5,scores?i:i*2)+'<path d="M42 '+y+'H372" stroke="#bccdd5"/>';
+   if(!scores)svg+=text(46+64*i,213,i);
+  }
+  svg+=text(209,235,scores?"Score (points)":"Time (minutes)");
+  if(scores){
+   [3,2,5].forEach((n,i)=>{
+    const x=100+108*i,y=192-n*scale,chosen=i===2||i===1&&!on;
+    svg+='<rect x="'+(x-32)+'" y="'+y+'" width="64" height="'+n*scale+'" fill="'+(chosen?'#086859':'#d6dfe5')+'"/>'+text(x,213,[10,12,15][i])+'<text x="'+x+'" y="'+(y+22)+'" fill="'+(chosen?'white':'#15394c')+'">'+n+(chosen?' ✓':'')+'</text>';
+   });
+   output.textContent=on?"More than 12 excludes both players on 12. Five out of ten qualify (50%).":"At least 12 includes both players on 12. Seven out of ten qualify (70%).";
+   canvas.setAttribute("aria-label","Three players scored 10, two scored 12 and five scored 15. "+output.textContent);
+  }else{
+   svg+='<path d="M46 192L174 128H238L366 32" fill="none" stroke="#086859" stroke-width="4"/>';
+   for(const [x,y] of [[46,192],[174,128],[238,128],[366,32]])svg+='<circle cx="'+x+'" cy="'+y+'" r="5" fill="#15394c"/>';
+   if(on)svg+='<path d="M238 128H366V32" fill="none" stroke="#a54b13" stroke-width="2.5" stroke-dasharray="5 3"/>'+text(302,150,"2 min")+text(342,95,"6 m");
+   output.textContent=on?"The walker covers 6 metres in 2 minutes. The speed is 3 metres per minute.":"When did the walker stop? Which moving section was faster?";
+   canvas.setAttribute("aria-label","Distance starts at zero, reaches 4 metres after 2 minutes, stays there until minute 3 and reaches 10 metres at minute 5. "+output.textContent);
+  }
+  canvas.innerHTML=svg+"</g>";
+ }
+ toggle.addEventListener("change",draw);
+ draw();
+ return figure;
+}
+
 function addGuide(extras,question,dive) {
  const lines=guideLines(question);
  if(!lines.length)return;
@@ -578,6 +628,16 @@ function addGuide(extras,question,dive) {
    renderSignpostedLine(node,line.lead,question.signposts.filter(m=>m.paragraph===i));
   }else node.textContent=line.title || line.heading || line;
   guide.append(node);
+  if(line.graph)guide.append(supportGraph(line.graph));
+  if(line.source==="dyslexia"||line.source==="dcd"){
+   const source=document.createElement("a");
+   const dys=line.source==="dyslexia";
+   source.href=dys?"https://dyslexia.ie/wp-content/uploads/2021/09/Factsheets-for-second-level-school-2021.pdf#page=3":"https://www.nhs.uk/conditions/developmental-coordination-disorder-dyspraxia/";
+   source.textContent=dys?"Dyslexia Ireland · Second-level factsheets (PDF, p. 3)":"NHS · Developmental coordination disorder";
+   source.target="_blank";
+   source.rel="noopener";
+   guide.append(source);
+  }
   if(line.lead && ["assessment-confidence","assessment-cat4-percentile","cat4"].includes(question.id))guide.append(scoreModel());
  }
  const back=document.createElement("button");

@@ -556,6 +556,8 @@ questions:
   - heading: What should colleagues hear afterwards?
   - A colleague might have noticed that the student organised everything when allowed a little longer. That observation can change the timing of your prompts. You and the other teacher review the learning target with the student. Share relevant information privately through the agreed channels.
   adhd-support:
+  - {"heading": "How does this look during a longer investigation?", "graph": "motion"}
+  - "Agree one short question before displaying the graph. “When was the walker stationary?” Let the student mark that interval and check it before moving to speed. If they prefer movement, they could walk the journey while a partner describes it. Swap roles. Ask which arrangement helped them return to the next task."
   - heading: Ask what helps this student
   - A private conversation and a look at the support plan come before choosing a strategy. Some students want fewer distractions. Others find it easier to concentrate if movement is built into the routine. Give the panel a choice you made with a student.
   - example: movement
@@ -568,12 +570,39 @@ questions:
   - heading: How far does the evidence go?
   - Describe the return to work you observed. If asked about attainment, distinguish that observation from a test result. You can describe how you would check independent application next. Finish with what you learned from asking the student about their preferred way of working.
   dyslexia:
+  - {"heading": "What does fluent reading make possible?", "source": "dyslexia"}
+  - "Imagine reading a sentence accurately but having to work out several words one sound at a time. By the end you may need to go back to recover the question. Accuracy tells you whether the words were read correctly. Fluency also involves how readily and smoothly they can be read. Ask about effort, especially when a student finishes accurately but has no time left to solve the problem."
+  - "Phonological awareness involves noticing and working with sounds in spoken words. Decoding involves linking print to those sounds to identify a word. Spelling asks the learner to work back towards a written form. A student might explain evaporation perfectly and hesitate over writing it. Say the word together, connect it to the observation and leave the written word beside the diagram."
+  - {"heading": "Three different reasons for the same blank page"}
+  - "Try “The temperature fell by 4 °C to 3 °C. What was it at the start?” Give the student time to think. If listening unlocks the question, agree how to make audio available. If “fell by” and “fell to” are confusing, draw the journey and label the change and the endpoint separately."
+  - "If the student can retell the story but subtracts four from three, work on the inverse operation. Start at seven and check that a fall of four brings you to three. Reading it louder will not teach that relationship. One response gives you a teaching lead, never a diagnosis."
+  - {"heading": "Seven possibilities to explore with the student"}
+  - "These are possible demands of a lesson. A student may encounter only one, or describe something else entirely. Ask which one costs the most effort and what they have already discovered for themselves."
+  - "If reading the question takes all their energy, I offer a digital copy they can listen to and pause."
+  - "For unfamiliar vocabulary, I put a word like “gradient” beside two different slopes and ask which is steeper."
+  - "For small words that change the Maths, I model “at least 12” on a number line. Does 12 itself count?"
+  - "For several instructions together, I separate the steps and let the student tick them off."
+  - "If copying from the board gets in the way, we use identical sheets under the visualiser. The student records only their own working."
+  - "If spelling slows down an explanation, I invite the student to talk it through, label a diagram or use speech-to-text."
+  - "If reading aloud causes anxiety, I give everyone quiet thinking time and let the student rehearse an answer with a partner before volunteering."
+  - {"heading": "Mini-lesson • Who counts?", "graph": "scores"}
+  - "Choose one of ten players at random. Three scored 10, two scored 12 and five scored 15. Ask the student to point to every score that qualifies before calculating. Change just the wording. Which players have moved out of the event? Why does the denominator stay at ten?"
+  - "If the answer is two thirds, ask what we chose at random. There are three score categories but ten players. Draw one dot per player above each score and count again. If the answer is five tenths for both questions, explore the equality boundary first."
+  - {"heading": "Transfer it to a Science practical"}
+  - "Give three readings of 18, 20 and 23 °C. Ask the student to identify temperatures of at least 20 °C and then temperatures above 20 °C. Invite them to explain why one reading changes group. Let them choose between pointing to a scale, speaking or typing."
+  - {"heading": "Review the support without testing endurance"}
+  - "Check in privately after the next lesson. Ask “Which part could you do sooner? What still took too much effort? Is there anything I do that makes it harder?” Compare the student’s explanation on a new problem with the earlier one. Keep useful access tools available while reducing unnecessary teacher prompts."
+  - "Agree with the special education teacher which subject words need practice. Audio gives access to today’s problem. Explicit teaching and repeated use of the vocabulary build skill over time. Review both aims separately."
   - heading: Notice the mathematical strength first
   - A student may spot a relationship quickly and still spend a long time finding the relevant sentence. Ask how they prefer to access the question. Use their agreed supports and keep the key mathematical terms where you can teach them explicitly.
   - example: language
   - heading: How do you avoid lowering the demand?
   - Give a different context with the same decision to make. Keep audio or an uncluttered layout available where useful. Ask for the student’s reason. They are still responsible for finding the relevant information, using it and defending the decision. Discuss the outcome with the student and support teacher.
   dyslexia-star:
+  - {"heading": "What can I honestly claim?"}
+  - "This is the same classroom experience as the ADHD example. The visual starting point and worked model gave access to the task. Standing and walking to the solutions reflected this student’s preferences. The observed change was self-checking and returning to work. A separate reading assessment would be needed to claim improved fluency."
+  - {"heading": "How would I apply this in another lesson?", "graph": "scores"}
+  - "The following probability example is for practice. Keep it separate from the classroom account."
   - heading: What would the student actually see?
   - Ten players scored points. Three scored 10, two scored 12 and five scored 15. Choose one player at random. For at least 12, the two players on 12 and the five on 15 count. That gives 7 out of 10. For more than 12, only the five on 15 count. That gives 5 out of 10.
   - heading: How would you know where the difficulty lies?
@@ -601,7 +630,17 @@ questions:
   - "To develop strategic competence I ask, “Which representation would help you here? What method will you use? How will you check?” I want the student to recognise the same idea when the layout changes."
   - heading: "How do I decide what to keep?"
   - "If the aim is graph interpretation, I can provide the graph. For construction, I model one point with the coordinates beside the grid. The student plots the next one. We compare accuracy, effort and the number of prompts needed, then agree the next step with the special education teacher."
+  - {"heading": "Mini-lesson • Reading a graph and drawing one", "graph": "motion", "source": "dcd"}
+  - "The graph shows a walk along a straight path away from the start. Ask the student to describe the first two minutes, the next minute and the final two minutes. The distance stays at four metres from minute two to minute three. A horizontal segment above zero means the walker has stopped away from the start."
+  - "Ask which moving section is faster. The first covers four metres in two minutes. The last covers six in two. The speeds are two and three metres per minute. Ask the student to show the rise and run by pointing before asking for any drawing."
+  - "If the goal is interpretation, accept a correct explanation with the graph supplied. If the goal is plotting, offer labelled axes, demonstrate one point and let the student locate the next. Try guides, a larger grid or digital plotting together. Record which decisions the student made and where physical help was needed."
+  - {"heading": "Transfer it to Science"}
+  - "In a cooling investigation, separate reading the scale, handling equipment, recording the value and interpreting the trend. Ask which part the student wants to practise. A stable stand and a prepared time column may help. Rotate roles so the student also gets to observe, measure and explain."
+  - {"heading": "A follow-up question for the panel"}
+  - "What if the digital version is slower? Watch the student enter a fraction, move between fields and correct an error. Ask them to compare the effort with using paper. A keyboard or touchscreen is another motor task. Keep the tool that works for this student."
   dyspraxia-star:
+  - {"heading": "A separate illustration for graph work", "graph": "motion"}
+  - "Ask which section is steeper. Compare the student’s spoken reasoning with the effort of drawing the line. This example illustrates how the same approach might transfer beyond algebra."
   - heading: "How much detail does the panel need?"
   - "I was new to the school. The student could do the Maths. The barrier was copying and organising the working. I describe one adjustment, the two-dimensional frame, then give the result. I can explain the design or the AI conversation if the panel follows up."
   - heading: "What did the frame leave for the student to do?"
@@ -615,6 +654,9 @@ questions:
   - "The formal term is School Support Plus, also called Support for a Few. The student needed individualised support with access to the task and could still achieve above the class average. The score, enjoyment and growing trust are three different parts of the result."
   - "A special class describes a placement. The Continuum of Support describes provision. The NCSE expects a detailed plan for each student in a special class. I check the individual plan and discuss the agreed support with the team. A mainstream student can also receive this level of support."
   handwriting:
+  - {"heading": "STAR rehearsal • Recording a point", "graph": "motion"}
+  - "Situation. A student places a point correctly but the coordinates in their notes run together. Task. Preserve the decision about the axes and make the record usable later."
+  - "Action. I would offer separate boxes for time and distance or a typed coordinate pair. I would model the first pair and ask the student to choose a format. Result to check. Can they use their own record the following day to reconstruct the point without my help?"
   - heading: Start with the student’s own writing
   - Imagine a student who says “minus seven” while you can only make out a seven. Ask them to read that line back before correcting it. Can they see the sign? Did they leave it out while copying, or do they think the answer is positive? Each possibility calls for a different response.
   - heading: What changes as the lesson goes on?
@@ -626,6 +668,8 @@ questions:
   - heading: What counts as evidence?
   - A spoken explanation can show understanding of negative numbers. If mathematical notation is the target, model how to record the sign and let the student try a new example. Agree the approach with the student and special education teacher. Check formal examination arrangements separately.
   literacy:
+  - {"heading": "STAR rehearsal • Reading a condition", "graph": "scores"}
+  - "Situation. A student reads both questions accurately but gives the same answer. Task. Find out what the boundary means to them. Action. I would ask them to decide whether a player on 12 qualifies each time and to explain the decision. Result to check. Can they apply the distinction to a new threshold without a cue?"
   - heading: Is it reading the words or interpreting the condition?
   - Ask the student to tell you what they have to find. Offer to read the question aloud without rephrasing it. If that helps, try the same text with audio. If the phrase “at least” still causes difficulty, teach its meaning explicitly and ask whether exactly twelve qualifies.
   - example: language

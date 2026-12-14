@@ -1,24 +1,14 @@
 {
   "cue": "Dyspraxia",
-  "question": "What informs your approach to dyspraxia in Maths, and what would you check with the student?",
+  "question": "What is your understanding of dyspraxia and how does it inform your teaching?",
   "domain": "Inclusion and Student Support",
   "created_at": "2026-12-10",
   "headingPrompts": true,
   "answer": [
-    "I ask the student, “Can you show me where it gets difficult?” I read their Student Support Plan and draw on Dyspraxia/DCD Ireland’s guidance and my CPD on positive mental health for children with dyspraxia.",
-    {
-      "heading": "Seven things I check",
-      "points": [
-        "I avoid unnecessary handwriting. Students can type their working and answers straight into the worksheet.",
-        "For fine motor coordination, I offer larger compasses and set squares, or my online calculator emulator.",
-        "For spatial organisation, I usually leave plenty of white space. Some students prefer a light grey 1 cm grid inside a black border to line up their work.",
-        "I reduce transcription by modelling on an identical worksheet under the visualiser or in the same app. Students can calculate on paper and submit digitally.",
-        "For motor planning and sequencing, I model a familiar first move, like drawing the factoring frame. If drawing is the barrier, I supply the frame. The student decides what goes in it.",
-        "For personal organisation, I use an equipment checklist, keep resources in one digital book and post homework on the school’s system.",
-        "I watch for fatigue and build in breaks. We might rest our hands or take a few slow breaths."
-      ]
-    },
-    "I keep the mathematical challenge the same. In factorising, the core idea is the distributive law in reverse. The student can choose how to show it. I agree the next step with the student and the special education teacher after reviewing a fresh piece of independent work."
+    "Dyspraxia, or developmental coordination disorder, can make it difficult to learn and carry out coordinated movements. A student can tell me exactly where a point belongs on a graph and still find it difficult to plot.",
+    "I ask the student privately, “Can you show me where it gets difficult?” I check their Student Support Plan and draw on Dyspraxia/DCD Ireland’s guidance and my training on positive mental health.",
+    "If copying is tiring, we use identical worksheets under the visualiser. If organising the page is difficult, I offer a grid. If handling equipment is awkward, I model the movement or offer a larger instrument.",
+    "We try the options together. I keep the mathematical challenge the same and review a fresh piece of work with the student and the special education teacher. What can they now do independently, and how much effort does it take?"
   ],
   "headings": [
     {

@@ -1,32 +1,31 @@
 cue: Dyslexia STAR
-kind: Classroom scenario
-question: How would you help a student with dyslexia who can explain the Maths orally but leaves a written probability question blank?
+kind: Classroom example
+question: Give us an example of how you taught a student with dyslexia. What difference did your approach make?
 domain: Inclusion and Student Support
 created_at: '2026-12-14'
 headingPrompts: true
 answer:
 - heading: Situation
   paragraphs:
-  - A student with dyslexia can compare numbers confidently in discussion but leaves a written probability question blank. It asks for the probability of scoring at least 12 points.
+  - I taught a student with dyslexia who also had ADHD. He found the reading load demanding and sometimes struggled to get started and stay with a task.
 - heading: Task
   paragraphs:
-  - I’d want to find out where the student was getting stuck and leave the mathematical decision with them.
+  - I wanted him to tackle the same Maths as his classmates and be able to check his own work.
 - heading: Action
   paragraphs:
-  - I’d sit beside the student and ask, “Talk me through what you’ve worked out so far.” If they picked out “at least”, I’d ask, “Would listening to it help, or shall we try a number line?”
-  - If they chose the number line, I’d model “at least 5” with 4, 5 and 6. Five counts because it meets the minimum. I’d then go back to their question. “Which scores count? How do you know?” I’d leave them to select the scores from the frequency table and calculate the probability.
+  - I reviewed his Student Support File and spoke with him. I gave the whole class a visual starting point, modelled one example and provided a second with some steps in place. He then tried one independently. He preferred to work standing up, as he did at home. I put worked solutions on a corkboard so he could walk over after each question and check his reasoning.
 - heading: Result
   paragraphs:
-  - I’d check the result with a fresh question using “more than 12”. Can the student explain why 12 is now excluded and calculate the new probability independently? I’d ask, “What helped you decide? What would you use next time?” That tells us both what to keep.
+  - He checked his answers, marked correct work in red and came back ready for the next question. What I could see was that he was taking responsibility for checking his own learning.
 headings:
 - heading: Situation
-  recall: Confident orally, blank on paper.
+  recall: Reading load and getting started.
 - heading: Task
-  recall: Find the sticking point.
+  recall: Same Maths, independent checking.
 - heading: Action
-  recall: Offer a choice and model a different example.
+  recall: Visual starter, model, guided practice, corkboard.
 - heading: Result
-  recall: Can they explain why the boundary changes?
+  recall: Checked his answer and returned ready.
 highlightedReading:
 - document: Community-School-SEN-Policy
   page: 24
