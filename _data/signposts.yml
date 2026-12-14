@@ -2,7 +2,7 @@
 
 # Ethos
 living-school-ethos: ["Care", "Respect", "community", "inclusion", "equality", "Justice", "Fairness"]
-school-community: ["taught here", "care, equality and respect", "a meaningful role"]
+school-community: ["breadth of the job specification", "curricular versatility", "inclusive education", "community", "care, respect and inclusion", "equality, fairness and justice", "School Self-Evaluation", "hit the ground running"]
 
 # Teaching
 pedagogy: ["students doing the thinking", "two different solutions", "a fresh problem"]
@@ -151,7 +151,7 @@ recent-science: ["Science and Physics", "a prediction", "a fair test", "which me
 recent-maths: ["Higher Level", "act on feedback", "individual reassessments", "worked solutions", "a fresh question"]
 referees: ["positive rapport", "respect of his colleagues", "a creative educator", "contribution to school life"]
 professional-conduct: ["Student learning and welfare", "Code of Professional Conduct", "seek advice", "protect confidentiality", "follow through"]
-gdpr: ["limit access", "school-approved systems", "return scripts privately", "report any suspected breach", "data controller"]
+gdpr: ["duty of care", "limit access", "school-approved systems", "return scripts privately", "report any suspected breach immediately", "containment", "signed and dated factual incident report", "secure filing", "data controller", "72 hours", "high risk", "protected disclosures"]
 secure: ["secure devices", "before projection", "verify recipients", "a fresh example", "retention schedule", "report suspected breaches"]
 conflict: ["listen first", "agreed criteria", "a consistent approach", "a further professional judgement"]
 
