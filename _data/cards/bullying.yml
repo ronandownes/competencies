@@ -5,8 +5,8 @@ position: 1
 created_at: "2026-12-07"
 answer:
   - "I prevent bullying through active supervision, regular check-ins and early intervention. At changeover, I supervise both the classroom and the corridor from my doorway."
-  - "I would intervene immediately, secure the student’s safety, listen privately and ask how they would like the matter addressed. I would record the facts and follow the school’s Bí Cineálta reporting procedure."
-  - "We involve parents early and support all students concerned. I follow up personally. The responsible teacher reviews progress with students and parents within 20 school days of initial engagement."
+  - "I intervene immediately. I speak to the student privately and without delay so they feel listened to, supported and reassured. I ask how they would like the situation addressed. I record the facts, distinguish what I saw from what I was told and report through the school’s Bí Cineálta procedure."
+  - "Where bullying has occurred, we involve parents early, consult them on the action to take and support the students experiencing and displaying the behaviour. The teacher addressing it meets or contacts the students and their parents again within 20 school days of initial engagement and records whether it has ceased."
 headings:
   - heading: "Prevention"
     recall: "Supervise actively and monitor exclusion."
@@ -20,13 +20,13 @@ headings:
     recall: "Follow up personally and observe the 20-school-day review period."
 star:
   - heading: Situation
-    recall: "A passing comment during a check-in."
+    recall: "A passing comment while I was helping three students with their work."
   - heading: Task
-    recall: "Find out what he meant in private."
+    recall: "Protect privacy, listen sensitively and act promptly."
   - heading: Action
-    recall: "Listen, record the account electronically and follow up with the colleague handling it."
+    recall: "I went straight to the Dean of Behaviour, sent her the electronic form and followed up."
   - heading: Result
-    recall: "The school acted on the concern and kept the parents and me informed over ten days to two weeks."
+    recall: "The bullying ceased. The group is now in second year and has grown very close."
 mediumAnswer:
   - "I challenge ridicule and monitor exclusion during pair and group work. On supervision duty, I remain visible and attentive to changes in behaviour."
   - "I would stop the incident, ensure safety and listen privately. My record would distinguish direct observations from reported events. I would follow the school’s Bí Cineálta procedure and involve parents early."
@@ -84,7 +84,7 @@ documentSummary:
   - heading: "Oversight"
     points:
       - "Use the reporting route in the school’s Bí Cineálta policy."
-      - "Keep a confidential record of the incident, actions and outcome. Review with students and parents within 20 school days of the initial discussion. If bullying persists, revise the intervention and set a further review. The principal gives the board anonymised updates."
+      - "Keep a confidential record of the incident, actions and outcome. Review with students and parents within 20 school days of the initial discussion. If bullying persists, revise the intervention and set a further review. At every ordinary meeting the principal gives the board anonymised figures for new and ongoing incidents and the total this school year. Where incidents were reported, the principal also gives a verbal update on relevant patterns, responses and further needs."
       - "Refer child protection concerns immediately to the DLP or, in their absence, the deputy. Make a mandated report to Tusla where the threshold is met."
   - heading: "Community"
     points:
