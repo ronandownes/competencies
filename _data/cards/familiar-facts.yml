@@ -1,0 +1,28 @@
+{
+  "cue": "Familiar Facts · L1LP",
+  "question": "How have you used ICT in a special class to support a specific learning outcome, and how would you judge progress?",
+  "domain": "Digital Learning Technologies and AI",
+  "created_at": "2026-12-14",
+  "answer": [
+    "In Dún Chaoin at Presentation Secondary School, Thurles, I used a picture quiz to give students a reason to read. I was working towards Junior Cycle Level 1, Communication, language and literacy, outcome 1.11, “consistently respond to familiar factual questions”.",
+    "Take a question like “Which planet is closest to the Sun?” The student has a picture, a short question and four possible answers. There’s a purpose to reading each option. They make their own selection, get immediate feedback and see their score build. That gives them a sense of achievement.",
+    "For retrieval practice, I’d give them time to recall an answer before showing the choices. The word I’d focus on in the outcome is “consistently”. I’d revisit familiar questions on different days, vary the order of the options and record how the student responded and what support they needed."
+  ],
+  "longAnswer": [
+    "The intended curriculum is the outcome under Understanding in PLU 1. The enacted curriculum is how I bring it into the classroom through familiar science and geography questions. The assessed curriculum is what I actually look for in the student’s responses over time.",
+    "I’d accept a response through speech, pointing, a device or the student’s established communication system. I’d distinguish access support, such as hearing the question, from a prompt that suggests the answer. Selecting a correct option demonstrates recognition. Asking before revealing the options gives me evidence of unaided recall."
+  ],
+  "sourceHref": "https://www.curriculumonline.ie/getmedia/b690b568-8de5-4cbe-bf3d-d6e5f8bb7eb7/JC-L1-PLU1-ENG-p1.pdf#page=3",
+  "sourceLabel": "Junior Cycle Level 1 · PLU 1 · Understanding · 1.11",
+  "resourceLabel": "Play Familiar facts",
+  "resourceHref": "https://ronandownes.github.io/science-apps/familiar-facts/",
+  "searchAliases": [
+    "Dún Chaoin",
+    "reading",
+    "retrieval practice",
+    "curricular knowledge",
+    "1.11",
+    "ICT",
+    "special class"
+  ]
+}
