@@ -100,8 +100,18 @@ function renderQuestionMenu(domain, cards) {
   select.onchange=()=>goToQuestion(questionById.get(select.value));
   select.add(new Option("Choose a question",""));
   select.options[0].disabled=true;
+  let group;
   for(const card of cards){
     const q=questionById.get(card.id);
+    if(domain?.slug==="ethos" && q.topic && group?.label!==q.topic){
+      const label=document.createElement("strong");
+      label.textContent=q.topic;
+      label.style.cssText="margin:12px 0 3px 8px;color:#12675b;font-size:.88rem";
+      list.append(label);
+      group=document.createElement("optgroup");
+      group.label=q.topic;
+      select.append(group);
+    }
     const button=document.createElement("button");
     button.type="button";
     button.dataset.question=q.id;
@@ -114,7 +124,7 @@ function renderQuestionMenu(domain, cards) {
     list.append(button);
     const option=new Option(questionTitle(q),q.id);
     option.dataset.label=option.textContent;
-    select.add(option);
+    (group || select).append(option);
   }
   aside.replaceChildren(heading,select,list);
 }
