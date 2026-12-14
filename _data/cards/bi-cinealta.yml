@@ -1,29 +1,38 @@
 {
-  "cue": "Be Kind",
-  "cardTitle": "Be Kind Policy",
+  "cue": "Bí Cineálta",
+  "cardTitle": "Bí Cineálta",
   "question": "How do I understand and put Bí Cineálta into practice?",
   "domain": "Safeguarding and Child Protection",
   "created_at": "2026-12-11",
-  "answerContents": true,
+  "answerContents": false,
   "headings": [
     {
       "heading": "Definition",
-      "recall": "Targeted, repeated behaviour that involves an imbalance of power and causes physical, social or emotional harm."
-    },
-    {
-      "heading": "Children’s rights",
-      "recall": "Prevent and address bullying, grounded in children’s rights."
+      "recall": "Targeting, harm, repetition and imbalance of power."
     },
     {
       "heading": "Prevention",
-      "recall": "Culture and environment; teaching and learning; policies and planning; relationships and partnership."
+      "recall": "Notice exclusion and make it easy to speak up."
     },
     {
-      "heading": "Prevention in practice",
-      "recall": "Supervision, check-ins, student voice, confidential reporting and transitions."
+      "heading": "Response",
+      "recall": "Listen, record, involve parents and support the students."
+    },
+    {
+      "heading": "Review",
+      "recall": "Check whether it has stopped and what support is needed."
     }
   ],
   "answer": [
+    "Bí Cineálta means ‘Be Kind’. It puts children’s rights at the centre of how we prevent and address bullying. I look for targeted, repeated behaviour involving an imbalance of power and harm, whether online or in person.",
+    "In my classroom, I challenge ridicule and watch for exclusion when students form groups. I make time for regular check-ins so a student can raise a concern about themselves or a friend.",
+    "If a concern arises, I listen privately, record the facts and follow the school’s reporting procedure. I want to hear how the student would like us to deal with it. We involve parents early and support both the student experiencing the behaviour and the student displaying it.",
+    "The aim is to stop the behaviour and, where possible, restore relationships. The responsible teacher reviews progress with the students and parents within 20 school days of the initial discussion. Has it stopped? Does the student feel safe? What support is still needed?"
+  ],
+  "sourceLabel": "Department of Education and Youth: Bí Cineálta Procedures",
+  "sourceHref": "https://oide.ie/wp-content/uploads/2024/06/Bi-Cinealta.pdf#page=43",
+  "studyHref": "https://ronandownes.github.io/competencies/#/safeguarding/bi-cinealta-flowchart",
+  "longAnswer": [
     {
       "heading": "Definition",
       "kind": "definition",
@@ -65,7 +74,48 @@
       ]
     }
   ],
-  "sourceLabel": "Department of Education and Youth: Bí Cineálta Procedures",
-  "sourceHref": "https://www.gov.ie/en/department-of-education/circulars/publication-of-b%C3%AD-cine%C3%A1lta-procedures-to-prevent-and-address-bullying-behaviour-for-primary-and-post-primary-schools/",
-  "studyHref": "https://ronandownes.github.io/competencies/#/safeguarding/bi-cinealta-flowchart"
+  "highlightPhrases": [
+    "children’s rights",
+    "targeted, repeated behaviour",
+    "imbalance of power",
+    "regular check-ins",
+    "listen privately",
+    "involve parents early",
+    "restore relationships",
+    "within 20 school days"
+  ],
+  "phraseWall": [
+    "“what, where, when and why?” (p. 43)",
+    "“listened to, supported and reassured” (p. 43)",
+    "“conduct all conversations with sensitivity” (p. 44)",
+    "“take action in a timely manner” (p. 44)",
+    "Student voice and agency",
+    "Privacy for everyone involved",
+    "Early consultation with parents",
+    "Record the behaviour and the response",
+    "Review whether the behaviour has stopped",
+    "Continued supervision and support"
+  ],
+  "documentSummary": [
+    {
+      "heading": "Department wording · Chapter 6, pp. 43–44",
+      "points": [
+        "“what, where, when and why?” (p. 43)",
+        "“listened to, supported and reassured” (p. 43)",
+        "“conduct all conversations with sensitivity” (p. 44)",
+        "“take action in a timely manner” (p. 44)"
+      ]
+    },
+    {
+      "heading": "Rehearsal cues · pp. 45–46 and Appendix C",
+      "points": [
+        "Student voice and agency",
+        "Privacy for everyone involved",
+        "Early consultation with parents",
+        "Record the behaviour and the response",
+        "Review whether the behaviour has stopped",
+        "Continued supervision and support"
+      ]
+    }
+  ]
 }
