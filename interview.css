@@ -120,7 +120,7 @@ body #lookup-bar{padding:7px max(14px,calc((100vw - 1352px)/2))}
 /* Keep [hidden] for filtering. The menu and Read & next use the full filtered list. */
 #study-layout .reading-question > :not(#question-area),
 .reading-question #question-area > .domain-heading,
-.reading-question #question-area > .card:has(> .question-toggle[aria-expanded=false]){display:none}
+#question-area > .card:has(> .question-toggle[aria-expanded=false]){display:none}
 #question-area .card .question-toggle{min-height:38px;display:grid;grid-template-columns:minmax(180px,26%) minmax(0,1fr) auto;gap:12px;padding:6px 12px}
 #question-area .question-toggle[aria-expanded=true]{grid-template-columns:minmax(0,1fr) auto}
 #question-area .question-toggle[aria-expanded=true] .row-question{display:none}
@@ -177,3 +177,9 @@ body #lookup-bar{padding:7px max(14px,calc((100vw - 1352px)/2))}
   #lookup-bar #lookup-tools{order:4}
 }
 @media print{.review-actions,#resume-reading,.answer-map,.row-question{display:none!important}}
+.card:fullscreen .deep-dive-toggle,.question-screen .deep-dive-toggle,
+.card:fullscreen .extra-reading,.question-screen .extra-reading{display:none!important}
+.answer-map button:disabled{opacity:.5;cursor:default}
+#study-layout main.searching > :not(.catalogue-meta,#no-matches){display:none}
+main.searching .catalogue-meta #result-count::after{content:" · Choose a cue or press Enter for the first result"}
+main.searching:has(#no-matches:not([hidden])) #result-count::after{content:none}

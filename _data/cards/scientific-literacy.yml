@@ -1,14 +1,15 @@
 {
   "cue": "Scientific Literacy",
   "cardTitle": "Scientific Literacy",
-  "question": "How do you develop scientific literacy in Science and Physics?",
-  "domain": "Teaching and Learning",
+  "question": "How do you develop scientific literacy in Junior Cycle Science?",
+  "domain": "Curriculum and Planning",
   "created_at": "2026-12-12",
   "headingPrompts": true,
   "answer": [
-    "I ask students to distinguish a claim from the evidence that supports it.",
-    "In Junior Cycle Science, students might compare insulating materials by controlling variables, plotting cooling curves and justifying a conclusion. I ask them to identify a limitation and evaluate an advertising claim.",
-    "In Leaving Certificate Physics, students compare measurements with model predictions, check units and examine assumptions. I assess transfer using unfamiliar data."
+    "I want students to be able to hear a claim and ask, “What evidence would convince me?” That’s how I bring the Nature of Science strand into a practical lesson.",
+    "Take an advert that says a cup keeps drinks hot for longer. I ask, “Longer than what?” In pairs, students plan a fair test of two insulating materials. They use identical cups, the same volume of water and the same starting temperature. They record temperatures at regular intervals and plot cooling curves.",
+    "I teach the language as we go. If a student says, “A was better,” I ask them to point to the graph and finish the sentence, “After ten minutes, the temperature fell by…” Now they can justify a conclusion with a figure and a unit.",
+    "I finish by asking each student what they’d be prepared to say in the advert and what they’d need to test again. That tells me whether they understand the limits of their evidence."
   ],
   "headings": [
     {
@@ -44,5 +45,9 @@
   ],
   "sourceLabel": "NCCA · Junior Cycle Science, Nature of Science",
   "sourceHref": "https://curriculumonline.ie/getmedia/f668d804-6283-4d4a-84ab-c71e5b37d198/Specification-for-Junior-Cycle-Science.pdf#page=16",
-  "studyHref": "https://curriculumonline.ie/getmedia/aec702a9-4818-45f1-917e-497c3a9a2466/SC-PHYSICS-Spec-EN.pdf#page=13"
+  "studyHref": "https://curriculumonline.ie/getmedia/aec702a9-4818-45f1-917e-497c3a9a2466/SC-PHYSICS-Spec-EN.pdf#page=13",
+  "searchAliases": [
+    "How do you develop scientific literacy in Science and Physics?",
+    "Science literacy"
+  ]
 }

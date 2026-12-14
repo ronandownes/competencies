@@ -1,9 +1,16 @@
 [
   {
     "slug": "ethos",
-    "label": "Ethos",
+    "label": "Ethos and Icebreaker",
     "key": "Ethos and School Community",
     "topics": [
+      {
+        "title": "Icebreaker",
+        "cards": [
+          "tell-us-about-yourself",
+          "teaching-evolution"
+        ]
+      },
       {
         "title": "Values in Practice",
         "cards": [
@@ -54,8 +61,7 @@
         "title": "Literacy and Numeracy",
         "cards": [
           "literacy-numeracy",
-          "numeracy",
-          "scientific-literacy"
+          "numeracy"
         ]
       },
       {
@@ -125,6 +131,13 @@
           "planning-learning",
           "primary-to-post-primary-maths",
           "subject-planning"
+        ]
+      },
+      {
+        "title": "Science and Physics",
+        "cards": [
+          "scientific-literacy",
+          "physics-investigation"
         ]
       },
       {
@@ -606,7 +619,6 @@
       {
         "title": "Experience and Qualifications",
         "cards": [
-          "tell-us-about-yourself",
           "recent-science-maths",
           "recent-science",
           "recent-maths",

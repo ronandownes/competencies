@@ -221,6 +221,14 @@ questions:
   - heading: Would you trust the difference?
   - Offer three timings of sixteen, seventeen and sixteen seconds for one length. Another group gets sixteen and a half seconds for a different length. Ask whether that one reading is enough to convince them the lengths have different periods. What should they measure again?
   - That is the numeracy you want the panel to hear. The students estimate, choose and use a unit, then judge what the measurements allow them to say. The calculation leads to a decision.
+  teaching-evolution:
+  - heading: What changed in your decisions?
+  - Think of a student who could follow a worked example but waited for help on the next one. Where did you pause? What did you let them decide? Describe what you saw in their next attempt and how it affected the support you offered.
+  physics-investigation:
+  - heading: Why start with the unloaded length?
+  - A spring is 12 cm long and stretches to 15 cm under a load of 1.5 N. The extension is 0.03 m. Ask students to predict the length under 3 N if the spring remains in the proportional range. The extension doubles to 6 cm, so the length is 18 cm.
+  - heading: What does the sign mean?
+  - The slope of applied force against extension is 50 N/m here. At equilibrium the restoring force of the spring acts in the opposite direction. That explains the minus sign in the specification’s restoring force equation.
   scientific-literacy:
   - heading: Start with a claim a student could challenge
   - Imagine an advert for a cup that “keeps drinks hot for longer”. Ask students to underline the words that need more information. Longer than what? How hot is hot? A class that can turn a slogan into a question has already begun to read scientifically.

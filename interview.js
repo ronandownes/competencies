@@ -24,7 +24,7 @@ function questionIndex(q) {
   return num;
 }
 const schoolSet = [
-  "tell-us-about-yourself","why-st-caimins","living-school-ethos","school-community","recent-science-maths","active-learning","lab-safety",
+  "tell-us-about-yourself","teaching-evolution","why-st-caimins","living-school-ethos","school-community","recent-science-maths","scientific-literacy","physics-investigation","active-learning","lab-safety",
   "differentiation","aen","sen-policy","continuum","support-for-all","school-support-for-some","school-support-plus","complex-needs","adhd-support","adhd","working-in-a-special-class","formative",
   "entry-routine","safeguarding","disclosure","bi-cinealta","ai-plan","contribution-school","effectiveness"
 ];
@@ -88,29 +88,15 @@ function questionLink(id) {
 function renderQuestionMenu(domain, cards) {
   const aside=byElementId("topics");
   const heading=document.createElement("strong");
-  heading.textContent=domainTitle(domain);
+  heading.textContent=domain ? domainTitle(domain) : "Results ("+cards.length+")";
   const list=document.createElement("nav");
   const select=document.createElement("select");
   select.setAttribute("aria-label","Choose a question");
-  aside.setAttribute("aria-label",domain.label+" questions");
-  list.setAttribute("aria-label",domain.label+" questions");
-  const choose=id=>{
-    if(!id)return showDomain(domain.key);
-    const q=questionById.get(id);
-    goToQuestion(q);
-    const panel=byElementId(id+"-answer");
-    panel.querySelector('.deep-dive-toggle[aria-expanded="true"]')?.click();
-    if(q.answer.length)displayRecallMode(panel,"paragraphs");
-  };
-  select.onchange=()=>choose(select.value);
-  const all=document.createElement("button");
-  all.type="button";
-  all.textContent="All questions";
-  all.dataset.question="";
-  all.append(document.createElement("small"));
-  all.onclick=()=>choose("");
-  list.append(all);
-  select.add(new Option("All questions",""));
+  aside.setAttribute("aria-label",(domain?.label || "Matching")+" questions");
+  list.setAttribute("aria-label",(domain?.label || "Matching")+" questions");
+  select.onchange=()=>goToQuestion(questionById.get(select.value));
+  select.add(new Option("Choose a question",""));
+  select.options[0].disabled=true;
   for(const card of cards){
     const q=questionById.get(card.id);
     const button=document.createElement("button");
@@ -118,7 +104,7 @@ function renderQuestionMenu(domain, cards) {
     button.dataset.question=q.id;
     button.setAttribute("aria-controls",q.id+"-answer");
     button.title=q.question;
-    button.onclick=()=>choose(q.id);
+    button.onclick=()=>goToQuestion(q);
     const check=document.createElement("span");
     check.className="question-check";
     button.append(questionIndex(q),shortCue(q),check);
@@ -149,6 +135,20 @@ function addInterviewTools(panel,q) {
   const type=document.createElement("strong");
   type.textContent=q.kind || (q.starOnly || /^STAR/.test(q.question) ? "Classroom example" : q.topic);
   box.append(type);
+  const siblings=questions.filter(item=>item.domain===q.domain).sort(byPriority);
+  const position=siblings.indexOf(q);
+  for(const [label,step] of [["Previous",-1],["Next",1]]){
+    const button=document.createElement("button");
+    button.type="button";
+    button.textContent=label;
+    const target=siblings[position+step];
+    button.disabled=!target;
+    if(target){
+      button.title=questionTitle(target);
+      button.onclick=()=>goToQuestion(target);
+    }
+    box.append(button);
+  }
   const go=document.createElement("button");
   go.type="button"; go.className="primary-action";
   go.textContent="Rehearse this answer";
@@ -411,8 +411,6 @@ function paintReview() {
     button.title=domainTitle(interviewMap.find(d=>d.key===button.dataset.domain))+" · "+count+" read";
     button.setAttribute("aria-label",button.title);
   }
-  const counter=byElementId("topics").querySelector("small");
-  if(counter)counter.textContent=reviewTally(questions.filter(q=>q.domain===selectedDomain));
   for(const check of byElementId("topics").querySelectorAll(".question-check")){
     const read=!!reviewed[check.parentElement.dataset.question];
     check.textContent=read?"✓":"";
@@ -423,7 +421,7 @@ function paintReview() {
       opt.textContent=opt.dataset.label+(reviewed[opt.value]?" ✓":"");
       continue;
     }
-    opt.textContent="All questions · "+counter.textContent+" read";
+
   }
   for(const {card,question:q} of entries) {
     const checked=!!reviewed[q.id];
@@ -431,16 +429,23 @@ function paintReview() {
     const toggle=card.querySelector(".toggle-read");
     if(toggle){
       toggle.textContent=checked?"Mark unread":"Mark as read";
-      card.querySelector(".read-next").textContent=checked?"Next →":"Read & next →";
+
     }
   }
 }
 function goToQuestion(q) {
   const entry=entries.find(e=>e.question===q);
   if(!entry)return;
-  if(entry.card.hidden)selectView("domains",q.domain);
+  if(questionScreen)closeQuestionScreen();
+  const hash="#/"+domainSlug(q.domain)+"/"+q.id;
+  if(location.hash!==hash)history.pushState(history.state,"",hash);
+  if(search.value || view!=="domains" || selectedDomain!==q.domain || entry.card.hidden)
+    selectView("domains",q.domain);
   const button=entry.card.querySelector(".question-toggle");
   if(button.getAttribute("aria-expanded")!=="true")button.click();
+  const panel=byElementId(q.id+"-answer");
+  panel.querySelector('.deep-dive-toggle[aria-expanded="true"]')?.click();
+  if(q.answer.length)displayRecallMode(panel,"paragraphs");
   focusCard(entry.card);
 }
 function jumpToUnread() {
@@ -449,16 +454,7 @@ function jumpToUnread() {
 }
 function reviewNext(q) {
   if(questionScreen)closeQuestionScreen();
-  const shown=Array.from(area.querySelectorAll(".card:not([hidden])"),card=>questionById.get(card.id));
-  const next=shown[shown.indexOf(q)+1];
+  const siblings=questions.filter(item=>item.domain===q.domain).sort(byPriority);
   setRead(q,true);
-  if(next)return goToQuestion(next);
-  if(sort.value==="priority" && !search.value && view==="domains"){
-    const all=[...questions].sort(byPriority);
-    const following=all[all.indexOf(q)+1];
-    if(following)return goToQuestion(following);
-  }
-  collapseCard();
-  if(questions.some(item=>!reviewed[item.id]))jumpToUnread();
-  else window.scrollTo(0,0);
+  goToQuestion(siblings[(siblings.indexOf(q)+1)%siblings.length]);
 }

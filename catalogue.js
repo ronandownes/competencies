@@ -32,14 +32,19 @@ domainSlugs.set("Applications","applications");
 
 const cueKey = text => text.trim().normalize("NFD").replace(/\p{M}/gu, "").toLocaleLowerCase("en-IE");
 const entries = questions.map(question => ({
-  question, key: cueKey(question.cue), card: makeQuestionCard(question)
+  question, key: cueKey(question.cue), index: searchableText(question), card: makeQuestionCard(question)
 })).sort((a, b) => a.key.localeCompare(b.key, "en-IE") || a.question.question.localeCompare(b.question.question, "en-IE"));
 function shortCue(question){
-  const label=question.cardTitle || question.cue;
-  if(label==="Voice")return "Student Voice";
-  if(label==="Reluctant")return "Reluctant Learner";
-  if(/^visual scaffolding|^visuali[sz]er$/i.test(label))return "Visualiser";
-  return label;
+  return interviewCues[question.id] || question.cardTitle || question.cue;
+}
+
+function searchableText(q){
+  const documents=Object.keys(sourceRegistry.references?.[q.id] || {}).map(id=>sourceRegistry.documents[id]);
+  const titles=documents.flatMap(doc=>doc ? [doc.title,doc.issuer+" "+doc.title] : []);
+  const readings=(q.highlightedReading||[]).flatMap(r=>[r.label,r.title,r.document?.replaceAll("-"," ")]);
+  return cueKey([shortCue(q),q.cue,q.cardTitle,q.question,q.topic,...q.answer,...q.mediumAnswer,...q.longAnswer,
+    ...q.signposts.map(s=>s.text),...(q.searchAliases||[]),q.sourceLabel,q.resourceLabel,
+    ...(q.documentSummary||[]).map(d=>d.heading),...titles,...readings].filter(Boolean).join(" ")).replaceAll("visualiz","visualis");
 }
 for(const {card,question} of entries){
   const title=card.querySelector(".question-title");
@@ -50,6 +55,7 @@ for(const {card,question} of entries){
   wording.textContent=question.question;
   title.after(wording);
 }
+const entryById = new Map(entries.map(e=>[e.question.id,e]));
 const domainGroups = new Map();
 let view = "cues";
 let selectedDomain = "";
@@ -335,7 +341,7 @@ function showStudyMaterial(domain, entry){
     [/cat4/,[14]],
     [/l2lp|level 2/,[4]]
   ];
-  const cue=entry ? cueKey(shortCue(entry.question)) : cueKey(search.value);
+  const cue=entry ? cueKey(entry.question.cardTitle || entry.question.cue) : cueKey(search.value);
   const selected=entry?.question ?? entries.find(item=>item.key===cue)?.question;
   const readings=questionReadings(selected);
   let ids=readings.length
@@ -428,7 +434,7 @@ function showStudyMaterial(domain, entry){
 function updateLocationTrail() {
   const trail = document.getElementById("location-trail");
   const entry = entries.find(({card}) => !card.hidden && card.querySelector('.question-toggle[aria-expanded="true"]'));
-  reader.classList.toggle("reading-question", Boolean(entry && view === "domains" && selectedDomain));
+  reader.classList.toggle("reading-question", Boolean(entry));
   prepareOpenCard(entry);
   const question = entry?.question;
   syncQuestionMenu(question?.id);
@@ -488,11 +494,11 @@ function filterCues() {
   const byNumber = /^\d+\.\d+$/.test(prefix);
   let count = 0;
   const visibleDomains = new Set();
-  for (const {key, question, card} of entries) {
-    const candidate = [key, shortCue(question), question.question, question.topic, ...question.signposts.map(s=>s.text), ...(question.searchAliases||[])];
-    const matches = byNumber ? question.questionNumber===prefix : !prefix || candidate.some(term => cueKey(term||"").replaceAll("visualiz","visualis").includes(prefix.replaceAll("visualiz","visualis")));
+  const terms=prefix.replaceAll("visualiz","visualis").split(/\s+/);
+  for (const {key, index, question, card} of entries) {
+    const matches = byNumber ? question.questionNumber===prefix : terms.every(term=>index.includes(term));
     const show = !waitingForDomain && !area.hidden && (letterFilter ? key.startsWith(prefix) : matches)
-      && (view !== "domains" || !selectedDomain || (question.domain === selectedDomain && (!selectedTopic || question.topic === selectedTopic)));
+      && (prefix || view !== "domains" || !selectedDomain || (question.domain === selectedDomain && (!selectedTopic || question.topic === selectedTopic)));
     if (!show && !card.hidden) card.querySelector('.question-toggle[aria-expanded="true"]')?.click();
     card.hidden = !show;
     if (show) {
@@ -504,12 +510,23 @@ function filterCues() {
   // while a card is open, without moving that card under the reader.
   const domain=interviewMap.find(d=>d.key===selectedDomain);
   const cards=[...area.querySelectorAll(".card:not([hidden])")];
+  if(prefix){
+    // Put exact cues and aliases first, retaining priority order for equal matches.
+    const rank=card=>{
+      const q=questionById.get(card.id);
+      if([shortCue(q),q.cue,...(q.searchAliases||[])].some(label=>cueKey(label)===prefix))return 0;
+      if(cueKey(q.question).includes(prefix))return 1;
+      return entryById.get(card.id).index.includes(prefix) ? 2 : 3;
+    };
+    cards.sort((a,b)=>rank(a)-rank(b));
+  }
+  reader.classList.toggle("searching",Boolean(prefix));
   const aside=document.getElementById("topics");
-  aside.hidden=!domain;
+  aside.hidden=!cards.length;
   const numbers=document.getElementById("number-cues");
   document.getElementById("number-control").hidden=!!selectedDomain;
   area.classList.toggle("numbered",!!domain || numbers.checked);
-  if(domain)renderQuestionMenu(domain,cards);
+  if(cards.length)renderQuestionMenu(prefix || !domain ? null : domain,cards);
   else aside.replaceChildren();
   for (const [domain, heading] of domainGroups) heading.hidden = !visibleDomains.has(domain);
   document.getElementById("no-matches").hidden = waitingForDomain || area.hidden || count > 0;
@@ -596,6 +613,10 @@ function setDomain(name, topic = "") {
   for (const button of domains.children) button.setAttribute("aria-current", String(button.dataset.domain === name));
 }
 
+function openFirstQuestion(){
+  area.querySelector('.card:not([hidden]) .question-toggle[aria-expanded="false"]')?.click();
+}
+
 function showDomain(domain, topic = "") {
   collapseCard();
   setDomain(domain, topic);
@@ -627,21 +648,11 @@ function selectView(next, destination, topic) {
 }
 
 function applySearch() {
-  // Show matching rows even when the open question is also a match.
-  if (reader.classList.contains("reading-question")) collapseCard();
-  // A full reference also works from another domain or a legacy topic link.
-  const ref = search.value.trim();
-  if (selectedDomain && /^\d+\.\d+$/.test(ref)) {
-    const target = questions.find(q=>q.questionNumber===ref);
-    if (target && (target.domain!==selectedDomain || selectedTopic)) {
-      collapseCard();
-      setDomain(target.domain);
-      if (sort.value==="recent") arrangeCards();
-    }
-  }
+  collapseCard();
   toolsMenu.open = false;
   alphabet.querySelector("[aria-current]")?.removeAttribute("aria-current");
   filterCues();
+  if(!search.value.trim() && selectedDomain) openFirstQuestion();
   window.scrollTo(0, 0);
 }
 
@@ -719,6 +730,7 @@ function openLinkedQuestion() {
     const topic = section === "inspection" && !entry ? "Inspection" :
       id === "topic" ? interviewMap.find(d=>d.key===domain)?.topics.find(t=>topicSlug(t.title)===path[2])?.title : "";
     selectView(!domain && section === "cues" ? "cues" : "domains", domain, topic);
+    if (!entry && domain && !id && !wantsSubjects) openFirstQuestion();
     if (entry) {
       entry.card.querySelector(".question-toggle").click();
       focusCard(entry.card);
@@ -884,12 +896,10 @@ search.addEventListener("keydown", event => {
     letterFilter=false;
     applySearch();
   } else if (event.key === "ArrowDown" || event.key === "Enter") {
-    const first = area.querySelector(".card:not([hidden])");
+    const first = document.querySelector("#topics button[data-question]");
     if (!first) return;
     event.preventDefault();
-    const toggle = first.querySelector(".question-toggle");
-    if (event.key === "Enter" && toggle.getAttribute("aria-expanded") !== "true") toggle.click();
-    focusCard(first);
+    goToQuestion(questionById.get(first.dataset.question));
   }
 });
 document.addEventListener("keydown", event => {

@@ -1,0 +1,31 @@
+{
+  "cue": "Teaching Development",
+  "question": "How has your teaching developed over the past few years?",
+  "domain": "Ethos and School Community",
+  "created_at": "2026-12-14",
+  "headingPrompts": true,
+  "answer": [
+    "I’ve become much more deliberate about when to step back. I used to spend a lot of time refining my explanation. Now I put just as much thought into the question I’ll ask afterwards to see what a student can do independently.",
+    "For example, I used to make slides to match a worksheet. Now I often put the worksheet itself under the visualiser. I can stop halfway through a solution, ask everyone to try the next step and then have two students explain different approaches.",
+    "That’s changed my assessment too. After a Second Year Maths exam at Glenstal, I gave students individual follow-up questions on the areas they’d found difficult. I changed the numbers so they had to apply what they’d learned.",
+    "In a post like this, I’d use the same approach in Science. Once we’ve interpreted a graph together, I want to hear what each student can say about a fresh set of results."
+  ],
+  "headings": [
+    {
+      "heading": "step back",
+      "recall": "I’ve become much more deliberate about when to step back. I used to spend a lot of time refining my explanation. Now I put just as much thought into the question I’ll ask afterwards to see what a student can do independently."
+    },
+    {
+      "heading": "visualiser",
+      "recall": "For example, I used to make slides to match a worksheet. Now I often put the worksheet itself under the visualiser. I can stop halfway through a solution, ask everyone to try the next step and then have two students explain different approaches."
+    },
+    {
+      "heading": "individual follow-up questions",
+      "recall": "That’s changed my assessment too. After a Second Year Maths exam at Glenstal, I gave students individual follow-up questions on the areas they’d found difficult. I changed the numbers so they had to apply what they’d learned."
+    },
+    {
+      "heading": "Science",
+      "recall": "In a post like this, I’d use the same approach in Science. Once we’ve interpreted a graph together, I want to hear what each student can say about a fresh set of results."
+    }
+  ]
+}

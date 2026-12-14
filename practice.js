@@ -1703,6 +1703,7 @@ function closeQuestionScreen(card) {
 
 async function toggleQuestionScreen(card, button) {
  if (questionScreen?.card === card) { closeQuestionScreen(card); return; }
+ card.querySelector('.deep-dive-toggle[aria-expanded="true"]')?.click();
  closeQuestionScreen();
  const state = {card, button, dialog:null};
  questionScreen = state;
