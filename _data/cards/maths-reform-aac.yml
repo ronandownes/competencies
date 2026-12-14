@@ -7,45 +7,81 @@
   "practice_order": -27,
   "headingPrompts": true,
   "answer": [
-    "I value investigation. My question about the proposed 40% weighting is what a student’s final grade would tell us about their mathematics across the course.",
-    "The Higher and Ordinary Level draft proposes 30% for investigating with data, 10% for investigating with pattern and 60% for one written examination. The two tasks would take place on a single controlled day, envisaged for the end of Fifth Year.",
-    "For validity, I’d ask what mathematics the tasks sample. For reliability, I’d ask whether two examiners would recognise the same quality of reasoning. I’d retain both written papers while piloting the alternative and seek independent evaluation of the results, including fairness across schools."
+    "I value inquiry and project-based learning. My own master’s in data analytics was assessed entirely through assignments. I have serious reservations about the proposed 40%. How do we know we’re assessing each student’s own mathematical judgement?",
+    "We’ve always used tools in maths. A spreadsheet can give me the mean and the median. Generative AI can choose between them and write the justification. That’s the very decision I want the student to make.",
+    "In a school maths trial, Bastani and colleagues found that students using a standard AI chatbot outperformed their peers in practice, then fell behind them when working independently.",
+    "The draft proposes two tasks under controlled conditions on a single day. The SEC would release the context in advance and supply the data on the day itself. With students competing for college places, I’d want a pilot to show that schools have the staff and equipment to provide equivalent conditions.",
+    "I’d contribute to public consultation and take part in a pilot if invited. Whatever is agreed, it’s my professional responsibility to teach the approved specification, follow national and school policies and SEC instructions, and prepare every student to do well."
   ],
   "headings": [
     {
-      "heading": "Value",
-      "recall": "Investigation and modelling have educational value."
+      "heading": "My experience",
+      "recall": "My master’s was assessed entirely through assignments. I value inquiry and have reservations about the weighting."
     },
     {
-      "heading": "Validity",
-      "recall": "Does the grade represent independent mathematical competence across the curriculum?"
+      "heading": "Mathematical judgement",
+      "recall": "Which measure best describes a typical journey? Who chose it and why?"
     },
     {
-      "heading": "Pilot",
-      "recall": "Retain two papers; compare alternative assessment designs using evidence."
+      "heading": "Research",
+      "recall": "Bastani and colleagues found a gap between assisted practice and independent performance."
+    },
+    {
+      "heading": "Fairness",
+      "recall": "The context comes first and the data arrive on the day. Test the arrangements across schools."
+    },
+    {
+      "heading": "Professional responsibility",
+      "recall": "Contribute evidence, plan with colleagues and prepare students for the arrangements that apply to them."
     }
   ],
   "longAnswer": [
     {
-      "heading": "Key distinctions",
+      "heading": "What exactly does the draft say?",
       "paragraphs": [
-        "Validity: does the assessment measure the intended mathematics? Reliability: would comparable performance receive comparable marks? Authenticity: is it the student's own work? Equity: can students demonstrate learning without unequal external advantage? Manageability: can schools deliver it fairly with available time and resources.",
-        "The draft anticipates a contextual brief in advance and separate tasks under controlled conditions. The SEC would set and mark both assessment components. An oral defence is an idea for discussion. It is not part of this proposal."
+        "The figures are in Table 2 on printed page 60. The contextual brief is described on page 61. The separate task brief and data set for Investigating with Data are on page 62. The distinction matters when discussing the extent of advance preparation.",
+        "The draft envisages the end of fifth year. The timing, weighting and detailed arrangements remain proposals. I’d continue to prepare each year group for the assessment that applies to them."
+      ]
+    },
+    {
+      "heading": "What evidence would convince me?",
+      "paragraphs": [
+        "I’d retain both written papers while an alternative is piloted and independently evaluated. For validity, I’d ask whether the marks represent the range of mathematics we intend to assess. For reliability, I’d ask whether different examiners give comparable marks for the same reasoning.",
+        "For authenticity, I’d look at which decisions the student has to make independently on the day. For equity and manageability, I’d check what different schools need in terms of supervision, equipment, time and reasonable accommodations."
+      ]
+    },
+    {
+      "heading": "How would I contribute?",
+      "paragraphs": [
+        "The NCCA’s public consultation on the draft closed on 18 November 2026. A consultation gathers views. A pilot would test the arrangements in schools. I’d contribute classroom evidence through my subject department and take part in a pilot if invited.",
+        "The Teaching Council’s Code of Professional Conduct for Teachers links professional judgement with curriculum development and educational policy in section 4.6. Section 6.4 covers curriculum planning, implementation and evaluation. I’d work with colleagues to plan for the approved arrangements and check how well our students were progressing."
       ]
     }
   ],
-  "sourceLabel": "NCCA Higher and Ordinary Level draft · printed pp. 60–61",
-  "sourceHref": "https://ncca.ie/media/vdzd5rvk/draft-specification-for-lc-mathematics-hl_ol-for-consultation.pdf#page=64",
+  "sourceLabel": "NCCA · Higher and Ordinary Level draft, pp. 59–62",
+  "sourceHref": "https://ncca.ie/media/vdzd5rvk/draft-specification-for-lc-mathematics-hl_ol-for-consultation.pdf#page=63",
   "phraseWall": [
-    "Assessment validity",
-    "Reliability",
+    "Inquiry and project-based learning",
+    "Independent mathematical judgement",
+    "Validity and reliability",
     "Authenticity",
-    "Equity",
-    "Manageability"
+    "Equity and manageability",
+    "Public consultation",
+    "Piloting and independent evaluation",
+    "Professional responsibility"
   ],
   "searchAliases": [
     "Leaving Certificate Mathematics reform",
     "Maths reform",
-    "Maths reform · 4 The 40% AAC"
-  ]
+    "Maths reform · 4 The 40% AAC",
+    "Inquiry-based learning",
+    "Assignment-based assessment",
+    "Generative AI",
+    "Bastani",
+    "Scarfe",
+    "Lazonder and Harmsen",
+    "Public consultation and piloting"
+  ],
+  "resourceLabel": "Teaching Council · Code of Professional Conduct, sections 3.4, 4.6 and 6.4",
+  "resourceHref": "https://www.teachingcouncil.ie/fitness-to-teach/updated-code-of-professional-conduct/"
 }

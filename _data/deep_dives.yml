@@ -548,11 +548,31 @@ questions:
   - heading: Make one objection concrete
   - If students can earn full credit for a list of examples, what incentive have they to prove the claim? That is a question you can examine using sample work. For a content concern, check the exact draft version before naming any proposed omission and explain why it matters for later study.
   maths-reform-aac:
-  - heading: Why does the weighting matter?
-  - A task can be excellent for teaching and still leave a question about how much of a certification result it should determine. Your first judgement concerns what students learn from investigating. Your second concerns how confidently the outcome represents their wider mathematics.
-  - example: cert
-  - heading: What would you examine first?
-  - Ask two teachers to apply the proposed criteria to the same samples. Would they recognise the same mathematical strengths? Next ask how much of the course the task can represent and what opportunities students have to complete it fairly. Those questions give substance to reliability, validity and equity.
+  - heading: What can students prepare in advance?
+    links:
+    - ['NCCA · Draft assessment, pp. 59–62', 'https://ncca.ie/media/vdzd5rvk/draft-specification-for-lc-mathematics-hl_ol-for-consultation.pdf#page=63']
+  - The Higher and Ordinary Level draft gives 30% to Investigating with Data, 10% to Investigating with Pattern and 60% to one written examination. The State Examinations Commission would set and examine both components. The two tasks would take place under controlled conditions on a single day, envisaged for the end of fifth year.
+  - The SEC would publish the context in advance and provide the data set with the task brief on the day. That gives students an opportunity to prepare. It also leaves important decisions for the day itself. How well would a rehearsed answer stand up if the data told a different story?
+  - heading: Who made the mathematical decision?
+  - In class, I might give students five bus journey times in minutes. They are 18, 19, 20, 21 and 22. The mean and the median are both 20. Then I tell them the last journey actually took 82 minutes. Before anyone reaches for a calculator, I ask which measure will change and why.
+  - The mean rises to 32 minutes. The median stays at 20. Which figure would you give a passenger asking about a typical journey? If the operator needs the total driving time for all five journeys, which average could you multiply by five? What changed about the question?
+  - That explanation tells me whether the student understands the choice of measure. I can use those questions during teaching. For certification, I’d follow the SEC instructions for the task.
+  - heading: What does the peer-reviewed research tell us?
+    links:
+    - ['Lazonder & Harmsen (2016) · Guided inquiry', 'https://journals.sagepub.com/doi/10.3102/0034654315627366']
+    - ['Bastani et al. (2025) · School mathematics', 'https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/']
+    - ['Scarfe et al. (2024) · University exams', 'https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0305354']
+  - Lazonder and Harmsen reviewed 72 studies of inquiry-based learning. Overall, guidance improved learning outcomes. In my classroom, I can help students frame the question and then give them scope to choose and defend a method.
+  - Bastani and colleagues ran a randomised trial with nearly a thousand students in one secondary school in Türkiye. Students with a standard AI chatbot did better on practice problems, then scored 17% lower on an unaided test than the group who had practised without AI. A tutor designed to give hints largely removed that disadvantage. That is why I check what students can do once the support is withdrawn.
+  - At the University of Reading, Scarfe and colleagues submitted AI-generated answers in online examinations across five undergraduate psychology modules. In that study, 94% of the submissions they introduced went undetected. That finding makes me cautious about judging authorship from a finished answer alone. It cannot tell us how often misuse would occur or go undetected in a controlled Leaving Certificate assessment.
+  - heading: What would I ask a pilot to establish?
+  - I’d ask schools with different staffing and facilities to run the proposed assessment. Can each provide the required supervision, equipment and reasonable accommodations? What happens if equipment fails? I’d record the time and support each school needed and ask students what helped or hindered them.
+  - I’d ask examiners to mark the same sample independently and compare their judgements. I’d also look at which mathematical decisions earned marks. Could a student get most of the credit by reproducing a prepared method even when it was a poor fit for the data? I’d want independent evaluation before supporting the 40% weighting.
+  - heading: How do I reconcile reservations with my responsibilities?
+    links:
+    - ['NCCA · Public consultation', 'https://ncca.ie/en/senior-cycle/curriculum-developments/mathematics/']
+    - ['Teaching Council · Code of Professional Conduct, sections 3.4, 4.6 and 6.4', 'https://www.teachingcouncil.ie/fitness-to-teach/updated-code-of-professional-conduct/']
+  - The public consultation closed on 18 November 2026. I’d use any further consultation to contribute evidence from my classroom and participate in a pilot if invited. Once the arrangements are agreed, I’d plan with my department, explain the rules to students and give every student practice in making and justifying mathematical decisions independently.
   maths-reform-ai:
   - heading: Who made the mathematical decision?
   - A generated explanation can sound very assured. Put yourself in the position of a teacher reading an excellent report and ask which decisions you have actually seen the student make. That gives you a precise concern about authenticity.
