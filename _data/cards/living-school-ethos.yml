@@ -7,40 +7,42 @@
   "headingPrompts": true,
   "answer": [
     "I’d want every student in St Caimin’s to be able to say, “He knows me, he listens to me and he expects me to do well.”",
-    "Care starts with noticing when a student who usually contributes goes quiet. I check in privately. Respect is how I handle a wrong answer. I say, “Talk me through your thinking,” and I expect the class to listen.",
-    "I build community by sharing what works with colleagues and ringing home with good news as well as concerns.",
-    "My work in Dún Chaoin, a special class, shaped how I think about inclusion. If we’re working on money, I’d plan with the student and the team for them to choose and pay for their own lunch in the canteen.",
-    "For me, equality means everyone gets a challenge. I might ask the whole class to make rectangles using all 24 square tiles. A student with a reading difficulty can build one and explain it. I’d ask a gifted student, “How can you prove you’ve found them all?”",
-    "Justice means I step in when a student is mocked, even in a busy corridor. Fairness means I listen to each account, apply the school’s code consistently and check afterwards that the behaviour has stopped."
+    "Care starts with knowing each student’s baseline. I monitor changes in engagement or progress and check in privately when something shifts.",
+    "Respect means taking students’ views seriously, protecting their dignity and addressing difficulties discreetly.",
+    "I build community by sharing what works with colleagues and contacting home with good news as well as concerns.",
+    "My work in special classes and my experience outside teaching have shaped my approach to inclusion. I’ve planned for Level 1 and Level 2 Learning Programmes.",
+    "For me, equality means every student gets a worthwhile challenge, with the support they need to take it on.",
+    "Justice means intervening when a student is excluded or demeaned.",
+    "Fairness means hearing each account, applying the school’s Code of Behaviour consistently and following up."
   ],
   "headings": [
     {
       "heading": "Care",
-      "recall": "Who has gone quiet? Check in privately."
+      "recall": "Care starts with knowing each student’s baseline. I monitor changes in engagement or progress and check in privately when something shifts."
     },
     {
       "heading": "Respect",
-      "recall": "“Talk me through your thinking.” Give the student a hearing."
+      "recall": "Respect means taking students’ views seriously, protecting their dignity and addressing difficulties discreetly."
     },
     {
       "heading": "Community",
-      "recall": "Share what works with colleagues. Ring home with good news."
+      "recall": "I build community by sharing what works with colleagues and contacting home with good news as well as concerns."
     },
     {
       "heading": "Inclusion",
-      "recall": "Dún Chaoin. From working with money to buying lunch independently."
+      "recall": "My work in special classes and my experience outside teaching have shaped my approach to inclusion. I’ve planned for Level 1 and Level 2 Learning Programmes."
     },
     {
       "heading": "Equality",
-      "recall": "One problem for everyone. Build a rectangle, explain it or prove the list is complete."
+      "recall": "For me, equality means every student gets a worthwhile challenge, with the support they need to take it on."
     },
     {
       "heading": "Justice",
-      "recall": "Step in when a student is mocked, wherever it happens."
+      "recall": "Justice means intervening when a student is excluded or demeaned."
     },
     {
       "heading": "Fairness",
-      "recall": "Hear each account, apply the code and check back."
+      "recall": "Fairness means hearing each account, applying the school’s Code of Behaviour consistently and following up."
     }
   ],
   "searchAliases": [
@@ -54,7 +56,19 @@
     "equality",
     "justice",
     "fairness",
-    "gifted",
-    "Dún Chaoin"
+    "gifted"
+  ],
+  "longAnswer": [
+    {
+      "heading": "Previous answer (kept for comparison)",
+      "paragraphs": [
+        "I’d want every student in St Caimin’s to be able to say, “He knows me, he listens to me and he expects me to do well.”",
+        "Care starts with noticing when a student who usually contributes goes quiet. I check in privately. Respect is how I handle a wrong answer. I say, “Talk me through your thinking,” and I expect the class to listen.",
+        "I build community by sharing what works with colleagues and ringing home with good news as well as concerns.",
+        "My work in Dún Chaoin, a special class, shaped how I think about inclusion. If we’re working on money, I’d plan with the student and the team for them to choose and pay for their own lunch in the canteen.",
+        "For me, equality means everyone gets a challenge. I might ask the whole class to make rectangles using all 24 square tiles. A student with a reading difficulty can build one and explain it. I’d ask a gifted student, “How can you prove you’ve found them all?”",
+        "Justice means I step in when a student is mocked, even in a busy corridor. Fairness means I listen to each account, apply the school’s code consistently and check afterwards that the behaviour has stopped."
+      ]
+    }
   ]
 }
