@@ -1,23 +1,27 @@
 {
   "cue": "Literacy",
-  "cardTitle": "Literacy",
+  "cardTitle": "Literacy · Reading",
   "question": "How do you support a student with low literacy skills in your Mathematics classroom?",
   "domain": "Inclusion and Student Support",
   "created_at": "2026-12-11",
   "headingPrompts": true,
   "answer": [
-    "I identify the literacy demands of the task with the student. I reduce unnecessary transcription and retain the mathematical challenge.",
-    "I pre-teach key vocabulary. Students contribute to our word wall, use digital audio to rehearse terms and consult our strategy wall to select a method.",
-    "On graphs, projection lines help students track coordinates. I allow processing time, withdraw prompts gradually and assess independent interpretation."
+    "As the Maths teacher, I retain overall responsibility for the student’s learning in my class. I ask the student where they get stuck and agree with them and the special education teacher what would help.",
+    "I can adjust the readability of a question, and so can the student. On screen, they can choose simpler wording, enlarge the text or listen to it. For print, either teacher can choose the wording and layout with the student.",
+    "I keep the mathematical challenge the same. On our word wall, I might put ‘12 or more’ beside ‘at least 12’. I ask, ‘Would 11 do? What about 12? And 13?’ Then I give the student a new problem to try independently."
   ],
   "headings": [
     {
       "heading": "Student voice",
-      "recall": "Identify the specific literacy demand."
+      "recall": "Ask where the student gets stuck. Is it the wording, the layout or the maths?"
+    },
+    {
+      "heading": "Reading",
+      "recall": "I retain responsibility. Agree supports with the student and the special education teacher. Offer simpler wording, larger text or read-aloud on screen, and choose the printed version together."
     },
     {
       "heading": "Vocabulary",
-      "recall": "Pre-teach terminology through the word wall and audio resources."
+      "recall": "Teach ‘at least’ as ‘that many or more’. Revisit the term on the word wall."
     },
     {
       "heading": "Visual scaffolding",
@@ -34,10 +38,24 @@
   ],
   "mediumAnswer": [
     "I consult the student, the support plan and relevant colleagues to distinguish literacy needs from mathematical difficulty. I use uncluttered worksheets, concise instructions and adequate processing time.",
-    "Students discuss new mathematical terms before adding them to our word wall. Digital resources reinforce pronunciation, meaning and written recall. Our strategy wall prompts students to select and justify a method.",
+    "I retain overall responsibility for teaching the student in my Maths class. The special education teacher can provide targeted reading support. We agree with the student which supports to use in class and review how well they work.",
+    "I can adjust the readability of a question, and on screen the student can too. They can choose plainer wording, enlarge the text or have it read aloud. Either teacher can also prepare a printed version with shorter sentences, clear spacing and a diagram beside the relevant instruction.",
+    "I pre-teach key vocabulary. Students discuss new mathematical terms before adding them to our word wall. Digital resources reinforce pronunciation, meaning and written recall. Our strategy wall prompts students to select and justify a method.",
+    "For example, ‘A club needs at least 12 players. Nine have signed up. How many more must join?’ I ask, ‘Would 11 be enough? Would 12? What about 13?’ That tells me whether the student understands the condition as well as the calculation.",
     "I model auxiliary triangles for gradient and projection lines for reading graphs. I use individual questioning to identify where further support is needed, then assess independent application on a comparable task."
   ],
   "longAnswer": [
+    {
+      "heading": "Reading",
+      "points": [
+        "As the classroom teacher, I retain overall responsibility for the student’s teaching and learning. The special education teacher can give additional, targeted help with reading.",
+        "I ask the student to show me where the question becomes difficult. If they can explain the maths when they hear it, I explore which part of the written question is getting in the way.",
+        "I can adjust the readability, and so can the student. We keep the important mathematical vocabulary and explain it in everyday language. Either teacher can select a suitable version for print with the student.",
+        "On screen, the student can choose the wording, enlarge the text or listen to it. On paper, I can put one instruction on each line and place the diagram beside it.",
+        "Try ‘A club needs at least 12 players.’ Alongside it, offer ‘The club needs 12 players or more.’ Ask whether 11, 12 and 13 would each meet the condition and why.",
+        "Check transfer with ‘A team needs at least 15 points to qualify. It has 11. What is the smallest number of extra points it needs?’ Keep the agreed reading supports available and let the student explain the reasoning."
+      ]
+    },
     {
       "heading": "Literacy accessibility",
       "points": [
@@ -83,5 +101,50 @@
         "Review progress with the student and relevant learning support staff; adapt or reduce supports as appropriate."
       ]
     }
+  ],
+  "phraseWall": [
+    "I can adjust the readability of a question, and so can the student.",
+    "I build reading supports into my resources.",
+    "I keep the mathematical challenge the same.",
+    "I work with the special education teacher and ask the student what helps."
+  ],
+  "glossary": {
+    "Readability": "How easy a particular reader finds the text to understand. I can shorten sentences, explain unfamiliar words and keep the mathematical meaning intact.",
+    "Reading supports": "Options that help the student access the question, such as clearer wording, larger print or having the text read aloud.",
+    "Language register": "The style of language we use for a particular audience or situation. When I mean how easy a question is to understand, I use the word readability.",
+    "Special education teacher": "A special education teacher (SET) works with the classroom teacher and the student to identify needs, plan additional teaching and review progress."
+  },
+  "highlightedReading": [
+    {
+      "document": "Struggling-Readers",
+      "page": 2,
+      "source": "NEPS, Effective Interventions for Struggling Readers (2019)",
+      "heading": "Who is this guide for?",
+      "shortLabel": "Reading · NEPS p. 2",
+      "focus": "See section 1.1 on the classroom teacher’s overall responsibility and the special education teacher’s additional role in supporting readers."
+    },
+    {
+      "document": "PPAD-E",
+      "page": 2,
+      "source": "PPAD-E",
+      "heading": "Literacy assessment",
+      "focus": "Consider what assessment information would help identify a specific reading difficulty."
+    },
+    {
+      "document": "Mainstream-Support",
+      "page": 4,
+      "source": "Mainstream support",
+      "heading": "Planning support",
+      "focus": "Consider how classroom and special education teachers can plan and review support together."
+    }
+  ],
+  "highlightPhrases": [
+    "overall responsibility",
+    "readability",
+    "mathematical challenge",
+    "at least 12"
+  ],
+  "searchAliases": [
+    "Reading"
   ]
 }
