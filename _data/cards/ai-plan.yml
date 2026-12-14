@@ -1,0 +1,106 @@
+{
+  "cue": "AI",
+  "cardTitle": "St Caimin’s · AI and school improvement",
+  "question": "How would you contribute to the AI priorities in St Caimin’s School Improvement Plan 2026–2027?",
+  "domain": "Community and Wider School Contribution",
+  "created_at": "2026-12-14",
+  "headingPrompts": true,
+  "answer": [
+    "I’d welcome the opportunity to help the Science and Mathematics departments trial and evaluate the use of AI, as outlined in your School Improvement Plan.",
+    "I use AI to develop interactive resources, adjust the readability of tasks and prepare targeted reassessments. I check the content myself and retain the same learning intention.",
+    "In Science, I’d ask students to test an AI-generated claim that doubling the length of a pendulum doubles its period. They’d use their own measurements to challenge the claim and justify their conclusion.",
+    "I’d make clear from the outset what assistance students may use, what they must acknowledge and which work must be their own.",
+    "I’d then give students unfamiliar data and ask them to evaluate a fresh claim unaided. I’d share the task and evidence of their reasoning with the department and the wider staff."
+  ],
+  "headings": [
+    {
+      "heading": "School priority",
+      "recall": "Each subject department trials an approach involving AI."
+    },
+    {
+      "heading": "Current practice",
+      "recall": "I adjust readability while retaining the learning intention."
+    },
+    {
+      "heading": "Scientific enquiry",
+      "recall": "Does doubling a pendulum’s length double its period?"
+    },
+    {
+      "heading": "Academic integrity",
+      "recall": "Agree what is permitted, acknowledged and independently produced."
+    },
+    {
+      "heading": "Evidence of learning",
+      "recall": "Can students evaluate a new claim unaided? Share the evidence with colleagues."
+    }
+  ],
+  "documentSummary": [
+    {
+      "heading": "1 · Teaching and learning",
+      "points": [
+        "Each subject department trials at least one teaching or learning approach involving AI."
+      ]
+    },
+    {
+      "heading": "2 · Academic integrity",
+      "points": [
+        "Teachers clarify appropriate and inappropriate uses of AI in homework, coursework and projects."
+      ]
+    },
+    {
+      "heading": "3 · AI literacy",
+      "points": [
+        "All students take part in a lesson on responsible AI use, bias and academic honesty."
+      ]
+    },
+    {
+      "heading": "4 · Collaborative practice",
+      "points": [
+        "Teachers share examples of effective AI practice within departments and across the school."
+      ]
+    }
+  ],
+  "longAnswer": [
+    {
+      "heading": "Science · How would you teach critical evaluation?",
+      "paragraphs": [
+        "I’d present the claim as a hypothesis. Students would measure the time for ten oscillations at two lengths, keeping the release angle small and constant. They’d repeat their measurements, calculate the mean period and compare the ratio of the periods with the predicted ratio of two.",
+        "I’d ask which measurements support their conclusion and how uncertainty in timing affects their confidence. Students would write their own conclusions before seeing a model response."
+      ]
+    },
+    {
+      "heading": "Mathematics · How would you extend the task?",
+      "paragraphs": [
+        "I’d show students an AI-generated answer to the question, ‘Which pairs of integers add to seven?’ Suppose the answer lists only 1 and 6, 2 and 5, and 3 and 4. Is it complete? One counterexample, such as 10 and −3, settles the question.",
+        "Students could use a number line, identify the boundary case of 0 and 7, or show that there are infinitely many pairs of the form a and 7 − a, where a is an integer. I’d ask why the middle term in the expansion of (x + a)(x + 7 − a) is always +7x."
+      ]
+    },
+    {
+      "heading": "AI literacy · How would you address bias and authorship?",
+      "paragraphs": [
+        "I’d ask students to critique a conclusion about all students in a school drawn from a survey of one sports team. Whose experience is missing? How would they improve the sample?",
+        "I’d use a school-approved tool with fictional data. I’d specify the permitted assistance in advance, model how to acknowledge it and ask each student to defend their reasoning."
+      ]
+    },
+    {
+      "heading": "School self-evaluation · How would you measure impact?",
+      "paragraphs": [
+        "With colleagues, I’d agree three criteria for an initial task and a comparable follow-up. Can students identify the claim, select relevant evidence and justify a conclusion independently?",
+        "We’d compare responses against those criteria, seek student feedback and share anonymised examples at a department meeting. I’d bring one effective strategy and one suggested refinement to the wider staff."
+      ]
+    }
+  ],
+  "phraseWall": [
+    "adjust the readability of tasks",
+    "retain the same learning intention",
+    "justify their conclusion",
+    "which work must be their own",
+    "evidence of their reasoning",
+    "evaluate a fresh claim unaided"
+  ],
+  "recallPrompt": "What would I trial, what would students do independently and what evidence would I share?",
+  "sourceLabel": "St Caimin’s Community School, Shannon · School Improvement Plan 2026–2027 · pp. 4–6 (PDF)",
+  "sourceHref": "https://www.saintcaimins.ie/_files/ugd/7faa15_5a68a7bf06b6452c878e255285859e5a.pdf#page=4",
+  "resourceLabel": "St Caimin’s · School self-evaluation reports",
+  "resourceHref": "https://www.saintcaimins.ie/sse"
+}
