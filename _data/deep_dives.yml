@@ -1,4 +1,144 @@
-examples: {}
+examples:
+  pair:
+  - heading: Who gets to explain?
+  - Imagine a student who can read a distance graph accurately but is reluctant to read the long question aloud. Offer the text to listen to and let everyone mark the relevant part of the graph first. Give partners a minute to compare. One can point to the horizontal section and the other can explain what is happening to the distance.
+  - Swap the roles on a fresh graph. Ask the student who spotted the flat section to choose a way of showing what it means. A finger tracing the line and the words “the distance stays the same” could start a very good conversation. Give the pair enough time to finish before taking answers.
+  charge:
+  - heading: What happens when delivery costs money?
+  - Two notebooks cost six euro. Invite different ways of finding the price of five. Someone may halve six and then multiply by five. Another may say that four cost twelve and add the price of one more. Show both strategies in the same table. Ask where the three euro per book appears in each.
+  - Now add a two euro delivery fee to every order. Five delivered notebooks cost seventeen euro. Ten cost thirty-two. Doubling the number of books no longer doubles the full cost. On a graph the points still follow a straight line. The price per extra book is unchanged. The fixed fee is what breaks direct proportion.
+  reform:
+  - heading: What would you say in the department room?
+  - Imagine a colleague brings a planning sheet based on a consultation draft. First identify the document, its date and the cohort being discussed. Check the latest official publication before treating a proposal as settled. Put questions about content, timing and assessment in separate columns. A decision about the start date alone cannot tell you what the final assessment will look like.
+  - Then make one decision you can justify today. For example, collect a task where students select a method and defend it. Compare a couple of anonymous responses at the next meeting. That work can improve teaching for students already in front of you while the department keeps track of formal decisions.
+  cert:
+  - heading: What does a polished investigation prove?
+  - Imagine two reports on comparing phone plans. One has a beautiful graph but assumes every customer makes the same number of calls. Another is rather plain. The student identifies the point where costs are equal, tests a light user and a heavy user and explains when their advice changes. Which pieces reveal the mathematical thinking?
+  - For a classroom discussion, change the monthly charge and ask the student to predict the effect before recalculating. You learn something about their grasp of the model. In certification, the published arrangements govern what evidence can be collected and how it can be used. Keep that distinction clear.
+  trip:
+  - heading: A decision worth costing
+  - Suppose one coach quotation is three hundred euro for the group. Another is twelve euro per passenger. Both meet the trip requirements and have enough seats. Ask for advice for twenty people. Then tell the class that ten more want to join. Which price changes? At twenty the per-person quote costs two hundred and forty. At thirty it costs three hundred and sixty.
+  - Ask students to find the point where the quotations agree. Twenty-five passengers make both cost three hundred euro. A useful recommendation names the number travelling and what might change the decision. Have someone else check the figures against the original quotations.
+  start:
+  - heading: Follow the first two minutes
+  - Imagine a student who talks you through a pattern accurately but waits for an adult before beginning written work. Ask the student to show you where the task becomes difficult. Watch an ordinary lesson. Do they find the right page, understand the instruction and know where the first entry belongs?
+  - Suppose the student says the worked example is on a different page and they keep losing their place. Try placing one example beside the first question. Agree what you will look for over the next few lessons. Does the student begin with fewer reminders? Can they explain the pattern when the numbers change? Ask whether the new layout actually helps.
+  pack:
+  - heading: One transition in the school day
+  - Picture the end of Maths. A student recognises the next room but waits while an adult packs the bag. With the student and team, look at the sequence. Which steps are already secure? Perhaps the only uncertainty is which materials to take. Try a photo of what belongs in the bag for the next lesson.
+  - Allow time to use the photo before offering help. Check whether the student can ask for assistance if an item is missing. Compare a familiar day with a timetable change. A student who can locate and use their own reminder, or signal what is missing, has gained control of a meaningful part of the day.
+  movement:
+  - heading: The walk to the corkboard
+  - You have a much more memorable example than a list of movement breaks. A student preferred to work standing. You listened, provided a clear first step and put worked solutions on a corkboard across the room. After attempting a question, the student went over to check the work, marked it and came back ready for the next question.
+  - Think about the decisions in that short walk. When am I ready to check? Where did my solution differ? What should I try when I return? The movement served a purpose and the student had a reason to return. You could follow up by asking for the first step of a similar problem without the solution visible.
+  language:
+  - heading: Keep the decision intact
+  - A minibus has sixteen passenger seats. Thirteen are booked. A family of four asks to travel together. Before calculating, ask the student to show what each number means. They might sketch seats, use counters, listen to the question or read a shorter version. Give them time to decide whether the booking can be accepted.
+  - Listen for “There are only three seats left” and then ask, “What would have to change for everyone to travel?” If they can answer orally, ask how they would record the reason. If they struggle even with a diagram, look at how they are comparing the quantities. The next teaching decision depends on where the reasoning breaks down.
+  axes:
+  - heading: Separate reading a graph from drawing one
+  - Take a graph of water in a tank over time. If today’s question is when the tank was half full, supply a clear graph. Let the student mark the halfway level, track across to the curve and down to the time axis. Ask for the answer in minutes and how they know.
+  - If tomorrow’s aim is to construct a graph, put a blank grid under your visualiser. Model choosing a scale and placing the first point. Give the student time to plot the next point using the agreed tools. Check the scale, the coordinate and the explanation separately. Each could point you towards a different next step.
+  welfare:
+  - heading: From noticing to acting
+  - Think of the changeover between classes. You are at the door, using names and watching the corridor. A student who usually joins a particular group suddenly hangs back. Describe exactly what you saw. “They waited outside until the others had gone” leaves room for the student’s account. A guess about the cause could close that conversation down.
+  - Find an appropriate opportunity to listen privately. Explain that you may need help from colleagues who have a responsibility to act. If a child protection concern arises, follow the school’s child protection procedures without delay. A routine pastoral review must never delay that action.
+  corridor:
+  - heading: Think of a concern raised by a friend
+  - You have an example of a student speaking up about repeated mockery during a change of class. Keep personal details out of it. Describe what was reported, where it happened and the pattern that concerned you. Explain how you passed on the facts through the school’s procedure and how you checked back.
+  - The important question afterwards is whether the student feels safe using that route now. Ask privately. Silence in front of an adult cannot tell you what happens after the adult walks away. The agreed response may need closer supervision, support for those involved and a further review.
+  return:
+  - heading: Imagine the first lesson back
+  - A student has missed the start of equations. Today the board is full of brackets. A public question about the absence would make entry harder. Welcome the student normally. Have one example ready that connects something familiar to the first step of today’s work. Explain quietly which part matters most.
+  - Afterwards ask what was manageable and what still feels difficult. Agree a small piece of catch-up work and when you will look at it together. Find out whether the student was able to begin, take part and return for the next lesson. Share relevant observations through the agreed support route.
+  ball:
+  - heading: The pause before the next turn
+  - Think about your ball activity. Two people share an activity they both enjoy. Roll the ball and wait. A student might reach, shift towards it, use a sign, look towards a partner or use a communication aid. Respond to the way this student communicates. A request to stop deserves the same respect as a request for another turn.
+  - Now imagine the adult anticipates every turn and rolls the ball again immediately. The game might look smooth, but the student has fewer chances to initiate anything. Give enough time to see whether they choose to continue. Try the same exchange with a willing peer if both students would enjoy it.
+  noise:
+  - heading: A change of room
+  - Suppose a student enjoys practical Maths but becomes distressed when chairs scrape as the class moves into groups. Ask the student in their usual way what they experience. Compare quieter and busier times with colleagues. Treat the sound as a possibility to explore. Other things also change at that moment, including where to sit and who will be nearby.
+  - Agree a change with the student. The group might be ready before they arrive or they might choose a quieter position. Check whether they feel more comfortable and can take part on their terms. Keep a familiar way to request a pause available. Use the student’s account to decide what to keep.
+  shop:
+  - heading: One activity with different goals
+  - Set up a small shop with clearly priced items chosen with the students. One person might communicate a preference, another match a coin to a price, another decide whether two items fit a budget. Keep the shared purpose real. Can each student get something they chose, ask for help or decide to change their mind?
+  - If the goal is choosing within a budget, offer two items costing three euro and four euro with five euro available. Either item is affordable alone. Both together exceed the budget. A student can show that by arranging coins or using a calculator. Change the prices next time and see whether the decision still makes sense.
+  retest:
+  - heading: Think back to the Second Year scripts
+  - After the Christmas paper you went through the scripts question by question. Each student received a short selection based on the work that had cost them marks. You kept the skill and changed the numbers. The students had worked solutions to study and time to discuss how to approach the problems.
+  - There are two important decisions here. First, choose work that will teach this student something. Second, make the next attempt sufficiently fresh that copying a number from the guide won’t get them through it. Compare the reasoning on the original and new attempts. Where a difficulty persists, decide which step needs another explanation.
+  four:
+  - heading: Four sentences on the board
+  - A team needs at least fifteen points to qualify. Offer four statements. Fifteen is enough. Sixteen is the minimum. Fourteen might do. Only fifteen counts. Ask everyone to choose privately and explain their choice to a partner. You can learn something different from each wrong answer.
+  - Someone choosing sixteen may have read “at least” as “more than”. Someone choosing only fifteen may be treating a minimum as an exact target. Ask each to try their rule with fifteen and sixteen. Give the class a new condition, “at most ten”, and ask each student to write a number that qualifies and one that fails. Listen for a reason.
+  profile:
+  - heading: Turn a result into something you can observe
+  - Imagine a student who reasons confidently with diagrams but whose written test looks ordinary. Give the class a set of possible cube nets. Ask everyone to predict which will fold, which faces will meet and how they know. Let them mark the faces before folding to check. Then offer an unfamiliar net.
+  - Watch who anticipates a clash, rotates the shape mentally or checks a prediction systematically. Ask for the explanation in a form the student can use. Compare that evidence with ordinary classwork and the student’s account. A strong response gives you a reason to offer challenge. A surprising one gives you a reason to ask another question.
+  seven:
+  - heading: Change a single word in the question
+  - Ask for pairs of positive whole numbers that add to seven. Ignoring order, students might give one and six, two and five, three and four. Ask how they know the list is complete. Then change “positive whole numbers” to “integers”. Zero and seven can join the list. So can negative one and eight.
+  - Wait for someone to see a way to continue indefinitely. Each time you subtract one from the first number and add one to the second, the sum stays seven. Ask a partner to challenge the argument. Would swapping the pair ever be the only thing that changed? Can they describe a rule that produces as many different pairs as they want?
+  slider:
+  - heading: Pause before moving the slider
+  - Put a straight line on the screen. Keep the gradient fixed and change the constant term from two to five. Before moving anything, ask everyone to sketch where the new line will be. Which point are they sure about? Will the new line cross the old one?
+  - Move the slider and ask students to reconcile the picture with their prediction. Choose one input and compare its two outputs. A difference of three at that input suggests a shift. Ask why the same difference holds for every input. Close the display. Give a fresh line with a smaller constant and ask for an independent sketch and explanation.
+  wrong:
+  - heading: One plausible error
+  - Prepare an example with invented figures. A written solution claims that a price which rises by ten per cent and then falls by ten per cent returns to its starting value. Let students decide whether to trust it before discussing where the text came from. Ask for the first assumption they would challenge.
+  - Starting with a hundred euro, the increase is ten euro. The reduction is eleven euro because the price is now a hundred and ten. Ask someone to repair the explanation. Try a new starting price to check the claim. The words can sound convincing even when the writer has silently changed the quantity being compared.
+  invent:
+  - heading: Use the work you created yourself
+  - You have already tried writing your own sample answers and comparing suggested marks with your judgement and that of colleagues. That is a useful starting point because you can design the difficulty deliberately. Include a perfectly valid alternative method, a correct answer with a gap in the reasoning and an error carried through consistently.
+  - Decide how you would apply the marking scheme before looking at suggestions. Where judgements differ, identify the line that caused the disagreement. Repeating the same decision several times can show consistency while leaving an error completely intact. Go back to the mathematical work and the criterion to decide.
+  door:
+  - heading: Picture the first minute
+  - At the door you can greet students and see the transition into the room. A short question is already on the board. “Which is larger, a third or a quarter? Show me one way to decide.” Students can sketch, use a number line or explain with an example. Everyone knows what to take out and where to put the first attempt.
+  - A student who has forgotten a copy can start on paper without an audience for the difficulty. Follow up quietly. Notice the person who starts promptly after finding the last lesson difficult. “You drew the two equal bars straight away. That gives you a fair comparison.” You have acknowledged a behaviour and a mathematical choice.
+  call:
+  - heading: One interruption during pair work
+  - A pupil keeps supplying the answer while someone else is explaining. Try a short direction. “Let your partner finish. Keep that thought. I’ll come back to you.” Then do come back. Ask the pupil to summarise the partner’s idea before adding their own.
+  - If it continues, speak privately at the first suitable opportunity. Ask what is happening and explain the effect on others. Agree one observable change for the next discussion. Perhaps the student jots down an idea and waits for the partner’s turn to end. Make sure the response is consistent with the school code. Notice whether the next partner actually gets time to speak.
+  rain:
+  - heading: Use the rainfall investigation
+  - Your rainfall work gives students a choice with consequences. They select a weather station and represent the readings. Ask a group to put its conclusion into a single sentence. Suppose someone says, “The whole county was wetter in October.” Invite a partner to point to the evidence that supports the words “whole county”.
+  - A graph from one station can support a comparison at that station over the periods shown. What would they need before making a wider claim? Ask about other locations, comparable periods, missing readings and the unit of measurement. Return to the original sentence. Rewriting it more carefully is a piece of learning you can hear as well as see.
+  wait:
+  - heading: Listen to the silence after a question
+  - Ask the class whether a negative number can have a positive square. Imagine a colleague observing the next ten minutes. They note when you ask a question, when you first prompt, who responds and whether students have time to sketch or think before hearing an answer.
+  - Compare their account with how long you thought you waited. A well-meant rephrasing may have interrupted someone who was about to answer. Try asking once, giving silent thinking time and taking responses together. Repeat the observation in a comparable lesson. Look at whose explanations you now hear and whether the reasons are more complete.
+  method:
+  - heading: A piece of work for the department table
+  - Give students a triangle problem without a heading naming the method. Ask them to sketch, select an approach and explain which piece of information made the method suitable. Separate students who select independently from those who need a cue. Distinguish both from a calculation error after a good choice.
+  - Ask colleagues to look at the same few anonymous responses. Agree what you would count as a justified choice. Try a short sequence of mixed problems where students discuss the choice before calculating. Then use a comparable unfamiliar task without a hint. Look at what students can now explain and ask which part of the teaching helped.
+  privacy:
+  - heading: Picture the moment before you project
+  - You have a useful error from a test and want the class to discuss it. A covered name may still leave recognisable handwriting, a personal comment or a distinctive mark. Write a new example with the same mathematical difficulty. Close private files and check what the class can see before switching on the display.
+  - After the lesson, return individual feedback through the agreed private route. Check the recipient, the attachment and the access settings before sharing. A useful habit is to ask what this person needs to know for this purpose. That question works equally well with a paper script, a phone call or a digital record.
+  prompt:
+  - heading: Who gets the next move?
+  - Think about the moment you sit beside a pupil. Try one invitation. “Show me where you would start.” Then give them time. If you have the pencil in your own hand, it is very easy to find yourself halfway through the solution before the student has made a decision.
+  - Suppose the pupil chooses the right diagram but waits for you to label it. Ask which measurement they already know. On the next example, leave space and time for them to mark that measurement themselves. Notice what happens with and without the prompt. Ask whether sitting alongside them helped or made it harder to think.
+  gradient:
+  - heading: What the answer “three” leaves out
+  - A tank contains ten litres at the start and twenty-five litres five minutes later. A student works out the gradient correctly and writes “three”. Another gives a number with no working. Ask both to explain what happened during those five minutes. Can they distinguish the starting amount, the increase and the average increase each minute?
+  - Show the same relationship on a graph. Ask the student to mark the run of five minutes and the rise of fifteen litres. Try a second graph with the same gradient and a different starting volume. A student who can explain that both tanks gain an average of three litres per minute has gone beyond a bare calculation.
+  authorship:
+  - heading: Where did that point come from?
+  - Imagine a student hands in a graph showing a steady increase in temperature. One awkward reading from the original table has disappeared. Ask the student to show you how they chose the points to plot. Perhaps it was a transcription error, a repeated reading or a decision they need to justify.
+  - Put the point back on a copy of the graph. Ask what changes in the conclusion. Give time to think, then invite the student to show where they recorded the reason for excluding it. You now have a discussion about the quality of the evidence and a chance to see how they reason through an unexpected result.
+  write:
+  - heading: What needs to be on the page?
+  - Under the visualiser, show the class a triangle with two sides labelled and a question asking for a distance. Imagine a solution containing only an answer in centimetres. Ask a partner to reconstruct how the writer got there. Where would one extra line remove the uncertainty?
+  - On an uncluttered copy, mark the right angle, identify the hypotenuse and set out the relationship between the three sides. Leave space for the result and its unit. Ask the student to explain why the longest side belongs where it does. They can do this orally before choosing how to record the argument. Compare the next attempt with the first.
+  pattern:
+  - heading: Look for the point where it changes
+  - Suppose the student takes part in paired discussion but regularly disrupts the move to independent work. Check whether they can say what to do next. Try a visible first instruction and allow a short time to make a start. Notice whether the pattern changes. Ask privately what happens for them at the changeover.
+  - Be clear about the effect on the other students and the behaviour you expect. “When we finish talking in pairs, everyone needs a chance to write their own answer.” Agree how the student can ask for help without interrupting others. Return to the group promptly and follow up on the agreement.
+  debate:
+  - heading: What would count as mathematical progress?
+  - Take your extension on two numbers with a sum of seven. Listing examples is a start. Showing why there are only three unordered pairs of positive whole numbers, then showing why there are infinitely many integer pairs, requires an argument. Ask students to convince a sceptical partner.
+  - Now imagine designing an assessment for that work. Would it recognise the student who spotted the importance of the word “positive”? How would it distinguish checking a few examples from giving a general proof? Consider where students learned to reason that way and which later topics depend on it. That is a concrete starting point for discussing depth and progression.
 questions:
   literacy-numeracy:
   - heading: Where the two meet
@@ -188,6 +328,8 @@ questions:
   - I’d agree with the pupil, family and team how to use their familiar communication system in Maths. In a paired task, the pupil needs a way to suggest an idea, challenge a result or ask for a break as well as give a numerical answer.
   - heading: How would you make that practical?
   - Give the student a genuine reason to communicate. If two people are choosing a shape together, either person can suggest the next shape or ask to change the activity. Have their usual communication system within reach. Give them time to respond and act on their choice. A tap on a screen on its own tells me very little about what they wanted to say.
+  - heading: What did the pause allow?
+  - Imagine that, after a pause, the pupil points to the other shape and signals for a swap. The partner accepts. That is a meaningful exchange. I’d ask colleagues whether the pupil has similar opportunities to make suggestions in other lessons.
   joint-attention:
   - heading: What did you design the activity to teach?
   - I had the Level 1 Learning Programme in mind. In the first Priority Learning Unit, outcomes 1.3, 1.4 and 1.7 deal with shared attention, taking turns and a meaningful exchange. I’d choose one of those as the focus of a lesson.
@@ -195,10 +337,15 @@ questions:
   - There are six activities. I can start with one tap each, try holding together or taking turns, then move to matching two or four shapes and copying a sequence. I can change the number of choices on each side, turn off the sound and adjust the visual prompts. I’d choose the version that suits the two pupils and their goal.
   - heading: What evidence would you record?
   - If we’re working on turn-taking, I’d note what each partner did and how much support was needed. Did the pupil wait for a cue from me or start their turn in response to their partner? A pause, a gesture or a request to finish may communicate a great deal. I’d respect that request.
+  - heading: What happens away from the screen?
+  - I’d invite the pair to choose a physical shape for a pattern. I’d watch whether one notices the other’s choice and responds. I’d give them enough time to initiate a turn and keep their usual communication supports available.
   autism-daily-living:
   - heading: How would you teach a pupil to pay for a snack?
   - I built Paying for a snack to practise a shopping transaction. For a pupil working on Level 2 numeracy outcome 2.2, I’d first check whether they could make the price with coins. Then I’d ask them to pay with a five euro note and work out what they should get back.
   - For a snack costing three euro and twenty cent, I’d watch whether the pupil counts up to five euro, subtracts or uses another reliable method. I’d try a different price in a classroom shop and see whether they can check the change with less adult help.
+  - heading: What would checking the change look like?
+  - Imagine the shopkeeper hands back just one euro. Would the pupil accept it? They might count eighty cent from three euro twenty to four euro, then add a euro to reach five. That makes one euro eighty in change. I’d give the pupil time to decide what to say or show the shopkeeper if the change is wrong.
+  - I’d ask the pupil and family where it would be useful to try this in everyday life. Being able to check a purchase and ask for help when something is wrong gives the arithmetic a purpose.
   primary-to-post-primary-maths:
   - heading: "What would I need to know before Monday’s lesson?"
   - "Suppose you’re planning to introduce brackets to a first-year class. You want students to recognise the same mathematics in a calculation they can already do. The first question in your plan is, “Where might they have met this idea before?” The second is, “What would I hear today that would tell me they understand it?”"
@@ -236,3 +383,694 @@ questions:
   - heading: "What would we do with the work?"
   - "Suppose one solution has a middle term of twelve x. Another shows both cross-products but combines them incorrectly. The first student may have missed a multiplication. The second may need help collecting like terms. Ask each student to explain the line before deciding."
   - "At the next meeting, compare a few anonymous examples. Agree what needs another look. Then set a fresh product, leave the choice of method open and check if students can account for every term independently."
+  living-school-ethos:
+  - heading: Put a value in the room
+  - You can give care, respect and fairness a very ordinary setting. Stand at your classroom door. You greet a student by name, notice how they arrive and make sure there is a way into the lesson. Then show what fairness means once everyone sits down.
+  - example: pair
+  - heading: What makes that an example of ethos?
+  - You have taken the student’s contribution seriously enough to build on it. Everyone still has to interpret the graph. That is how a value becomes visible in the expectations you set and the opportunities you give.
+  school-community:
+  - heading: Why come back?
+  - You have an opening that belongs to you. You have already taught here on short cover and would welcome the chance to return. Use one detail that you can genuinely recall from that time. Then explain how you would contribute to the school’s emphasis on care and respect.
+  - example: pair
+  - heading: What could you bring to both subjects?
+  - Carry that practice into a Science investigation. Let the student who notices a change in a cooling graph explain it to the group. You can offer colleagues a way of developing shared language for graphs in Maths and Science. That gives the panel a specific reason to picture you here.
+  maths-reform-current:
+  - heading: Give a dated answer
+  - Open the latest Department and NCCA notices in the study notes before rehearsing dates. Pick out what is confirmed, which students it affects and what is still being developed. The distinction matters to a family trying to plan the next two years.
+  - example: reform
+  - heading: Where should you stop?
+  - Answer the question about status first. Give one implication for your current planning and stop there. Keep your views on weighting or subject content for a follow-up. If an announcement has changed, use its date and wording in preference to an older rehearsal answer.
+  maths-reform-decision:
+  - heading: Three different claims
+  - A consultation can close, a timetable can change and a specification can be approved. Each claim needs its own evidence. When a panel member mentions an objection, ask yourself whether the source records who raised it or who made the decision and why.
+  - example: reform
+  - heading: Did the objections cause it?
+  - You can describe a concern and an announcement in chronological order. To claim causation you would need evidence from the decision maker. A good professional answer can end with “I can tell you what was announced. I wouldn’t speculate about the reason.”
+  curriculum-reform:
+  - heading: Give a view that reflects your background
+  - Your modelling background gives you a positive reason to welcome investigation. Your experience teaching across levels gives you a reason to care about progression. Explain how students need enough mathematical knowledge to decide whether a model is appropriate.
+  - example: debate
+  - heading: What would reassure you?
+  - Describe the evidence you would want to see. Map the mathematics sampled across the full assessment, look at examples of student work and ask how well the arrangements reward reasoning across different contexts. One specific test of the proposal is more persuasive than a catalogue of reservations.
+  maths-reform-objections:
+  - heading: Sort the objections before answering
+  - Take one concern at a time. Content raises the question of what knowledge a student will take forward. Assessment raises the question of what work will earn credit. Implementation raises the question of whether teachers and students will have the support they need.
+  - example: debate
+  - heading: Make one objection concrete
+  - If students can earn full credit for a list of examples, what incentive have they to prove the claim? That is a question you can examine using sample work. For a content concern, check the exact draft version before naming any proposed omission and explain why it matters for later study.
+  maths-reform-aac:
+  - heading: Why does the weighting matter?
+  - A task can be excellent for teaching and still leave a question about how much of a certification result it should determine. Your first judgement concerns what students learn from investigating. Your second concerns how confidently the outcome represents their wider mathematics.
+  - example: cert
+  - heading: What would you examine first?
+  - Ask two teachers to apply the proposed criteria to the same samples. Would they recognise the same mathematical strengths? Next ask how much of the course the task can represent and what opportunities students have to complete it fairly. Those questions give substance to reliability, validity and equity.
+  maths-reform-ai:
+  - heading: Who made the mathematical decision?
+  - A generated explanation can sound very assured. Put yourself in the position of a teacher reading an excellent report and ask which decisions you have actually seen the student make. That gives you a precise concern about authenticity.
+  - example: cert
+  - heading: How would you teach for that?
+  - In ordinary lessons, let students keep a prediction, a rough model and a reason for a revision. Ask them to identify a plausible but false claim in a supplied explanation. For assessed work, use the rules for that particular task. A hesitant oral answer alone cannot establish misuse.
+  maths-reform-modelling:
+  - heading: What makes it a model?
+  - Your engineering and modelling background is useful here. A real decision is untidy. Students have to decide which quantities matter, which assumptions are defensible and what a result means for the person who asked. Try a simple pricing problem.
+  - example: charge
+  - heading: Test the assumption
+  - Suppose the supplier waives delivery on larger orders. The straight line now has a limited range of usefulness. Ask students where their original prediction first fails and what information they need to repair it. The point to take to the panel is that your students go back to the real situation to test the mathematics.
+  maths-reform-planning:
+  - heading: Turn a policy question into a planning decision
+  - Think of one department meeting and the work it should leave behind. Bring the current plan, identify the classes to which it applies and agree who will check each new publication. Protect continuity for the examination classes already on a programme.
+  - example: reform
+  - heading: What would you offer to do?
+  - Volunteer to map one topic across levels, collect existing resources and flag gaps. Invite a colleague to trial the same question. At the next meeting compare what students found difficult and agree one change to the sequence. That shows how your contribution becomes shared work.
+  maths-reform-professional:
+  - heading: Keep the student in view
+  - Imagine a family asks whether your reservations mean their child will be less well prepared. They need a clear account of what will be taught, what support is available and how progress will be checked. Your professional opinion belongs in the appropriate discussion with colleagues.
+  - example: reform
+  - heading: What if disagreement continues?
+  - You can contribute evidence through professional channels while teaching the approved course fully. Offer to prepare an example on an unfamiliar part of the programme and invite feedback. That gives a practical meaning to professional responsibility even when you still have reservations.
+  dimensions:
+  - heading: Give students a real choice
+  - Ask a TY group which school or community activity would be worth planning. If they choose a trip, invite them to set the criteria for a good proposal. A student who raises accessibility or affordability may change the whole brief.
+  - example: trip
+  - heading: Where are the four dimensions?
+  - Speaking for the group can support Personal Growth. Explaining a revised calculation shows Being a Learner. Consulting the people the trip is for brings in Civic and Community Engagement. Talking to a transport planner about their work opens Career Exploration. Ask each student which decision they influenced and what they would change.
+  lca:
+  - heading: What would make the work useful?
+  - Give the group someone to advise and a budget to work within. Ask them what needs checking before the cheapest price becomes a sensible recommendation. How many people are going? Is the quote for the whole group? Have we allowed for all the costs?
+  - example: trip
+  - heading: What can each student show?
+  - A student might annotate a quotation, record a calculation and explain a choice orally. Change the group size once more and ask each person for advice. Relate the work to the relevant module and its evidence requirements. The most useful line for the panel is what the student could now decide independently.
+  aen:
+  - heading: Start with the individual
+  - One of your strongest interview questions is the one you ask a student. “What helps you learn, and what gets in the way?” Make room for a strength, an interest and something they would like to do more independently. Check the agreed plan alongside that conversation.
+  - example: prompt
+  - heading: Where does your responsibility sit?
+  - Bring the evidence back to the student and support team. You remain the Maths teacher. You decide what to teach next and check the mathematical reasoning, even where another colleague is working on an aspect of access.
+  sen-policy:
+  - heading: How would a student recognise the policy?
+  - A student should be able to give you an everyday example of being heard, getting appropriate support and doing work that stretches them. Describe one change you can make as a subject teacher and how it relates to the shared plan.
+  - example: pair
+  - heading: What makes this a whole-school approach?
+  - Compare approaches with the special education teacher. Agree on language for reading a graph that colleagues can use across subjects. Bring back an example of independent interpretation and the student’s own view of the support. That is a way of checking both access and progress.
+  continuum:
+  - heading: How much help is useful?
+  - Start with the impact on participation and learning. Find out how often the difficulty emerges, how long it has been evident and where things already work well. Check current supports before changing anything. An urgent or significant need warrants prompt attention.
+  - example: start
+  - heading: What if the change makes little difference?
+  - Check whether the agreed support was available and whether you identified the right barrier. Discuss more targeted support with the team if the need persists. When something works, find out which part the student wants to keep. Include the student in deciding how to test the next step.
+  student-support-file:
+  - heading: Read with a decision in mind
+  - The file gives you a history. The current plan gives you a priority for tomorrow’s lesson. Look for an agreed target, who is doing what, the support already tried and when colleagues intend to review it. Check what the student thinks now.
+  - example: start
+  - heading: What would you put back into the process?
+  - Share a brief factual observation through the agreed confidential channel. Include the task, support available and what the student did unaided. “Started after one verbal reminder and completed the next example independently” gives a colleague something useful to compare at review.
+  complex-needs:
+  - heading: What would make a difference today?
+  - Draw on your special class experience. Ask the student and those who know them well which part of the day they would like to manage more independently. Use their established way of communicating and check the supports agreed in the plan.
+  - example: pack
+  - heading: Where does the teaching come in?
+  - Name the step you would teach, the prompt you would use and the response you would accept. A choice between two materials could be a meaningful starting point. Keep necessary care and communication supports available. Ask the team whether the change is useful in another lesson.
+  collaboration:
+  - heading: Make the roles visible
+  - Try describing five minutes before a lesson. You and the special education teacher agree what students should understand and which barriers you anticipate. Clarify with the SNA how agreed care supports will help the student participate and what observations would be helpful.
+  - example: pack
+  - heading: What should colleagues hear afterwards?
+  - A colleague might have noticed that the student organised everything when allowed a little longer. That observation can change the timing of your prompts. You and the other teacher review the learning target with the student. Share relevant information privately through the agreed channels.
+  adhd-support:
+  - heading: Ask what helps this student
+  - A private conversation and a look at the support plan come before choosing a strategy. Some students want fewer distractions. Others find it easier to concentrate if movement is built into the routine. Give the panel a choice you made with a student.
+  - example: movement
+  - heading: What would make you change it?
+  - If the student spends more time waiting to check than working, reconsider the arrangement together. Look for a more independent start, a return to the mathematics and a chance to use the feedback. Keep the student’s own view in the review.
+  adhd:
+  - heading: Tell the story in order
+  - The panel has asked for an occasion. Keep the pupil anonymous. Begin with the difficulty of getting started and sustaining work while managing the reading demand. Your task was to keep the mathematics challenging and give the student more control over the routine.
+  - example: movement
+  - heading: How far does the evidence go?
+  - Describe the return to work you observed. If asked about attainment, distinguish that observation from a test result. You can describe how you would check independent application next. Finish with what you learned from asking the student about their preferred way of working.
+  dyslexia:
+  - heading: Notice the mathematical strength first
+  - A student may spot a relationship quickly and still spend a long time finding the relevant sentence. Ask how they prefer to access the question. Use their agreed supports and keep the key mathematical terms where you can teach them explicitly.
+  - example: language
+  - heading: How do you avoid lowering the demand?
+  - Give a different context with the same decision to make. Keep audio or an uncluttered layout available where useful. Ask for the student’s reason. They are still responsible for finding the relevant information, using it and defending the decision. Discuss the outcome with the student and support teacher.
+  dyspraxia:
+  - heading: Look at what the task asks of the student
+  - Organising a page, aligning a ruler and changing attention between a table and a grid may all take effort. Find out which part affects this particular student. Consult their plan and ask what helps before choosing a format.
+  - example: axes
+  - heading: What would the student notice?
+  - Keeping the table close to the grid might make it easier to find the next pair of values. Ask whether it reduces frustration. Compare a fresh graph with earlier work and invite an oral explanation. Keep the focus on the intended mathematical skill.
+  handwriting:
+  - heading: What did the writing conceal?
+  - Imagine a script with a correct final answer and almost no legible working. Ask the student to talk you through one example privately. A clear explanation gives you a reason to investigate the response format and the organisation of the page.
+  - example: write
+  - heading: What would you assess?
+  - If reasoning is the aim, a typed explanation, diagram or oral account may provide useful classroom evidence. Decide with the student which format communicates their thinking clearly. Check separately what arrangements apply to any formal examination. Avoid making a promise about examination permission.
+  literacy:
+  - heading: Where does the reading become difficult?
+  - Your readability control gives students a discreet choice. Ask what changed when the student listened or used shorter sentences. Could they find the quantities, understand the relationship and say what decision was needed? Retain the important language and put it beside everyday words.
+  - example: language
+  - heading: Put the new phrase to work
+  - Add “at most sixteen” and “sixteen or fewer” to the word wall with the class. Invite a partner to suggest a booking that just fits and another that fails. On a fresh task ask the student to use the phrase independently. A reading choice tells you what helped access. The explanation tells you what was understood.
+  visualiser-inclusion:
+  - heading: Think about the student finding their place
+  - The value of working on the same page as the class is very concrete. A student can locate the table, follow the first line and see where to record an answer without copying a whole diagram from the board.
+  - example: axes
+  - heading: When should the camera stop?
+  - Pause before the second projection line. Let the student decide which direction to move and where to read the scale. On the next page, watch whether they can find a starting point for themselves. Ask which part of the layout made that easier.
+  pastoral:
+  - heading: Where does pastoral care happen?
+  - You know your students through the ordinary work of teaching. Who takes a risk at the board? Who usually helps a partner? A change in that pattern may be the first reason you have to check in. A single observation is a starting point for listening.
+  - example: welfare
+  - heading: What happens the next day?
+  - Remember to come back to the student. A quiet “How did you get on after we spoke?” shows that you remembered. Keep everyday classroom expectations predictable and make sure agreed supports are in place. Your follow-through is part of the care.
+  safeguarding:
+  - heading: Give your opening phrase substance
+  - “Pastorally aware and professionally prepared” is easy to remember. Give the panel an example of each. Know the students well enough to notice change. Know the school’s safeguarding statement, reporting arrangements and the people who carry the designated roles.
+  - example: welfare
+  - heading: Where does your individual duty sit?
+  - Report a child protection concern promptly to the designated liaison person, or the deputy in their absence. As a registered teacher you also have your own mandated responsibility. Where the reporting threshold is met, report to Tusla as soon as practicable. A joint report with the designated liaison person can fulfil that duty. Simply passing the concern on within school cannot.
+  disclosure:
+  - heading: Rehearse the first words
+  - A student says, “I need to tell you something, but you have to promise.” Think about your tone before the procedure. “I’m glad you came to me. I’ll listen. If I’m worried about your safety I’ll need to tell people who can help.” Give them time. Attend to immediate safety and get urgent assistance if required.
+  - heading: Listen and record
+  - Avoid suggesting explanations or investigating. Clarify only what is needed to understand what the student is telling you. Reassure them they were right to speak. Explain what happens next in language they can understand. Report without delay to the designated liaison person or the deputy in their absence. Make a secure, factual, signed and dated record, using the student’s words as closely as possible.
+  - heading: What if someone else has already acted?
+  - A disclosure of harm by a child engages your own mandated reporting responsibility. Report to Tusla as soon as practicable, jointly with the designated liaison person where possible or yourself if necessary. Check the linked procedures for the detailed steps. Keep supporting the student in school without asking them to retell the account. In an interview, finish with the student and their ongoing welfare.
+  bi-cinealta:
+  - heading: What does prevention look like?
+  - Think about who gets excluded when groups form, what happens when someone mispronounces a word and how easy it is for a witness to speak privately. You can make respectful disagreement part of daily teaching and challenge ridicule promptly.
+  - example: corridor
+  - heading: How do you connect this to policy?
+  - Know who has responsibility under the school’s Bí Cineálta policy. The team considers targeting, repetition, harm and the balance of power. Other harmful behaviour also needs a response under the school code. A child protection concern requires immediate attention under the appropriate procedures.
+  bullying:
+  - heading: What would you do in the moment?
+  - If you witness behaviour causing harm, intervene promptly and safely. Protect the student and get help if necessary. Listen separately and privately. Avoid requiring someone to defend themselves in front of peers. Record your direct observations separately from anything reported to you.
+  - example: corridor
+  - heading: Who checks that the response worked?
+  - The responsible teacher involves parents early and reviews progress with students and parents within twenty school days of initial engagement. You can check in sooner. Explain how you would pass on any continuing concern promptly, including a separate child protection concern if one arises.
+  bi-cinealta-flowchart:
+  - heading: Follow the report through the school
+  - Open the one-page flowchart in the study notes. Locate the teacher or teachers with responsibility under the school policy. They establish whether bullying has occurred. Other inappropriate behaviour is addressed under the code. Where bullying is identified, record it, involve parents early, agree actions and monitor them.
+  - example: corridor
+  - heading: What if it continues?
+  - Review with students and parents within twenty school days of initial engagement and record the outcome. If it continues, revise the approach, seek further support as appropriate and set the next review. Continue monitoring if it stops. The principal includes bullying incidents in the update to the board.
+  attendance:
+  - heading: Two jobs follow an absence
+  - Make the attendance record accurate and follow the school’s procedure for an unexplained absence. Then consider the learning that the student needs to rejoin the class. Those two responsibilities meet when a student walks back through your door.
+  - example: return
+  - heading: What if absence becomes a pattern?
+  - Bring dates and specific observations to the appropriate colleague. A pattern around particular lessons may suggest a question to ask. It cannot tell you the cause. Work with the student, family and team on the next step and check its effect.
+  school-avoidance:
+  - heading: Ask about tomorrow
+  - “When you think about coming in tomorrow, what part of the day feels hardest?” A student may name the journey, the corridor or a fear of being asked to answer in public. Listen before committing to a solution. Involve the family and support team through school procedures.
+  - example: return
+  - heading: How will you know the plan helps?
+  - The example fits a student worried about falling behind. Another student may need a different agreed arrangement. Check what the student says about returning as well as the attendance record. Review promptly with the team if the plan is proving unmanageable.
+  prevention:
+  - heading: Make the start predictable
+  - A student who dreads being asked about yesterday’s homework in front of everyone needs to know what will happen on arrival. Your door greeting and accessible starter give an ordinary route into the room. Make the arrangements for catching up just as clear.
+  - example: return
+  - heading: Can classroom routines solve every absence?
+  - Stay within your role. You can reduce uncertainty in your lesson and notice difficulties early. Flag patterns through the school’s process so colleagues can bring together the wider picture. Keep the student involved in deciding what helps.
+  clare-toolkit:
+  - heading: Use the guidance to start a conversation
+  - Find out who the student trusts, what they find difficult and what has helped even a little on better days. With the family and school team, agree one manageable step. Be specific about who meets the student, where and what follows.
+  - example: return
+  - heading: What if the agreed step falls through?
+  - Make sure the person responsible follows up missed contact promptly. Ask what made the step difficult, revise it with the team and agree the next check. Use the linked toolkit to guide the discussion. Your own contribution is a clear plan for the student’s time in your class.
+  referral:
+  - heading: What can the team do that you cannot do alone?
+  - A persistent concern across lessons may need coordinated support. Gather observations, listen discreetly to the student and review what has already been tried. Follow the agreed school referral route. Immediate risks or child protection concerns require prompt action through the relevant procedures.
+  - example: start
+  - heading: What belongs in the referral?
+  - Record the pattern, the student’s perspective, supports tried and what changed. Name the question you need help answering. “Does the same difficulty occur when students move between pages in other subjects?” Agree who will report back, what you will do in Maths and when progress will be reviewed.
+  working-in-a-special-class:
+  - heading: What is the class for?
+  - Draw on your time in Dún Chaoin. Explain how a student can have individual teaching priorities and a place in the wider school community. Think about what the student wants to do, how they communicate and which supports help them participate.
+  - example: shop
+  - heading: Where does the learning travel?
+  - A student might want to practise a choice in the school canteen or use the same skills with peers in Maths. Plan that opportunity with the student and colleagues. Ask how it felt and what support should follow them into the next setting.
+  autism-sensory-needs:
+  - heading: Start with the student’s experience
+  - An environment that feels ordinary to you may take considerable effort for someone else to manage. Ask about specific moments and consult the agreed plan. Take account of family knowledge and relevant professional advice. Avoid assuming a preference from a label.
+  - example: noise
+  - heading: How would you judge the adjustment?
+  - Ask about comfort and recovery as well as time spent in the room. A quiet student may still be distressed. If the adjustment has helped, make sure it remains available when the timetable or teacher changes. Review it with the student.
+  autism-emotional-regulation:
+  - heading: What can you teach when things are calm?
+  - Agree a familiar way for the student to signal that something is becoming difficult. Practise what adults will do when they receive that signal. A predictable response helps the student know that communicating a need is worthwhile.
+  - example: noise
+  - heading: What if distress has already escalated?
+  - Prioritise safety and the agreed plan. Keep your own language brief, reduce demands and give time. Save the discussion for when the student is ready. Afterwards ask which support was useful and how the team might recognise the need earlier next time.
+  autism-positive-behaviour:
+  - heading: Describe what happened
+  - Replace “wouldn’t cooperate” with an observation. “When group work started, the student moved away from the table.” That description opens up questions about the activity, the environment and what the student may have been communicating. Attend to safety and immediate needs first.
+  - example: noise
+  - heading: What could you teach or change?
+  - Make the transition predictable and agree a way to ask for a different position. Respond consistently when the student uses it. At review, ask whether the student feels able to participate and communicate a need earlier. Include the adults’ response in that review.
+  autism-learning-environment:
+  - heading: Walk through the room as a newcomer
+  - Where do I go? What do I need? How will I know I have finished? What happens next? Check which questions the room answers for this student. A photograph, a short sequence or a consistent place for equipment might remove an unnecessary uncertainty.
+  - example: pack
+  - heading: How would you test the layout?
+  - Ask the student to show you the route through an ordinary changeover. Notice where they pause or seek reassurance. Change one feature together and check again on another day. Aim for a room the student can use with confidence, including when a routine changes.
+  autism-belonging:
+  - heading: What makes a shared activity meaningful?
+  - Think of the difference between being assigned a seat beside somebody and being invited back into a game. Start with a shared interest. Give each student a real choice about whether to take part and a way to influence what happens.
+  - example: ball
+  - heading: What would you notice afterwards?
+  - Do the students seek each other out, adapt the game or invite each other back? Ask how each experienced it. Some students prefer brief interaction and some want more. Respect that preference. A useful sign of belonging is having a say in how you participate.
+  autism-curriculum:
+  - heading: What is each student learning?
+  - Begin with a meaningful priority, link it to an appropriate curriculum outcome and decide how this student can show progress. Plan a shared activity where the contribution of each person matters. Discuss the goal with the student, family and team.
+  - example: shop
+  - heading: What counts as evidence?
+  - A choice communicated independently may be exactly the evidence you need for one goal. For another, look for a correct comparison of costs and an explanation. Record what help was available. Review whether the skill can be used somewhere the student cares about.
+  autism-collaboration:
+  - heading: What could the family tell you?
+  - A student may already manage a routine at home that appears to need substantial help in school. Ask what the family does, what the student prefers and when the adult steps back. The SNA may have noticed differences across settings too.
+  - example: pack
+  - heading: What do you agree together?
+  - The teacher plans and assesses the learning. Agree how care supports and a consistent cue will help. Decide what to notice, who will gather feedback and when the student can tell you whether it works. Keep communication discreet and relevant to the agreed goal.
+  autism-review:
+  - heading: Use the priority the family named
+  - In your own account, independence mattered to the family and anxiety affected participation in Maths. Describe what a manageable start looked like for that student. Distinguish the support you provided from the action the student was then able to take.
+  - example: prompt
+  - heading: How would you review progress fairly?
+  - Use the prompting example as a possible comparison. In your own story, stay with what you actually observed. Compare similar tasks over time, including the amount of prompting, the student’s comfort and their own view. Agree with the team what to retain and the next step to try.
+  formative:
+  - heading: What did the answer make you do?
+  - Your digital literacy tasks can give you a response from each student. The useful part of the interview story starts when you see which sentence someone chose. That choice tells you what to ask next, even when two students have the same total score.
+  - example: four
+  - heading: What would you record?
+  - Keep track through the agreed system of who could now apply the condition independently. Revisit it in an unfamiliar problem. The original response, your adjustment and the new explanation give a much clearer account of formative assessment than a list of tools.
+  visualiser-assessment:
+  - heading: What should a reader be able to follow?
+  - Your live exam paper gives the class a view of how you use the space available. Think aloud about the order of the argument. Where will the diagram go? Which calculation needs a label? What unit will make the final number meaningful?
+  - example: write
+  - heading: Give them a reader
+  - Ask a partner to follow a solution without any spoken explanation. Have them mark the first place they need to ask a question. Give the author a chance to revise that line. Then let each student present a fresh solution on the actual page layout.
+  summative:
+  - heading: Read across and down
+  - Look across a paper to see where one student’s understanding broke down. Then look down the class results for a particular item. If many students calculated a gradient and few could explain its meaning, you have a reason to revisit interpretation with the whole class.
+  - example: gradient
+  - heading: What comes after the mark?
+  - For the gradient example, ask students to explain what a rise of two litres per minute means for a filling tank. Use a new graph later. Distinguish the attainment recorded on the original paper from what you learn after teaching the idea again.
+  self-assessment:
+  - heading: What does a student do with a worked solution?
+  - Your paired review gives students an opportunity to identify the first decision they would change. Ask them to choose the question they feel least secure about and say why. Offer a specific criterion, such as “I can explain both numbers in the coordinates.”
+  - example: retest
+  - heading: How do you stop the guide doing the thinking?
+  - Close the solution and ask the student to reconstruct the disputed step. Then ask what they will check on the next attempt. Compare their judgement of their own confidence with the fresh work. A student who can locate and repair an error is learning how to assess themselves.
+  reassessment:
+  - heading: Start with the decision after marking
+  - You have a genuine answer here. Students can look at a corrected script, register the percentage and never revisit the difficult mathematics. You built an opportunity into the next lesson for them to do something with the feedback.
+  - example: retest
+  - heading: How would you answer a challenge about fairness?
+  - Explain what was kept comparable, what was personalised and what students could use while preparing. Be clear about the school’s arrangements for recording marks. A second correct response is encouraging. An explanation on a different problem a few lessons later is stronger evidence of lasting learning.
+  assessment-diagnostic-choice:
+  - heading: Decide what you want to find out
+  - “How does this student tackle unfamiliar relationships?” is a question about reasoning. “What have they learned about geometry?” is about attainment. “Where does this particular difficulty begin?” calls for a closer diagnostic look. One score cannot answer all three.
+  - example: profile
+  - heading: Which would you use first?
+  - If the immediate problem is an error reading a scale, start with the actual graph. Vary one feature and ask the student to explain. Discuss wider patterns with the support team and choose a suitable assessment only when it will inform a decision.
+  cat4:
+  - heading: What would you notice in the profile?
+  - Look at verbal, quantitative, non-verbal and spatial reasoning in context. A single average may conceal a relative strength. Take the report to colleagues who know the student. Ask which patterns they recognise and where ordinary classroom evidence tells a different story.
+  - example: profile
+  - heading: What might change in Science?
+  - Ask the student to interpret a diagram of a familiar apparatus or predict a view from another angle. If the idea is clear but the explanation is difficult, teach the words needed to communicate it. Continue offering varied representations and check what the student can do independently.
+  assessment-cat4-iq:
+  - heading: Answer the IQ question directly
+  - CAT4 can draw attention to unusually strong reasoning. You would describe the reported measure and the strength it suggests. Avoid converting a score into an individual IQ conclusion. The educational decision you can make straight away is what opportunity to offer next.
+  - example: profile
+  - heading: What if parents want a firmer conclusion?
+  - Listen to what they hope to understand. Bring examples from more than one context and discuss appropriate next steps with the support team. A specific question about formal assessment belongs with a suitably qualified professional. Appropriate classroom challenge can begin while that discussion continues.
+  assessment-ppad-e:
+  - heading: What do you read in the profile?
+  - Think of the route from a printed question to a written explanation. Can the student recognise the words, read at a manageable pace and make sense of the relationship? Can they express the idea in writing? PPAD-E brings together word reading, spelling, reading speed, reading comprehension and samples of writing.
+  - heading: Why is the writing sample interesting to a Maths teacher?
+  - A student may have an excellent idea and need help putting it on paper. Look with the special education teacher at features such as ideas, vocabulary, spelling and punctuation. Then look at the student’s own Maths work. A short written answer may conceal a convincing oral argument.
+  - Imagine the student can explain why a graph levels out but writes only “flat”. Model one sentence. “The volume stays the same between two and four minutes.” Ask them to adapt the sentence to a different graph. Offer time to rehearse with a partner before writing.
+  - heading: What would you check?
+  - Keep necessary access supports available. Ask for a new explanation independently and compare it with the oral one. You have used the literacy profile to decide what to teach. Stay with that purpose if the panel asks about IQ.
+  assessment-numeracy-interpret:
+  - heading: Look beneath the total
+  - Check what the test measures, when it was given and which content the student had encountered. Look across the areas assessed. A low total can conceal sound number work alongside a very specific difficulty interpreting data. Compare with classroom evidence before deciding.
+  - example: axes
+  - heading: What would you agree?
+  - If the student can read individual values but misses changes of scale, agree a short teaching sequence on scales. Check with an unfamiliar graph and a spoken explanation. Share the result with the student and support team and decide whether the difficulty needs further attention.
+  assessment-reading-in-maths:
+  - heading: Change one demand at a time
+  - Take two comparable problems. Keep the numbers and the reasoning similarly demanding. Offer one in writing and another orally or diagrammatically. Check with the student which words are confusing. Hearing a question twice may also help, so treat a difference as a clue.
+  - example: language
+  - heading: What would you try next?
+  - Teach the phrase that caused difficulty and let the student use it with a partner. Later try a fresh written example with agreed supports available. Compare the decision and the explanation with the first attempt. Share persistent patterns with the special education teacher.
+  parent-teacher-meeting:
+  - heading: Choose the piece of work first
+  - Prepare a specific strength and one area to develop. Place two pieces of the student’s own work side by side. Ask what the family notices at home. If a parent asks about a mark, explain the skill behind it in everyday language.
+  - example: gradient
+  - heading: What would you actually say?
+  - A possible explanation is, “Your child can calculate the rate correctly. We’re working now on explaining exactly what the three means. Here it’s three litres every minute.” Use only examples the work supports. Finish with one action for school and an agreed point to review.
+  viva:
+  - heading: Ask about a real choice
+  - Choose a graph or calculation the student submitted. Give them time to find the point you mean. “Which other graph did you consider?” is an invitation to explain a decision. Show interest in the mathematics and avoid turning nerves into a judgement about authorship.
+  - example: authorship
+  - heading: What if the explanation is unclear?
+  - Offer time to sketch, point or explain in another accessible way. Compare with earlier drafts and work you observed. If a concern remains, follow the applicable assessment procedure. Keep the evidence of understanding separate from any formal decision about an irregularity.
+  assessment-cat4-percentile:
+  - heading: Say it in parent language
+  - “On this particular measure your child performed around the top five per cent of the same-age comparison group.” Pause. It is common to hear ninety-five and think of a percentage correct. Explain that this number describes relative position and identify the particular area of reasoning.
+  - example: profile
+  - heading: What will you do with that information?
+  - Give a classroom example of the strength if you have one. Ask what the parent notices at home. Agree how you will provide challenge and what you will look for next. Avoid promising a future grade or a fixed place in a group.
+  assessment-outlier-followup:
+  - heading: Where would you start?
+  - Ask how the assessment went and look at the circumstances, the tasks attempted and the student’s usual work. One unexpected score warrants attention. It does not settle either the cause or the amount of additional teaching that would help.
+  - example: prompt
+  - heading: How would you decide on more support?
+  - Compare evidence from other subjects and discuss the pattern with the student, family and team. Give appropriate help while you investigate. Review response to a defined change. Persistent difficulty across situations gives you a reason to consider a more targeted response together.
+  assessment-recognise-maths-potential:
+  - heading: Which student might you miss?
+  - The student who challenges the wording may have a deeper insight than the one who finishes first. Give everyone a low-pressure opportunity to make a conjecture. Pay attention to a question that opens up an unexpected line of reasoning.
+  - example: seven
+  - heading: What makes it more than a lucky observation?
+  - Change the target sum. Ask whether the same argument works and why. Look for that reasoning again in a different topic. Share a concrete example with colleagues and ask what the student would like to explore further.
+  exceptionally-able:
+  - heading: Recognise and respond in the same lesson
+  - Give the whole class an accessible problem with room for an argument. Invite a second method or a challenge to an assumption. Notice who persists when their first answer is challenged and who can make a general case.
+  - example: seven
+  - heading: Where does the challenge go next?
+  - Ask whether the product of the pair can be as large as they like, or whether there is a greatest product. Let them choose a table, an algebraic argument or a graph. Bring the reasoning back to the class and review the level of challenge with the student.
+  digital-tools:
+  - heading: What can the display reveal?
+  - You build interactive resources and you also teach with pen and paper. Pick a situation where the screen earns its place. A moving graph lets students see many cases quickly. A prediction on paper makes them commit to an idea before the display supplies an answer.
+  - example: slider
+  - heading: What if the technology failed?
+  - Use two acetate overlays, or simply sketch the two lines on one grid. The mathematical question survives. Your reason for using the software is the speed with which students can test several predictions and notice what remains unchanged.
+  ai-approach:
+  - heading: Begin with a learning decision
+  - You use technology to build materials. The useful question is which part of the work you want the student to own. If the goal is judging mathematical reasoning, you can prepare a draft for scrutiny and keep the verdict entirely with the students.
+  - example: wrong
+  - heading: What is your responsibility?
+  - Check the example yourself before class. Use an approach permitted by the school and appropriate to the task. Avoid unnecessary personal data. Finish with an independent problem. If the student can now identify the changing percentage base, you can explain what the activity achieved.
+  digital-ai-classroom:
+  - heading: Give the class the role of reviewer
+  - Say you would use a teacher-checked sample. Have students annotate the first doubtful step individually. Ask a partner to suggest a counterexample. Keep the origin of the explanation for later so the argument has to stand on its own merits.
+  - example: wrong
+  - heading: When would you reveal the source?
+  - After they have justified their verdict, tell them how the draft was produced. Ask which checks would work equally well on a textbook solution or your own work. Invite them to write one rule for checking a future claim. A fresh problem will show whether they can use it.
+  ai-contribution:
+  - heading: What would be useful to a colleague?
+  - Bring one short resource that a colleague can try without changing their entire lesson. Your strength is being able to build a working example and explain the teaching decision behind it. Identify any role AI played in preparing it and what you checked yourself.
+  - example: slider
+  - heading: What would you bring back?
+  - Compare anonymous predictions and final sketches with a colleague. Ask where the resource helped and where it gave the answer away too soon. Offer a printable equivalent and a checked teacher note. A small resource improved through classroom evidence makes a credible contribution to the department.
+  ai-differentiation:
+  - heading: Which words can safely change?
+  - Take a trigonometry question. Shortening the description of a building may help. Removing “angle of elevation” without teaching its meaning may remove the very relationship the student needs. Put the original and the proposed version side by side and solve both yourself.
+  - example: language
+  - heading: What would you ask the tool to do?
+  - Use an invented problem and request shorter sentences while preserving the quantities, conditions and decision. Reject a version that names the operation students are meant to select. Let students choose an accessible version and judge the support by their reasoning on a fresh task.
+  ai-authenticity:
+  - heading: Set the expectations before work begins
+  - Students should know what help is permitted, which contributions need acknowledgement and what they must produce themselves. In a classroom task you can build in points where students explain a choice as they work. Apply the specific instructions for formal assessment.
+  - example: authorship
+  - heading: What if the final piece surprises you?
+  - Invite an explanation privately, consider earlier work and give the student a fair chance to show understanding. A change of style or a detector score cannot settle the issue. If there is a concern, use the agreed process and keep observations separate from conclusions.
+  ai-privacy:
+  - heading: Does this task need a student’s work?
+  - Your safest and simplest design choice for a trial is to use wholly invented examples. A name removed from a real script can still leave handwriting, comments, context or a file name that identifies someone. Think about the entire document.
+  - example: invent
+  - heading: What if a colleague wants a real example?
+  - Clarify the purpose and the school’s approved arrangements with the appropriate person before using any personal information. Check who can access it and how it would be retained. If the question can be answered with a fictional response, use that and keep the student’s work in its proper setting.
+  digital-ai-current:
+  - heading: Check the proposed use
+  - When guidance changes, choose a real task and ask what the change means for that task. Check the latest Department material, relevant Oide support, school policy and any assessment instructions. Note the date and scope of the document you are relying on.
+  - example: invent
+  - heading: What would cause you to pause?
+  - There is a substantial change of purpose between trialling a made-up answer and using an output in a decision affecting a student. Revisit approval, privacy, fairness and teacher oversight at that point. Bring one concrete decision back to colleagues and update the resource if guidance changes.
+  ai-assessment:
+  - heading: What question were you testing?
+  - Your experiment lets you speak from experience. Explain that you wanted to know where a suggested mark might differ from a professional judgement. A total alone can hide a correct decision on one line and an incorrect one on another.
+  - example: invent
+  - heading: What would you tell a panel?
+  - Describe the comparison you made. Avoid claiming a level of accuracy unless you measured it. Explain how you would check partial credit and valid alternatives. Keep responsibility for interpreting the original work, giving feedback and making any permitted grading decision with the teacher.
+  school-systems:
+  - heading: Follow one piece of learning
+  - Start with the purpose of each system mentioned in the school’s policy. A student needs the task and worked example. A teacher needs an accurate record. A pattern over time may prompt a conversation. Check the school’s current arrangements and your access for each.
+  - example: gradient
+  - heading: Where is the professional judgement?
+  - A change on a tracker might mean the student was absent, the task was different or an idea has finally clicked. Look at the actual work and ask the student. Return individual materials privately and keep the official record in the agreed place.
+  entry-routine:
+  - heading: What have you actually taught them to do?
+  - A routine works when a new student could learn it by watching and listening. Teach it explicitly. Show where the starter is, how long the class has to think and what to do if they are unsure. Practise it with the group.
+  - example: door
+  - heading: What would you look for by Friday?
+  - Look around before repeating the instruction. Who can settle and start independently? Who is still waiting for a cue? If several students hesitate at the same point, change the instruction or model it again. The routine should give you time to notice individuals.
+  names:
+  - heading: A name carries a memory
+  - Check pronunciation privately if you are unsure. Think about the second time you use a student’s name. It could be when you bring back an idea they offered yesterday. That makes clear that you noticed what they contributed.
+  - example: door
+  - heading: What happens beyond the greeting?
+  - With the student’s agreement, return to that diagram when the class compares fractions again. Ask whether they can adapt it to fifths. A quiet reference to an earlier success can be as valuable as public praise. Learn which approach the student finds comfortable.
+  positive:
+  - heading: What do you want to see more of?
+  - Choose a behaviour that helps the class learn. Getting started, listening while a partner explains and asking for clarification are all teachable. Make the expectation clear, show what it looks like and give feedback when it happens.
+  - example: door
+  - heading: What about a student who interrupts?
+  - Address the interruption early and give a clear route back into the discussion. Follow the code if the behaviour persists. When an improvement lasts, consider sharing that specific progress with home through the agreed channel. A parent should hear what their child did well.
+  cob:
+  - heading: What does a code make possible?
+  - Explain how common expectations protect the right to learn. Students should understand the behaviour expected, how their account will be heard and how a concern will be followed up. Show that you can use professional judgement within an agreed school approach.
+  - example: call
+  - heading: Where is the consequence?
+  - If the pattern continues, apply the appropriate consequence under the school’s code, record the action and use the agreed contact and referral arrangements. Know the local procedure before naming a particular sanction. Review the impact on the pupil and the learning of the group.
+  behaviours:
+  - heading: What determines your response?
+  - A forgotten pen, a repeated interruption and an immediate risk need different decisions. Ask what is happening, who is affected, how urgently you must act and what has already been tried. Give the panel one detail from an ordinary lesson.
+  - example: call
+  - heading: When does the response change?
+  - A repeated pattern calls for follow-through under the code, including recording and referral where appropriate. A serious safety concern calls for immediate help and the relevant emergency response. You do not have to work through minor interventions before responding to danger.
+  reasons:
+  - heading: Stay curious about the cause
+  - A student sitting with a closed copy may have missed the instruction, be afraid of another error or have finished similar work long ago. State the expectation calmly. Then check which explanation fits by listening and looking at the work.
+  - example: pattern
+  - heading: What if the student understood all along?
+  - If the challenge is too low, offer a decision that demands reasoning and watch the response. If the behaviour continues, address its impact under the code. Understanding a barrier helps you choose support while maintaining a fair expectation for the group.
+  low:
+  - heading: What would the rest of the class notice?
+  - Ideally they can continue thinking. A pause, a move closer or a discreet cue may be enough. If you need words, describe the next action briefly. Avoid making a public exchange the most interesting event in the room.
+  - example: call
+  - heading: How do you finish it?
+  - Acknowledge the return to work and continue teaching. If it becomes a pattern, act under the school code. The interview detail worth keeping is your follow-through. You promised the student a turn, gave it and protected the other student’s opportunity to finish.
+  persistent-disruption:
+  - heading: When a reminder is no longer enough
+  - Repeated reminders with no follow-through can leave the class uncertain about expectations. Distinguish an isolated lapse from a pattern. Identify the effect on learning and give the student an opportunity to explain privately. Keep any immediate safety issue separate and urgent.
+  - example: pattern
+  - heading: What would you record?
+  - Describe the behaviour, the instruction, the student’s response and the action taken. Apply a proportionate consequence under the code and use the agreed referral or home contact route. Set a point to check whether the pattern changes. Come back to that check in the answer.
+  challenging:
+  - heading: Protect learning and dignity
+  - Your answer needs two timeframes. In the moment you keep the group learning, get help if necessary and avoid a public contest. At the next suitable opportunity you listen, follow the code and make the route back into the lesson explicit.
+  - example: pattern
+  - heading: What if the agreement breaks down?
+  - Follow through on the agreed consequence and escalate through the appropriate school route. Bring a factual account of the pattern and what has already been tried. Involve home as appropriate. At the next lesson give the pupil a genuine opportunity to meet the expectation.
+  safety:
+  - heading: What needs attention immediately?
+  - Start with safety. Summon staff assistance, direct other students away from danger and follow the school’s emergency arrangements. Keep your communication brief and calm. Make sure urgent help, including emergency services and first aid where required, is arranged promptly. Avoid actions that could put others or yourself at further risk.
+  - heading: Who is looking after the rest of the class?
+  - This is a useful follow-up to rehearse. The pupil at risk and the other students all need supervision. Be clear about the help you need and the location. Coordinate with colleagues so that responsibility for each group is clear. The incident may be over before everyone feels safe again.
+  - heading: What happens afterwards?
+  - Notify the appropriate school leadership promptly and follow the required procedures for reporting, recording and support. Distinguish what you saw and heard from what someone told you afterwards. Include the action you took and who was informed. Address any child protection concern without delay through the proper route.
+  - In the interview, keep your order clear. The account of who did what comes after immediate safety, assistance and care. Follow up on the welfare of those involved, including students who witnessed the incident.
+  backfire:
+  - heading: Own the decision that mattered
+  - You have a genuine incident here. You corrected a student in public and the student left the classroom. Keep the student anonymous and leave out unnecessary background. The important part of the account is your recognition that the public correction contributed to the escalation.
+  - heading: What did the review change?
+  - Explain the sequence accurately. You sought assistance, followed the pupil and later reviewed what happened with the deputy principal. Do not fill gaps in your recollection with what you would do now. Say clearly which parts are your reflection on the event.
+  - Think of the next time a student began to disengage. What could you do quietly? A brief direction, time to respond and a private conversation can give the pupil a way back while the rest of the class keeps working. You can uphold the expectation without making the correction a public event.
+  - heading: What if a pupil leaves today?
+  - Explain that you alert colleagues immediately, follow school procedures and ensure appropriate supervision of both the class and the pupil. Your strongest closing point is the change in your own practice. You learned to consider how and where you communicate a correction, as well as what you need to say.
+  homework:
+  - heading: What happens when the homework comes back?
+  - Think of your even and odd questions. You work through selected examples in class and give a short related set for independent practice. Match the time and demand to the group. A modest assignment can tell you a great deal if you know what you intend to check.
+  - heading: Ask for the least secure question
+  - A pupil may have finished the entire page and still be unsure about one step. Ask everyone to identify the question they would least like to explain. In pairs, compare methods and find the first difference. Invite one pair to show how they resolved it. Give the class a short, fresh example to see who can now work independently.
+  - If several pupils identify the same item, that is a useful starting point for your lesson. If one student is consistently taking much longer than intended, ask privately about access, workload and the point where they get stuck. Follow up persistent non-completion through the school’s arrangements.
+  - heading: What is the evidence?
+  - Look for the student who can locate an uncertainty, use feedback and apply it next time. Completion gives you one piece of information. The student’s next attempt tells you what the work achieved.
+  lab-safety:
+  - heading: Plan the practical with this group in mind
+  - Use the school’s safety statement, risk assessment and procedures for the activity. Check the room, equipment, supervision and any adjustments students need to participate safely. Decide in advance what would make you change or postpone the activity. Be ready with an alternative way of meeting the learning intention.
+  - heading: What would students see you doing?
+  - For a pendulum investigation, think about the stability of equipment, space at each bench and where students stand. Model the agreed safe routine. Check that the students can explain what to do, when to stop and how to report a problem. Give yourself a clear view of the group.
+  - If something changes, stop unsafe work immediately and use the school’s procedures. A useful interview question is, “What would you do if you could no longer supervise this safely?” You could move to interpreting a prepared set of data while the practical issue is addressed.
+  - heading: Close the lesson properly
+  - Allow time for the agreed clear-up, checks and reporting. Follow the appropriate response to any incident, including care, assistance, notification and recording. A strong answer shows your judgement before the first measurement and after the last.
+  contribution-school:
+  - heading: What could another teacher use next week?
+  - Choose something you already do well. You develop resources, think carefully about the language in a task and work across Maths and Science. Bring one activity colleagues could adapt. Ask them what their students find difficult before deciding how to present it.
+  - example: rain
+  - heading: How would you share the work?
+  - Offer the task, an accessible version and one question for checking independent understanding. Invite colleagues to bring back anonymous examples of the claims students made. Together decide which part of the task is worth improving. That gives the panel a concrete picture of working with you.
+  education-care-facilities:
+  - heading: Connect the equipment to the student
+  - Your visualiser is an easy detail to remember. The educational case for it is what happens to a student who has been losing their place between the board and the page. Describe where the camera points and what the class does while you write.
+  - example: write
+  - heading: Where is the wider contribution?
+  - You could make a clean copy of the task available to colleagues, demonstrate the pause before the first independent step and ask for feedback. The equipment has a purpose, the student retains a demanding decision and a colleague has something usable. That covers the three parts of the question naturally.
+  collegiality:
+  - heading: Invite a colleague into a small question
+  - It can be difficult to give useful feedback on “How did my lesson go?” Ask for an observation that makes your own assumption testable. “I think I give them time to think. Could you help me check?” Agree what to record and how to discuss it.
+  - example: wait
+  - heading: Make the exchange reciprocal
+  - Thank the colleague for one observation that surprised you. Decide what to try and invite them back to see the effect. Offer to observe a question of their choosing. The value for both of you lies in a shared enquiry into learning.
+  inspection-sse:
+  - heading: What are we trying to improve?
+  - Start with an agreed school priority. If independence is the focus, turn it into a question that makes sense in Maths. How many students can select and justify a method without a prompt? Decide how to establish the starting position before setting a target.
+  - example: method
+  - heading: What would you bring back to the team?
+  - Report the comparison, the students’ views and where the evidence is mixed. A rise in correct calculations may leave the original question unanswered. Agree what to continue, who will follow up and when you will review the next sample.
+  inspection-looking-at-our-school:
+  - heading: Put the framework beside a real task
+  - Use the learning and teaching dimension to look at one decision from four perspectives. What students learn, what they experience, what you do as a teacher and what you work on together with colleagues can all be seen in a small set of work.
+  - example: method
+  - heading: Can you name the four connections?
+  - The independent explanation is a learner outcome. Debating methods is a learner experience. Changing when you prompt is individual practice. Comparing responses and agreeing a common criterion is collaborative practice. That sequence gives you a practical way to remember the four domains.
+  inspection-whole-school:
+  - heading: Start with the scope
+  - A subject inspection asks about provision and practice in a subject. A whole-school evaluation can also ask how leadership, planning, supports and shared approaches work across the school. Use a single example to show how the question changes with the scope.
+  - example: pair
+  - heading: What would each enquiry ask?
+  - In Maths, examine how well students read and interpret graphs. At school level, consider how teachers agree language supports, whether students can use them across subjects and how their impact is reviewed. Your contribution is specific classroom evidence and a willingness to act on what the wider review finds.
+  inspection-classroom:
+  - heading: Imagine the inspector speaking to a student
+  - “What are you trying to work out? How will you know if your answer makes sense?” A good reply might describe the decision in the problem and a way of checking it. Choose a lesson in which students can demonstrate both.
+  - example: four
+  - heading: What should be visible in your teaching?
+  - Listen for the reason behind the wrong choice. Model the distinction that is needed and then check everyone again. A visitor can see the learning intention in action when the class moves from recognising a phrase to using it in an unfamiliar condition.
+  inspection-evidence:
+  - heading: Which two samples would you choose?
+  - Start with a claim you want to test. “Students are better at using feedback independently.” An initial piece of work, the feedback and a later attempt can show whether that claim is justified. Choose samples that make the original difficulty visible.
+  - example: retest
+  - heading: What would you be careful about?
+  - Show the level of support on each occasion. A rehearsed question, an easier question and an independent application offer different evidence. Include an example where a difficulty remained and explain what you taught next. Keep student information protected throughout.
+  inspection-subject-preparation:
+  - heading: What belongs in the preparation meeting?
+  - With the coordinator and department, check the plan against the relevant outcomes, assessment and earlier recommendations. Choose one line in the plan and ask what a student’s work would look like if that part were going well.
+  - example: method
+  - heading: What can you personally provide?
+  - Bring the task, a brief account of the teaching decision and suitable anonymous work. Be ready to explain what the evidence changed in your next lesson. Make the same connection in the shared plan so a colleague teaching the group can use it.
+  inspection-recommendations:
+  - heading: What would be different in a month?
+  - Suppose the recommendation concerns opportunities for students to explain their reasoning. Clarify what was observed and agree one change with colleagues. Name who will trial it, where you will collect evidence and when the team will look at it.
+  - example: wait
+  - heading: What would count as follow-through?
+  - Bring examples of the explanations students produced as well as the observation record. More time to answer is a change in practice. A wider range of students justifying a method is evidence about learning. Feed the outcome back into the plan and agree the next review.
+  science-aggregate-inspection-language:
+  - heading: What are students deciding?
+  - A visitor can see groups, graphs and apparatus within seconds. What takes longer to establish is whether students understand why they chose a method, what their evidence shows and what it leaves uncertain. Give the panel a question an inspector might put to any member of a group.
+  - example: rain
+  - heading: Check the individual student
+  - Offer another small data set and ask each student to write a claim, one figure that supports it and one limitation. Someone who narrows an overconfident claim has shown scientific judgement. That is a more informative account of learning than saying the class enjoyed the investigation.
+  ai-plan:
+  - heading: Keep the trial small enough to learn from
+  - Choose a joint Maths and Science question. Can students use measurements to challenge a convincing claim? Agree what a good individual explanation looks like. Prepare and check a sample claim in advance using invented material. Agree permitted assistance and the school’s arrangements before the trial.
+  - heading: Try the pendulum claim
+  - A draft says that doubling the length doubles the period. Have everyone predict, then compare repeated timings for two lengths, one twice the other. Ask students to explain what ten complete swings measure. If the total times are ten and fourteen seconds, the periods are one second and one point four seconds. The period increased, but it did not double.
+  - The Maths colleague can listen for the comparison of ratios. The Science colleague can ask about the fair test, repeats and the strength of the evidence. Give everyone a different claim and unfamiliar data to evaluate independently.
+  - heading: What would you share?
+  - Compare the reasoning with a similar task completed before the trial. Ask students which part made them check the claim. Share the checked task, the evidence and any limitations. If the same learning is easier to achieve with a simpler resource, include that judgement in your report.
+  studentvoice:
+  - heading: Ask something you are willing to change
+  - Your expansion frame is a useful focus. A student might love having space for each product while somebody else finds the layout restrictive. Ask privately or anonymously, “Which part would you keep? Where did you stop needing help? What would you change?”
+  - heading: Take different answers seriously
+  - Imagine a student says the space for the two cross-products is the most useful part. Another says that copying the entire frame takes too long. You could make a full frame available, show how to sketch just the useful part in the margin and let students choose how to organise the next example.
+  - Tell the class why the choice is there. “Some of you wanted the reminder about the middle term. Others wanted more room to work. Try the layout that helps you explain all four products.” Invite them to review the change after using it.
+  - heading: What did the feedback add?
+  - A correct expansion can show that a student understands the distributive law. It cannot tell you whether the layout helped or frustrated them. You need their perspective for that. Compare what they tell you with what you see when they organise a fresh solution independently.
+  tell-us-about-yourself:
+  - heading: Which part of your story belongs in the opening?
+  - Begin where you are now. An experienced Maths and Science teacher who has taught across levels and worked in learning support. Your route through telecommunications engineering and back to the classroom in 2017 is distinctive. One sentence about it is enough to open the door to a follow-up.
+  - heading: Let the panel see you teach
+  - If you say that you value independence, put a picture beside it. Think of sitting beside a student who waits for you to start every example. You ask, “Show me where you’d begin.” You give them time. On the next example you watch to see which decision they make without you.
+  - That moment links your mathematical experience with your learning support work. You can see the structure of the problem, explain it in more than one way and judge when to step back. If the panel wants an example of a resource, you have your visualiser, your expansion frame and your personalised reassessments to draw on.
+  - heading: Finish in the school
+  - For St Caimin’s, you can say honestly that you have taught there on short cover and would welcome the opportunity to return. For another school, use the reason that genuinely brings you there. Leave room for the panel to choose which part of your story to explore.
+  recent-science-maths:
+  - heading: Answer the timetable question first
+  - Use the distinction already in your experience. You taught both subjects together from 2021 to 2024. The greater part of your recent timetable has been Maths and learning support, with Science and Physics cover at Glenstal. Give one example that shows the connection.
+  - example: rain
+  - heading: Where do the subjects meet?
+  - In Maths, listen for choices of scale, units and representation. In Science, ask whether the observations justify the claim. In both, the student has to put the conclusion into a sentence somebody else can check. That gives the panel a coherent account of your approach across both subjects.
+  recent-science:
+  - heading: Be precise about recent experience
+  - Give the panel the balance of teaching and cover accurately. You can then show how you think as a Science teacher. A practical example works best when the student has to make a prediction, decide what evidence would matter and return to that prediction.
+  - heading: What would you ask at the bench?
+  - For a pendulum, ask whether a longer pendulum completes more or fewer swings in a given time. Let everyone decide before talking. Ask how to recognise one complete swing, what should remain constant and why timing several swings is useful. Make the agreed safe setup and routine clear before beginning.
+  - Suppose one pair reports a result that seems to contradict the others. Ask them to demonstrate how they counted and compare their definition of a complete swing with their neighbours’. A discrepancy can give the class a reason to improve the method.
+  - heading: How would you finish?
+  - Ask each student to name one measurement that influenced their conclusion and one limitation. Describe the example as a lesson you would teach unless you are recalling a particular lesson you taught. For a follow-up on data interpretation, your rainfall work gives you a second example.
+  recent-maths:
+  - heading: Choose the improvement you can describe most clearly
+  - You have taught across year groups and levels. After one sentence on that range, take the panel to a specific decision you made recently. The Second Year exam gives you a story with a reason, an action and a clear way to check the outcome.
+  - example: retest
+  - heading: What did it tell you?
+  - If you have the comparison in front of you, use one anonymised example of a change in reasoning. Otherwise explain what the second attempt enabled you to check. You can speak confidently about designing the opportunity without making an unsupported claim about gains.
+  referees:
+  - heading: Find the thread across the references
+  - Read the comments on this card once. Close them and try to remember what recurs. Your professional relationships, preparation and contribution to school life give you three ways to answer without trying to recite three letters in order.
+  - heading: Give one observation a classroom setting
+  - A deputy principal commented on how quickly you established rapport. What might that look like to someone visiting your room? Greeting a student by name, remembering a contribution they made and correcting a difficulty discreetly are choices a visitor could see. Keep your illustration separate from the exact observation made by the referee.
+  - Preparation is another theme. Your students can work on the same paper they see under the visualiser. You have prepared a worked example, an opportunity for guided practice and a fresh question. Give one of those details if the panel asks what preparation means in practice.
+  - heading: Where should you finish?
+  - Choose one wider contribution that genuinely fits the post. Your work with colleagues, coaching or documenting school events may be relevant. Attribute any quotation accurately. In spoken rehearsal, pick a single comment and explain why it matters to the students or the staff you work with.
+  professional-conduct:
+  - heading: Where does professional judgement show?
+  - A routine decision can involve several responsibilities. You want students to learn from a mistake, preserve the individual student’s dignity and maintain trust. Explain how your duty of care and the school’s procedures guide the choice you make.
+  - example: privacy
+  - heading: What if you are unsure?
+  - Seek advice from the colleague with the appropriate responsibility. Use the agreed secure route and follow through. Confidentiality allows necessary reporting to those responsible for acting. If the matter is a child protection concern, use the safeguarding procedures without delay.
+  gdpr:
+  - heading: Begin with the person behind the data
+  - You use assessment information to decide what to teach. Students and families should be able to trust how you handle it. Think through why you need the information, who needs access, how long it should be kept and how you will protect it.
+  - example: privacy
+  - heading: What if a mistake happens?
+  - If you suspect information went to the wrong person, act promptly to limit further exposure and report it immediately through school procedures. Record what happened accurately. The school’s responsible data controller assesses the risk and notification requirements. Assist with the response and review what would prevent a repeat.
+  secure:
+  - heading: Walk through the school day
+  - Before class, collect printed material promptly and store scripts securely. During class, use a locked device when you step away. Keep confidential records separate from materials you intend to display. Use the school’s approved systems and access arrangements.
+  - example: privacy
+  - heading: What happens to the working copies?
+  - Follow the school’s retention and secure disposal arrangements for both paper and electronic records. If a copy is lost or access has been given in error, report the concern immediately under school procedures. Bring the answer back to the ordinary habits that prevent avoidable exposure.
+  conflict:
+  - heading: Where is the disagreement?
+  - Suppose you and a colleague award different marks for a solution. Speak privately. Ask the colleague to show how they interpreted the criterion. A student may have used a method neither of you expected. Start with the mathematics on the page.
+  - heading: Try a specific example
+  - A student compares two ratios by scaling both to the same denominator. The worked answer uses division. Is the task assessing a valid comparison, or does it explicitly require a particular method? Read the question and marking guidance together. Identify the first place your judgements diverge.
+  - Acknowledge what you can agree. If the interpretation is still uncertain, seek a further judgement through the appropriate department or assessment route. Check the implications for comparable work and agree how to apply the decision consistently. Keep individual student information confidential.
+  - heading: What protects the working relationship?
+  - You have listened, given a reason for your view and kept the focus on a fair outcome for the student. If your interpretation changes, say why. A useful result might be adding an alternative valid method to the department’s examples for the next common assessment.
+  development:
+  - heading: Start at the point where training changed your behaviour
+  - You have specific professional learning to name. The NCSE course in Navan and follow-up sessions with Middletown and the NCSE gave you a communication checklist. The strongest interview detail is the question it made you ask about yourself. How quickly do I ask a second question?
+  - example: wait
+  - heading: Bring the training back to one pupil
+  - Describe sitting beside a pupil, asking where they would start and allowing them time to respond. Keep their usual means of communication available. A similar problem gives you a way to see what they can initiate independently. Talk to the pupil and team about what helped. That closes the gap between attending training and improving practice.
+  effectiveness:
+  - heading: What could the student do without you?
+  - Your strongest measure is a decision a student can justify on a fresh problem. Imagine a class that can solve a quadratic by factorising. You want to know whether they can also interpret the answers. Put the algebra back into a situation.
+  - heading: Two roots and one possible length
+  - A rectangle has area twenty-four square metres. Its length is two metres greater than its width. Multiply the width by the length. The product must be twenty-four. The equation gives four and negative six as possible algebraic roots. Ask, “Which answer would you put on a drawing? Why did we get another one?”
+  - Four metres gives a length of six and the required area. A negative width makes no sense here. A student who explains that has connected a valid algebraic result to the original question. If someone says, “You always throw away negatives,” ask about a temperature or a loss.
+  - heading: How would that change your teaching?
+  - If interpretation is weak, build comparisons of contexts into the next lesson. Ask for individual explanations and notice whose thinking you have yet to hear. Check again with an unfamiliar problem. Judge your teaching by what changed for those students after you adapted it.
+  reflection:
+  - heading: Which of your decisions would you examine?
+  - Start with the intended learning and one piece of evidence that made you curious. Perhaps the class appeared fluent while the same few volunteers did most of the explaining. You can ask a much sharper question about your own practice. When did you first give a hint?
+  - example: wait
+  - heading: How do you close the loop?
+  - Ask for a first attempt from everyone on a new question. Compare the range of methods and the quality of the explanations with what you saw before. Seek the students’ view of the thinking time. Keep the change if it helps and review the next difficulty that appears in their work.
