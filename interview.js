@@ -27,12 +27,16 @@ const schoolSet = [
   "tell-us-about-yourself","teaching-evolution","why-st-caimins","living-school-ethos","teaching-philosophy","school-community","recent-science-maths","scientific-literacy","physics-investigation","active-learning","lab-safety",
   "differentiation","aen","sen-policy","continuum","support-for-all","school-support-for-some","school-support-plus","complex-needs","adhd-support","adhd","working-in-a-special-class","formative","formative-star",
   "assessment-recognise-maths-potential","sse-numeracy","sse-reading","digital-tools","digital-tools-star","digital-responsibilities",
-  "relate","relate-star","entry-routine","challenging","code-values","code-expectations","code-homework","code-recognition","code-disruption",
+  "relate","relate-star","names-star","entry-routine","challenging","code-values","code-expectations","code-homework","code-recognition","code-disruption",
   "safeguarding","disclosure","bi-cinealta","sip-evolution","ai-plan","digital-ai-classroom","digital-ai-current","contribution-school","whole-school-guidance","effectiveness"
 ];
 const relatedQuestions = {
   "etbi-ethos":["living-school-ethos","teaching-philosophy","relate"],
-  "relate":["relate-star","relate-study","low","challenging","backfire"],
+  "names":["names-star","names-study","cob","relate"],
+  "names-star":["names-study","reflection","effectiveness"],
+  "names-study":["names-star","digital-tools","professional-conduct"],
+  "reflection":["names-star","effectiveness","studentvoice"],
+  "relate":["names","relate-star","relate-study","low","challenging","backfire"],
   "relate-star":["relate-study","low","code-disruption"],
   "low":["relate","challenging","code-disruption"],
   "challenging":["relate-study","code-disruption","referral"],
@@ -102,7 +106,7 @@ const relatedQuestions = {
   "formative":["formative-star","reassessment","school-systems","self-assessment"],
   "formative-star":["formative","questioning","effectiveness"],
   "school-community":["living-school-ethos","ai-plan","school-systems"],
-  "digital-tools":["visualiser-teaching","school-systems","relate-study"],
+  "digital-tools":["digital-tools-star","digital-tools-study","handwriting","visualiser-teaching","school-systems","relate-study"],
   "digital-tools-star":["formative-star","visualiser-assessment"],
   "assessment-cat4-iq":["assessment-iq-star","assessment-iq-study","cat4","assessment-ppad-e","exceptionally-able"],
   "assessment-iq-star":["assessment-cat4-iq","assessment-iq-study","visualiser-inclusion"],

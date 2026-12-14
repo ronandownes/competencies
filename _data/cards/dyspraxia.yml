@@ -9,7 +9,35 @@
     "Dyspraxia, or developmental coordination disorder, affects about 5 to 6% of school-aged children. It’s more common in boys and can occur alongside ADHD.",
     "It can make it difficult to learn and carry out coordinated movements. A student can tell me exactly where a point belongs on a graph and still find it difficult to plot.",
     "I ask the student privately, “Can you show me where it gets difficult?” I check their Student Support Plan and draw on Dyspraxia/DCD Ireland’s guidance and my training on positive mental health.",
-    "If copying is tiring, we use identical worksheets under the visualiser. If organising the page is difficult, I offer a grid. If handling equipment is awkward, I model the movement or offer a larger instrument.",
+    {
+      "supports": [
+        {
+          "barrier": "copying is tiring",
+          "support": "matching worksheets",
+          "example": "My copy goes under the visualiser. They work directly on theirs."
+        },
+        {
+          "barrier": "columns drift",
+          "support": "grid paper",
+          "example": "We line up tens and units."
+        },
+        {
+          "barrier": "setting up a graph is slow",
+          "support": "prepared axes",
+          "example": "The student still chooses the scale."
+        },
+        {
+          "barrier": "drawing hides the reasoning",
+          "support": "geometry software",
+          "example": "They construct the triangle and explain it."
+        },
+        {
+          "barrier": "handling equipment is awkward",
+          "support": "adapted equipment",
+          "example": "We try a larger instrument together."
+        }
+      ]
+    },
     "We try the options together. I keep the mathematical challenge the same and review a fresh piece of work with the student and the special education teacher. What can they now do independently, and how much effort does it take?"
   ],
   "headings": [

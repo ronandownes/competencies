@@ -1,25 +1,33 @@
 {
-  "cue": "Student Names",
-  "cardTitle": "Student Names",
+  "cue": "Relationships General",
+  "cardTitle": "Relationships General",
   "question": "How do you build relationships from the first lesson?",
   "domain": "Relationships and Behaviour",
   "created_at": "2026-12-14",
   "answer": [
-    "I deliberately create opportunities to address students meaningfully by name. I check the pronunciation and use their names when I greet them or refer back to a useful idea they offered.",
-    "I personalise resources where appropriate. I want each student to know that I’ve noticed their contribution."
+    "I set high expectations from the first lesson. One of mine is that everyone can risk a wrong answer. My part is to take the answer seriously. “Show me how you got there.”",
+    "I learn their names, check the pronunciation and use them meaningfully. I might come back to a useful idea a student offered yesterday. I want them to know I was listening.",
+    "As rapport builds, I ask, “What helped you put your hand up when you weren’t sure?” Students might say, “Nobody laughed” or “I got time to finish.” Those are the beginnings of co-constructed standards. We all own them."
   ],
   "headings": [
     {
-      "heading": "Learn the name",
-      "recall": "I deliberately create opportunities to address students meaningfully by name. I check the…"
+      "heading": "Expectations",
+      "recall": "What can we expect of one another?"
     },
     {
-      "heading": "Use it meaningfully",
-      "recall": "I personalise resources where appropriate. I want each student to know that I’ve noticed…"
+      "heading": "Names",
+      "recall": "Come back to an idea the student offered."
     },
     {
-      "heading": "Notice progress",
-      "recall": "Notice progress"
+      "heading": "Ownership",
+      "recall": "Name the habit that helped and practise it."
     }
+  ],
+  "kind": "General approach",
+  "searchAliases": [
+    "Student Names",
+    "rapport",
+    "shared standards",
+    "relationships and student names"
   ]
 }

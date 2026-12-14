@@ -8,8 +8,36 @@
   "answer": [
     "In PISA 2022, about 11% of 15-year-olds in Ireland scored below the reading baseline, with a higher proportion of boys than girls. That’s a measure of reading attainment. Low literacy describes a current need. Dyslexia involves persistent difficulty with word reading or spelling, or both.",
     "I ask the student to tell me in their own words what the question is asking. Then I read it aloud. If they can now explain the problem, that tells me where to start.",
-    "If the difficulty is the vocabulary, I teach it explicitly. We put “at least 12” beside “12 or more” on our word wall. I ask, “Would 11 do? Would 12? How do you know?”",
-    "I agree reading supports with the student and the special education teacher. That might mean shorter sentences, larger print or the option to listen. I keep the mathematical challenge the same.",
+    {
+      "supports": [
+        {
+          "barrier": "the reading is tiring",
+          "support": "text-to-speech",
+          "example": "They listen once and say what has to be found."
+        },
+        {
+          "barrier": "a word is unfamiliar",
+          "support": "a word wall",
+          "example": "Pair “at least” with “or more”. Would 11 do? Would 12?"
+        },
+        {
+          "barrier": "long sentences are confusing",
+          "support": "short instructions",
+          "example": "One direction per line, keeping every condition."
+        },
+        {
+          "barrier": "they struggle to describe a graph",
+          "support": "a sentence starter",
+          "example": "“As the time increases, the distance …”"
+        },
+        {
+          "barrier": "they can say more than they write",
+          "support": "speech-to-text",
+          "example": "They dictate an explanation and check it."
+        }
+      ]
+    },
+    "I agree the reading supports with the student and the special education teacher. I keep the mathematical challenge the same.",
     "Then I change the context. “You need at least 15 points. You have 11. What’s the minimum number of extra points you need?” I listen for the student’s explanation."
   ],
   "headings": [

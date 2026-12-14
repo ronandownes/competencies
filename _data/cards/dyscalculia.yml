@@ -8,8 +8,36 @@
     "Dyslexia Ireland estimates that dyscalculia affects 6 to 8% of people. It can occur alongside dyslexia. I’d look for the same signs in boys and girls.",
     "Low numeracy describes what a student finds difficult at present. Dyscalculia is a specific, persistent difficulty with number. A student might recite the numbers in order and still find it very hard to judge how much a number represents.",
     "I might ask, “Where would you put eight on a line from zero to ten? How did you decide?” I’d listen to the reasoning, give them time and see what changes when they can handle the quantities.",
-    "I’d build eight as five and three on a ten-frame. There are two empty spaces. Can the student show me why eight is two short of ten and then use that idea to place nine?",
-    "I’d compare work over time with the student and the special education teacher. One answer helps me plan the next lesson. Identifying dyscalculia takes a fuller assessment."
+    {
+      "supports": [
+        {
+          "barrier": "quantity is hard to judge",
+          "support": "a ten-frame",
+          "example": "Build eight. Notice the two gaps."
+        },
+        {
+          "barrier": "a numeral lacks meaning",
+          "support": "matching",
+          "example": "Pair 8 with eight counters and the word eight."
+        },
+        {
+          "barrier": "they struggle to order numbers",
+          "support": "a number line",
+          "example": "Mark five. Which side does eight go on?"
+        },
+        {
+          "barrier": "they recount every object",
+          "support": "a part–whole model",
+          "example": "There are eight counters. Five are showing. How many are hidden?"
+        },
+        {
+          "barrier": "tens and units get confused",
+          "support": "a place-value mat",
+          "example": "Build 14 and 41 with bundles of ten and loose ones."
+        }
+      ]
+    },
+    "Can they now place nine and explain how close it is to ten? I’d compare work over time with the student and the special education teacher. Identifying dyscalculia takes a fuller assessment."
   ],
   "cardTitle": "Dyscalculia General",
   "searchAliases": [

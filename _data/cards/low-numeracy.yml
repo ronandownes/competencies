@@ -7,7 +7,35 @@
   "answer": [
     "In PISA 2022, about 19% of 15-year-olds in Ireland scored below the baseline in Maths. The proportions were similar for boys and girls. That tells me about attainment. It doesn’t tell me who has dyscalculia.",
     "I’d ask the student to show me where it gets difficult. Can they estimate the quantity, read the scale, choose the operation and explain what the answer means?",
-    "In Science, I might show a measuring cylinder with four equal spaces between 20 and 40 millilitres. “How much is one space worth?” We’d mark the halfway point first and work out why each interval is five millilitres.",
+    {
+      "supports": [
+        {
+          "barrier": "they count marks instead of spaces",
+          "support": "interval counting",
+          "example": "Four gaps from 20 to 40 ml. What is each gap worth?"
+        },
+        {
+          "barrier": "the operation is unclear",
+          "support": "a bar model",
+          "example": "Draw the whole and the known parts."
+        },
+        {
+          "barrier": "they accept an unlikely answer",
+          "support": "estimation",
+          "example": "Predict a range before using the calculator."
+        },
+        {
+          "barrier": "they misread a decimal",
+          "support": "coins",
+          "example": "Compare €0.50 and €0.05."
+        },
+        {
+          "barrier": "they omit the unit",
+          "support": "a unit check",
+          "example": "Name what was measured before writing the answer."
+        }
+      ]
+    },
     "I’d ask them to read a different scale and explain how they checked it. If the difficulty persists, I’d agree a target and review date with the student, family and special education teacher."
   ],
   "cardTitle": "Low Numeracy General",

@@ -8,7 +8,35 @@
     "ADHD affects about one in twenty children in Ireland. It can go unrecognised in girls, so I pay attention to the student who struggles quietly as well as the one who calls out.",
     "I look at how the student regulates attention, activity and impulses. A student might sit quietly, follow my explanation and still find it difficult to get started. I want to know where that particular student loses the thread.",
     "I ask privately, “What helps you concentrate? When does it get difficult?” I check the Student Support Plan and agree an approach with the student and the special education team.",
-    "In Science, I might leave the first step on the board. “Mark where the walker stopped.” I check in discreetly, give immediate feedback and then ask the student to explain how they know. For some students, a change of seat or a purposeful movement break helps.",
+    {
+      "supports": [
+        {
+          "barrier": "they miss the first instruction",
+          "support": "a visual cue",
+          "example": "I leave “Mark where the walker stopped” on the board."
+        },
+        {
+          "barrier": "they lose their place",
+          "support": "a checklist",
+          "example": "They tick off each stage of the investigation."
+        },
+        {
+          "barrier": "movement helps concentration",
+          "support": "a movement break",
+          "example": "We agree how to return to the task."
+        },
+        {
+          "barrier": "they interrupt to keep an idea",
+          "support": "a jot pad",
+          "example": "They sketch it while a partner finishes."
+        },
+        {
+          "barrier": "their attention drifts",
+          "support": "a discreet check-in",
+          "example": "I return after the first two points on the graph."
+        }
+      ]
+    },
     "I look at whether the student can start, return to the task and explain their thinking with fewer prompts. I ask them what helped and use that to decide what to keep."
   ],
   "headings": [

@@ -6,8 +6,35 @@
   "headingPrompts": true,
   "answer": [
     "If handwriting is getting in the way, I give the student a digital worksheet. They can type their working and fill in their answers directly beside each question.",
-    "I also look at what happens before they start. If getting the calculator out of the pencil case is a difficulty, they can use my online calculator emulator on the same device.",
-    "I ask the student to talk me through their method. If they say “minus seven” and I see a seven, I ask them to read it back and show me where the sign belongs.",
+    {
+      "supports": [
+        {
+          "barrier": "copying slows them down",
+          "support": "a digital worksheet",
+          "example": "They type beside the question."
+        },
+        {
+          "barrier": "recording interrupts reasoning",
+          "support": "speech-to-text",
+          "example": "They dictate the explanation and check the symbols."
+        },
+        {
+          "barrier": "fractions lose their layout",
+          "support": "an equation editor",
+          "example": "They put the numerator and denominator in separate fields."
+        },
+        {
+          "barrier": "handling the calculator is difficult",
+          "support": "an online calculator emulator",
+          "example": "They work on the same device."
+        },
+        {
+          "barrier": "minus signs disappear",
+          "support": "a read-back",
+          "example": "They compare each spoken step with the recorded line."
+        }
+      ]
+    },
     "On the next question, I check whether they can record and check their work independently. I ask which format they find easier and agree the support with them and the special education teacher."
   ],
   "headings": [

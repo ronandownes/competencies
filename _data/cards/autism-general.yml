@@ -7,9 +7,36 @@
   "answer": [
     "The World Health Organization estimates that about one in 127 people worldwide were autistic in 2021. Some girls mask difficulties by copying their peers. I want to know how much effort it takes that student to get through my lesson.",
     "Autism can affect communication, social interaction, sensory experience and how someone manages change. I ask, “What works well for you? What gets in the way?” I give the student time to answer in their own way.",
-    "In a Science practical, Support for All might mean showing the sequence and demonstrating the first step before anyone moves.",
-    "With School Support for Some, I might rehearse the change to paired work with a small group and agree roles in advance.",
-    "With School Support Plus for a Few, I’d work with the student, family and team on an individual priority in the Student Support Plan. That might be a reliable way to ask for a pause and decide when to rejoin.",
+    {
+      "supports": [
+        {
+          "barrier": "questions come too quickly",
+          "support": "wait time",
+          "example": "I ask one clear question and pause."
+        },
+        {
+          "barrier": "a change is unexpected",
+          "support": "a visual sequence",
+          "example": "I show what is changing and what stays the same."
+        },
+        {
+          "barrier": "moving chairs is overwhelming",
+          "support": "noise reduction",
+          "example": "I set up pairs before the lesson."
+        },
+        {
+          "barrier": "group roles are unclear",
+          "support": "role cards",
+          "example": "We agree who measures and who records."
+        },
+        {
+          "barrier": "speech is difficult under pressure",
+          "support": "communication choices",
+          "example": "I accept pointing, drawing or the student’s usual communication system."
+        }
+      ]
+    },
+    "In Science, Support for All could be a demonstration before we move. School Support for Some could include rehearsing the transition in a small group. For School Support Plus for a Few, we might agree an individual way to ask for a pause and rejoin, recorded in the Student Support Plan.",
     "I’d ask how the lesson felt and check what the student could contribute. The student’s needs and response to teaching guide the level of support."
   ],
   "cardTitle": "Autism General",

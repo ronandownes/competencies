@@ -7,9 +7,36 @@
   "answer": [
     "In Ireland’s 2022 Census, 2% of people reported an intellectual disability to some extent. In school guidance I also come across the term general learning disability, or GLD. This can affect learning across several areas and the use of skills in everyday life.",
     "I’d ask the student and family what would make a useful difference, check the Student Support Plan and see what the student already does independently. Take a Science lesson on measuring water.",
-    "For a student with a mild general learning disability, I might model how to read the scale, then ask them to measure 150 millilitres using a different jug.",
-    "For a student with a moderate general learning disability, I might start with a marked fill line, model when to stop and let them practise with a partner.",
-    "For a student with severe or profound needs, I might work on a reliable way to signal “more” or “stop” while a partner pours. I’d act on that signal straight away.",
+    "With a mild general learning disability, I might model the scale and ask for 150 ml in a different jug. With a moderate general learning disability, we might practise stopping at a mark. With severe or profound needs, the student might direct a partner pouring the water.",
+    {
+      "supports": [
+        {
+          "barrier": "the aim feels abstract",
+          "support": "real objects",
+          "example": "Measure water for an everyday task."
+        },
+        {
+          "barrier": "several steps are too much",
+          "support": "task analysis",
+          "example": "Separate choosing, filling and checking."
+        },
+        {
+          "barrier": "the stopping point is unclear",
+          "support": "a visual marker",
+          "example": "Mark the agreed fill level on the jug."
+        },
+        {
+          "barrier": "speech is a barrier",
+          "support": "a communication aid",
+          "example": "I act immediately on the student’s signal for “stop”."
+        },
+        {
+          "barrier": "the skill stays in one setting",
+          "support": "transfer practice",
+          "example": "Try a different container with the usual supports."
+        }
+      ]
+    },
     "Those are possible starting points. I’d choose the next step from what the student shows me and review it with them and the team."
   ],
   "cardTitle": "General Learning Disability",

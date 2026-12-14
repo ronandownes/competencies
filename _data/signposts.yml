@@ -44,7 +44,7 @@ dimensions: ["Personal Growth", "Being a Learner", "Civic and Community Engageme
 lca: ["a decision the students care about", "Travel and Recreation", "per person", "a short itinerary", "justify a choice"]
 
 # Support
-aen: ["what helps", "Universal Design for Learning", "essential for one student", "the whole class", "a diagram", "Student Support File", "agree practical strategies", "Support for All", "School Support for Some", "School Support Plus for a Few", "do independently"]
+aen: ["what helps", "Universal Design for Learning", "digitally", "print", "essential for one student", "text-to-speech", "speech-to-text", "tracking lines", "worked example", "word wall", "Support for All", "School Support for Some", "School Support Plus for a Few", "do independently"]
 sen-policy: ["academic, social and emotional development", "self-esteem", "agreed targets", "appropriate challenge", "review progress"]
 continuum: ["all, some, a few", "Support for All", "School Support for Some", "School Support Plus for a Few", "review progress"]
 support-for-all: ["Support for All", "anticipate barriers", "appropriate challenge", "model", "check understanding"]
@@ -53,25 +53,25 @@ school-support-plus: ["School Support Plus for a Few", "intensive, individualise
 student-support-file: ["supports tried", "current Student Support Plan", "a specific target", "how much prompting", "decide together"]
 complex-needs: ["how they communicate", "one learning priority", "Student Support Plan", "choosing the right coins", "independently"]
 collaboration: ["responsible for teaching", "special education teacher", "care needs", "fewer prompts"]
-adhd-support: ["one in twenty", "unrecognised in girls", "regulates attention", "sit quietly", "What helps you concentrate", "Student Support Plan", "first step", "check in discreetly", "purposeful movement", "fewer prompts"]
+adhd-support: ["one in twenty", "unrecognised in girls", "regulates attention", "What helps you concentrate", "Student Support Plan", "visual cue", "checklist", "movement break", "jot pad", "discreet check-in", "fewer prompts"]
 adhd: ["get started", "same Maths", "spoke with him", "standing desk", "visual starting point", "corkboard", "red tick", "ready for the next question", "fresh question"]
 dyslexia: ["one in ten", "Girls", "Low literacy", "fluent reading and spelling", "strengths first", "Student Support Plan", "where it gets difficult", "my own teaching materials", "text-to-speech", "speech-to-text", "matching worksheets", "labelled diagrams", "checklists", "agree what helps", "fresh problem"]
 dyslexia-star: ["reading load", "same Maths", "spoke with him", "visual starting point", "independently", "corkboard", "ready for the next question"]
-dyspraxia: ["5 to 6%", "more common in boys", "coordinated movements", "plot", "where it gets difficult", "Student Support Plan", "identical worksheets", "grid", "larger instrument", "mathematical challenge", "independently"]
+dyspraxia: ["5 to 6%", "more common in boys", "coordinated movements", "plot", "Student Support Plan", "matching worksheets", "grid paper", "prepared axes", "geometry software", "adapted equipment", "mathematical challenge", "independently"]
 dyspraxia-star: ["School Support Plus for a Few", "keep the Maths at the same level", "two-dimensional frame", "reviewed their prompts together", "above the class average", "trust in me grew"]
-dyscalculia: ["6 to 8%", "dyslexia", "Low numeracy", "specific, persistent difficulty", "how much", "Where would you put eight", "five and three", "over time"]
+dyscalculia: ["6 to 8%", "dyslexia", "Low numeracy", "specific, persistent difficulty", "Where would you put eight", "ten-frame", "matching", "number line", "part–whole model", "place-value mat", "over time"]
 dyscalculia-star: ["eight counters", "estimate a position", "two empty spaces", "two beyond five"]
 dyscalculia-study: ["quantity", "position", "written number"]
-low-numeracy: ["19%", "attainment", "dyscalculia", "show me where it gets difficult", "one space", "different scale"]
+low-numeracy: ["19%", "attainment", "dyscalculia", "show me where it gets difficult", "interval counting", "bar model", "estimation", "coins", "unit check", "different scale"]
 low-numeracy-star: ["four equal intervals", "each step is one", "four spaces", "35 millilitres", "18 degrees"]
 low-numeracy-study: ["scale", "language", "calculation"]
-literacy: ["11%", "Low literacy", "Dyslexia", "in their own words", "read it aloud", "vocabulary", "word wall", "reading supports", "change the context"]
+literacy: ["11%", "Low literacy", "Dyslexia", "in their own words", "read it aloud", "text-to-speech", "word wall", "short instructions", "sentence starter", "speech-to-text", "reading supports", "change the context"]
 literacy-star: ["exactly 12", "when twelve counts", "at least 12", "more than 12", "exactly 20 degrees"]
 literacy-study: ["boundary case"]
-general-learning-disability: ["2%", "general learning disability", "everyday life", "measuring water", "mild", "moderate", "severe or profound", "possible starting points"]
+general-learning-disability: ["2%", "general learning disability", "everyday life", "measuring water", "mild", "moderate", "severe or profound", "real objects", "task analysis", "visual marker", "communication aid", "transfer practice", "possible starting points"]
 general-learning-disability-star: ["marked level", "equal amounts of water", "wait for the signal", "spot an unequal pair"]
 general-learning-disability-study: ["shared investigation"]
-handwriting: ["handwriting", "digital worksheet", "type their working", "pencil case", "online calculator emulator", "talk me through their method", "independently"]
+handwriting: ["handwriting", "digital worksheet", "speech-to-text", "equation editor", "online calculator emulator", "read-back", "independently"]
 visualiser-inclusion: ["same layout", "where to start", "horizontal line", "pause", "switch the camera off", "first move"]
 
 # Welfare
@@ -88,7 +88,7 @@ clare-toolkit: ["act early", "one adult they trust", "a manageable next step", "
 referral: ["persistent concerns", "consult the student", "confidential referral", "review progress", "immediate risks"]
 
 # Autism
-autism-general: ["one in 127", "mask", "communication", "What works well for you", "Support for All", "School Support for Some", "School Support Plus for a Few", "felt"]
+autism-general: ["one in 127", "mask", "communication", "What works well for you", "wait time", "visual sequence", "noise reduction", "role cards", "communication choices", "Support for All", "School Support for Some", "School Support Plus for a Few", "felt"]
 autism-star: ["cover their ears", "test their prediction", "noise of moving chairs", "time to respond", "what helped"]
 autism-study: ["participation", "communication"]
 autism-strengths-and-needs: ["what they enjoy", "Student Support File", "sitting beside a pupil", "one clear question", "a fresh task"]
@@ -116,7 +116,7 @@ assessment-confidence: ["bell curve", "standard deviation", "confidence band", "
 self-assessment: ["independently", "success criteria", "the slope", "their own correction", "a fresh question"]
 assessment-diagnostic-choice: ["ability test", "attainment test", "diagnostic assessment", "what to teach next"]
 cat4: ["four CAT4 reasoning scores", "Standard Age Score", "quantitative and spatial", "classroom tasks"]
-assessment-cat4-iq: ["intelligence quotient", "same age", "one-to-one", "build a pattern", "Wechsler Intelligence Scale for Children", "age-based scores", "seven scaled scores", "Full Scale IQ", "100", "start with the student", "psychologist’s recommendations", "fresh problem"]
+assessment-cat4-iq: ["intelligence quotient", "same age", "one-to-one", "Wechsler Intelligence Scale for Children", "seven scaled scores", "Full Scale IQ", "100", "start with the student", "psychologist’s recommendations", "thinking time", "checklist", "sketch", "prepared grid", "untimed task", "fresh problem"]
 assessment-iq-star: ["strong visual reasoning", "slower processing speed", "middle term", "reduce copying", "two-by-two grid", "Where can you see the 5x?", "2x and 3x", "justify the 7x", "without a prompt"]
 assessment-iq-study: ["seven scaled scores", "IQ of 100", "95% confidence interval"]
 assessment-ppad-e: ["Post-Primary Assessment and Diagnosis – English", "English literacy", "word reading individually", "spelling", "reading speed", "reading comprehension", "samples of writing", "results separately", "explain a new graph"]
@@ -133,7 +133,7 @@ assessment-recognise-maths-potential: ["spot the assumption", "thinking time", "
 exceptionally-able: ["the whole class", "40 students", "100 lockers", "locker 36", "prove why", "Five lockers tie", "independently", "change your mind"]
 
 # ICT, AI and Digital Learning
-digital-tools: ["Yes, you would.", "model my thinking", "test theirs", "visualiser", "What would you do next?", "strengths and interests", "joy in teaching and learning", "prove me wrong", "sketches a prediction", "slope stays the same", "independently"]
+digital-tools: ["Yes, you would.", "model my thinking", "test theirs", "visualiser", "What would you do next?", "my own resources", "printed", "speech-to-text", "prove me wrong", "sketches a prediction", "slope stays the same", "independently"]
 digital-tools-star: ["Second Years", "two different patterns", "recognise the pattern", "their own device", "odd one out", "sat beside one student", "On the next set", "every student"]
 ai-approach: ["Department guidance", "what I want the student to learn", "check the content myself", "a fresh problem"]
 ai-approach-star: ["different questions", "another go", "I selected", "draft variations", "checked the solutions", "targeted reassessment"]
@@ -158,10 +158,10 @@ school-systems-star: ["drop", "what had changed", "speak privately", "labelling 
 
 # Classroom
 entry-routine: ["teach the entry routine", "greet them at the door", "first task ready", "acknowledge a good start"]
-relate: ["positive relationships", "teaching the routines", "Why is it happening now?", "The student isn’t the barrier", "quiet signal", "time to settle", "something I can teach", "check back", "Code of Behaviour"]
+relate: ["positive learning environment", "high expectations", "move closer", "non-verbal signal", "Let your partner finish", "Why is it happening now?", "settle first", "follow through", "proportionate consequence", "record the facts", "Year Head", "check back", "act immediately"]
 relate-star: ["cooling data", "partner’s right to learn", "Let your partner finish", "first reading", "choose a scale", "ask for help", "Did the partner get to finish?", "fresh graph"]
 relate-study: ["stop the disruption", "get back to work", "follow through", "what to teach or change"]
-names: ["check the pronunciation", "a useful idea", "noticed their contribution"]
+names: ["high expectations", "risk a wrong answer", "Show me how you got there", "check the pronunciation", "a useful idea", "rapport builds", "time to finish", "co-constructed standards", "We all own them"]
 positive: ["strong relationships", "explicit routines", "regulate their own responses", "acknowledge effort", "graduated sanctions"]
 cob: ["shared expectations", "fair procedures", "high expectations", "rapport builds", "offer a hint", "co-constructed standards", "We all own them", "intervene early", "individual circumstances", "involve parents", "review their impact"]
 code-values: ["community", "valued equally", "cared for and safe", "tolerance, fairness and respect", "a wrong answer"]
@@ -213,3 +213,5 @@ conflict: ["listen first", "agreed criteria", "a consistent approach", "a furthe
 development: ["learning from colleagues", "NCSE autism training", "communication checklist", "I wait", "without my prompting"]
 effectiveness: ["independently", "Did you enjoy the reading?", "check the language", "what I’ve changed", "retention and transfer"]
 reflection: ["intended learning", "participation", "Did I intervene", "a minute to sketch", "a wider range"]
+names-star: ["Second Year", "twenty lads", "as mathematicians", "high expectations", "standards we all owned", "every one", "shook my hand", "TY students", "how much they’d given me"]
+names-study: ["relationship", "mathematical progress", "independently"]

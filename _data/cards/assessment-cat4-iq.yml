@@ -20,7 +20,37 @@
     "IQ stands for intelligence quotient. It’s an estimate of general cognitive ability based on a range of tasks. The comparison is with children of the same age.",
     "A psychologist works one-to-one with the child. They might ask them to explain how two things are alike, build a pattern with blocks or repeat numbers backwards.",
     "One assessment is the Wechsler Intelligence Scale for Children, Fifth Edition, or WISC-V. The psychologist converts the marks to age-based scores and uses the sum of seven scaled scores to look up the Full Scale IQ. The average is 100.",
-    "I’d start with the student. “What helps you show what you know?” I’d read the psychologist’s recommendations with the special education teacher. If a student can see a solution but struggles to record it, I’d let them sketch it, then ask them to explain their reasoning on a fresh problem."
+    "I’d start with the student. “What helps you show what you know?” I’d discuss the psychologist’s recommendations with the special education teacher and look for the actual barrier in class.",
+    {
+      "supports": [
+        {
+          "barrier": "they need longer to respond",
+          "support": "thinking time",
+          "example": "I give the question before the discussion."
+        },
+        {
+          "barrier": "spoken steps get lost",
+          "support": "a checklist",
+          "example": "The student can see the sequence."
+        },
+        {
+          "barrier": "a pattern is hard to describe",
+          "support": "a sketch",
+          "example": "They draw it and show what stays the same."
+        },
+        {
+          "barrier": "copying delays the algebra",
+          "support": "a prepared grid",
+          "example": "They fill a two-by-two grid for two binomials."
+        },
+        {
+          "barrier": "time pressure hides understanding",
+          "support": "an untimed task",
+          "example": "I compare their reasoning on a similar classroom problem."
+        }
+      ]
+    },
+    "I check what the student can do on a fresh problem with the agreed support. A score alone can’t tell me that."
   ],
   "headingPrompts": true,
   "headings": [

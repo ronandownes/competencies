@@ -5,28 +5,28 @@
   "domain": "Relationships and Behaviour",
   "created_at": "2026-12-14",
   "answer": [
-    "I start by building positive relationships and teaching the routines I expect. I greet students by name and have something ready that they can start straight away.",
-    "NCSE Relate has helped me move from asking “What’s happening?” to asking “Why is it happening now?” I look for a barrier in the task, the room or the interaction. The student isn’t the barrier.",
-    "If a student is distracting a partner, I step closer and give a quiet signal. If they’re upset, I lower my voice, use fewer words and give them time to settle. I come back to the behaviour when they can listen.",
-    "I treat behaviour as something I can teach. We agree what to do differently, practise it and check back. If the behaviour persists or the incident is serious, I record it and follow the school’s Code of Behaviour."
+    "I start by building a positive learning environment. I set high expectations from the first lesson and teach the routines that help everyone meet them.",
+    "If a student is distracting a partner, I move closer, use a non-verbal signal and give them a moment. If I need to, I say quietly, “Let your partner finish. I’ll come back to you.” Then I do.",
+    "NCSE Relate has helped me ask, “Why is it happening now?” If a student is upset, I help them settle first. I still follow through. We discuss the impact privately, agree what to do differently and practise it.",
+    "There’s a limit to what I can resolve on my own during a lesson. If the interruptions persist despite support and a proportionate consequence, I record the facts and refer to the Year Head under the Code of Behaviour. We agree a response with the student and home, and I check back. If anyone is at risk, I act immediately and get help."
   ],
   "headingPrompts": true,
   "headings": [
     {
       "heading": "Prevention",
-      "recall": "Teach the routine and make the first task clear."
+      "recall": "High expectations and routines for everyone."
     },
     {
-      "heading": "Regulation first",
-      "recall": "Look for the barrier and help the student settle."
+      "heading": "Low-level disruption",
+      "recall": "Proximity, a non-verbal cue, then a quiet direction."
     },
     {
-      "heading": "Teaching behaviour",
-      "recall": "Practise an alternative and check back."
+      "heading": "Regulation and accountability",
+      "recall": "Help the student settle and follow through privately."
     },
     {
-      "heading": "Accountability",
-      "recall": "Record and follow the code when required."
+      "heading": "Whole-school response",
+      "recall": "Record, refer and review. Act immediately on risk."
     }
   ],
   "searchAliases": [

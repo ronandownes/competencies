@@ -614,7 +614,9 @@
       {
         "title": "Relationships and Student Names",
         "cards": [
-          "names"
+          "names",
+          "names-star",
+          "names-study"
         ]
       },
       {
