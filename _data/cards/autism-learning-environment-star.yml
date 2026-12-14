@@ -1,0 +1,39 @@
+{
+  "cue": "Environment · STAR",
+  "cardTitle": "Learning Environment · STAR",
+  "kind": "STAR · Experience and proposed response",
+  "question": "Drawing on your experience in special classes, how would you help a student who finds the move from Maths to Science difficult?",
+  "domain": "Autism",
+  "created_at": "2026-12-14",
+  "headingPrompts": true,
+  "exampleFor": "autism-learning-environment",
+  "answer": [
+    {
+      "heading": "Situation",
+      "paragraphs": [
+        "I spent time in both rooms in the autism unit at Nenagh College and in Dún Chaoin at Presentation Secondary School, Thurles. Take a student who enjoys practical Science but finds the move from the Maths room to the lab difficult."
+      ]
+    },
+    {
+      "heading": "Task",
+      "paragraphs": [
+        "I’d find out which part of the changeover is difficult. Is it the noise in the corridor, uncertainty about where to go, or having to find a partner when they arrive?"
+      ]
+    },
+    {
+      "heading": "Action",
+      "paragraphs": [
+        "I’d walk the route with the student at a quieter time and ask them to show me where it gets difficult. I’d agree a plan with the student and both teachers.",
+        "If the uncertainty is at the lab door, I’d put the room and time on a **visual timetable**. A **visual schedule** at the bench could show the first three steps. Find your tray, choose a role, take the first reading. I’d model it, then give the student time to use it."
+      ]
+    },
+    {
+      "heading": "Result I’d look for",
+      "paragraphs": [
+        "I’d ask how the changeover felt. Could the student find their bench, choose a role and begin with fewer prompts? I’d compare that with the starting point and review it with the student and team."
+      ]
+    }
+  ],
+  "recallLabel": "Test my recall",
+  "recallPrompt": "Where have you worked? Which part of the transition might be difficult? What would you change and how would you check the effect?"
+}

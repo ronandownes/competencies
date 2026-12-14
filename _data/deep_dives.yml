@@ -930,11 +930,26 @@ questions:
   - heading: What could you teach or change?
   - Make the transition predictable and agree a way to ask for a different position. Respond consistently when the student uses it. At review, ask whether the student feels able to participate and communicate a need earlier. Include the adults’ response in that review.
   autism-learning-environment:
-  - heading: Walk through the room as a newcomer
-  - Where do I go? What do I need? How will I know I have finished? What happens next? Check which questions the room answers for this student. A photograph, a short sequence or a consistent place for equipment might remove an unnecessary uncertainty.
-  - example: pack
-  - heading: How would you test the layout?
-  - Ask the student to show you the route through an ordinary changeover. Notice where they pause or seek reassurance. Change one feature together and check again on another day. Aim for a room the student can use with confidence, including when a routine changes.
+  - {"heading": "Where does good practice begin?", "jump": "Chapters"}
+  - "The Department calls this Autism Good Practice Guidance for Schools. Chapter 1 explains how to use it. Chapter 2 explores autism. Chapter 3 looks at whole-school inclusion across the continuum of need. Chapter 4 applies that thinking to the educational needs of individual students."
+  - {"heading": "Two headings to say aloud", "jump": "Headings"}
+  - "Learning Environment. Language and Communication Development. Cover the headings and recall them. Then take the five needs on page 45 in order. Learning, communication, social, emotional and wellbeing."
+  - {"heading": "What makes the environment the third teacher?", "jump": "Third teacher"}
+  - "Think of the adults, the students and the environment itself. The guidance credits Gandini (2012). A labelled tray, a clear work area and a visible finish point can tell a student what to do before an adult speaks."
+  - "A student may want to join in but find it difficult to follow several voices or recognise when a turn is theirs. Give them time and a way to respond that works for them. Feeling comfortable and calm makes it easier to engage, learn and manage emotions."
+  - {"heading": "How do I identify needs?", "jump": "Identify"}
+  - "Ask the student to show you a part of the day that works well and one that takes effort. Compare what you see with the views of parents and colleagues. Use an observation, an interview or a checklist to establish a starting point."
+  - "Check four things. Can the student find and use the space? Do they understand the visual supports? Are the expectations for behaviour and the task clear? What happens when the activity or location changes?"
+  - {"heading": "Structure, sequence and time", "jump": "Visuals"}
+  - "The guidance uses visual schedules and timetables together. A useful way to remember them is to picture the day, then zoom in on one activity."
+  - "Structure tells me what the day contains and where things happen. Sequence tells me the order. The timetable can show Maths at nine, Science in the lab at ten and the bus home at four. A short schedule can show how to pack for the lab. A timer answers a different question. How long is left?"
+  - {"example": "pack"}
+  - {"heading": "How can a student ask for a break?", "jump": "Calming space"}
+  - "A calming space can be a quiet area of the classroom. Agree a word, symbol or break card with the student. Practise asking for a break when things are calm and agree a manageable first step back into learning."
+  - {"heading": "A question for St Caimin’s", "jump": "The Hub"}
+  - "“I read in your SEN policy that the Hub has a sensory room. How do subject teachers and the Hub team work with a student to agree when to use it and how to rejoin the lesson?”"
+  - {"heading": "How do I know the change helped?", "jump": "Review"}
+  - "Ask the student how the change felt. Compare participation and independence with your starting observations. Record the agreed target, the support and what changed in the Student Support Plan. Review it with the student, family and school team."
   autism-belonging:
   - heading: What makes a shared activity meaningful?
   - Think of the difference between being assigned a seat beside somebody and being invited back into a game. Start with a shared interest. Give each student a real choice about whether to take part and a way to influence what happens.

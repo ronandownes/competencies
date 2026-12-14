@@ -1446,6 +1446,12 @@
           "page": 14,
           "label": "How do students help to set their own targets?",
           "phrase": ""
+        },
+        {
+          "page": 17,
+          "label": "The Hub · Resources, section 11",
+          "phrase": "Sensory Room",
+          "note": "How do subject teachers and the Hub team agree with a student when to use the room and how to rejoin the lesson?"
         }
       ],
       "localPath": "./reading/Community-School-SEN-Policy-Highlighted-V1.pdf",
@@ -1880,6 +1886,9 @@
     "autism-learning-environment": {
       "autism-indicators": [
         11
+      ],
+      "caimins-sen": [
+        4
       ]
     },
     "autism-belonging": {

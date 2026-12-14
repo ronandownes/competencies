@@ -336,6 +336,7 @@ function renderAnswer(container, blocks, phrases = []) {
    const heading = document.createElement("h3");
    heading.textContent = block.heading;
    if (block.kind === "definition") section.classList.add("answer-definition");
+   if (block.kind === "quotation") section.classList.add("answer-quotation");
    section.append(heading);
    container.append(section);
    parent = section;
@@ -345,7 +346,7 @@ function renderAnswer(container, blocks, phrases = []) {
    }
   }
   for (const line of blockLines(block)) {
-   const element = document.createElement(parent.tagName === "UL" ? "li" : "p");
+   const element = document.createElement(block.kind === "quotation" ? "blockquote" : parent.tagName === "UL" ? "li" : "p");
    element.dataset.answerLine = "";
    appendAnswerLine(element, line, phrases);
    parent.append(element);
@@ -1448,6 +1449,11 @@ function prepareAnswer(card, question) {
  const practiseStar = (question.starOnly || question.id==="exceptionally-able") && question.star?.length;
  for(const button of modes.querySelectorAll("[data-mode]")) {
   if (practiseStar && button.dataset.mode === "star") continue;
+  if (button.dataset.mode==="blank" && question.recallLabel && question.signposts.length) {
+   button.textContent=question.recallLabel;
+   button.title=question.recallLabel;
+   continue;
+  }
   if (!mainModes.has(button.dataset.mode) && !button.hasAttribute("data-size")) button.hidden = true;
  }
  modes.querySelector(".reading-modes").hidden=true;

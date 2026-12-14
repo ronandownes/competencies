@@ -1,30 +1,146 @@
 {
-  "cue": "Adapted Learning Environment",
+  "cue": "Learning Environment",
   "cardTitle": "Learning Environment",
-  "question": "How do you adapt the learning environment?",
+  "question": "What can make an ordinary classroom challenging for a student with autism, and how would you adapt it?",
   "domain": "Autism",
   "practice_order": 3,
   "created_at": "2026-12-12",
   "headingPrompts": true,
   "answer": [
-    "I try to make the room easy to navigate and the lesson predictable. I’d check whether the student knows where to go, what to do first, how to recognise when they’re finished and what happens next.",
-    "I might use a short visual schedule, a clear place for equipment and a quieter workspace. If a room change is coming, I’d show the student what will change and what will stay familiar.",
-    "I’d ask what helped and observe whether the student can start the next activity with fewer reminders."
+    {
+      "kind": "quotation",
+      "heading": "Autism Good Practice Guidance for Schools · p. 45",
+      "paragraphs": [
+        "Quality learning environments play a central role in supporting the diverse learning, communication, social, emotional and wellbeing needs of students with autism."
+      ]
+    },
+    "I think of the learning environment as the **third teacher**. Before I give another instruction, I ask what the room itself tells the student. Where do I go? What do I need? What happens next?",
+    "**Sensory sensitivities** and **social communication difficulties** can interact. Imagine trying to work out whose turn it is while chairs scrape and several people speak at once.",
+    "I ask the student what helps them feel **comfortable and calm**. I watch a changeover and compare what I notice with what the student, family and support team tell me.",
+    {
+      "supports": [
+        {
+          "barrier": "the day is hard to predict",
+          "support": "**Visual timetables**",
+          "example": "I show when and where Maths, Science and lunch happen. I flag any room change."
+        },
+        {
+          "barrier": "the next step is unclear",
+          "support": "**Visual schedules**",
+          "example": "I model the sequence. Collect the ruler, measure, record, put it away."
+        },
+        {
+          "barrier": "noise makes it hard to concentrate",
+          "support": "**a quieter workspace**",
+          "example": "We try a place away from the door where the student can still work with a partner."
+        },
+        {
+          "barrier": "joining a pair is difficult",
+          "support": "**clear roles**",
+          "example": "“You measure. I’ll record. Then we swap.” I pause and let the student choose a role."
+        },
+        {
+          "barrier": "the student needs a break",
+          "support": "**a calming space**",
+          "example": "We agree a signal, where they can go and how to pick up the task when ready."
+        }
+      ]
+    },
+    "I teach the student to use the support. Then I ask what helped and check whether they can start, finish and move on **more independently**."
   ],
   "headings": [
     {
-      "heading": "Ask",
-      "recall": "I try to make the room easy to navigate and the lesson predictable. I’d check whether the…"
+      "heading": "Five needs",
+      "recall": "Learning, communication, social, emotional and wellbeing."
     },
     {
-      "heading": "Make it predictable",
-      "recall": "I might use a short visual schedule, a clear place for equipment and a quieter workspace.…"
+      "heading": "Two possible barriers",
+      "recall": "Sensory sensitivities and social communication difficulties."
     },
     {
-      "heading": "Review",
-      "recall": "I’d ask what helped and observe whether the student can start the next activity with…"
+      "heading": "The third teacher",
+      "recall": "What does the room tell the student before I speak?"
+    },
+    {
+      "heading": "Structure and sequence",
+      "recall": "Show the day, then show the steps in one activity."
+    },
+    {
+      "heading": "Independence",
+      "recall": "Ask about comfort and check how much prompting the student needs."
     }
   ],
   "sourceLabel": "Department of Education · Autism Good Practice Guidance for Schools",
-  "sourceHref": "https://ncseproductionsa.blob.core.windows.net/assets/2026/01/Autism_Good_Practice_Guidance_for_Schools.pdf#page=53"
+  "sourceHref": "https://ncseproductionsa.blob.core.windows.net/assets/2026/01/Autism_Good_Practice_Guidance_for_Schools.pdf#page=45",
+  "kind": "General approach",
+  "recallLabel": "Test my recall",
+  "recallPrompt": "Finish “Quality learning environments play a central role in …” with the five needs in order. What is the third teacher? Name two possible barriers, then two visual supports.",
+  "phraseWall": [
+    "Learning Environment",
+    "Language and Communication Development",
+    "Quality learning environments",
+    "Learning, communication, social, emotional and wellbeing",
+    "The third teacher",
+    "Sensory sensitivities",
+    "Social communication difficulties",
+    "Comfortable and calm",
+    "Visual timetables",
+    "Visual schedules",
+    "Structure and sequence",
+    "A calming space"
+  ],
+  "highlightedReading": [
+    {
+      "document": "Autism",
+      "page": 45,
+      "source": "Department of Education",
+      "heading": "Learning Environment",
+      "focus": "Recall the five needs in order, then the two possible barriers in an ordinary classroom."
+    },
+    {
+      "document": "Autism",
+      "page": 46,
+      "source": "Department of Education",
+      "heading": "Identifying needs",
+      "focus": "Review the physical environment, visual supports, expectations and transitions."
+    },
+    {
+      "document": "Autism",
+      "page": 52,
+      "source": "Department of Education",
+      "heading": "Calming space",
+      "focus": "How can the student choose a break and signal that choice?"
+    },
+    {
+      "document": "Autism",
+      "page": 53,
+      "source": "Department of Education",
+      "heading": "Visual schedules and timetables",
+      "focus": "How will the student learn to use the support independently?"
+    },
+    {
+      "document": "Autism",
+      "page": 61,
+      "source": "Department of Education",
+      "heading": "Reviewing outcomes",
+      "focus": "Compare participation and independence with your starting observations."
+    },
+    {
+      "document": "Autism",
+      "page": 63,
+      "source": "Department of Education",
+      "heading": "Language and Communication Development",
+      "focus": "Name the next domain and consider what the student understands and how they respond."
+    }
+  ],
+  "searchAliases": [
+    "third teacher",
+    "Gandini",
+    "ordinary classroom",
+    "sensory room",
+    "quality learning environments",
+    "visual timetables",
+    "visual schedules",
+    "structure and sequence"
+  ]
 }

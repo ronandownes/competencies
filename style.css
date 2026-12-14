@@ -386,6 +386,17 @@ body.audio-dock-open footer{padding-bottom:65px}
 
 .structured-answer section.answer-definition{border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:.5rem;padding:.7rem 1rem;margin-bottom:1em}
 .structured-answer section.answer-definition p{margin:0}
+.answer-sheet .sheet-body section.answer-quotation{
+ padding:.65em .9em .8em;border:0;border-left:4px solid #d6a415;
+ background:#fff8d9;color:#162f3d;break-inside:avoid
+}
+.answer-quotation h3{
+ font:600 .85rem/1.35 system-ui;color:#41525e;margin:0 0 .45rem
+}
+.answer-quotation blockquote{margin:0;font:600 clamp(1.35rem,1rem + 1vw,2rem)/1.28 system-ui;overflow-wrap:anywhere}
+@media print{
+ .answer-quotation blockquote{font-size:16pt}
+}
 
 @media screen {
   #question-area > .answer-takeaways {grid-column:1/-1;background:var(--paper);min-width:0;overflow-wrap:anywhere}
