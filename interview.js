@@ -407,7 +407,14 @@ function addInterviewTools(panel,q) {
   }
   for(const key of q.activities || []){
     const activity=document.querySelector('#subjects-panel a[data-activity="'+key+'"]');
-    if(activity)links.append(activity.cloneNode(true));
+    if(!activity)continue;
+    const play=activity.cloneNode(true);
+    if(q.id==="joint-attention" && key==="together"){
+      play.href+="#share";
+      play.textContent="Play Together · Share a choice ↗";
+      play.className="primary";
+      box.append(play);
+    }else links.append(play);
   }
   const targets=signpostLinks[q.id];
   if(targets){
