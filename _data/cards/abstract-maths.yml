@@ -6,10 +6,10 @@
   "created_at": "2026-12-14",
   "headingPrompts": true,
   "answer": [
-    "What’s quite concrete to me now may still be very abstract to a student. So I start by finding out what they can already picture.",
-    "Even when we’re working with symbols, I can make the process visual. Take factorising. I give them six little squares and ask them to make a rectangle. They can make one by six or two by three.",
-    "Now I give them an x-squared tile and five x-tiles as well. “Which way will the six fit in the corner?” They need two strips down one side and three across the other. They can see where the five comes from and read the factors off the sides.",
-    "I take the tiles away and ask, “If I had seven strips instead of five, what would change?” If they can talk me through that, draw it if they wish and check it by expanding, I know they’re starting to think algebraically."
+    "The more familiar I become with an idea, the more concrete it becomes to me. What’s quite concrete to me may still be very abstract to a student. So I find out what they can already picture.",
+    "Even when we’re working with symbols, I can make the process visual. Factorising is still a spatial exercise. I give them six little squares. “How many different rectangles can you make?” One by six or two by three.",
+    "Now we’ve a large x-squared tile and five x-strips. “Which way will the six fit in the corner?” Two strips down one side and three across the other. They can read the factors off the sides, x plus two and x plus three.",
+    "Then I put the tiles away. “Keep the six. What if I give you seven strips?” I want them to explain why it has to be one and six this time and check it by expanding. If they choose to draw their own diagram, that’s independent thinking too."
   ],
   "headings": [
     {
@@ -26,9 +26,10 @@
     }
   ],
   "phraseWall": [
-    "What’s quite concrete to me now may still be very abstract to a student.",
+    "The more familiar I become with an idea, the more concrete it becomes to me.",
     "Even when we’re working with symbols, I can make the process visual.",
-    "What stays the same? What has to change?"
+    "What stays the same? What has to change?",
+    "If they choose to draw their own diagram, that’s independent thinking too."
   ],
   "searchAliases": [
     "teaching abstract ideas",
@@ -63,18 +64,25 @@
       "heading": "When does an abstract idea become familiar?"
     },
     "A child who hears “six” may picture six counters. Later, six itself feels like something they can work with. Something similar happens when a student sees the whole bracket x + 3 as one quantity. Ask, “What would twice that whole thing look like?”",
+    "I can move between concrete materials, a representation and the abstract symbols in either direction. Under the visualiser I might point to the 5x, ask a student to shade the two regions it came from and then ask someone else to write the two products. When they can do that, the symbols have meaning.",
     "With algebra tiles, x represents a positive length. Once the class can explain the picture, use the distributive law to show why the identity also works for zero or a negative value. The picture helps us find the relationship. Algebra lets us generalise it.",
     {
       "heading": "How would you teach elimination?"
     },
-    "Two identical lunch deals each contain a sandwich. One includes three apples and costs €7. The other includes one apple and costs €5. What does the extra €2 buy? Put the receipts one above the other. The same sandwich and one apple appear on both. Two extra apples account for the difference.",
+    "I put two lunch receipts under the visualiser. A sandwich and three apples cost €7. The same sandwich and one apple cost €5. “What did I get for the extra €2?” Line up the receipts. The sandwich and one apple appear on both. The two extra apples account for the difference.",
     "Write s + 3a = 7 directly above s + a = 5, with matching terms aligned. Ask, “What exactly have I subtracted from each side?” The student can now explain why 2a = 2 and why the sandwich term disappears. Change the example so the sandwich quantities differ. Can they make them match before subtracting?",
     {
       "heading": "What if the picture gets in the way?"
     },
     "I ask the student to talk me through it or use a pair of numbers. A student can work independently and still choose to sketch. What matters is who is making the mathematical decisions.",
     {
-      "heading": "What about atoms?"
+      "heading": "What about atoms?",
+      "links": [
+        [
+          "Arrange the six atoms",
+          "https://ronandownes.github.io/science-book-pretext/external/atom.html#water"
+        ]
+      ]
     },
     "A counter stands for an atom. I ask students to predict what a balance will show, then use counters to account for the observation. I ask where the model falls short. The colours are our choice, and a balance reading alone cannot tell us how the atoms are joined."
   ]

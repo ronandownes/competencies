@@ -50,12 +50,26 @@
   "deepDiveTitle": "Lesson plan",
   "lessonPlan": [
     {
-      "heading": "A 35-minute lesson · Where did the mass go?"
+      "heading": "A 35-minute lesson · Where did the mass go?",
+      "links": [
+        [
+          "Arrange the six atoms",
+          "https://ronandownes.github.io/science-book-pretext/external/atom.html#water"
+        ],
+        [
+          "Balloon and balance",
+          "https://ronandownes.github.io/science-book-pretext/external/atom.html#buoyancy"
+        ],
+        [
+          "Exit ticket",
+          "https://ronandownes.github.io/science-book-pretext/external/atom.html#quiz"
+        ]
+      ]
     },
     "CW2 is my starting point. I use CW3 for atomic structure and CW1 to investigate conservation of mass. Success means I can draw a before-and-after model, account for each kind of atom and explain what the balance measured. I prepare a small amount of crushed ice in a dry sealed bag, an earlier reading for comparison, a balance, labelled counters and two images of an open fizzy drink on a balance.",
     "0–5 min. Take a private prediction for melting and for a reaction in a closed system. Invite two reasons. Keep the predictions for the end.",
     "5–12 min. Weigh the bag and let the ice melt. Keep the outside dry. Draw water molecules in ice and liquid water. Let students point, draw or explain aloud. Ask what the balance can tell us and what we infer from the model.",
-    "12–22 min. Use counters only for the reaction. Compare H₂ + H₂ + O₂ with H₂O + H₂O. In Inside the atom, select Matter and then Reaction. Ask students to sketch the product before selecting Show after. Hide the model and ask partners to reconstruct it. Count the atoms of each element before writing 2H₂ + O₂ → 2H₂O.",
+    "12–22 min. Use counters for the reaction. Compare H₂ + H₂ + O₂ with H₂O + H₂O. Ask everyone to sketch the product. In the app, choose Matter, Reaction and Arrange the six atoms. Pause after one water molecule. “What’s left? What can you still make?” Hide the model and let partners reconstruct it. Count the atoms of each element before writing 2H₂ + O₂ → 2H₂O.",
     "22–28 min. Reweigh the bag when the ice has melted. Compare the readings within the resolution of the balance. Contrast this with carbon dioxide leaving an open drink. Gas escaping from the drink can be a physical change. Bubbles alone do not establish that a reaction took place.",
     "28–35 min. Return to the predictions. Ask each student to explain why the mass of an iron sample can increase as it rusts. Look for oxygen entering from the air and a boundary that includes the oxygen. If they say new mass appeared, have them add the oxygen to their first drawing and try the explanation again.",
     {
