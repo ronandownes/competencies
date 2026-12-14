@@ -1,0 +1,49 @@
+{
+  "cue": "Physics AAC · 2027 brief",
+  "cardTitle": "Physics AAC · 2027 brief",
+  "question": "What was the 2027 Physics in Practice Investigation brief and how could students approach it?",
+  "domain": "Curriculum and Planning",
+  "created_at": "2026-12-14",
+  "headingPrompts": true,
+  "answer": [
+    "The 2027 brief addresses domestic sustainability, including energy sources, use and losses. It is a common brief for Higher and Ordinary Level, worth 200 of the 500 marks.",
+    "An illustrative practice investigation would compare cooling rates for different insulation arrangements. Students would determine a fair comparison, control initial conditions, collect repeated temperature measurements under supervision, graph the results and consider sources of uncertainty.",
+    "The SEC brief describes six stages from responding to the brief through research, planning, experimentation, analysis and finalising the report. I would use those stages and current rules without supplying a ready-made assessed investigation."
+  ],
+  "headings": [
+    {
+      "heading": "Domestic sustainability",
+      "recall": "Energy sources, energy use or energy losses."
+    },
+    {
+      "heading": "Practice investigation",
+      "recall": "Fair comparison, primary measurements, model and uncertainty."
+    },
+    {
+      "heading": "Six stages",
+      "recall": "Follow the brief, without doing the assessed work for students."
+    }
+  ],
+  "longAnswer": [
+    {
+      "heading": "2027 brief facts",
+      "paragraphs": [
+        "The brief set the class-teacher submission deadline as Friday 11 December 2026. Candidates are encouraged to keep an investigative log; it is not submitted to the SEC. Experiments and collection of primary data must take place under direct supervision in a suitable safe setting. The linked SEC brief is a publicly hosted copy."
+      ]
+    },
+    {
+      "heading": "Six stages",
+      "paragraphs": [
+        "Initial response; background research; experiment design; conduct; data analysis and conclusions; final report."
+      ]
+    }
+  ],
+  "sourceLabel": "Leaving Certificate Physics · NCCA guidance and 2027 SEC brief",
+  "sourceHref": "https://exams.ie/project-files/lc/physics/2026-27-project-brief.pdf",
+  "studyHref": "https://exams.ie/project-files/lc/physics/2026-27-project-brief.pdf",
+  "searchAliases": [
+    "Physics AAC",
+    "Additional Assessment Component",
+    "Physics in Practice Investigation"
+  ]
+}

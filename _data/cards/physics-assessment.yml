@@ -5,10 +5,32 @@
   "created_at": "2026-12-14",
   "headingPrompts": true,
   "answer": [
-    "In Leaving Certificate Physics the Physics in Practice Investigation carries 40% and the written examination carries 60%. The Nature of Science runs through all four contextual strands. I’d develop those investigative skills from Fifth Year.",
-    "In an ordinary practical I’d gradually hand decisions to the students. What should we measure? Why that range? Which variable are we controlling? I’d ask them to evaluate a secondary source and use their own primary data to justify a conclusion.",
-    "I’d ask each student, “Which measurement would you repeat, and what difference could it make to your conclusion?” For the assessed work I’d follow the current SEC brief and make sure the decisions and the work are the student’s own."
+    "The Physics in Practice Investigation is the Additional Assessment Component in redeveloped Leaving Certificate Physics. It is worth 40% of the examination marks, with the written paper worth 60%. It is a high-stakes component set and assessed by the SEC, not a Junior Cycle classroom-based assessment.",
+    "I would build investigative competence from Fifth Year, through ordinary classroom practical work: question formation, making decisions about variables, collecting measurements, evaluating sources, analysing data, and drawing justified conclusions. Nature of Science runs through the four contextual strands.",
+    "For the assessed investigation, I would follow the current SEC brief and coursework rules, progressively support student independence and ensure that the work is their own."
   ],
-  "sourceLabel": "LC Physics · Assessment for certification and the investigation",
-  "sourceHref": "https://curriculumonline.ie/getmedia/aec702a9-4818-45f1-917e-497c3a9a2466/SC-PHYSICS-Spec-EN.pdf"
+  "sourceLabel": "NCCA · Guidelines to support the Physics in Practice Investigation",
+  "sourceHref": "https://curriculumonline.ie/getmedia/661fe09e-2b93-4f55-b548-ff87d7e38331/AAC_Guidelines_Physics_Final.pdf",
+  "headings": [
+    {
+      "heading": "40% / 60%",
+      "recall": "SEC assessed component, distinct from a Junior Cycle CBA."
+    },
+    {
+      "heading": "Investigative competence",
+      "recall": "Question, variables, measurement, analysis, evidence and conclusion."
+    },
+    {
+      "heading": "Authentication",
+      "recall": "Follow annual brief and coursework rules; individual authentic work."
+    }
+  ],
+  "studyHref": "https://exams.ie/project-files/lc/physics/2026-27-project-brief.pdf",
+  "searchAliases": [
+    "AAC",
+    "Physics AAC",
+    "Additional Assessment Component",
+    "Physics in Practice Investigation",
+    "physics CBA"
+  ]
 }

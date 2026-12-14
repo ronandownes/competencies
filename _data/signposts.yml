@@ -46,7 +46,7 @@ physics-motion: ["resultant force","kinematics","gradient","acceleration is zero
 physics-waves: ["coloured ribbon","track the ribbon","equilibrium position","transferring energy","two arrows"]
 physics-induction: ["three predictions","returns to zero","magnetic flux","rate of change","alternating voltage"]
 physics-half-life: ["which nucleus","remove the heads","pool the results","one half-life","analogy"]
-physics-assessment: ["Physics in Practice Investigation","40%","Nature of Science","primary data","Which measurement","SEC brief"]
+physics-assessment: ["Physics in Practice Investigation","40%","60%","high-stakes component","investigative competence","current SEC brief","their own"]
 physics-investigation: ["learning outcome","primary and secondary data","unloaded length","extension in metres","experimental uncertainty","stiffness","second set of data"]
 planning-learning: ["work back", "key idea", "Making Connections", "progression continua", "Then I check", "distributive law", "split rectangle", "without prompts"]
 planning-science: ["learning outcome", "work back", "develop and use models", "make a prediction", "sealed bag of ice", "same six counters", "rearranges the atoms", "revise their drawing"]
@@ -257,3 +257,15 @@ effectiveness: ["independently", "Did you enjoy the reading?", "check the langua
 reflection: ["intended learning", "participation", "Did I intervene", "a minute to sketch", "a wider range"]
 names-star: ["Second Year", "twenty lads", "as mathematicians", "high expectations", "standards we all owned", "every one", "shook my hand", "TY students", "how much they’d given me"]
 names-study: ["relationship", "mathematical progress", "independently"]
+
+ty-maths-plan: ["extensive student questionnaire","analysed the responses","contemporary industry applications","consensus-building exercise","four Student Dimensions","mathematical rigour","identify a gap","apply it independently"]
+
+physics-aac-preparation: ["investigative skills","gradual release of responsibility","remove prompts","unfamiliar data","current requirements"]
+
+physics-aac-brief: ["domestic sustainability","200 of the 500 marks","cooling rates","under supervision","six stages"]
+
+physics-aac-authentication: ["Authenticating primary data collection","interpretation, reasoning and written report","observe the practical work","permitted AI use","document the evidence"]
+
+physics-aac-ai: ["inquiry and project-based learning","entirely through assignments","assessment validity","Generative AI","Observing an experiment","evidence of learning","oral defence"]
+
+physics-aac-professional: ["professional responsibility","never be disadvantaged","subject department","fairly and independently","professional channels","Constructive professional engagement"]

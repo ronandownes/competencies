@@ -1,0 +1,43 @@
+{
+  "cue": "Physics AAC · preparing students",
+  "cardTitle": "Physics AAC · preparing students",
+  "question": "How would you prepare students to carry out the Physics in Practice Investigation?",
+  "domain": "Curriculum and Planning",
+  "created_at": "2026-12-14",
+  "headingPrompts": true,
+  "answer": [
+    "I would embed investigative skills in ordinary teaching from Fifth Year rather than treat the AAC as a separate task at the end of the course.",
+    "I use a gradual release of responsibility. Initially I model measurement, graphing and uncertainty. Then I remove prompts so students must select the relevant physical principles, decide what to measure, control variables and justify their approach.",
+    "I ask students to interpret unfamiliar data and explain what the evidence can and cannot establish. When the SEC brief is released, I follow the current requirements and support students to make their own decisions."
+  ],
+  "headings": [
+    {
+      "heading": "Embed",
+      "recall": "Investigative skills across strands."
+    },
+    {
+      "heading": "Gradual release",
+      "recall": "Remove prompts; model, measure and justify."
+    },
+    {
+      "heading": "Transfer",
+      "recall": "Check independent interpretation; follow SEC rules."
+    }
+  ],
+  "longAnswer": [
+    {
+      "heading": "Classroom example",
+      "paragraphs": [
+        "With a mechanics problem, I can initially name the relevant laws and scaffold the force diagram. Later I remove those cues and ask students to select and justify a physical model. For practice experiments, move progressively from guided measurement to student-selected methods and conclusions."
+      ]
+    }
+  ],
+  "sourceLabel": "Leaving Certificate Physics · NCCA guidance and 2027 SEC brief",
+  "sourceHref": "https://curriculumonline.ie/getmedia/661fe09e-2b93-4f55-b548-ff87d7e38331/AAC_Guidelines_Physics_Final.pdf",
+  "studyHref": "https://exams.ie/project-files/lc/physics/2026-27-project-brief.pdf",
+  "searchAliases": [
+    "Physics AAC",
+    "Additional Assessment Component",
+    "Physics in Practice Investigation"
+  ]
+}

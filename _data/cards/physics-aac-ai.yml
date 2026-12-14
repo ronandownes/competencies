@@ -1,0 +1,55 @@
+{
+  "cue": "Physics AAC · generative AI",
+  "cardTitle": "Physics AAC · generative AI",
+  "question": "What concerns do you have about generative AI and the authenticity of additional assessment components?",
+  "domain": "Curriculum and Planning",
+  "created_at": "2026-12-14",
+  "headingPrompts": true,
+  "answer": [
+    "I value inquiry and project-based learning. My own master's in data analytics was assessed entirely through assignments, so I am not opposed to coursework in principle.",
+    "My concern is assessment validity in a high-stakes competitive examination. Generative AI can produce convincing scientific explanations, data analyses and polished reports. Observing an experiment does not by itself establish that the candidate performed the reasoning evident in the final submission.",
+    "We need to distinguish evidence of learning from the quality of the submitted artefact. I would support an evidence-informed review of authentication arrangements, including the potential for supervised independent analysis or a short oral defence, while recognising that any change to certification must be made nationally."
+  ],
+  "headings": [
+    {
+      "heading": "Value inquiry",
+      "recall": "Own master's assessed through assignments."
+    },
+    {
+      "heading": "Validity",
+      "recall": "Polished report does not necessarily establish independent reasoning."
+    },
+    {
+      "heading": "Review",
+      "recall": "Consider supervised analysis and oral defence; national decision."
+    }
+  ],
+  "longAnswer": [
+    {
+      "heading": "A principled concern",
+      "paragraphs": [
+        "The question is not whether AI is always inappropriate, or whether any particular pupil has used it. It is whether the assessment can validly distinguish candidates’ independently acquired knowledge, skills and reasoning under equitable conditions."
+      ]
+    },
+    {
+      "heading": "Possible safeguards for national consideration",
+      "paragraphs": [
+        "Supervised interpretation of unfamiliar data, an individual oral explanation, a structured log, or a more controlled assessed task. Consider comparability, reasonable accommodations, teacher workload and inter-candidate equity. These are proposals, not existing Physics AAC requirements."
+      ]
+    },
+    {
+      "heading": "Classroom distinction",
+      "paragraphs": [
+        "AI can support learning where policy permits. For certification, consult current SEC requirements about acceptable assistance, attribution and authentic individual work."
+      ]
+    }
+  ],
+  "sourceLabel": "Leaving Certificate Physics · NCCA guidance and 2027 SEC brief",
+  "sourceHref": "https://curriculumonline.ie/getmedia/661fe09e-2b93-4f55-b548-ff87d7e38331/AAC_Guidelines_Physics_Final.pdf",
+  "studyHref": "https://exams.ie/project-files/lc/physics/2026-27-project-brief.pdf",
+  "searchAliases": [
+    "Physics AAC",
+    "Additional Assessment Component",
+    "Physics in Practice Investigation"
+  ]
+}

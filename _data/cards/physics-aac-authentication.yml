@@ -1,0 +1,49 @@
+{
+  "cue": "Physics AAC · authentication",
+  "cardTitle": "Physics AAC · authentication",
+  "question": "How would you ensure fairness and authenticity in the Physics AAC?",
+  "domain": "Curriculum and Planning",
+  "created_at": "2026-12-14",
+  "headingPrompts": true,
+  "answer": [
+    "Authenticating primary data collection is necessary, but it is not the same as authenticating the student’s interpretation, reasoning and written report.",
+    "I would observe the practical work directly as required, engage regularly with students’ progress, review their investigative process, and ask them to explain their own decisions and conclusions. I would check sources and acknowledgement of any permitted AI use against the current SEC coursework rules.",
+    "If concerns arose, I would document the evidence and follow the school and SEC procedures rather than make an accusation based on the sophistication of a report or the output of an AI detector."
+  ],
+  "headings": [
+    {
+      "heading": "Two kinds of authentication",
+      "recall": "Observed data collection versus authorship and analysis."
+    },
+    {
+      "heading": "Evidence",
+      "recall": "Supervision, process, individual explanation, references."
+    },
+    {
+      "heading": "Procedure",
+      "recall": "Follow current school and SEC rules; avoid unsupported conclusions."
+    }
+  ],
+  "longAnswer": [
+    {
+      "heading": "Professional practice",
+      "paragraphs": [
+        "The 2027 brief requires direct supervision for experiments and primary data collection. The student, teacher and school authority share responsibility for authentication. Ordinary formative questioning can help establish understanding; do not introduce an unofficial extra certification component."
+      ]
+    },
+    {
+      "heading": "Assessment principles",
+      "paragraphs": [
+        "Validity: does the evidence measure the intended physics understanding? Reliability: are judgments consistent? Equity: are candidates treated fairly? Authenticity: whose work is it? Manageability: are safeguards feasible for schools?"
+      ]
+    }
+  ],
+  "sourceLabel": "Leaving Certificate Physics · NCCA guidance and 2027 SEC brief",
+  "sourceHref": "https://curriculumonline.ie/getmedia/661fe09e-2b93-4f55-b548-ff87d7e38331/AAC_Guidelines_Physics_Final.pdf",
+  "studyHref": "https://exams.ie/project-files/lc/physics/2026-27-project-brief.pdf",
+  "searchAliases": [
+    "Physics AAC",
+    "Additional Assessment Component",
+    "Physics in Practice Investigation"
+  ]
+}

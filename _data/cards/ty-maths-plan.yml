@@ -1,38 +1,79 @@
 {
-  "cue": "TY Maths Plan",
-  "cardTitle": "TY Maths Plan",
-  "question": "How would you plan a TY Maths module under the Transition Year Programme Statement?",
+  "cue": "TY Maths · student voice and programme design",
+  "cardTitle": "TY Mathematics programme design",
+  "question": "Tell us about how you developed a TY Mathematics programme. How did student voice and the TY Programme Statement inform your planning?",
   "domain": "Curriculum and Planning",
   "created_at": "2026-12-14",
   "headingPrompts": true,
   "answer": [
-    "I’d start with a question the students can answer for the school. Can we shorten the canteen queue without adding staff? I’d ask them what a fair queue means before we measure anything. A shorter average wait could still leave a few people waiting much longer.",
-    "Over six weeks, students choose roles, gather anonymous timings, graph the waits and test a change in a simulation. They present a recommendation to the canteen team and explain one limitation of their model.",
-    "Each student puts a first attempt, feedback and a revised model in their TY portfolio. I ask, “What did you change your mind about, and what evidence changed it?” We use their feedback and the canteen team’s response to improve the next module."
+    "In developing a TY Mathematics programme, I wanted to build on the existing scheme rather than simply bring forward Leaving Certificate content. I distributed an extensive student questionnaire, analysed the responses and identified areas of common interest.",
+    "I researched contemporary industry applications of mathematics, particularly aviation and the relevance of the Shannon region. Through a consensus-building exercise, the students had a genuine voice in selecting proposed learning experiences.",
+    "My next step was to align those experiences with the four Student Dimensions and the four Curriculum Dimensions of the TY Programme Statement. The criteria were mathematical rigour, accessibility, genuine student agency, career relevance and evidence of learning.",
+    "The intended result was a programme in which students encounter a meaningful problem, identify a gap in their mathematical knowledge, acquire the necessary mathematics and apply it independently. The proposed scheme includes portfolios, student-created videos or equivalent presentations, feedback and reflection."
   ],
   "headings": [
     {
-      "heading": "shorten the canteen queue",
-      "recall": "Let students define success and fairness."
+      "heading": "Student voice and analysis",
+      "recall": "Survey, analyse interests, identify common ground."
     },
     {
-      "heading": "test a change",
-      "recall": "Collect data, model and recommend."
+      "heading": "Industry and consensus",
+      "recall": "Explore aviation and mathematical applications; negotiate meaningful choices."
     },
     {
-      "heading": "TY portfolio",
-      "recall": "Show revision, reflection and growth."
+      "heading": "Curriculum alignment",
+      "recall": "Four Student Dimensions and four Curriculum Dimensions; mathematical rigour, inclusion, agency and feasibility."
+    },
+    {
+      "heading": "Intended learning",
+      "recall": "Problem → identify a knowledge gap → acquire mathematics → apply → reflect."
     }
   ],
   "longAnswer": [
     {
-      "heading": "A published comparison · Blackrock Educate Together",
+      "heading": "Situation and task",
+      "paragraphs": [
+        "The existing fourth-year scheme is a starting point. The opportunity is to enrich it with a genuinely TY-specific programme alongside continued mathematical learning, not to criticise or replace colleagues’ work."
+      ]
+    },
+    {
+      "heading": "Action: student voice and industry research",
+      "paragraphs": [
+        "I distributed an extensive questionnaire, analysed responses and identified shared interests. I explored industry applications, particularly in aviation, and used a consensus-building process to identify proposed activities. A preference is not automatically a curriculum outcome: mathematical depth, inclusion and practical feasibility remain essential."
+      ]
+    },
+    {
+      "heading": "Student Dimensions (development)",
+      "paragraphs": [
+        "Personal Growth: take responsibility, set goals and reflect on progress. Being a Learner: identify a mathematical need, investigate, acquire and apply knowledge. Civic and Community Engagement: interpret a local issue, weigh impacts and consider ethical decisions. Career Exploration: connect mathematics with aviation, engineering, finance, data and other careers."
+      ]
+    },
+    {
+      "heading": "Curriculum Dimensions (design)",
+      "paragraphs": [
+        "Components: continued mathematical learning, TY-specific investigations and career/community connections. Teaching and Assessment: explicit teaching where needed, scaffolded inquiry, differentiation, individual explanation and formative feedback. Recognising and Reporting: student portfolios and accessible presentations demonstrating growth. Reflection and Renewal: use student feedback, samples of learning and departmental review to refine the next iteration."
+      ]
+    },
+    {
+      "heading": "Proposed programme",
+      "paragraphs": [
+        "Six adaptable blocks: aviation route planning; aircraft leasing and enterprise; engineering, geometry and design; weather and sustainability data; probability and simulation; independent mathematical investigation and communication. The proposed programme and 18 sample outcomes are linked below. Students choose contexts and presentation formats while the teacher safeguards progression and mathematical substance."
+      ]
+    },
+    {
+      "heading": "Result and evaluation",
+      "paragraphs": [
+        "The immediate result is a proposed scheme shaped by student input rather than a finished or adopted school programme. To evaluate delivery, I would examine portfolio evidence, participation, independent mathematical explanations and student feedback. I would then discuss refinements with the TY coordinator and subject colleagues. Do not claim survey percentages, staff approval, completed delivery or improved attainment without evidence."
+      ]
+    },
+    {
+      "heading": "Alternative canteen investigation · A published comparison · Blackrock Educate Together",
       "paragraphs": [
         "The school’s public TY Maths outline describes equations, graphing, coordinate geometry, trigonometry and probability alongside active learning. It is an outline. It gives little detail on what students produce or how they reflect. I’d retain the graphing and probability and give students a real decision to make. The plan below is my proposal."
       ]
     },
     {
-      "heading": "Components · Six weeks, two periods per week",
+      "heading": "Alternative canteen investigation · Components · Six weeks, two periods per week",
       "paragraphs": [
         "Weeks 1–2. Meet the canteen team and agree what is possible. Students choose whether to investigate waiting time, queue length or fairness. Define the start and end of a wait. Rehearse with tokens. Record only elapsed times and counts, with permission. Use a simulated queue if observation is impractical.",
         "Weeks 3–4. Sample comparable lunch periods. Graph the waits and compare the median and longest wait. Use counters or a spreadsheet to replay the same arrivals and service times with one shared queue and two separate queues. Keep the staffing fixed.",
@@ -40,26 +81,38 @@
       ]
     },
     {
-      "heading": "Teaching and Assessment · Evidence of development",
+      "heading": "Alternative canteen investigation · Teaching and Assessment · Evidence of development",
       "paragraphs": [
         "Personal Growth. Rotate roles and describe how you handled a disagreement. Being a Learner. Show where a graph or calculation changed your thinking. Civic and Community Engagement. Ask whose experience might be missed by an average. Career Exploration. Ask a catering manager or operations analyst how they decide when to open a service point and compare their approach with yours.",
         "I model one timed example and provide a visual recording sheet. Students can contribute by timing, modelling, drawing or speaking. Success means a fair comparison, a justified recommendation and an honest limitation. Each student explains one decision independently."
       ]
     },
     {
-      "heading": "Recognising and Reporting",
+      "heading": "Alternative canteen investigation · Recognising and Reporting",
       "paragraphs": [
         "At the midpoint, give one specific suggestion for revision. In the portfolio, each student links an early attempt to the revised work and identifies a next step. Share the recommendation with the school. Report an observed strength and a specific example of progress."
       ]
     },
     {
-      "heading": "Reflection and Renewal",
+      "heading": "Alternative canteen investigation · Reflection and Renewal",
       "paragraphs": [
         "Ask which roles gave everyone a voice and which timings proved unreliable. The department reviews sample portfolios and feedback with the TY coordinator, records one change and checks its effect next time."
       ]
     }
   ],
-  "sourceHref": "https://curriculumonline.ie/getmedia/5849acbf-0326-487a-beec-3db6b5878470/TY-Programme-Statement-ENG-INT.pdf#page=17",
-  "sourceLabel": "NCCA · TY Programme Statement",
-  "studyHref": "https://www.blackrocketss.ie/Page/TY-Maths/283248/Index.html"
+  "sourceHref": "https://www.curriculumonline.ie/getmedia/5849acbf-0326-487a-beec-3db6b5878470/TY-Programme-Statement-ENG-INT.pdf#page=17",
+  "sourceLabel": "NCCA · TY Programme Statement · Curriculum Dimensions",
+  "studyHref": "https://ronandownes.github.io/learning-outcomes/ty-maths.html",
+  "searchAliases": [
+    "TY Maths specification",
+    "TY syllabus",
+    "TY Maths scheme of work",
+    "curriculum development",
+    "student survey",
+    "student voice",
+    "aviation",
+    "consensus",
+    "student agency",
+    "industry research"
+  ]
 }
