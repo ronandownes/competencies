@@ -1,0 +1,39 @@
+{
+  "cue": "AI Contribution · STAR",
+  "kind": "STAR · Proposed collaboration",
+  "question": "What would you offer a colleague who wanted to try one practical use of AI?",
+  "domain": "Digital Learning Technologies and AI",
+  "created_at": "2026-12-14",
+  "exampleFor": "ai-contribution",
+  "headingPrompts": true,
+  "answer": [
+    {
+      "heading": "Situation",
+      "paragraphs": [
+        "Imagine a colleague wants to find out why students think a line higher up the page must be steeper."
+      ]
+    },
+    {
+      "heading": "Task",
+      "paragraphs": [
+        "I’d suggest we prepare a five-minute activity that both of us could use."
+      ]
+    },
+    {
+      "heading": "Action",
+      "paragraphs": [
+        "I’d use AI to draft pairs of equations. We’d check the slopes and intercepts ourselves and pick one pair where the higher line is less steep over the interval shown. I’d share an interactive graph and a paper version."
+      ]
+    },
+    {
+      "heading": "Result",
+      "paragraphs": [
+        "We’d compare students’ initial predictions with their explanations on a fresh pair of lines. If they still judged by height, we’d change the prompt to “How far does each line rise in one step?”"
+      ]
+    }
+  ],
+  "searchAliases": [
+    "School Contribution STAR",
+    "AI Contribution example"
+  ]
+}

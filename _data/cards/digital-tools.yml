@@ -1,25 +1,44 @@
 {
-  "cue": "Digital Learning",
-  "cardTitle": "Digital Learning",
-  "question": "When does technology improve a lesson?",
+  "cue": "ICT in Use · General",
+  "cardTitle": "ICT in Use · General",
+  "question": "If I walked into your classroom, would I see ICT in use?",
   "domain": "Digital Learning Technologies and AI",
   "created_at": "2026-12-14",
   "answer": [
-    "I use technology when it helps students see or test something. On a graph, I can change one coefficient and ask them to predict the effect before I move the slider.",
-    "Then I close the app and ask them to sketch and explain a new example."
+    "Yes, you would. You’d see me using ICT to model my thinking and the students using it to test theirs.",
+    "I often put my copy of the worksheet under the visualiser. We’re all looking at the same page. I’ll do the first step, stop and ask, “What would you do next?”",
+    "With a straight-line graph, I might ask, “If I change the constant from two to five, will the line get steeper?” Everyone sketches a prediction before anyone moves the slider. Then they test it and explain why the line moves up three units but the slope stays the same.",
+    "I close the app and give them a fresh example. Can they sketch it and explain it independently? That’s how I judge whether the ICT helped."
   ],
   "headings": [
     {
-      "heading": "Learning intention",
-      "recall": "I use technology when it helps students see or test something. On a graph, I can change…"
+      "heading": "Purpose",
+      "recall": "I model my thinking. They test theirs."
     },
     {
-      "heading": "Vary one feature",
-      "recall": "Then I close the app and ask them to sketch and explain a new…"
+      "heading": "Visualiser",
+      "recall": "Use the same page and stop at the decision."
     },
     {
-      "heading": "Transfer",
-      "recall": "Transfer"
+      "heading": "Predict",
+      "recall": "Does the slope change?"
+    },
+    {
+      "heading": "Check",
+      "recall": "Ask for a fresh sketch and an explanation."
     }
-  ]
+  ],
+  "searchAliases": [
+    "ICT in use",
+    "ICT general approach",
+    "Digital Learning",
+    "information and communications technology",
+    "If I walked into your class would I see ICT",
+    "Would I see ICT in your classroom",
+    "When does technology improve a lesson?",
+    "graphing software",
+    "HoverCam",
+    "student devices"
+  ],
+  "kind": "General approach"
 }

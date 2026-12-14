@@ -1,0 +1,39 @@
+{
+  "cue": "Data Protection · STAR",
+  "kind": "STAR · Professional practice",
+  "question": "Give us an example of a time you explored AI without sharing student work.",
+  "domain": "Digital Learning Technologies and AI",
+  "created_at": "2026-12-14",
+  "exampleFor": "ai-privacy",
+  "headingPrompts": true,
+  "answer": [
+    {
+      "heading": "Situation",
+      "paragraphs": [
+        "I wanted to see how an AI tool would handle a handwritten Maths solution."
+      ]
+    },
+    {
+      "heading": "Task",
+      "paragraphs": [
+        "The question was whether it could apply a marking scheme. I didn’t need a student’s script to find that out."
+      ]
+    },
+    {
+      "heading": "Action",
+      "paragraphs": [
+        "I wrote the sample answers myself and used those for the comparison. That let me look closely at how the tool read the handwriting and where it suggested awarding marks."
+      ]
+    },
+    {
+      "heading": "Result",
+      "paragraphs": [
+        "I could run the trial without sharing a single student’s work. I’d start any similar task by asking, “Can I do this with an example I create myself?”"
+      ]
+    }
+  ],
+  "searchAliases": [
+    "Data Protection STAR",
+    "Data Protection example"
+  ]
+}

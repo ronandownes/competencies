@@ -116,18 +116,29 @@ assessment-outlier-followup: ["investigate", "review classwork", "a specific tar
 assessment-recognise-maths-potential: ["spot the assumption", "thinking time", "counterexample", "a fairer test", "individual work over time", "greater challenge"]
 exceptionally-able: ["the whole class", "40 students", "100 lockers", "locker 36", "prove why", "Five lockers tie", "independently", "change your mind"]
 
-# Digital
-digital-tools: ["change one coefficient", "predict the effect", "close the app", "a new example"]
+# ICT, AI and Digital Learning
+digital-tools: ["Yes, you would.", "model my thinking", "test theirs", "visualiser", "What would you do next?", "sketches a prediction", "slope stays the same", "independently"]
+digital-tools-star: ["Second Years", "two different patterns", "recognise the pattern", "their own device", "odd one out", "sat beside one student", "On the next set", "every student"]
 ai-approach: ["Department guidance", "what I want the student to learn", "check the content myself", "a fresh problem"]
+ai-approach-star: ["different questions", "another go", "I selected", "draft variations", "checked the solutions", "targeted reassessment"]
 digital-ai-classroom: ["No.", "preparing a lesson", "iterative", "check the reasoning myself", "can’t predict", "listening to the students’ reasoning", "test it and defend their answer"]
+digital-ai-classroom-star: ["before class", "double the length", "what evidence", "ten swings", "repeat their timings", "ratio of their times"]
 ai-contribution: ["preparation", "ask pairs", "a fresh question individually", "share what works"]
+ai-contribution-star: ["steeper", "five-minute activity", "pairs of equations", "check the slopes", "paper version", "fresh pair of lines"]
 ai-differentiation: ["relevant information", "a shorter version", "mathematics is unchanged", "switch off the hint"]
+ai-differentiation-star: ["long description", "choose the rule", "shorten", "remove any hint", "angle between them", "known opposite pair"]
 ai-authenticity: ["what assistance is permitted", "current SEC instructions", "original measurements", "evidence of their thinking", "school’s procedures"]
+ai-authenticity-star: ["one reading", "fair chance", "privately", "put this point back", "check the drafts", "plotting mistake", "authorship"]
 ai-privacy: ["duty of care", "my own sample answers", "authorised the tool", "only the information needed", "seek advice"]
+ai-privacy-star: ["handwritten Maths solution", "marking scheme", "wrote the sample answers myself", "without sharing", "create myself"]
 digital-ai-current: ["learning need", "weigh the risks", "professional judgement", "current SEC instructions", "better learning", "explain it independently"]
-ai-assessment: ["handwritten answers", "two colleagues", "partial credit", "final grading decision"]
+digital-ai-current-star: ["practice investigation", "conclusion from evidence", "two competing conclusions", "their own readings", "fresh data"]
+ai-assessment: ["sample answers", "final grading decision", "partial credit", "valid alternative methods", "approved arrangements"]
+ai-assessment-star: ["consistently", "two colleagues", "wrote the answers myself", "three human judgements", "justify each mark", "final decision"]
 digital-responsibilities: ["Microsoft 365", "success criteria", "revise the graph", "ethical and effective AI use", "one-page guide", "anonymised work"]
+digital-responsibilities-star: ["cooling graphs", "cooled fastest", "equal time intervals", "revise their conclusion", "new cooling curve"]
 school-systems: ["Teams", "VSware", "Athena Tracker", "progress over time", "speak with them"]
+school-systems-star: ["drop", "what had changed", "speak privately", "labelling axes", "quantities and units", "next graph", "what helped"]
 
 # Classroom
 entry-routine: ["teach the entry routine", "greet them at the door", "first task ready", "acknowledge a good start"]

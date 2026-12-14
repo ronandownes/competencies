@@ -1,0 +1,14 @@
+{
+  "cue": "Data Protection · In Depth",
+  "kind": "Independent study",
+  "question": "What might identify a student even after you remove a name, and when would you pause?",
+  "domain": "Digital Learning Technologies and AI",
+  "created_at": "2026-12-14",
+  "guideFor": "ai-privacy",
+  "searchAliases": [
+    "Data Protection in depth"
+  ],
+  "answer": [
+    "I’d first ask whether the task needs a real script at all. For a trial, I can write an example myself."
+  ]
+}

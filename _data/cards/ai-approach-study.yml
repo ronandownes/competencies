@@ -1,0 +1,14 @@
+{
+  "cue": "AI Approach · In Depth",
+  "kind": "Independent study",
+  "question": "How do you decide what to delegate to AI and what the student must work out?",
+  "domain": "Digital Learning Technologies and AI",
+  "created_at": "2026-12-14",
+  "guideFor": "ai-approach",
+  "searchAliases": [
+    "AI in Lesson Preparation in depth"
+  ],
+  "answer": [
+    "I decide which mathematical judgement the student must make before I ask AI for any help with the task."
+  ]
+}

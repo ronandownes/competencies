@@ -1,0 +1,14 @@
+{
+  "cue": "AI Assessment · In Depth",
+  "kind": "Independent study",
+  "question": "How could two markers agree on a total and still give a student very different feedback?",
+  "domain": "Digital Learning Technologies and AI",
+  "created_at": "2026-12-14",
+  "guideFor": "ai-assessment",
+  "searchAliases": [
+    "AI and Assessment in depth"
+  ],
+  "answer": [
+    "I’d compare the marks awarded at each step. Two opposite errors can cancel out in a total."
+  ]
+}

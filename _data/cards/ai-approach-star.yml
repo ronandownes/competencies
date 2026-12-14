@@ -1,0 +1,42 @@
+{
+  "cue": "AI Approach · STAR",
+  "kind": "STAR · Classroom example",
+  "question": "Tell us about a time you used AI in your preparation. What did you decide yourself?",
+  "domain": "Digital Learning Technologies and AI",
+  "created_at": "2026-12-14",
+  "exampleFor": "ai-approach",
+  "headingPrompts": true,
+  "answer": [
+    {
+      "heading": "Situation",
+      "paragraphs": [
+        "After a Second Year assessment, I could see that different students had lost marks on different questions."
+      ]
+    },
+    {
+      "heading": "Task",
+      "paragraphs": [
+        "I wanted each student to have another go at the particular Maths they’d found difficult."
+      ]
+    },
+    {
+      "heading": "Action",
+      "paragraphs": [
+        "I selected the questions for each student. I used AI to draft variations with different numbers, checked the solutions and kept the level of challenge the same. I gave students a worked solution guide to study beforehand."
+      ]
+    },
+    {
+      "heading": "Result",
+      "paragraphs": [
+        "Each student had a targeted reassessment. I could compare the original attempt with a fresh one on the same skill and see where further teaching was needed."
+      ]
+    }
+  ],
+  "searchAliases": [
+    "AI in Lesson Preparation STAR",
+    "AI Approach example",
+    "personalised retest",
+    "targeted reassessment",
+    "preparation"
+  ]
+}

@@ -26,7 +26,7 @@ function questionIndex(q) {
 const schoolSet = [
   "tell-us-about-yourself","teaching-evolution","why-st-caimins","living-school-ethos","teaching-philosophy","school-community","recent-science-maths","scientific-literacy","physics-investigation","active-learning","lab-safety",
   "differentiation","aen","sen-policy","continuum","support-for-all","school-support-for-some","school-support-plus","complex-needs","adhd-support","adhd","working-in-a-special-class","formative","formative-star",
-  "assessment-recognise-maths-potential","sse-numeracy","sse-reading","digital-responsibilities",
+  "assessment-recognise-maths-potential","sse-numeracy","sse-reading","digital-tools","digital-tools-star","digital-responsibilities",
   "entry-routine","code-values","code-expectations","code-homework","code-recognition","code-disruption",
   "safeguarding","disclosure","bi-cinealta","sip-evolution","ai-plan","digital-ai-classroom","digital-ai-current","contribution-school","whole-school-guidance","effectiveness"
 ];
@@ -86,6 +86,7 @@ const relatedQuestions = {
   "formative-star":["formative","questioning","effectiveness"],
   "school-community":["living-school-ethos","ai-plan","school-systems"],
   "digital-tools":["visualiser-teaching","school-systems"],
+  "digital-tools-star":["formative-star","visualiser-assessment"],
   "assessment-cat4-iq":["assessment-iq-star","assessment-iq-study","cat4","assessment-ppad-e","exceptionally-able"],
   "assessment-iq-star":["assessment-cat4-iq","assessment-iq-study","visualiser-inclusion"],
   "assessment-ppad-e":["assessment-ppad-e-star","assessment-ppad-e-study","literacy","dyslexia"],
@@ -341,7 +342,7 @@ function addInterviewTools(panel,q) {
     ref.rel="noopener";
     addFile(ref);
   }
-  const related=(relatedQuestions[q.id] || []).filter(id=>questionById.has(id));
+  const related=[q.exampleFor,...(relatedQuestions[q.id] || [])].filter(id=>questionById.has(id));
   if(related.length){
     const nav=document.createElement("nav");
     nav.className="study-links";

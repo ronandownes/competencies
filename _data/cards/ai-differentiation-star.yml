@@ -1,0 +1,39 @@
+{
+  "cue": "Differentiation · STAR",
+  "kind": "STAR · Proposed lesson",
+  "question": "How would you adapt a trigonometry problem for a student who finds the reading difficult?",
+  "domain": "Digital Learning Technologies and AI",
+  "created_at": "2026-12-14",
+  "exampleFor": "ai-differentiation",
+  "headingPrompts": true,
+  "answer": [
+    {
+      "heading": "Situation",
+      "paragraphs": [
+        "Suppose a student can use the sine and cosine rules once someone tells them which one to use. A long description makes it hard to see what’s given."
+      ]
+    },
+    {
+      "heading": "Task",
+      "paragraphs": [
+        "I’d want the student to choose the rule independently."
+      ]
+    },
+    {
+      "heading": "Action",
+      "paragraphs": [
+        "I’d ask AI to shorten an invented question. I’d check the diagram and measurements myself and remove any hint that gives away the method. I’d ask the student to point to the two known sides and the angle between them."
+      ]
+    },
+    {
+      "heading": "Result",
+      "paragraphs": [
+        "On a fresh triangle, I’d listen for the student to explain why the cosine rule fits that information. Then I’d change the information to include a known opposite pair and ask what they’d try now."
+      ]
+    }
+  ],
+  "searchAliases": [
+    "Differentiation and Accessibility STAR",
+    "Differentiation example"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "cue": "AI Assessment · STAR",
+  "kind": "STAR · Professional practice",
+  "question": "Tell us about your trial of AI-assisted marking. What did you learn from it?",
+  "domain": "Digital Learning Technologies and AI",
+  "created_at": "2026-12-14",
+  "exampleFor": "ai-assessment",
+  "headingPrompts": true,
+  "answer": [
+    {
+      "heading": "Situation",
+      "paragraphs": [
+        "I’d been wondering how consistently an AI tool would apply a Maths marking scheme to handwritten answers."
+      ]
+    },
+    {
+      "heading": "Task",
+      "paragraphs": [
+        "I wanted to compare its judgement with my own and with the judgement of two colleagues."
+      ]
+    },
+    {
+      "heading": "Action",
+      "paragraphs": [
+        "I wrote the answers myself, gave the tool the marking scheme and compared the suggested marks with the three human judgements."
+      ]
+    },
+    {
+      "heading": "Result",
+      "paragraphs": [
+        "What I took from it was that consistency alone wouldn’t satisfy me. I’d want to justify each mark, especially for a valid alternative method or a partially correct answer. I’d make the final decision myself."
+      ]
+    }
+  ],
+  "searchAliases": [
+    "AI and Assessment STAR",
+    "AI Assessment example"
+  ]
+}

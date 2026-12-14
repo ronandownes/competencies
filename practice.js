@@ -40,6 +40,10 @@ function locateSignposts(answer, phrases) {
 }
 
 const questions = Object.entries(cardData || {}).map(([id, fields]) => {
+ // Share each topic’s reading across its example and study cards. A card can override it.
+ const parentId=fields.guideFor || fields.exampleFor;
+ if(parentId && sourceRegistry.references[parentId])
+  sourceRegistry.references[id] ??= sourceRegistry.references[parentId];
  const blocks = {short: fields.answer || [], medium: fields.mediumAnswer || [], long: fields.longAnswer || []};
  const paragraphs = spokenParagraphs(blocks.short).map(parseAnswerBold);
  const answer = paragraphs.map(line=>line.text);
@@ -47,7 +51,7 @@ const questions = Object.entries(cardData || {}).map(([id, fields]) => {
  const signposts=locateSignposts(answer,phrases);
  if(signposts.length!==phrases.length)console.warn("Check signpost wording and order for "+id);
  return {
-  ...fields, highlightedReading: fields.highlightedReading ?? cardData[fields.guideFor]?.highlightedReading, domain: fields.domain === "Assessment and Feedback" ? "Assessment, Reporting and Feedback" : fields.domain, id, blocks, answer, mediumAnswer: spokenParagraphs(blocks.medium),
+  ...fields, highlightedReading: fields.highlightedReading ?? cardData[parentId]?.highlightedReading, domain: fields.domain === "Assessment and Feedback" ? "Assessment, Reporting and Feedback" : fields.domain, id, blocks, answer, mediumAnswer: spokenParagraphs(blocks.medium),
   longAnswer: spokenParagraphs(blocks.long), promptOnly: answer.length === 0,
   signposts, bold: paragraphs.map(line=>line.bold),
   rows: (fields.headings || []).map(({heading, recall}) => [heading, recall])
@@ -522,7 +526,7 @@ function printAnswerSheet(sheet) {
 }
 // The reading and its audio use the same ordered paragraphs. Keep the short answer separate.
 function guideLines(question) {
- const entries=deepDives?.questions?.[question.guideFor || question.id];
+ const entries=deepDives?.questions?.[question.guideFor || question.exampleFor || question.id];
  if(!entries?.length)return [];
  const sections=entries.flatMap(part=>part.example ? deepDives.examples[part.example]||[] : [part]);
  const lead=question.answer[question.guideParagraph ?? 0];
@@ -575,6 +579,45 @@ function scoreModel(initialScore=115){
   find("output").textContent="Score "+v+" · About "+Math.round(share*100)+"% below · Band "+(v-m)+"–"+(v+m);
  }
  figure.addEventListener("input",draw);draw();
+ return figure;
+}
+
+function interceptGraph(){
+ const figure=document.createElement("figure");
+ figure.className="score-model";
+ figure.innerHTML=`<figcaption>For y = 2x + c, predict what happens when c changes from 2 to 5.</figcaption>
+  <svg viewBox="0 0 380 272" role="img"></svg>
+  <label>Intercept c <input type="range" min="-3" max="6" step="1" value="2"></label>
+  <output aria-live="polite"></output>`;
+ const svg=figure.querySelector("svg"), slider=figure.querySelector("input"), result=figure.querySelector("output");
+ const x=n=>190+40*n, y=n=>168-19*n;
+ const line=c=>{
+  // Intersect y = 2x + c with the visible rectangle.
+  const left=Math.max(-4,(-4-c)/2), right=Math.min(4,(8-c)/2);
+  return "M"+x(left)+" "+y(2*left+c)+"L"+x(right)+" "+y(2*right+c);
+ };
+ let grid='<g fill="#193548" font-size="12" text-anchor="middle">';
+ for(let i=-4;i<=4;i++){
+  grid+=`<path d="M${x(i)} 16V244" stroke="${i?"#d5e0e6":"#445b69"}"/><text x="${x(i)}" y="260">${i}</text>`;
+ }
+ for(let i=-4;i<=8;i++){
+  grid+=`<path d="M30 ${y(i)}H350" stroke="${i?"#d5e0e6":"#445b69"}"/><text x="15" y="${y(i)+4}">${i}</text>`;
+ }
+ svg.innerHTML=grid+`<text x="365" y="172">x</text><text x="204" y="12">y</text></g>
+  <path d="${line(2)}" stroke="#234d68" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <path class="variable-line" stroke="#087464" stroke-width="3"/>
+  <circle cx="190" r="4.5" fill="#087464"/>`;
+ function draw(){
+  const c=slider.valueAsNumber, shift=c-2;
+  svg.querySelector(".variable-line").setAttribute("d",line(c));
+  svg.querySelector("circle").setAttribute("cy",y(c));
+  const equation="y = 2x"+(c>0?" + "+c:c<0?" − "+Math.abs(c):"");
+  const change=shift===0?"The two lines coincide.":`The solid line is ${Math.abs(shift)} unit${Math.abs(shift)===1?"":"s"} ${shift>0?"above":"below"} the dashed line at every x. Both slopes are 2.`;
+  result.textContent=equation+". "+change;
+  svg.setAttribute("aria-label","Original line y = 2x + 2. "+result.textContent);
+ }
+ slider.addEventListener("input",draw);
+ draw();
  return figure;
 }
 
@@ -633,11 +676,11 @@ function addGuide(extras,question,dive) {
  if(!lines.length)return;
  const guide=document.createElement("section");
  guide.className="dive-guide";
- guide.setAttribute("aria-label",question.report ? question.question : "Deep Dive");
+ guide.setAttribute("aria-label",question.report ? question.question : "In Depth");
  const bar=document.createElement("div");
  bar.className="dive-bar";
  const audio=document.createElement("button");
- audio.type="button";audio.className="dive-play";audio.textContent=question.report ? "Listen to report" : "Listen to Deep Dive";
+ audio.type="button";audio.className="dive-play";audio.textContent=question.report ? "Listen to report" : "Listen to the guide";
  audio.addEventListener("click",()=>listenAnswer(question,"dive",audio));
  const duration=document.createElement("span");
  const words=readGuide(question).join(" ").trim().split(/\s+/).length;
@@ -669,6 +712,7 @@ function addGuide(extras,question,dive) {
   }
   guide.append(node);
   if(line.graph==="standard-score")guide.append(scoreModel(100));
+  else if(line.graph==="intercept")guide.append(interceptGraph());
   else if(line.graph)guide.append(supportGraph(line.graph));
   if(line.source==="dyslexia"||line.source==="dcd"){
    const source=document.createElement("a");
@@ -739,7 +783,7 @@ function setupExtraReading(panel,question) {
  details("Study notes and further reading",references);
  inspectionReading.addShortcuts(panel.querySelector(".practice-modes"), question);
  const dive=document.createElement("button");
- dive.type="button";dive.textContent="Deep Dive";dive.className="deep-dive-toggle";
+ dive.type="button";dive.textContent="In Depth";dive.className="deep-dive-toggle";
  if(question.deepDiveTitle)dive.append(" · "+question.deepDiveTitle);
  extras.id=question.id+"-deep-dive";extras.hidden=true;
  dive.setAttribute("aria-controls",extras.id);dive.setAttribute("aria-expanded","false");
@@ -1473,7 +1517,7 @@ function syncAudioControls() {
   const number=p?.kind==="take"?(recordings.get(p.questionId)||[]).findIndex(take=>take.id===p.takeId)+1:0;
   const title=p&&recordingLabel(p.questionId,number);
   const answerMode = document.getElementById(p?.questionId)?.querySelector(".answer")?.dataset.recallMode;
-  const mode=p?.kind==="take"?"":({dive:"Deep Dive",headings:"Signposts",medium:"Further detail",long:"Long notes",summary:"Summary",star:"STAR/R",answer:answerMode==="sentences"?"Sentences":"Paragraphs"})[p?.mode]||"Answer";
+  const mode=p?.kind==="take"?"":({dive:"In Depth",headings:"Signposts",medium:"Further detail",long:"Long notes",summary:"Summary",star:"STAR/R",answer:answerMode==="sentences"?"Sentences":"Paragraphs"})[p?.mode]||"Answer";
   dock.querySelector("#audio-caption").textContent=p?[title,mode,activePlayback?"Playing":"Paused"].filter(Boolean).join(" · "):"";
  }
  for(const group of document.querySelectorAll('#audio-dock,[data-audio-kind]')){
@@ -1491,7 +1535,7 @@ function syncAudioControls() {
    const selected=speechModeForPanel(panel);
    const guideButton=panel.querySelector(".dive-play");
    if(guideButton){
-    const section=questionById.get(id)?.report?"report":"Deep Dive";
+    const section=questionById.get(id)?.report?"report":"the guide";
     guideButton.textContent=(playing&&activePlayback.mode==="dive"?"Pause ":
      paused&&pausedAudio.mode==="dive"?"Resume ":"Listen to ")+section;
    }

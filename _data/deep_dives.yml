@@ -1087,11 +1087,24 @@ questions:
   - heading: "How does that transfer to Science?"
   - "Suppose a student predicts that a heavier pendulum swings faster. I’d ask what they would change, what they would keep constant and what result would make them reconsider. They could vary the mass, keep the length and small release angle fixed, and repeat the timing of ten swings. I’d listen for how they account for variation in their readings."
   digital-tools:
-  - heading: What can the display reveal?
-  - You build interactive resources and you also teach with pen and paper. Pick a situation where the screen earns its place. A moving graph lets students see many cases quickly. A prediction on paper makes them commit to an idea before the display supplies an answer.
-  - example: slider
-  - heading: What if the technology failed?
-  - Use two acetate overlays, or simply sketch the two lines on one grid. The mathematical question survives. Your reason for using the software is the speed with which students can test several predictions and notice what remains unchanged.
+  - heading: "What would you see the students doing?"
+  - "I might put a height–time graph for a ball under the visualiser. I trace across from six metres to the first crossing and ask, “Have I finished?” I leave the pen down. A student can point to the second crossing and explain that the ball passes six metres again on the way down."
+  - heading: "What does the slider add?"
+  - "Start with a line of slope two and intercept two. Ask everyone to sketch what they expect if the intercept changes to five. Try the slider only after they’ve committed to a prediction."
+  - {heading: "Will the line get steeper?", graph: intercept}
+  - "Ask a pair to pick any input and compare the two outputs. Each output is three higher. Now ask why that must hold for every input. The term involving x stays the same. Change the intercept to minus one and ask for a new sketch before revealing the line."
+  - heading: "How do you know the screen helped?"
+  - "A student who says “It went up” has described the picture. A student who can sketch the new line with the screen off and explain why it stays parallel has given me evidence of understanding. If they change the slope, I’d ask them to compare the rise for one step across on both lines."
+  - heading: "What would it look like in Science?"
+  - "Pairs could plot their own cooling data in a spreadsheet. Ask which minute showed the fastest cooling. A student might point to the highest temperature. Ask them to compare the temperature drops over equal intervals and use two readings to defend their choice. Give each student a fresh graph to interpret."
+  - heading: "What did the live responses tell you in Second Year?"
+  - "The odd-one-out task separated recognising a pattern from carrying out the factorisation. For example, compare 2x² + 7x + 5 with 2x² + 11x + 5. The first is (2x + 5)(x + 1). The second is (2x + 1)(x + 5). Ask the student to point to the two products that give the middle term in each case."
+  - "A correct selection could be a guess. Ask for the reason, then change the numbers. If several students still choose by appearance, I’d model the cross-products under the visualiser. If one student is unsure, I can sit beside them while the class continues."
+  - heading: "What about access, distraction or a failed connection?"
+  - "I give a clear instruction before devices come out. One person operates the slider, the other explains, then they swap. I bring the class back together with screens down for discussion. I keep agreed access supports available, such as a digital worksheet for a student who finds handwriting difficult."
+  - "If the connection drops, I can sketch both lines on one grid or collect predictions on mini-whiteboards. I can still hear from everyone and decide what to teach next."
+  - heading: "Would you see AI running live?"
+  - "In my classroom, you’re more likely to see a task I’ve prepared and checked beforehand. Students can test a claim, spot a faulty step and explain their verdict without opening an AI tool."
   ai-approach:
   - heading: Begin with a learning decision
   - You use technology to build materials. The useful question is which part of the work you want the student to own. If the goal is judging mathematical reasoning, you can prepare a draft for scrutiny and keep the verdict entirely with the students.

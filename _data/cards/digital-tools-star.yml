@@ -1,0 +1,44 @@
+{
+  "cue": "ICT in Use · STAR",
+  "kind": "STAR · Classroom example",
+  "question": "Give us an example of a time when students used ICT and their responses changed what you taught next.",
+  "domain": "Digital Learning Technologies and AI",
+  "created_at": "2026-12-14",
+  "exampleFor": "digital-tools",
+  "headingPrompts": true,
+  "answer": [
+    {
+      "heading": "Situation",
+      "paragraphs": [
+        "My Second Years were factorising quadratics confidently. When I mixed two different patterns, some of them got stuck."
+      ]
+    },
+    {
+      "heading": "Task",
+      "paragraphs": [
+        "I needed to find out whether they could recognise the pattern before I asked them to do the algebra."
+      ]
+    },
+    {
+      "heading": "Action",
+      "paragraphs": [
+        "I put four expressions on screen. Each student used their own device to pick the odd one out. I could see everyone’s response straight away. I sat beside one student and we compared how the middle term was formed in two of the examples."
+      ]
+    },
+    {
+      "heading": "Result",
+      "paragraphs": [
+        "On the next set, the responses showed me that the class could distinguish the two patterns. I moved on to more general trinomials. The value of the ICT was that I’d heard from every student before I made that decision."
+      ]
+    }
+  ],
+  "searchAliases": [
+    "ICT in Use STAR",
+    "ICT in Use example",
+    "Second Year factorisation",
+    "unit factor",
+    "unit diagonal",
+    "live feedback",
+    "formative assessment"
+  ]
+}

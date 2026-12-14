@@ -1,0 +1,39 @@
+{
+  "cue": "School Systems · STAR",
+  "kind": "STAR · Proposed response",
+  "question": "How would you use the school’s digital systems to follow up a dip in a student’s results?",
+  "domain": "Digital Learning Technologies and AI",
+  "created_at": "2026-12-14",
+  "exampleFor": "school-systems",
+  "headingPrompts": true,
+  "answer": [
+    {
+      "heading": "Situation",
+      "paragraphs": [
+        "Suppose I noticed a drop in a student’s Science results on the tracker."
+      ]
+    },
+    {
+      "heading": "Task",
+      "paragraphs": [
+        "I’d want to know what had changed before deciding on support."
+      ]
+    },
+    {
+      "heading": "Action",
+      "paragraphs": [
+        "I’d look at the paper and speak privately with the student. If they could explain the trend aloud but lost marks labelling axes, I’d return a short task in Teams asking them to add the quantities and units to a graph."
+      ]
+    },
+    {
+      "heading": "Result",
+      "paragraphs": [
+        "I’d check the next graph they produced independently, record the follow-up through the agreed system and ask the student what helped."
+      ]
+    }
+  ],
+  "searchAliases": [
+    "School Systems STAR",
+    "School Systems example"
+  ]
+}

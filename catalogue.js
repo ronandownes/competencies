@@ -522,13 +522,13 @@ function showStudyMaterial(domain, entry){
   }
   const relatedAI = {
     "digital":["contribution/ai-plan","St Caimin’s · AI and school improvement"],
-    teaching:["digital/ai-differentiation","Digital · Differentiation"],
-    inclusion:["digital/ai-differentiation","Digital Learning Technologies and AI · Differentiation"],
+    teaching:["digital/ai-differentiation","ICT, AI and Digital Learning · Differentiation"],
+    inclusion:["digital/ai-differentiation","ICT, AI and Digital Learning · Differentiation"],
     assessment:["digital/ai-assessment","AI · Assessment"],
     planning:["digital/ai-authenticity","AI · Authenticity"],
     safeguarding:["digital/ai-privacy","AI · Data protection"],
     experience:["digital/ai-approach","AI · My approach"],
-    contribution:["digital/ai-contribution","Digital · School contribution"]
+    contribution:["digital/ai-contribution","ICT, AI and Digital Learning · School contribution"]
   }[topic];
   if(relatedAI && !entry){
     const jump=document.createElement("a");

@@ -1,0 +1,42 @@
+{
+  "cue": "AI Guidance · STAR",
+  "kind": "STAR · Proposed collaboration",
+  "question": "How would you apply the AI guidance if a colleague suggested using AI to help students write up an investigation?",
+  "domain": "Digital Learning Technologies and AI",
+  "created_at": "2026-12-14",
+  "exampleFor": "digital-ai-current",
+  "headingPrompts": true,
+  "answer": [
+    {
+      "heading": "Situation",
+      "paragraphs": [
+        "Suppose a colleague wants to use AI to turn a table of results into a conclusion for a practice investigation."
+      ]
+    },
+    {
+      "heading": "Task",
+      "paragraphs": [
+        "I’d ask which part of the task the students need to learn. Here it’s drawing a conclusion from evidence."
+      ]
+    },
+    {
+      "heading": "Action",
+      "paragraphs": [
+        "I’d suggest we give students two competing conclusions prepared in advance. They’d choose one, quote their own readings and explain what would make them change their minds."
+      ]
+    },
+    {
+      "heading": "Result",
+      "paragraphs": [
+        "I’d then take away both suggestions. If students can write and defend their own conclusion from fresh data, we have evidence to bring back to the department."
+      ]
+    }
+  ],
+  "searchAliases": [
+    "AI Guidance and Professional Learning STAR",
+    "AI Guidance example",
+    "AI V2",
+    "four Ps",
+    "Department guidance"
+  ]
+}

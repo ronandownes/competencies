@@ -1,0 +1,39 @@
+{
+  "cue": "Authenticity · STAR",
+  "kind": "STAR · Proposed response",
+  "question": "What would you do if a polished Science report left you unsure whether the student understood it?",
+  "domain": "Digital Learning Technologies and AI",
+  "created_at": "2026-12-14",
+  "exampleFor": "ai-authenticity",
+  "headingPrompts": true,
+  "answer": [
+    {
+      "heading": "Situation",
+      "paragraphs": [
+        "Suppose one reading appears in the student’s original table but is missing from the final graph."
+      ]
+    },
+    {
+      "heading": "Task",
+      "paragraphs": [
+        "I’d want to understand the decision and give the student a fair chance to explain it."
+      ]
+    },
+    {
+      "heading": "Action",
+      "paragraphs": [
+        "I’d speak to the student privately. “Can you show me how you chose the points to plot? What would happen to your conclusion if we put this point back?” I’d check the drafts and ask what help they used."
+      ]
+    },
+    {
+      "heading": "Result",
+      "paragraphs": [
+        "Their explanation would help me distinguish a plotting mistake from a considered decision. I’d address any gap in understanding and follow the agreed assessment procedures if a concern about authorship remained."
+      ]
+    }
+  ],
+  "searchAliases": [
+    "Academic Integrity STAR",
+    "Authenticity example"
+  ]
+}

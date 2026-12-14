@@ -128,6 +128,10 @@ cpd:
   Impact: "I return to the same skill in a different question and check what students can now do independently."
 
 digital:
+  "ICT in use": "You’d see me using ICT to model my thinking and the students using it to test theirs."
+  "Prediction": "Everyone sketches a prediction before anyone moves the slider."
+  "Live feedback": "I’d heard from every student before I made that decision."
+  "Independent check": "I close the app and give them a fresh example."
   "Professional judgement": "I make the final assessment decision and can explain why."
   "AI literacy": "Can students question a convincing answer and check it against evidence?"
   "Authenticity": "Talk me through how you reached that conclusion."

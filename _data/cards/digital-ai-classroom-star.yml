@@ -1,0 +1,39 @@
+{
+  "cue": "Live AI · STAR",
+  "kind": "STAR · Proposed lesson",
+  "question": "How would you teach a Science class to challenge an AI-generated claim without prompting AI live?",
+  "domain": "Digital Learning Technologies and AI",
+  "created_at": "2026-12-14",
+  "exampleFor": "digital-ai-classroom",
+  "headingPrompts": true,
+  "answer": [
+    {
+      "heading": "Situation",
+      "paragraphs": [
+        "I’d bring in a claim I’d checked before class. “If you double the length of a pendulum, you double the time for one swing.”"
+      ]
+    },
+    {
+      "heading": "Task",
+      "paragraphs": [
+        "I’d ask the class to decide what evidence would persuade them either way."
+      ]
+    },
+    {
+      "heading": "Action",
+      "paragraphs": [
+        "Pairs would predict the time for ten swings, test two lengths with one twice the other and repeat their timings. I’d keep the starting angle small and the same each time. Then I’d ask, “What times would we expect if the claim were true?”"
+      ]
+    },
+    {
+      "heading": "Result",
+      "paragraphs": [
+        "I’d look for each student to use the ratio of their times to challenge the claim. I’d then give them another pair of readings to interpret on their own."
+      ]
+    }
+  ],
+  "searchAliases": [
+    "Live AI STAR",
+    "Live AI example"
+  ]
+}

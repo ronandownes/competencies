@@ -457,63 +457,95 @@
   },
   {
     "slug": "digital",
-    "label": "Digital",
+    "label": "ICT, AI and Digital Learning",
     "key": "Digital Learning Technologies and AI",
     "topics": [
       {
         "title": "Digital Pedagogy",
         "cards": [
           "digital-tools",
-          "digital-responsibilities"
+          "digital-tools-star",
+          "digital-tools-study"
+        ]
+      },
+      {
+        "title": "Digital Responsibilities",
+        "cards": [
+          "digital-responsibilities",
+          "digital-responsibilities-star",
+          "digital-responsibilities-study"
         ]
       },
       {
         "title": "AI in the Classroom",
         "cards": [
           "ai-approach",
-          "digital-ai-classroom"
+          "ai-approach-star",
+          "ai-approach-study"
+        ]
+      },
+      {
+        "title": "Live AI",
+        "cards": [
+          "digital-ai-classroom",
+          "digital-ai-classroom-star",
+          "digital-ai-classroom-study"
         ]
       },
       {
         "title": "School Contribution",
         "cards": [
-          "ai-contribution"
+          "ai-contribution",
+          "ai-contribution-star",
+          "ai-contribution-study"
         ]
       },
       {
         "title": "Differentiation and Accessibility",
         "cards": [
-          "ai-differentiation"
+          "ai-differentiation",
+          "ai-differentiation-star",
+          "ai-differentiation-study"
         ]
       },
       {
         "title": "Academic Integrity",
         "cards": [
-          "ai-authenticity"
+          "ai-authenticity",
+          "ai-authenticity-star",
+          "ai-authenticity-study"
         ]
       },
       {
         "title": "Risks and Governance",
         "cards": [
-          "ai-privacy"
+          "ai-privacy",
+          "ai-privacy-star",
+          "ai-privacy-study"
         ]
       },
       {
         "title": "Staying Current",
         "cards": [
-          "digital-ai-current"
+          "digital-ai-current",
+          "digital-ai-current-star",
+          "digital-ai-current-study"
         ]
       },
       {
         "title": "AI-Assisted Assessment",
         "cards": [
-          "ai-assessment"
+          "ai-assessment",
+          "ai-assessment-star",
+          "ai-assessment-study"
         ]
       },
       {
         "title": "Learning Platforms and Tracking",
         "cards": [
-          "school-systems"
+          "school-systems",
+          "school-systems-star",
+          "school-systems-study"
         ]
       }
     ]

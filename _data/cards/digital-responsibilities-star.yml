@@ -1,0 +1,39 @@
+{
+  "cue": "Digital Plan · STAR",
+  "kind": "STAR · Proposed lesson",
+  "question": "How would you put the school’s digital learning plan into practice in Science?",
+  "domain": "Digital Learning Technologies and AI",
+  "created_at": "2026-12-14",
+  "exampleFor": "digital-responsibilities",
+  "headingPrompts": true,
+  "answer": [
+    {
+      "heading": "Situation",
+      "paragraphs": [
+        "Suppose a class uploads cooling graphs to Teams. The graphs are accurate, but nearly every conclusion just says, “The water cooled.”"
+      ]
+    },
+    {
+      "heading": "Task",
+      "paragraphs": [
+        "I’d want students to say when it cooled fastest and support that with measurements."
+      ]
+    },
+    {
+      "heading": "Action",
+      "paragraphs": [
+        "I’d share a success criterion in Teams. Compare the temperature drops over two equal time intervals. I’d return one private question on each graph and give students time to revise their conclusion in class."
+      ]
+    },
+    {
+      "heading": "Result",
+      "paragraphs": [
+        "I’d give everyone a new cooling curve. If they can choose suitable intervals and use the readings to justify their answer, I can see what the feedback achieved."
+      ]
+    }
+  ],
+  "searchAliases": [
+    "Digital Responsibilities STAR",
+    "Digital Plan example"
+  ]
+}
