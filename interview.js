@@ -24,7 +24,7 @@ function questionIndex(q) {
   return num;
 }
 const schoolSet = [
-  "tell-us-about-yourself","teaching-evolution","why-st-caimins","living-school-ethos","school-community","recent-science-maths","scientific-literacy","physics-investigation","active-learning","lab-safety",
+  "tell-us-about-yourself","teaching-evolution","why-st-caimins","living-school-ethos","teaching-philosophy","school-community","recent-science-maths","scientific-literacy","physics-investigation","active-learning","lab-safety",
   "differentiation","aen","sen-policy","continuum","support-for-all","school-support-for-some","school-support-plus","complex-needs","adhd-support","adhd","working-in-a-special-class","formative","formative-star",
   "assessment-recognise-maths-potential","sse-numeracy","sse-reading","digital-responsibilities",
   "entry-routine","safeguarding","disclosure","bi-cinealta","sip-evolution","ai-plan","digital-ai-current","contribution-school","whole-school-guidance","effectiveness"
@@ -48,6 +48,7 @@ const relatedQuestions = {
   "whole-school-guidance":["pastoral","continuum","contribution-school"],
   "contribution-school":["whole-school-guidance"],
   "pastoral":["whole-school-guidance"],
+  "teaching-philosophy":["living-school-ethos","teaching-evolution","why-st-caimins"],
   "living-school-ethos":["school-community","working-in-a-special-class","differentiating-upwards"],
   "visualiser-teaching":["visualiser-inclusion","visualiser-assessment"],
   "continuum":["support-for-all","school-support-for-some","school-support-plus"],

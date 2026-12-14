@@ -1,0 +1,42 @@
+{
+  "cue": "Teaching Philosophy",
+  "cardTitle": "Teaching Philosophy",
+  "question": "What values underpin your teaching philosophy, and how would students see the ethos of St Caimin’s in your classroom?",
+  "domain": "Ethos and School Community",
+  "created_at": "2026-12-14",
+  "headingPrompts": true,
+  "answer": [
+    "I want students to understand what they’re doing, grow in confidence and become independent learners. That starts with building a learning community where everyone feels they belong and can risk getting an answer wrong.",
+    "In Science, for example, I might show a graph of water cooling and ask, “When was it cooling fastest?” A student might say, “At the end, because that’s when it was coldest.”",
+    "I’d say, “You’ve found the lowest temperature. Now, how could we find the biggest drop in one minute?” I’d let them talk it through in pairs. If they needed a hand, I’d mark the first minute on the graph.",
+    "For me, that’s how the values of care and respect at St Caimin’s come into a Science lesson. I take the student’s idea seriously and keep the challenge in the question. Then I give them a fresh graph and see what they can explain for themselves."
+  ],
+  "headings": [
+    {
+      "heading": "Independent learners",
+      "recall": "Students need to feel they belong and can risk a wrong answer."
+    },
+    {
+      "heading": "When was it cooling fastest?",
+      "recall": "A student might point to the coldest point on the graph."
+    },
+    {
+      "heading": "The biggest drop in one minute",
+      "recall": "Acknowledge what the student spotted. Compare equal time intervals."
+    },
+    {
+      "heading": "Care and respect",
+      "recall": "Keep the challenge. Check for independent thinking on a fresh graph."
+    }
+  ],
+  "searchAliases": [
+    "Values, Philosophy and Ethos",
+    "Values in Practice",
+    "Educational philosophy",
+    "What is your philosophy of education?",
+    "What are your values as a teacher?",
+    "St Caimin’s core values",
+    "Science cooling curve",
+    "learning community"
+  ]
+}

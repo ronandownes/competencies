@@ -776,8 +776,9 @@ function openLinkedQuestion() {
   if (rehearsal.open) rehearsal.close();
   readingRoute = true;
   try {
+    const topicKey = route === "ethos" && path[2] === "values-in-practice" ? "values-philosophy-and-ethos" : path[2];
     const topic = section === "inspection" && !entry ? "Inspection" :
-      id === "topic" ? interviewMap.find(d=>d.key===domain)?.topics.find(t=>topicSlug(t.title)===path[2])?.title : "";
+      id === "topic" ? interviewMap.find(d=>d.key===domain)?.topics.find(t=>topicSlug(t.title)===topicKey)?.title : "";
     selectView(!domain && section === "cues" ? "cues" : "domains", domain, topic);
     if (!entry && domain && !id && !wantsSubjects) openFirstQuestion();
     if (entry) {
