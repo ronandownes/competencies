@@ -1,0 +1,229 @@
+# The national PDF index. A string reuses a document in sources.yml. A card
+# or reading key uses the original URL or highlighted copy already on the site.
+publishers:
+  Department:
+    name: Department of Education and Youth
+    url: https://www.gov.ie/en/department-of-education/
+    focus: Circulars, school procedures, inspection and self-evaluation
+    works:
+      - child-protection
+      - bi-procedures
+      - sen-mainstream
+      - sen-2017
+      - ai-schools-v2
+      - sse-circular
+      - literacy-strategy
+      - dey-testing
+      - dey-instruments
+      - {id: autism-guide, title: Autism Good Practice Guidance for Schools, reading: Autism}
+      - {id: support-review, title: Strengthening Student Support Files, reading: Support-File-Review}
+      - {id: ai-original, title: Guidance on Artificial Intelligence in Schools (2025) · V1, reading: AI-in-Schools-V1}
+      - {id: inspection-guide, title: A Guide to Inspection in Post-Primary Schools, card: inspection-whole-school, field: studyHref}
+      - id: set-2017
+        title: Special Education Teaching Allocation · Circular 0014/2017
+        url: https://circulars.gov.ie/pdf/circular/education/2017/14.pdf
+      - id: junior-framework
+        title: Framework for Junior Cycle 2015
+        url: https://ncca.ie/media/3249/framework-for-junior-cycle-2015-en.pdf
+      - id: platforms
+        title: Communication and learning platforms · Circular 0074/2020
+        url: https://assets.gov.ie/94740/7bcd4972-7538-4944-b8a9-c6c027e1410c.pdf
+      - id: schoolbooks
+        title: Post-primary Schoolbooks Scheme · Guidance 2025/26
+        url: https://assets.gov.ie/320658/6e92f66c-94f2-45da-9ded-e10baf8d2ba1.pdf
+      - id: sse-first
+        title: Implementing school self-evaluation · Circular 0040/2012
+        url: https://circulars.gov.ie/pdf/circular/education/2012/40.pdf
+      - id: sse-second
+        title: Continuing school self-evaluation · Circular 0040/2016
+        url: https://circulars.gov.ie/pdf/circular/education/2016/40.pdf
+      - id: sse-2020-circular
+        title: Inspection and school self-evaluation · Circular 0041/2020 (reproduced on slide 21)
+        url: https://static1.squarespace.com/static/5de4ebae5719bc363911df16/t/6001b77b88534313f8dc8682/1610725284185/Leading%2Bthe%2Bonline%2Bschool%2BACCS%2Bfinal%2B-%2BPDF%2BVersion.pdf#page=21
+      - id: sse-2021-circular
+        title: Inspectorate engagement · Circular 0033/2021
+        url: https://assets.gov.ie/137811/0d6a9497-253f-4ff6-8f57-15def968fef1.pdf
+      - id: wellbeing
+        title: Wellbeing Policy Statement and Framework for Practice
+        url: https://oide.ie/wp-content/uploads/2023/10/Wellbeing-Policy-Statement-and-Framework-for-Practice.pdf
+      - id: sse-steps
+        title: School Self-Evaluation · Next Steps 2022–2026
+        url: https://oide.ie/wp-content/uploads/2023/09/School-Self-Evaluation-Next-Steps-Sept-2022-June-2026.pdf
+      - id: laos
+        title: Looking at Our School 2022 · A Quality Framework for Post-Primary Schools
+        url: https://oide.ie/wp-content/uploads/2023/10/Looking-at-Our-School-2022-A-Quality-Framework-for-Post-Primary-Schools.pdf
+  NCCA:
+    name: National Council for Curriculum and Assessment
+    url: https://ncca.ie/en/
+    focus: Curriculum, learning outcomes and assessment
+    works:
+      - jc-maths
+      - ncca-exceptional
+      - maths-hol-draft
+      - maths-fl-draft
+      - primary-mathematics-toolkit
+      - pmc-sets-concepts
+      - pmc-sets-continuum
+      - {id: l2lp, title: Level 2 Learning Programmes · Earlier guidelines, reading: L2LP}
+      - {id: jc-science, title: Junior Cycle Science, card: scientific-literacy}
+      - {id: lc-physics, title: Leaving Certificate Physics, card: physics-investigation}
+      - {id: lca-maths, title: LCA Mathematical Applications, card: lca}
+      - {id: ty, title: Transition Year Programme Statement, card: dimensions, field: studyHref}
+      - {id: reporting, title: Ongoing Reporting for Effective Teaching and Learning, card: parent-teacher-meeting}
+      - id: feedback
+        title: Focus on Learning · Formative Feedback
+        url: https://ncca.ie/media/1925/assessment-booklet-3_en.pdf
+  NEPS:
+    name: National Educational Psychological Service
+    url: https://www.gov.ie/en/department-of-education/collections/national-educational-psychological-service-neps-resources-and-publications/
+    focus: The Continuum of Support, student support files and interventions
+    works:
+      - {id: continuum, title: A Continuum of Support for Post-Primary Schools · Guidelines for Teachers, reading: Continuum-of-Support}
+      - {id: pack, title: A Continuum of Support · Resource Pack, reading: Continuum-Resource-Pack}
+      - {id: file, title: Student Support File · Guidelines, reading: Student-Support-File}
+      - {id: readers, title: Effective Interventions for Struggling Readers, reading: Struggling-Readers}
+      - {id: numeracy, title: Numeracy · Good Practice Guide, reading: Numeracy}
+      - {id: model, title: Integrated Model of In-School Services, card: student-support-file, field: studyHref}
+      - neps-attendance
+  NCSE:
+    name: National Council for Special Education
+    url: https://www.ncse.ie/teachers/resources-for-teachers/
+    focus: Inclusion, special classes, behaviour and classroom supports
+    works:
+      - {id: special-classes, title: Guidelines for Setting Up and Organising Special Classes (2024), reading: Special-Classes}
+      - id: inclusion-review
+        title: Inclusive education · Winter and O’Raw (2010), NCSE research review
+        url: https://ncseproductionsa.blob.core.windows.net/assets/2026/02/Literature-Review-of-the-Principles-and-Practices-relating-to-Inclusive-Education-for-Children-with-Special-Educational-Needs.pdf
+      - {id: relate, title: NCSE Relate, reading: Relate}
+      - {id: inclusion-advice, title: An Inclusive Education for an Inclusive Society (2024), reading: Inclusive-Education}
+      - ncse-handwriting
+  Oide:
+    name: Oide
+    url: https://oide.ie/post-primary/home/
+    focus: Teacher professional learning and classroom resources
+    works:
+      - oide-connections
+      - {id: dimensions, title: TY Student Dimensions poster, card: dimensions}
+      - {id: flowchart, title: Bí Cineálta · Addressing bullying behaviour, card: bi-cinealta-flowchart}
+  ERC:
+    name: Educational Research Centre
+    url: https://www.erc.ie/
+    focus: Standardised assessments and interpreting results
+    works:
+      - {id: ppad, title: PPAD-E · Manual 3 (NEPS and ERC), reading: PPAD-E}
+      - erc-maths-report
+      - erc-reasoning
+  Tusla:
+    name: Tusla · Child and Family Agency
+    works:
+      - id: safeguarding-guide
+        title: Child Safeguarding · A Guide for Policy, Procedure and Practice (2nd edition)
+        url: https://www.tusla.ie/uploads/content/Tusla_-_Child_Safeguarding_-_A_Guide_for_Policy%2C_Procedure_and_Practice.pdf
+      - {id: attendance, title: Developing the Statement of Strategy for School Attendance, card: attendance}
+  NEWB:
+    name: National Educational Welfare Board
+    works:
+      - newb-code
+  NCGE:
+    name: National Centre for Guidance in Education
+    works:
+      - id: guidance
+        title: A Whole School Guidance Framework (2017)
+        url: https://oide.ie/wp-content/uploads/2023/12/NCGE-PP-WholeSchoolGuidanceFramework-PDF-EN.pdf
+  Teaching Council:
+    name: Teaching Council
+    works:
+      - id: droichead
+        title: Droichead · The Integrated Professional Induction Framework (2017)
+        url: https://www.teachingcouncil.ie/assets/uploads/2023/08/droichead-the-integrated-professional-induction-policy.pdf
+  DPC:
+    name: Data Protection Commission
+    works:
+      - {id: toolkit, title: Data Protection Toolkit for Schools, card: gdpr}
+
+# These are supporting links outside the national PDF count.
+other:
+  admissions-act:
+    title: Education (Admission to Schools) Act 2018
+    url: https://www.irishstatutebook.ie/eli/2018/act/14/enacted/en/html
+  data-act:
+    title: Data Protection Act 2018
+    url: https://www.irishstatutebook.ie/eli/2018/act/7/enacted/en/html
+  current-droichead:
+    title: Teaching Council · Droichead
+    url: https://www.teachingcouncil.ie/professional-learning/droichead-induction/
+  continuity:
+    title: Department guidance on continuity of schooling for post-primary schools
+    url: https://www.gov.ie/en/department-of-education/publications/additional-guidelines-and-procedures-for-post-primary-schools/
+
+# schoolPage is the physical page in the study copy which cites the source.
+# Use related when a document is useful but the school did not name that edition.
+policies:
+  caimins-sen:
+    - {id: inclusion-review, schoolPage: 5, at: 45, label: NCSE · Inclusion (2010)}
+    - {id: ncca-exceptional, schoolPage: 5, at: 9, label: NCCA · Exceptionally able}
+    - {id: continuum, schoolPage: 14, at: 9, label: NEPS · Continuum of Support}
+    - {id: sen-2017, schoolPage: 9, label: Department · SEN (2017)}
+    - {id: set-2017, schoolPage: 9, label: Circular 0014/2017}
+    - {id: readers, schoolPage: 25, label: NEPS · Struggling readers}
+    - {id: special-classes, related: true, at: 4, label: NCSE · Special classes}
+    - {id: sen-mainstream, related: true, label: Department · SEN (2024)}
+  caimins-guidance:
+    - {id: guidance, schoolPage: 9, label: NCGE · Guidance framework (2017)}
+    - {id: wellbeing, schoolPage: 13, label: Department · Wellbeing}
+  caimins-code:
+    - {id: newb-code, schoolPage: 3, label: NEWB · Code of Behaviour (2008)}
+  caimins-safeguarding:
+    - {id: child-protection, schoolPage: 2, label: Department · Procedures (2025)}
+    - {id: safeguarding-guide, schoolPage: 2, label: Tusla · Safeguarding (2024)}
+  caimins-bi:
+    - {id: bi-procedures, schoolPage: 2, label: Department · Bí Cineálta}
+    - {id: flowchart, related: true, label: Oide · Response flowchart}
+  caimins-admission:
+    - {id: admissions-act, schoolPage: 2, label: Admissions Act 2018}
+    - {id: special-classes, related: true, at: 5, label: NCSE · Special classes}
+  caimins-materials:
+    - {id: schoolbooks, related: true, label: Schoolbooks Scheme 2025/26}
+  caimins-assessment:
+    - {id: junior-framework, schoolPage: 3, label: Junior Cycle framework (2015)}
+    - {id: reporting, related: true, label: NCCA · Reporting}
+  caimins-aup:
+    - {id: platforms, schoolPage: 3, label: Circular 0074/2020}
+    - {id: data-act, schoolPage: 3, label: Data Protection Act 2018}
+  caimins-data:
+    - {id: data-act, schoolPage: 7, label: Data Protection Act 2018}
+    - {id: toolkit, related: true, label: DPC · Toolkit for schools}
+  caimins-homework:
+    - {id: newb-code, related: true, label: NEWB · School codes}
+    - {id: feedback, related: true, label: NCCA · Formative feedback}
+  caimins-induction:
+    - {id: droichead, schoolPage: 3, label: Droichead (2017)}
+    - {id: current-droichead, related: true, label: Teaching Council · Droichead}
+  sse-cycle:
+    - {id: sse-first, related: true, label: Circular 0040/2012}
+    - {id: feedback, related: true, label: NCCA · Feedback}
+  sse-managing:
+    - {id: sse-second, related: true, label: Circular 0040/2016}
+    - {id: feedback, related: true, label: NCCA · Feedback}
+  sse-2018:
+    - {id: feedback, related: true, label: NCCA · Feedback}
+    - {id: reporting, related: true, label: NCCA · Reporting}
+  sse-2019:
+    - {id: continuity, related: true, label: Continuity of schooling}
+  sse-2020:
+    - {id: sse-2020-circular, schoolPage: 2, label: Circular 0041/2020 · extract}
+    - {id: feedback, related: true, label: NCCA · Feedback}
+  sse-2021:
+    - {id: sse-2021-circular, schoolPage: 2, label: Circular 0033/2021}
+  sse-2024:
+    - {id: wellbeing, schoolPage: 2, label: Wellbeing framework}
+  sse-2025:
+    - {id: wellbeing, schoolPage: 2, label: Wellbeing framework}
+    - {id: laos, schoolPage: 2, label: Looking at Our School 2022}
+    - {id: sse-steps, schoolPage: 2, label: SSE · Next Steps}
+  caimins-sse:
+    - {id: ai-original, schoolPage: 2, label: AI guidance · V1 (2025)}
+    - {id: laos, schoolPage: 2, label: Looking at Our School 2022}
+    - {id: wellbeing, schoolPage: 2, label: Wellbeing framework}
+    - {id: sse-steps, schoolPage: 2, label: SSE · Next Steps}
+    - {id: ai-schools-v2, related: true, label: AI guidance · V2 (2026)}

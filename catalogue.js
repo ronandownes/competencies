@@ -179,7 +179,7 @@ study.setAttribute("aria-label","Reference files");
 area.after(study);
 const documentsByTopic = {
  inclusion:[0,9,3,1,6,10,2,12,5,16,13],
- autism:[11,2,13,4,0], assessment:[7,14,8,5,12,15,0,9], teaching:[16,15,7,12,5,10],
+ autism:[2,11,13,4,0,3,5,6], assessment:[7,14,8,5,12,15,0,9], teaching:[16,15,7,12,5,10],
  classroom:[16,13,3], planning:[4,7,5], contribution:[10,3], experience:[15,9,13,0,3,1,6,10], ethos:[10,3], safeguarding:[3,0,13], cpd:[15,9,6,10,13]
 };
 let coverSize=112;
@@ -222,6 +222,146 @@ for(const [id,doc] of Object.entries(sourceRegistry.documents)){
 }
 const studyIndex = new Map(studyFiles.map((file,i)=>[file.split("-Highlighted")[0],i]));
 const studyUrl = (i,page) => "./reading/"+studyFiles[i]+(schoolBooks.has(+i)?"?v=guide2":"")+(page?"#page="+page:"");
+// Keep the original publisher when a PDF is hosted by another organisation.
+// Resolve each publication once, including copies already used by the cards.
+const publications = new Map(Object.entries(nationalReading.other));
+const publisherList = Object.entries(nationalReading.publishers).map(([key, group])=>{
+  const works=[];
+  for(const entry of group.works){
+    const fromRegistry=typeof entry==="string";
+    const doc=fromRegistry ? sourceRegistry.documents[entry] : entry;
+    if(!doc)continue;
+    const url=doc.card ? cardData[doc.card]?.[doc.field || "sourceHref"]?.split("#")[0]
+      : doc.reading ? studyUrl(studyIndex.get(doc.reading)) : doc.url;
+    if(!url)continue;
+    const item={title:doc.title,url,issuer:key};
+    publications.set(fromRegistry ? entry : doc.id,item);
+    works.push(item);
+  }
+  return {...group,key,works};
+}).sort((a,b)=>b.works.length-a.works.length);
+
+function referenceLink(url,text,title){
+  const link=document.createElement("a");
+  link.href=url;
+  link.target="_blank";
+  link.rel="noopener";
+  link.textContent=text;
+  if(title)link.title=title;
+  return link;
+}
+
+// Reuse the directory across questions, including the reader's chosen order.
+function sourceDirectory(){
+  const section=document.createElement("section");
+  section.className="national-sources";
+  section.setAttribute("aria-label","National sources");
+  section.innerHTML='<div class="source-row"><strong>National sources</strong><div class="source-links"></div><button type="button"></button><button type="button" aria-expanded="false" aria-controls="publication-list">Browse PDFs</button></div><div id="publication-list" hidden><p>Each PDF edition counts once in this reading list. School copies are excluded. Joint publications appear under one source. NEPS is listed separately from the Department.</p></div>';
+  const links=section.querySelector(".source-links");
+  const list=section.querySelector("#publication-list");
+  const [sort,browse]=section.querySelectorAll("button");
+  const groups=publisherList.map(group=>{
+    const {name,key,works,url,focus}=group;
+    const quick=url && referenceLink(url,key,name+" · "+focus);
+    if(quick){
+      const count=document.createElement("span");
+      count.textContent=works.length;
+      quick.append(" ",count);
+      quick.setAttribute("aria-label",name+" · "+works.length+" PDFs · Open website");
+    }
+    const groupList=document.createElement("details");
+    const summary=document.createElement("summary");
+    summary.textContent=(key===name ? name : key+" · "+name)+" ("+works.length+")";
+    groupList.append(summary);
+    if(focus){
+      const description=document.createElement("p");
+      description.textContent=focus+" · ";
+      description.append(referenceLink(url,"Official website ↗"));
+      groupList.append(description);
+    }
+    const items=document.createElement("ul");
+    for(const doc of works){
+      const item=document.createElement("li");
+      item.append(referenceLink(doc.url,doc.title));
+      items.append(item);
+    }
+    groupList.append(items);
+    return {quick,groupList};
+  });
+  let mostFirst=readPreference("mostPdfsFirst",true);
+  function order(){
+    const main=groups.slice(0,6);
+    if(!mostFirst)main.reverse();
+    links.replaceChildren(...main.map(g=>g.quick).filter(Boolean));
+    for(const g of [...main,...groups.slice(6)])list.append(g.groupList);
+    sort.textContent=mostFirst ? "Fewest first ↑" : "Most first ↓";
+  }
+  sort.onclick=()=>{
+    mostFirst=!mostFirst;
+    savePreference("mostPdfsFirst",mostFirst);
+    order();
+  };
+  browse.onclick=()=>{
+    list.hidden=!list.hidden;
+    browse.setAttribute("aria-expanded",String(!list.hidden));
+    browse.textContent=list.hidden ? "Browse PDFs" : "Close list";
+  };
+  order();
+  return section;
+}
+const nationalDirectory=sourceDirectory();
+const coverIssuers=new Map();
+for(const group of publisherList){
+  for(const doc of group.works){
+    const index=studyFiles.indexOf(doc.url.split("/").pop());
+    if(index>=0)coverIssuers.set(index,group.key);
+  }
+}
+for(const [index,issuer] of [[5,"NCCA / CCEA"],[6,"Department"],[8,"NEPS / ERC"],[14,"GL Assessment"],[15,"Well Connected"],[16,"Well Connected"],[aiV2,"Department"]]){
+  coverIssuers.set(index,issuer);
+}
+
+function policyLinks(key,doc){
+  const refs=nationalReading.policies[key] || [];
+  const block=document.createElement("div");
+  block.className="policy-sources";
+  // A page on the left opens the school wording. The title opens its source.
+  block.append(referenceLink(doc.url,"School original ↗",doc.title+" · "+doc.issuer));
+  for(const [index,ref] of refs.entries()){
+    const source=publications.get(ref.id);
+    if(!source)continue;
+    let parent=block;
+    if(index>=3){
+      if(!block.querySelector("details")){
+        const more=document.createElement("details");
+        const summary=document.createElement("summary");
+        summary.textContent="More sources ("+(refs.length-3)+")";
+        more.append(summary);
+        block.append(more);
+      }
+      parent=block.querySelector("details");
+    }
+    const row=document.createElement("div");
+    if(ref.schoolPage){
+      const page=referenceLink(doc.localPath+"#page="+ref.schoolPage,"p. "+ref.schoolPage);
+      page.title=doc.shelfLabel+" · PDF p. "+ref.schoolPage;
+      page.setAttribute("aria-label",page.title+" · "+ref.label);
+      row.append(page);
+    }else{
+      const tag=document.createElement("em");
+      tag.textContent="Related";
+      row.append(tag);
+    }
+    const url=ref.at ? source.url.split("#")[0]+"#page="+ref.at : source.url;
+    const title=source.title+(ref.at ? " · PDF p. "+ref.at : "");
+    const link=referenceLink(url,ref.label,title);
+    link.setAttribute("aria-label",ref.label+" · "+title);
+    row.append(link);
+    parent.append(row);
+  }
+  return block;
+}
+
 function domainBooks(topic,domain,q) {
   const members=questions.filter(item=>item.domain===domain);
   const links=new Map();
@@ -366,6 +506,7 @@ function showStudyMaterial(domain, entry){
   const cue=cueKey(selected?.cardTitle || selected?.cue || search.value);
   const {sse,other,links}=domainBooks(topic,domain,selected);
   const ids=[...sse,...other];
+  if(domain && topic!=="applications")study.append(nationalDirectory);
   if(!ids.length)return;
   const bar=document.createElement("div");
   bar.className="cover-tools";
@@ -373,7 +514,9 @@ function showStudyMaterial(domain, entry){
   const grid=document.createElement("div");
   grid.className="cover-grid";
   const reports=document.createElement("div");
-  reports.className="cover-grid sse-files";
+  reports.className="cover-grid policy-grid sse-files";
+  const policies=document.createElement("div");
+  policies.className="cover-grid policy-grid";
   const size=delta=>{
     coverSize=Math.min(240,Math.max(64,coverSize+delta));
     study.style.setProperty("--cover",coverSize+"px");
@@ -425,10 +568,19 @@ function showStudyMaterial(domain, entry){
     if(doc){
       const focus=document.createElement("small");
       focus.textContent=doc.focus;
-      label.after(focus);
-      tile.dataset.book=[...bookIndex].find(([,index])=>index===i)[0];
+      const key=[...bookIndex].find(([,index])=>index===i)[0];
+      tile.dataset.book=key;
+      const info=document.createElement("div");
+      info.className="policy-info";
+      info.append(label,focus,policyLinks(key,doc));
+      tile.append(info);
+      (sse.includes(i)?reports:policies).append(tile);
+    }else{
+      const institution=document.createElement("small");
+      institution.textContent=coverIssuers.get(i) || "";
+      if(institution.textContent)label.after(institution);
+      grid.append(tile);
     }
-    (sse.includes(i)?reports:grid).append(tile);
   }
   page.onchange=()=>picker.querySelector("a").href=studyUrl(book.value,page.value);
   book.onchange=()=>{
@@ -442,27 +594,46 @@ function showStudyMaterial(domain, entry){
   const preferred=Object.keys(sourceRegistry.references[selected?.id]||{}).map(id=>bookIndex.get(id)).find(i=>ids.includes(i));
   book.value=String(readings[0]?.index ?? preferred ?? ids[0]);
   book.onchange();
-  if(sse.length){
-    bar.querySelector("strong").textContent="School self-evaluation · "+sse.length+" reports and plans";
-    study.append(bar,reports);
-    const heading=document.createElement("h3");
-    heading.textContent="Other highlighted PDFs";
-    study.append(heading);
-  }else study.append(bar);
-  study.append(grid,picker);
-  if(links.size){
-    const more=document.createElement("details");
-    const summary=document.createElement("summary");
-    summary.textContent="Further PDF references · "+links.size;
-    more.append(summary);
-    const list=document.createElement("ul");
-    for(const [url,label] of links){
-      const row=document.createElement("li"), link=document.createElement("a");
-      link.href=url;link.textContent=label;link.target="_blank";link.rel="noopener";
-      row.append(link);list.append(row);
+  const sections=[
+    [reports,"School self-evaluation · "+sse.length+" reports and plans"],
+    [policies,"School documents and their sources"],
+    [grid,"Highlighted PDFs"]
+  ].filter(([node])=>node.childElementCount);
+  let firstShelf=true;
+  for(const [node,title] of sections){
+    if(firstShelf){
+      bar.querySelector("strong").textContent=title;
+      study.append(bar);
+      if(node.classList.contains("policy-grid")){
+        const hint=document.createElement("p");
+        hint.className="sources-hint";
+        hint.textContent="Open a page number for the school’s wording or the link beside it for the source. Related reading is labelled separately.";
+        study.append(hint);
+      }
+      firstShelf=false;
+    }else{
+      const heading=document.createElement("h3");
+      heading.textContent=title;
+      study.append(heading);
     }
-    more.append(list);
-    study.append(more);
+    study.append(node);
+  }
+  study.append(picker);
+  // Expose the remaining PDFs without repeating a source already next to a policy.
+  for(const link of study.querySelectorAll(".policy-sources a,.study-links a")){
+    links.delete(link.href.split("#")[0]);
+  }
+  if(links.size){
+    const heading=document.createElement("h3");
+    heading.textContent="Further PDF references";
+    const list=document.createElement("ul");
+    list.className="further-pdfs";
+    for(const [url,label] of links){
+      const row=document.createElement("li");
+      row.append(referenceLink(url,label));
+      list.append(row);
+    }
+    study.append(heading,list);
   }
   if (topic === "teaching") {
     for (const original of document.querySelectorAll('#subjects-panel a[data-programme]')) {

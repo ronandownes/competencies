@@ -21,6 +21,10 @@ For each new or revised answer, check its entry in `_data/signposts.yml`. Use th
 
 For contextual reading, add one record per source to `_data/sources.yml`. Use a null localPath for externally hosted originals. Reference the source ID and zero-based passage indices under the question ID. Each passage uses the physical PDF page and a brief locator phrase. Use the page number in the linked edition. For a school study copy, retain the original in `url`, point `localPath` to the highlighted edition in `reading/` and provide a matching PNG thumbnail. The [cover previews](reading/Community-Covers.png) show how the first-page links work. The original pages in the study copies still identify the source.
 
+The **National sources** row under Reference files ranks the six largest groups in `_data/national.yml`. Browse PDFs opens the full index. Count each national PDF edition once under its issuing body, regardless of where it is hosted. Treat NEPS separately and list jointly produced resources once. Use an existing ID in `sources.yml`, a card field or a highlighted reading key before adding a URL. School originals and other web links stay outside the count.
+
+For each school document, add its ID under `policies` in the same index. Link the national publication by ID, use `schoolPage` for the physical PDF page in the school study copy and `at` for the source PDF page. Where the school does not identify a particular publication or edition, use `related: true` so the link is clearly labelled as further reading.
+
 Keep the chronological list of improvement reports in `sse` and use `domainPdfs` to add relevant reading across a domain. A question’s references also feed its domain automatically. Assessment and Whole School share the same nine reports.
 
 ## Adding a teaching post
