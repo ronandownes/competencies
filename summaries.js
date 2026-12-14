@@ -14,7 +14,7 @@ const readingSummaries = {
     points: [
       [5, "Three areas", "Personal and social development, educational choices and career exploration all belong in guidance.", "A discussion about confidence in Science can lead naturally to subject choice and possible routes into employment or further education."],
       [18, "My part", "Notice changes, teach study skills, give accurate subject information and follow up on concerns.", "The plan sets out different roles for subject teachers, the guidance team and chaplain. Know whom to contact and help the student make the connection."],
-      [102, "A decision", "Talk through the consequences before a student changes Maths level or drops Science.", "The survey on page 111 identified uncertainty about making appointments. Page 115 proposes making routes to help more visible. Check that the student knows the next step."]
+      [102, "A decision", "Talk through the consequences before a student changes Maths level or drops Science.", "About half of Senior Cycle students knew how to make an appointment, compared with about 82% in Junior Cycle. The plan aimed for at least 90% by May 2026. Pages 111 and 115 distinguish the survey from the target."]
     ],
     example: "Before a student leaves Higher Level Maths, I’d look at recent work with them, identify what is causing difficulty and help them check course requirements with Guidance."
   },
@@ -23,7 +23,7 @@ const readingSummaries = {
     points: [
       [7, "Expectations", "Make respect, punctuality, preparation and participation concrete in daily routines.", "Page 9 sets out how the journal supports homework and communication. A student returning from an activity needs a practical way to find the work they missed."],
       [12, "Recognition", "Notice the behaviour worth repeating. Use specific praise and the school’s recognition systems.", "A quiet acknowledgement can reinforce the precise action a student took. Aim to notice improvement and contribution as well as attainment."],
-      [20, "Response", "Deal with routine disruption promptly, record facts and use the school’s referral process when needed.", "Pages 14–15 give examples of behaviours. Page 27 shows the Year Head referral. Check seriousness, context and previous interventions before choosing a response."]
+      [20, "Response", "Deal with routine disruption promptly, record facts and use the school’s referral process when needed.", "The subject teacher handles minor breaches. Where a journal note is warranted, the parent countersigns it. If that and an appropriate sanction have not worked, or the incident is more serious, refer to the Year Head by incident sheet or online."]
     ],
     example: "For repeated calling out, I’d restate the turn-taking routine, speak privately, apply the agreed consequence and check the student can rejoin the work."
   },
@@ -109,9 +109,9 @@ const readingSummaries = {
     example: "Even as an experienced teacher, I’d ask a colleague to walk me through the referral system and the department’s assessment arrangements in my first week."
   },
   "sse-cycle": {
-    lead: "Cycle 1 connected literacy, numeracy and learning to learn. The six-month figure was a reading-age improvement target, not a margin around chronological age.",
+    lead: "Cycle 1 connected literacy, numeracy and learning to learn. Average reading age rose by 6.39 months against a six-month improvement target.",
     points: [
-      [2, "Targets", "The school wanted reading age to rise by six months and more students to estimate before calculating.", "The plan also identified specific numeracy difficulties, including percentages. Read each target with its own starting point and measure."],
+      [2, "Targets", "The school wanted reading age to rise by six months and more students to estimate before calculating.", "The target for encouragement to estimate went from 54% to 65%. The target for success with fractions and percentages went from 24.78% to 40%. These measures answer different questions."],
       [3, "Evidence", "The reported average gain in reading age was 6.39 months.", "This is the average change between tests. It cannot tell us how much any particular student improved or what caused the change."],
       [4, "Routine", "Build estimation and graph skills into ordinary subject teaching.", "Shared approaches help students recognise the same skill in a new setting. A Science graph is an opportunity to revisit scales and units."]
     ],
@@ -174,7 +174,7 @@ const readingSummaries = {
   "sse-2025": {
     lead: "The 2025–26 school priorities were healthy eating, attendance and sustainability. Each offers a practical connection between wellbeing and teaching.",
     points: [
-      [3, "Evidence", "Student feedback, attendance data and a waste review informed the choice of priorities.", "The school identified concerns about healthy options and recycling contamination. Survey views and measured waste answer different questions."],
+      [3, "Evidence", "Student feedback, attendance data and a waste review informed the choice of priorities.", "The plan aimed to raise satisfaction with healthy choices from 37% to 46%. The sustainability work also looked at contamination of recycling. Survey views and measured waste answer different questions."],
       [5, "Attendance", "The plan aimed to reduce the share missing 20 days or more from 21% to 12%.", "Monitor patterns early, work with the agreed school contacts and make it easier for a returning student to rejoin learning."],
       [6, "Sustainability", "Education about sorting waste goes alongside practical monitoring.", "Counts or weights collected consistently over time can show whether a change is working. Keep the comparison fair by using comparable periods."]
     ],
@@ -361,13 +361,10 @@ const readingSummaries = {
     example: "A five-by-two layer contains ten cubes. Ask why three layers give 30 and let the student choose a drawing or an explanation."
   },
   "etbi-ethos": {
-    lead: "The ETBI framework asks how a school’s values shape decisions about teaching, participation, relationships and opportunities for every learner.",
-    points: [
-      [6, "Five values", "Excellence in education, care, equality, community and respect guide ETB schools.", "St Caimin’s is a Community School under joint patronage. Its own admission policy is the place to find its seven values. Use this framework to understand the ETB perspective."],
-      [13, "Care", "Know the student well enough to recognise both a barrier and a strength.", "A conversation can reveal what makes it hard to participate. Check the student’s work afterwards to see whether the agreed support helped."],
-      [14, "Equality", "Make a worthwhile challenge accessible to every learner.", "A choice of response can remove a barrier while keeping the same learning goal. Examine who gets opportunities to lead, think and explain."]
-    ],
-    example: "A student struggles to record a long solution but can explain a pattern orally. Let them demonstrate the pattern and then ask them to justify why it always holds."
+    // All spoken and printed wording belongs to the single numbered question.
+    card: "etbi-ethos",
+    sections: [[6, "Characteristic spirit"], [6, "Five values"], [7, "Seven domains"]],
+    pages: [6, 7, 11, 12, 13, 14, 15, 17, 18, 20]
   },
   "teaching-council-code": {
     lead: "Respect, care, integrity and trust guide a teacher’s professional relationships, judgement, practice and conduct.",

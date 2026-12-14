@@ -7,6 +7,8 @@
   const alias = (id, href) => { if (href) paths.set(key(href), id); };
   function register(id, title, href, issuer, original) {
     if (!readingSummaries[id] || !href) return;
+    const sourceCard = readingSummaries[id].card;
+    if (sourceCard && (typeof cardData === "undefined" || !cardData[sourceCard]?.summarySizes)) return;
     const url = address(href).href.split("#")[0];
     docs.set(id, {id, title, url, issuer, original, ...readingSummaries[id]});
     alias(id, url);
@@ -150,26 +152,39 @@
     next.hidden = prev.hidden = single;
     prev.disabled = i === 0;
     next.disabled = i === group.length-1;
-    const medium = [d.lead, ...d.points.map(([,label,brief]) => label+" "+brief)].join(" ");
-    const large = [medium, ...d.points.map(p => p[3]), d.example].join(" ");
-    [d.lead,medium,large].forEach((text,j) => {
+    // Numbered summaries share their wording with answer, print and rehearsal.
+    const card = d.card && cardData[d.card];
+    const views = card ? [
+      {lead: card.answer.join(" "), points: []},
+      {points: card.mediumAnswer.map((text,j) => [...d.sections[j], text])},
+      {points: card.longAnswer.map((part,j) => [d.pages[j], part.heading, part.paragraphs.join(" ")])}
+    ] : [
+      {lead:d.lead, points:[]},
+      {lead:d.lead, points:d.points.map(point => point.slice(0,3))},
+      d
+    ];
+    views.forEach((view,j) => {
+      const text = [view.lead, ...view.points.flatMap(point => point.slice(1)), view.example].filter(Boolean).join(" ");
       const seconds = Math.max(5,Math.round(text.trim().split(/\s+/).length * .3 / 5)*5);
-      tabs[j].replaceChildren(levels[j], node("small",seconds+" sec"));
+      const time = seconds < 60 ? seconds+" sec" : Math.floor(seconds/60)+" min"+(seconds%60 ? " "+seconds%60+" s" : "");
+      tabs[j].replaceChildren(levels[j], node("small",time));
       tabs[j].setAttribute("aria-pressed",j===n);
     });
-    article.replaceChildren(node("p",d.lead,"qr-lead"));
-    if (n > 0) for (const [page,label,brief,detail] of d.points) {
+    const view = views[n];
+    article.replaceChildren();
+    if (view.lead) article.append(node("p",view.lead,"qr-lead"));
+    for (const [page,label,brief,detail] of view.points) {
       const block = document.createElement("section");
       const heading = node("h3","");
       heading.append(node("mark",label));
-      if (page) heading.append(link("p. "+page+" ↗", d.url+"#page="+page));
+      if (page) heading.append(link("p. "+page+" ↗", d.url.split("#")[0]+"#page="+page));
       block.append(heading,node("p",brief));
-      if (n === 2 && detail) block.append(node("p",detail,"qr-detail"));
+      if (detail) block.append(node("p",detail,"qr-detail"));
       article.append(block);
     }
-    if (n === 2 && d.example) {
+    if (view.example) {
       const example = node("aside","","qr-example");
-      example.append(node("b",d.report ? "How to check" : "In practice"), node("p",d.example));
+      example.append(node("b",d.report ? "How to check" : "In practice"), node("p",view.example));
       article.append(example);
     }
     const links = find(".qr-links");

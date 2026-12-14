@@ -25,6 +25,16 @@ required.update(['Student-Voice', 'Reluctant-Learner', 'CAT4'])
 missing = sorted(required - data.keys())
 assert not missing, f'Add summaries for {missing}'
 for key, summary in data.items():
+    if 'card' in summary:
+        card = yaml.safe_load((ROOT / '_data/cards' / (summary['card'] + '.yml')).read_text())
+        assert card['summarySizes'] and card['answer'] and all(isinstance(s, str) and s.strip() for s in card['answer']), key
+        assert len(summary['sections']) == len(card['mediumAnswer']) > 0, key
+        assert len(summary['pages']) == len(card['longAnswer']) > 0, key
+        for (page, heading), text in zip(summary['sections'], card['mediumAnswer']):
+            assert isinstance(page, int) and page >= 0 and heading.strip() and text.strip(), key
+        for page, block in zip(summary['pages'], card['longAnswer']):
+            assert isinstance(page, int) and page >= 0 and block['heading'].strip() and block['paragraphs'], key
+        continue
     assert summary['lead'].strip() and summary['example'].strip(), key
     assert len(summary['points']) == 3, key
     for page, title, short, detail in summary['points']:

@@ -27,6 +27,8 @@ For a new interview topic, default to three consecutive entries in this order.
 
 See [ICT in use](_data/cards/digital-tools.yml), [its STAR example](_data/cards/digital-tools-star.yml) and [the study card](_data/cards/digital-tools-study.yml). List all three IDs in the priority map and give them distinct cues.
 
+For a five-row comparison inside a General answer, add a `supports` block between paragraphs as in [Inclusive Practice](_data/cards/aen.yml). Give each row a `barrier`, a short `support` and an `example`. Read it aloud as “If [barrier], I use [support]. [example]” and check that each phrase sounds natural. Keep the table, speech, rehearsal and print versions together in that one block.
+
 For a single document summary such as [ETBI Ethos](_data/cards/etbi-ethos.yml), set `summarySizes` to true. Use `answer`, `mediumAnswer` and `longAnswer` for Small, Medium and Large respectively. The three lengths share one question number, one set of notes and one reading record. Play and Print use the selected size. Rehearsal and Signposts use Small.
 
 ## Adding a card
@@ -50,6 +52,8 @@ Add a quick read with every new reading document. Reuse its ID from the source r
 * **Small** is the main point in one or two sentences.
 * **Medium** adds three labelled takeaways. Each point starts with the physical PDF page, or zero when there is no verified page.
 * **Large** expands each takeaway and ends with an original classroom or interview example. Keep examples distinct from official requirements. Identify historical editions and proposals.
+
+When a numbered document already has three sizes, reuse it as in `etbi-ethos`. Set `card` in the summary register to the question ID. Supply one page and heading pair in `sections` for each Medium paragraph and one page in `pages` for each Large section. A zero omits an unverified page link. The quick reader uses the same text as the interview card.
 
 For a school inspection, keep the selected finding and page in `inspection.js`. Add the related teaching question, classroom idea and way to check impact under the lowercase report filename in `inspection-ideas.js`.
 
