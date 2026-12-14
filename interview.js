@@ -93,7 +93,7 @@ function renderTopics(name) {
   aside.append(heading,select,list);
   const related={
     teaching:["literacy","exceptionally-able"],inclusion:["working-in-a-special-class","referral"],
-    safeguarding:["reluctant","gdpr"],autism:["aen","collaboration"],assessment:["differentiating-upwards"],
+    safeguarding:["reluctant","gdpr"],assessment:["differentiating-upwards"],
     cpd:["collegiality","studentvoice"],experience:["development","effectiveness"]
   }[domain.slug];
   if(related) for(const id of related) if(questionById.has(id)) aside.append(questionLink(id));
