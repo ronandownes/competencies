@@ -1,0 +1,27 @@
+{
+  "cue": "Maths",
+  "question": "How have you been getting on with teaching Maths in the last few years?",
+  "domain": "Ethos and School Community",
+  "created_at": "2026-12-14",
+  "practice_order": -7,
+  "headingPrompts": true,
+  "answer": [
+    "I’ve enjoyed the range, from First Year through to Leaving Certificate, including Higher Level. One thing I’ve developed recently is how I get students to act on feedback.",
+    "After the Second Year Christmas exam at Glenstal, I went through the scripts and picked out the questions each student found most difficult. I prepared individual reassessments using the same skills with different numbers, and gave the students worked solutions to study beforehand.",
+    "That gave me a way to check whether they could apply what they’d learned independently to a fresh question."
+  ],
+  "headings": [
+    {
+      "heading": "Range",
+      "recall": "I’ve enjoyed the range, from First Year through to Leaving Certificate, including Higher Level. One thing I’ve developed recently is how I get students to act on feedback."
+    },
+    {
+      "heading": "Personalised reassessment",
+      "recall": "After the Second Year Christmas exam at Glenstal, I went through the scripts and picked out the questions each student found most difficult. I prepared individual reassessments using the same skills with different numbers, and gave the students worked solutions to study beforehand."
+    },
+    {
+      "heading": "Independent application",
+      "recall": "That gave me a way to check whether they could apply what they’d learned independently to a fresh question."
+    }
+  ]
+}
