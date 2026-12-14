@@ -1,0 +1,147 @@
+{
+  "cue": "Science inspection language",
+  "cardTitle": "Science · Findings and recommendations",
+  "question": "What would an inspector see students doing in a good Science lesson?",
+  "domain": "Inspection",
+  "practice_order": -50,
+  "created_at": "2026-12-14",
+  "headingPrompts": true,
+  "answer": [
+    "I’d expect students to be making decisions about an investigation. They should be able to explain what they’re testing, why they chose that method and what their results tell them.",
+    "I check understanding across the whole class. Before we finish, I ask each student to justify a conclusion with a measurement and identify a limitation in the evidence."
+  ],
+  "headings": [
+    {
+      "heading": "Scientific inquiry",
+      "recall": "Before I give out a method, I ask, ‘What would you change, what would you measure and what would you keep the same?’"
+    },
+    {
+      "heading": "Scientific language",
+      "recall": "I’d show droplets forming on a cold glass and ask where the water came from. Then I’d ask pupils to use ‘condensation’ to explain a misted mirror."
+    },
+    {
+      "heading": "Participation and challenge",
+      "recall": "In my rainfall investigation, one pupil might need help labelling axes. Another might consider whether one station represents the whole county."
+    },
+    {
+      "heading": "Assessment for learning",
+      "recall": "I ask everyone to sketch a prediction. If the results disagree, I ask them to point to the evidence that changed their thinking."
+    },
+    {
+      "heading": "Consolidation",
+      "recall": "Before we finish, I ask each pupil for one conclusion, one measurement that supports it and one limitation."
+    },
+    {
+      "heading": "Department planning",
+      "recall": "I’d bring two anonymised samples of work to a department meeting and ask colleagues what each pupil had demonstrated and what we should teach next."
+    }
+  ],
+  "mediumAnswer": [
+    {
+      "heading": "Composite school · Science",
+      "paragraphs": [
+        "Interview rehearsal drawn from four published inspections, 2023–2026. These are paraphrased themes and illustrative classroom examples. No individual school is being evaluated here."
+      ]
+    },
+    {
+      "heading": "Scientific inquiry",
+      "paragraphs": [
+        "Finding — Students engaged with demonstrations, but teachers often made the decisions about the investigation.",
+        "Recommendation — Give students regular opportunities to formulate a hypothesis, identify variables and justify how they will test it."
+      ]
+    },
+    {
+      "heading": "Scientific language",
+      "paragraphs": [
+        "Finding — Students could describe what they saw more readily than they could explain it in scientific terms.",
+        "Recommendation — Begin with an observable event. Teach the vocabulary explicitly and ask students to apply it to a new example."
+      ]
+    },
+    {
+      "heading": "Participation and challenge",
+      "paragraphs": [
+        "Finding — Some students spent much of the lesson copying notes. The level of challenge varied between groups.",
+        "Recommendation — Protect time for investigation. Plan prompts for students who need them and extension questions for those ready to evaluate the evidence."
+      ]
+    },
+    {
+      "heading": "Assessment for learning",
+      "paragraphs": [
+        "Finding — Answers from volunteers gave limited evidence of what the whole class understood.",
+        "Recommendation — Check every student’s reasoning during the lesson and give specific feedback they can act on."
+      ]
+    },
+    {
+      "heading": "Consolidation",
+      "paragraphs": [
+        "Finding — Practical tasks were completed, but students sometimes had little time to draw conclusions.",
+        "Recommendation — Return to the learning intention and ask students to justify a conclusion using their own data."
+      ]
+    },
+    {
+      "heading": "Department planning",
+      "paragraphs": [
+        "Finding — Teachers shared resources, but subject plans did not consistently show how each activity supported learning.",
+        "Recommendation — Link each investigation to a learning outcome, agree what evidence to collect and share effective adaptations."
+      ]
+    }
+  ],
+  "longAnswer": [
+    {
+      "heading": "Composite school · Science",
+      "paragraphs": [
+        "Interview rehearsal drawn from four published inspections, 2023–2026. These are paraphrased themes and illustrative classroom examples. No individual school is being evaluated here."
+      ]
+    },
+    {
+      "heading": "Scientific inquiry",
+      "paragraphs": [
+        "Finding — Students engaged with demonstrations, but teachers often made the decisions about the investigation.",
+        "Recommendation — Give students regular opportunities to formulate a hypothesis, identify variables and justify how they will test it.",
+        "In my classroom — Before I give out a method, I ask, ‘What would you change, what would you measure and what would you keep the same?’"
+      ]
+    },
+    {
+      "heading": "Scientific language",
+      "paragraphs": [
+        "Finding — Students could describe what they saw more readily than they could explain it in scientific terms.",
+        "Recommendation — Begin with an observable event. Teach the vocabulary explicitly and ask students to apply it to a new example.",
+        "In my classroom — I’d show droplets forming on a cold glass and ask where the water came from. Then I’d ask pupils to use ‘condensation’ to explain a misted mirror."
+      ]
+    },
+    {
+      "heading": "Participation and challenge",
+      "paragraphs": [
+        "Finding — Some students spent much of the lesson copying notes. The level of challenge varied between groups.",
+        "Recommendation — Protect time for investigation. Plan prompts for students who need them and extension questions for those ready to evaluate the evidence.",
+        "In my classroom — In my rainfall investigation, one pupil might need help labelling axes. Another might consider whether one station represents the whole county."
+      ]
+    },
+    {
+      "heading": "Assessment for learning",
+      "paragraphs": [
+        "Finding — Answers from volunteers gave limited evidence of what the whole class understood.",
+        "Recommendation — Check every student’s reasoning during the lesson and give specific feedback they can act on.",
+        "In my classroom — I ask everyone to sketch a prediction. If the results disagree, I ask them to point to the evidence that changed their thinking."
+      ]
+    },
+    {
+      "heading": "Consolidation",
+      "paragraphs": [
+        "Finding — Practical tasks were completed, but students sometimes had little time to draw conclusions.",
+        "Recommendation — Return to the learning intention and ask students to justify a conclusion using their own data.",
+        "In my classroom — Before we finish, I ask each pupil for one conclusion, one measurement that supports it and one limitation."
+      ]
+    },
+    {
+      "heading": "Department planning",
+      "paragraphs": [
+        "Finding — Teachers shared resources, but subject plans did not consistently show how each activity supported learning.",
+        "Recommendation — Link each investigation to a learning outcome, agree what evidence to collect and share effective adaptations.",
+        "In my classroom — I’d bring two anonymised samples of work to a department meeting and ask colleagues what each pupil had demonstrated and what we should teach next."
+      ]
+    }
+  ],
+  "sourceLabel": "Science inspection reports",
+  "sourceHref": "./#/inspection/reports/science"
+}
