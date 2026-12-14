@@ -6,22 +6,22 @@
   "practice_order": -9,
   "headingPrompts": true,
   "answer": [
-    "Most of my recent timetable has been Maths and learning support. I’ve taught Science as well, and I find the two subjects work particularly well together when students have to interpret evidence.",
-    "Take a cooling experiment. In Science I’d ask students to predict what will happen and record the temperature at regular intervals. In Maths I’d ask them to use the graph to decide when the water cooled fastest.",
-    "What I’m looking for in both subjects is a student who can point to the evidence and explain how they reached their conclusion."
+    "I taught Science and Maths together from 2021 to 2024. Since then, most of my timetable has been Maths and learning support, and at Glenstal I’ve also covered Science and Physics.",
+    "One place the two subjects come together for me is my rainfall investigation. Pupils choose a weather station, graph the readings and defend a conclusion. In Maths I’m interested in how they represent the data. In Science I want to know what their evidence allows them to say.",
+    "I might ask, “You’ve shown that one month was wetter at that station. Can you say the same for the whole county? What else would you need to check?”"
   ],
   "headings": [
     {
       "heading": "Recent balance",
-      "recall": "Most of my recent timetable has been Maths and learning support. I’ve taught Science as well, and I find the two subjects work particularly well together when students have to interpret evidence."
+      "recall": "I taught Science and Maths together from 2021 to 2024. Since then, most of my timetable has been Maths and learning support, and at Glenstal I’ve also covered Science and Physics."
     },
     {
-      "heading": "One experiment",
-      "recall": "Take a cooling experiment. In Science I’d ask students to predict what will happen and record the temperature at regular intervals. In Maths I’d ask them to use the graph to decide when the water cooled fastest."
+      "heading": "Rainfall investigation",
+      "recall": "One place the two subjects come together for me is my rainfall investigation. Pupils choose a weather station, graph the readings and defend a conclusion. In Maths I’m interested in how they represent the data. In Science I want to know what their evidence allows them to say."
     },
     {
       "heading": "One conclusion",
-      "recall": "What I’m looking for in both subjects is a student who can point to the evidence and explain how they reached their conclusion."
+      "recall": "I might ask, “You’ve shown that one month was wetter at that station. Can you say the same for the whole county? What else would you need to check?”"
     }
   ]
 }
