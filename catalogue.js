@@ -492,7 +492,7 @@ function filterCues() {
   let count = 0;
   const visibleDomains = new Set();
   for (const {key, question, card} of entries) {
-    const show = !waitingForDomain && !area.hidden && (key.startsWith(prefix) || (key==="student support file" && "support file".startsWith(prefix)) || cueKey(shortCue(question)).startsWith(prefix.replace("visualiz","visualis")) || cueKey(question.cardTitle||question.cue).startsWith(prefix)) && (view !== "domains" || question.domain === selectedDomain);
+    const show = !waitingForDomain && !area.hidden && (key.startsWith(prefix) || question.searchAliases?.some(alias => cueKey(alias).startsWith(prefix)) || (key==="student support file" && "support file".startsWith(prefix)) || cueKey(shortCue(question)).startsWith(prefix.replace("visualiz","visualis")) || cueKey(question.cardTitle||question.cue).startsWith(prefix)) && (view !== "domains" || question.domain === selectedDomain);
     if (!show && !card.hidden) card.querySelector('.question-toggle[aria-expanded="true"]')?.click();
     card.hidden = !show;
     if (show) {
