@@ -1,28 +1,35 @@
 {
-  "cue": "Find the faulty step",
-  "cardTitle": "AI · Classroom Use",
-  "question": "How would you use generative AI in a Maths or Science lesson?",
+  "cue": "Live AI",
+  "cardTitle": "Using AI live in class",
+  "question": "Do you use AI live in front of a class? Why?",
   "domain": "Digital Learning Technologies and AI",
   "created_at": "2026-12-14",
   "answer": [
-    "I’d ask the class to check a worked solution before I told them where it came from.",
-    "Can they find the first faulty step, explain why it’s wrong and put it right? That gives me a way to teach the subject and develop their AI literacy together."
+    "No. I use AI when I’m preparing a lesson. Problem-solving with AI is iterative. I may have to rephrase the question, challenge an assumption and check the reasoning myself.",
+    "I can’t predict where that exchange will go or how long it’ll take. In class, I want to spend that time listening to the students’ reasoning.",
+    "In Science, for example, I’d bring in a claim I’d checked beforehand. If I double the length of a pendulum, will its period double? I’d ask the students to test it and defend their answer."
   ],
   "headings": [
     {
-      "heading": "Find the error",
-      "recall": "I’d ask the class to check a worked solution before I told them where it came…"
+      "heading": "Preparation",
+      "recall": "Refine the question and check the reasoning."
     },
     {
-      "heading": "Explain why",
-      "recall": "Can they find the first faulty step, explain why it’s wrong and put it right? That gives…"
+      "heading": "Class time",
+      "recall": "Listen to the students’ thinking."
     },
     {
-      "heading": "Correct it",
-      "recall": "Correct it"
+      "heading": "Science",
+      "recall": "Ask the class to test the pendulum claim."
     }
   ],
   "longAnswer": [
+    {
+      "heading": "How would you use a prepared AI example in Maths?",
+      "paragraphs": [
+        "I’d check a worked solution before class and choose one with a useful misconception. I’d ask the students to find the first faulty step, explain why it’s wrong and put it right."
+      ]
+    },
     {
       "heading": "If asked for more detail",
       "paragraphs": [
@@ -30,5 +37,16 @@
         "I’d check the example myself beforehand. Students could work from a printed copy without needing accounts. I’d finish by asking each student what happens when the radius triples and why."
       ]
     }
+  ],
+  "searchAliases": [
+    "Find the faulty step",
+    "AI · Classroom Use",
+    "How would you use generative AI in a Maths or Science lesson?",
+    "Classroom AI",
+    "use AI live in class",
+    "live prompting",
+    "iterative problem solving",
+    "iterations",
+    "SIP"
   ]
 }

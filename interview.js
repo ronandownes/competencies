@@ -28,7 +28,7 @@ const schoolSet = [
   "differentiation","aen","sen-policy","continuum","support-for-all","school-support-for-some","school-support-plus","complex-needs","adhd-support","adhd","working-in-a-special-class","formative","formative-star",
   "assessment-recognise-maths-potential","sse-numeracy","sse-reading","digital-responsibilities",
   "entry-routine","code-values","code-expectations","code-homework","code-recognition","code-disruption",
-  "safeguarding","disclosure","bi-cinealta","sip-evolution","ai-plan","digital-ai-current","contribution-school","whole-school-guidance","effectiveness"
+  "safeguarding","disclosure","bi-cinealta","sip-evolution","ai-plan","digital-ai-classroom","digital-ai-current","contribution-school","whole-school-guidance","effectiveness"
 ];
 const relatedQuestions = {
   "cob":["code-values","code-expectations","code-homework","code-recognition","code-disruption"],
@@ -47,8 +47,10 @@ const relatedQuestions = {
   "effectiveness":["self-assessment","studentvoice","inspection-sse","reflection"],
   "self-assessment":["effectiveness","sse-numeracy","reassessment"],
   "inspection-sse":["sip-2026","sip-evolution","sse-numeracy","sse-reading","digital-responsibilities"],
-  "sip-evolution":["sip-2026","inspection-sse","ai-plan","digital-ai-current"],
-  "ai-plan":["sip-2026","sip-evolution","digital-ai-current"],
+  "sip-2026":["digital-ai-classroom"],
+  "digital-ai-classroom":["sip-2026","ai-plan","digital-ai-current"],
+  "sip-evolution":["sip-2026","inspection-sse","ai-plan","digital-ai-classroom","digital-ai-current"],
+  "ai-plan":["sip-2026","sip-evolution","digital-ai-classroom","digital-ai-current"],
   "digital-ai-current":["ai-approach","ai-authenticity","sip-2026"],
   "digital-responsibilities":["school-systems","ai-plan","ai-authenticity"],
   "school-systems":["digital-responsibilities","ai-plan","secure"],
@@ -298,7 +300,9 @@ function addInterviewTools(panel,q) {
     nav.setAttribute("aria-label","Related questions");
     nav.append(...related.map(questionLink));
     const dive=panel.querySelector(".deep-dive-toggle");
-    if(q.answer.length && dive){
+    if(q.report && panel.querySelector(".dive-bar")){
+      panel.querySelector(".dive-bar").append(...nav.children);
+    }else if(q.answer.length && dive){
       panel.querySelector(".extra-reading").append(nav);
       dive.hidden=false;
     }else links.append(nav);
