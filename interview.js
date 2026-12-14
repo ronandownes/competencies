@@ -24,7 +24,7 @@ function questionIndex(q) {
   return num;
 }
 const schoolSet = [
-  "tell-us-about-yourself","know-our-school","why-teach-maths","why-teach-science","good-teacher","teaching-evolution","why-st-caimins","living-school-ethos","teaching-philosophy","school-community","recent-science-maths","abstract-maths","maths-difficulties","science-difficulties","maths-numeracy","planning-learning","planning-science","atom-model-star","scientific-literacy","scientific-literacy-star","physics-investigation","active-learning","lab-safety",
+  "tell-us-about-yourself","know-our-school","why-teach-maths","why-teach-science","good-teacher","teaching-evolution","why-st-caimins","living-school-ethos","teaching-philosophy","school-community","recent-science-maths","abstract-maths","maths-difficulties","science-difficulties","maths-numeracy","planning-learning","planning-science","atom-model-star","scientific-literacy","scientific-literacy-star","physics-investigation","ty-maths-plan","physics-assessment","physics-aac-preparation","physics-aac-brief","physics-aac-authentication","physics-aac-ai","physics-aac-professional","active-learning","lab-safety",
   "differentiation","aen","sen-policy","continuum","support-for-all","school-support-for-some","school-support-plus","complex-needs","adhd-support","adhd","working-in-a-special-class","formative","formative-star","feedback","reassessment","parent-teacher-meeting",
   "assessment-recognise-maths-potential","sse-numeracy","sse-reading","sse-2026","sse-monitoring","digital-tools","digital-tools-star","digital-responsibilities",
   "relate","relate-star","names-star","entry-routine","challenging","code-values","code-expectations","code-homework","code-recognition","code-disruption",
@@ -32,6 +32,10 @@ const schoolSet = [
   "development","cpd-current","cpd-selection"
 ];
 const relatedQuestions = {
+  "ty-maths-plan":["ty-programme-statement","dimensions","planning-learning"],
+  "physics-assessment":["physics-aac-preparation","physics-aac-brief","physics-aac-authentication","physics-aac-ai","physics-aac-professional"],
+  "physics-aac-authentication":["physics-aac-ai","ai-authenticity","physics-assessment"],
+  "physics-aac-ai":["physics-aac-authentication","physics-aac-professional","maths-reform-aac"],
   "gdpr":["secure","ai-privacy","safeguarding"],
   "secure":["gdpr","ai-privacy","digital-responsibilities"],
   "know-our-school":["why-st-caimins","living-school-ethos","autism-asiam","ai-plan"],
