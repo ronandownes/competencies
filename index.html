@@ -22,7 +22,7 @@ layout: null
       <button id="rehearse" type="button" class="primary-action" aria-haspopup="dialog">Rehearse</button>
 
       <label id="search-label" for="practice-search" class="visually-hidden">Search cues, questions and topics</label>
-      <input id="practice-search" type="search" placeholder="Search questions…" autocomplete="off" spellcheck="false" aria-controls="question-area">
+      <input id="practice-search" type="search" placeholder="Search questions or 2.1…" autocomplete="off" spellcheck="false" aria-controls="question-area">
       <div id="quick-practice" class="quick-practice" hidden role="group" aria-label="Quick practice controls">
         <div class="quick-mode-switch">
           <button id="quick-advance" type="button"></button>
@@ -37,7 +37,7 @@ layout: null
           <div class="lookup-menu">      <div id="views" class="view-switch" role="group" aria-label="Catalogue view">
         <button type="button" data-view="domains" aria-pressed="true">Domains</button>
         <button type="button" data-view="cues" aria-pressed="false">All questions</button>
-      </div>      <a class="site-home" href="/">Home</a><label id="number-control"><input type="checkbox" id="number-cues" checked> Numbers</label>
+      </div>      <a class="site-home" href="/">Home</a><label id="number-control"><input type="checkbox" id="number-cues" checked> Question numbers</label>
             <label id="sort-label" class="open-answer-mode"><span class="setting-label">Sort</span>
               <select id="sort-cues" aria-label="Sort cues" title="Sort cues"><option value="priority">Interview Priority</option><option value="az">Alphabetical</option><option value="recent">Recently Studied</option></select>
             </label>
@@ -58,7 +58,7 @@ layout: null
     <nav id="location-trail" class="location-trail" aria-label="You are here"></nav>
   </header>
   <div id="study-layout">
-  <aside id="topics" aria-label="Subdomains" hidden></aside>
+  <aside id="topics" aria-label="Questions" hidden></aside>
   <main>
     <div class="catalogue-meta"><span id="result-count" role="status"></span><a id="open-applications" href="#/applications">Applications and Interviews</a><a id="build-stamp" href="https://github.com/ronandownes/competencies/commits/main/" target="_blank" rel="noopener" title="View repository change history. The timestamp is the GitHub Pages build time.">Build {{ site.time | date: "%d %b %Y %H:%M %Z" }}</a></div>
     <p id="home-prompt" hidden>Choose a domain above or search all questions.</p>

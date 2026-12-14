@@ -4,20 +4,33 @@ const byElementId = id => document.getElementById(id);
 const topicSlug = label => cueKey(label).replace(/[^a-z0-9]+/g,"-").replace(/-$/,"");
 let letterFilter = false;
 let priority = 0;
-for (const domain of interviewMap) {
+// Assign numbers from the priority map once. Filtering and sorting never renumber a question.
+for (const [index,domain] of interviewMap.entries()) {
+  domain.number=index+1;
+  let position=0;
   for (const topic of domain.topics) {
     for (const id of topic.cards) {
       const q = questionById.get(id);
-      if (q) Object.assign(q, {domain:domain.key, topic:topic.title, priority:priority++});
+      if (q) Object.assign(q, {domain:domain.key, topic:topic.title, priority:priority++, questionNumber:domain.number+"."+(++position)});
     }
   }
 }
+const domainTitle=d=>d.number+". "+d.label;
+const questionTitle=(q,label=shortCue(q))=>q.questionNumber ? q.questionNumber+" "+label : label;
+function questionIndex(q) {
+  const num=document.createElement("span");
+  num.className="question-index";
+  num.textContent=q.questionNumber ? q.questionNumber+" " : "";
+  return num;
+}
 const schoolSet = [
-  "tell-us-about-yourself","school-community","recent-science-maths","active-learning","lab-safety",
+  "tell-us-about-yourself","living-school-ethos","school-community","recent-science-maths","active-learning","lab-safety",
   "differentiation","aen","adhd-support","adhd","working-in-a-special-class","formative",
   "entry-routine","safeguarding","disclosure","bi-cinealta","ai-plan","contribution-school","effectiveness"
 ];
 const relatedQuestions = {
+  "living-school-ethos":["school-community","working-in-a-special-class","differentiating-upwards"],
+  "visualiser-teaching":["visualiser-inclusion","visualiser-assessment"],
   "aen":["adhd-support","working-in-a-special-class","literacy"],
   "adhd-support":["aen","adhd"], "adhd":["adhd-support","aen"],
   "working-in-a-special-class":["autism-strengths-and-needs","aen","joint-attention","collaboration"],
@@ -60,14 +73,14 @@ function questionLink(id) {
   const q = questionById.get(id);
   const a = document.createElement("a");
   a.href = "#/"+domainSlug(q.domain)+"/"+id;
-  a.textContent = shortCue(q);
+  a.append(questionIndex(q),shortCue(q));
   return a;
 }
 // Keep topic filters for rehearsal and old links. Here each choice opens its answer directly.
 function renderQuestionMenu(domain, cards) {
   const aside=byElementId("topics");
   const heading=document.createElement("strong");
-  heading.textContent=domain.label;
+  heading.textContent=domainTitle(domain);
   const list=document.createElement("nav");
   const select=document.createElement("select");
   select.setAttribute("aria-label","Choose a question");
@@ -92,21 +105,17 @@ function renderQuestionMenu(domain, cards) {
   select.add(new Option("All questions",""));
   for(const card of cards){
     const q=questionById.get(card.id);
-    const title=card.querySelector(".question-title");
     const button=document.createElement("button");
     button.type="button";
     button.dataset.question=q.id;
     button.setAttribute("aria-controls",q.id+"-answer");
     button.title=q.question;
     button.onclick=()=>choose(q.id);
-    const num=document.createElement("span");
-    num.className="question-index";
-    num.textContent=title.dataset.number;
     const check=document.createElement("span");
     check.className="question-check";
-    button.append(num,title.textContent,check);
+    button.append(questionIndex(q),shortCue(q),check);
     list.append(button);
-    const option=new Option(num.textContent+". "+title.textContent,q.id);
+    const option=new Option(questionTitle(q),q.id);
     option.dataset.label=option.textContent;
     select.add(option);
   }
@@ -254,7 +263,7 @@ function setupRehearsal() {
     const lastPart=part===total-1;
     markStudied(q.id);
     ui("set-label").textContent=domainNames.get(q.domain)+"   /   "+(q.kind||q.topic||"");
-    ui("set-title").textContent=reveal?q.question:shortCue(q);
+    ui("set-title").textContent=questionTitle(q,reveal?q.question:shortCue(q));
     const text=ui("set-text");
     text.replaceChildren();
     if(map){
@@ -271,7 +280,7 @@ function setupRehearsal() {
     text.classList.toggle("heading-list",map);
     const body=ui("slide-body");
     body.scrollTop=map?body.scrollHeight:0;
-    ui("set-count").textContent="Question "+(index+1)+" / "+deck.length+" · "+
+    ui("set-count").textContent=(index+1)+" of "+deck.length+" in set"+" · "+
       (map?"Signpost ":"Paragraph ")+(part+1)+" / "+total;
     ui("set-progress").firstElementChild.style.width=(100*(index+(part+1)/total)/deck.length)+"%";
     ui("show-question").textContent=reveal?"Hide question":"Show question";
@@ -302,7 +311,7 @@ function setupRehearsal() {
   }
   function chooseQuestion(id) {
     picker.replaceChildren(new Option("All questions",""));
-    for(const q of available())picker.add(new Option(shortCue(q),q.id,false,q.id===id));
+    for(const q of available())picker.add(new Option(questionTitle(q),q.id,false,q.id===id));
     reset();
   }
   function chooseTopic(title,id) {
@@ -316,7 +325,7 @@ function setupRehearsal() {
   }
   domain.add(new Option("All domains",""));
   domain.add(new Option("St Caimin’s","school"));
-  for(const d of interviewMap)if(bank.some(q=>q.domain===d.key))domain.add(new Option(d.label,d.key));
+  for(const d of interviewMap)if(bank.some(q=>q.domain===d.key))domain.add(new Option(domainTitle(d),d.key));
   domain.onchange=()=>chooseTopic();
   topic.onchange=()=>chooseQuestion();
   picker.onchange=reset;
@@ -380,7 +389,7 @@ function paintReview() {
     const members=questions.filter(q=>q.domain===button.dataset.domain);
     const count=reviewTally(members);
     button.querySelector("small").textContent=count;
-    button.title=domainNames.get(button.dataset.domain)+" · "+count+" read";
+    button.title=domainTitle(interviewMap.find(d=>d.key===button.dataset.domain))+" · "+count+" read";
     button.setAttribute("aria-label",button.title);
   }
   const counter=byElementId("topics").querySelector("small");

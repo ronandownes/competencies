@@ -6,21 +6,55 @@
   "created_at": "2026-12-12",
   "headingPrompts": true,
   "answer": [
-    "I express the school’s ethos through daily practice. I greet students individually, apply expectations fairly and ensure everyone can contribute to demanding work.",
-    "If the language of a problem limits participation, I might offer a diagram and invite the student to explain the reasoning to the group. That gives practical expression to care, respect and inclusion."
+    "I’d want every student in St Caimin’s to be able to say, “He knows me, he listens to me and he expects me to do well.”",
+    "Care starts with noticing when a student who usually contributes goes quiet. I check in privately. Respect is how I handle a wrong answer. I say, “Talk me through your thinking,” and I expect the class to listen.",
+    "I build community by sharing what works with colleagues and ringing home with good news as well as concerns.",
+    "My work in Dún Chaoin, a special class, shaped how I think about inclusion. If we’re working on money, I’d plan with the student and the team for them to choose and pay for their own lunch in the canteen.",
+    "For me, equality means everyone gets a challenge. I might ask the whole class to make rectangles using all 24 square tiles. A student with a reading difficulty can build one and explain it. I’d ask a gifted student, “How can you prove you’ve found them all?”",
+    "Justice means I step in when a student is mocked, even in a busy corridor. Fairness means I listen to each account, apply the school’s code consistently and check afterwards that the behaviour has stopped."
   ],
   "headings": [
     {
-      "heading": "Ethos",
-      "recall": "Identify the school’s stated values."
+      "heading": "Care",
+      "recall": "Who has gone quiet? Check in privately."
     },
     {
-      "heading": "Daily practice",
-      "recall": "Demonstrate care and consistency."
+      "heading": "Respect",
+      "recall": "“Talk me through your thinking.” Give the student a hearing."
     },
     {
-      "heading": "Participation",
-      "recall": "Enable each student to contribute mathematical reasoning."
+      "heading": "Community",
+      "recall": "Share what works with colleagues. Ring home with good news."
+    },
+    {
+      "heading": "Inclusion",
+      "recall": "Dún Chaoin. From working with money to buying lunch independently."
+    },
+    {
+      "heading": "Equality",
+      "recall": "One problem for everyone. Build a rectangle, explain it or prove the list is complete."
+    },
+    {
+      "heading": "Justice",
+      "recall": "Step in when a student is mocked, wherever it happens."
+    },
+    {
+      "heading": "Fairness",
+      "recall": "Hear each account, apply the code and check back."
     }
+  ],
+  "searchAliases": [
+    "St Caimin’s",
+    "St Caimins",
+    "seven core values",
+    "care",
+    "respect",
+    "community",
+    "inclusion",
+    "equality",
+    "justice",
+    "fairness",
+    "gifted",
+    "Dún Chaoin"
   ]
 }

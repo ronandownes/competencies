@@ -270,6 +270,49 @@
       ],
       "localPath": null
     },
+    "caimins-admission": {
+      "title": "Admission Policy",
+      "issuer": "St Caimin’s Community School",
+      "date": null,
+      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_634136d947c848d58f91fb9b525f62fa.pdf",
+      "passages": [
+        {
+          "page": 2,
+          "label": "Section 4 · Characteristic spirit and general objectives",
+          "phrase": "care, respect, community, inclusion, equality, justice and fairness",
+          "shortcut": "St Caimin’s seven values · PDF p. 2"
+        }
+      ],
+      "localPath": null
+    },
+    "caimins-materials": {
+      "title": "Required Classroom Resources",
+      "issuer": "St Caimin’s Community School",
+      "date": "2026–27",
+      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_ef0bd7a94a44496e8fffae3d4ee8138d.pdf",
+      "passages": [
+        {
+          "page": 1,
+          "label": "Schoolbooks Scheme · Junior and Senior Cycle",
+          "phrase": "all new textbooks will be provided for students"
+        }
+      ],
+      "localPath": null
+    },
+    "cognitive-load-guide": {
+      "title": "Cognitive load theory in practice · Examples for the classroom",
+      "issuer": "NSW Department of Education",
+      "date": null,
+      "url": "https://education.nsw.gov.au/content/dam/main-education/about-us/educational-data/cese/2017-cognitive-load-theory-practice-guide.pdf",
+      "passages": [
+        {
+          "page": 27,
+          "label": "Using diagrams and explanations together",
+          "phrase": "split format to an integrated format"
+        }
+      ],
+      "localPath": null
+    },
     "caimins-code": {
       "title": "Code of Behaviour",
       "issuer": "St Caimin’s Community School",
@@ -855,12 +898,26 @@
         8
       ]
     },
+    "visualiser-teaching": {
+      "cognitive-load-guide": [
+        0
+      ]
+    },
     "living-school-ethos": {
+    "caimins-admission": [
+      0
+    ],
       "caimins-code": [
         0
       ]
     },
     "school-community": {
+    "caimins-admission": [
+      0
+    ],
+    "caimins-materials": [
+      0
+    ],
       "caimins-code": [
         0
       ],

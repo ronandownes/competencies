@@ -1,12 +1,12 @@
 # Exact phrases from the spoken answers, in the order they are said.
 
 # Ethos
-living-school-ethos: ["daily practice", "expectations fairly", "participation", "care, respect and inclusion"]
+living-school-ethos: ["Care", "Respect", "community", "inclusion", "equality", "Justice", "Fairness"]
 school-community: ["taught here", "care, equality and respect", "a meaningful role"]
 
 # Teaching
 pedagogy: ["students doing the thinking", "two different solutions", "a fresh problem"]
-visualiser-teaching: ["live mathematical modelling", "examination paper", "justify their decision"]
+visualiser-teaching: ["slides", "same page", "extraneous cognitive load", "first intersection", "independently"]
 differentiation: ["formative assessment", "a labelled diagram", "design the fair test", "what support to withdraw"]
 needs: ["prior knowledge", "spatial organisation", "compare methods", "independent application"]
 motivation: ["Which phone plan", "change the monthly usage", "point of intersection"]

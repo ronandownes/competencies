@@ -229,7 +229,7 @@ function makeQuestionCard(question) {
  domainLabel.title=domainNames.get(domain)||domain;
  domainLabel.hidden=!domain;
  toggle.title = wording;
- toggle.setAttribute("aria-label", [displayTitle,domainNames.get(domain)||domain,wording].filter(Boolean).join(". "));
+ toggle.setAttribute("aria-label", [questionTitle(question),domainNames.get(domain)||domain,wording].filter(Boolean).join(". "));
  if (question.promptOnly) {
   const tag = document.createElement("small");
   tag.className = "prompt-tag";
@@ -438,7 +438,7 @@ function addEmphasisControl(parent){
 function renderTypesetAnswer(container, question) {
  container.classList.add("answer-sheet");
  const kicker=document.createElement("p");kicker.className="sheet-kicker";kicker.textContent="COMPETENCIES  /  "+(domainNames.get(question.domain)||question.domain||"").toUpperCase();
- const heading=document.createElement("h2");heading.className="sheet-title";heading.textContent=question.cardTitle||question.cue;
+ const heading=document.createElement("h2");heading.className="sheet-title";heading.append(questionIndex(question),question.cardTitle||question.cue);
  container.append(kicker,heading);
  if(question.signposts.length){
   const cues=document.createElement("ul");cues.className="sheet-cues";cues.setAttribute("aria-label","Headings");

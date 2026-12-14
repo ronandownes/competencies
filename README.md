@@ -1,6 +1,6 @@
 # Competencies
 
-Choose a domain and select a numbered question to open its answer. The sidebar, phone menu and answer list follow the same order. Interview priority is the default. **Read & next** records a review on this device and advances. **Continue** opens the earliest unread question. Opening a card or a rehearsal slide records a study date separately. **More** offers alphabetical and recently studied order. Domain questions always show numbers.
+Choose a domain and select a numbered question to open its answer. The sidebar, phone menu and answer list follow the same order. Interview priority is the default. Domain and question numbers follow the priority map. Searching and sorting keep the same reference. Enter a number such as **2.10** to find that question directly. **Read & next** records a review on this device and advances. **Continue** opens the earliest unread question. Opening a card or a rehearsal slide records a study date separately. **More** offers alphabetical and recently studied order. Domain questions always show numbers.
 
 - [St Caimin’s rehearsal](https://ronandownes.github.io/competencies/#/rehearsal/caimins) opens the school selection. [All domains](https://ronandownes.github.io/competencies/#/rehearsal) starts the full set.
 - **Signposts** shows the first phrase. Use **Reveal next** to build the sequence, select a phrase to read its paragraph or use **Show all**. **Start over** returns to the first phrase. On the answer, clear **Bold signposts** to practise without emphasis.

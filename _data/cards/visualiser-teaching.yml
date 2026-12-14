@@ -6,25 +6,31 @@
   "question": "How do you use educational technology to enhance teaching and learning in Mathematics?",
   "domain": "Teaching and Learning",
   "answer": [
-    "I use my HoverCam Solo 8 visualiser for live mathematical modelling. I work directly on a copy of the students’ examination paper, explaining each decision as I write.",
-    "I then ask students to complete the next step independently and justify their decision."
+    "I used to spend a lot of time creating slides to match my worksheets. Then I realised I was giving students an extra job. Before they could think about the Maths, they had to find where the diagram on the screen fitted on their page.",
+    "Now I put my copy under the HoverCam Solo 8 visualiser. Whether it’s a worksheet or an exam paper, we’re looking at the same page. I write directly on the diagram as I explain my thinking. That can reduce extraneous cognitive load.",
+    "Take a height–time graph for a ball thrown into the air. I ask, “If I want to know when the ball is six metres above the ground, why start on the height axis?” I draw across to the first intersection and stop. “Have I finished?”",
+    "I let the students find the second crossing and explain that the ball passes six metres on the way up and again on the way down. Then I switch off the visualiser and give them a fresh graph to tackle independently."
   ],
   "headings": [
     {
-      "heading": "Purposeful technology",
-      "recall": "Personal HoverCam Solo 8 visualiser; the technology serves the pedagogy."
+      "heading": "Slides",
+      "recall": "I used to recreate the worksheet on a slide."
     },
     {
-      "heading": "Identical exam paper",
-      "recall": "Live handwriting on the same question and page layout."
+      "heading": "Same page",
+      "recall": "I put my copy under the HoverCam. The layout matches exactly."
     },
     {
-      "heading": "Explicit modelling",
-      "recall": "Reasoning, notation, spatial organisation and sequential working."
+      "heading": "Extraneous cognitive load",
+      "recall": "Students can concentrate on the decision instead of finding their place."
     },
     {
-      "heading": "Independence",
-      "recall": "Model the process, then give students the opportunity to apply it independently."
+      "heading": "First intersection",
+      "recall": "Pause. “Have I finished?”"
+    },
+    {
+      "heading": "Independently",
+      "recall": "A fresh graph without the camera. Can they justify where to start?"
     }
   ],
   "studyHref": "https://ronandownes.github.io/competencies/#/contribution/education-care-facilities",
@@ -34,5 +40,21 @@
     "Explicit modelling of mathematical solutions",
     "Sequential presentation of mathematical reasoning",
     "Authentic modelling of examination responses"
+  ],
+  "searchAliases": [
+    "HoverCam",
+    "Solo 8",
+    "visualiser",
+    "visualizer",
+    "document camera",
+    "representation",
+    "UDL",
+    "cognitive load",
+    "extraneous cognitive load",
+    "split attention",
+    "worksheet",
+    "slides",
+    "exam paper",
+    "like for like"
   ]
 }
