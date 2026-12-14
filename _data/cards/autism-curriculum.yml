@@ -1,6 +1,6 @@
 {
   "cue": "Individual Curriculum and Pathways",
-  "cardTitle": "Individual Curriculum and Pathways",
+  "cardTitle": "Curriculum and Pathways",
   "question": "How do you individualise curriculum and learning pathways?",
   "domain": "Autism",
   "practice_order": 9,
@@ -8,23 +8,35 @@
   "headingPrompts": true,
   "answer": [
     "I start with the student’s strengths, interests and current learning. I’d agree a meaningful next step with the student, family and teaching team, link it to an appropriate curriculum outcome and decide how the student could show progress.",
-    "For example, in a shared shopping activity, one student might choose an item and match its price to coins. Another might work within a budget and justify which offer gives better value.",
+    "I built two activities that illustrate that. In Together I can look for a pupil noticing a partner’s choice and taking a turn. In Paying for a snack I can check whether a pupil chooses the right coins and checks the change.",
     "Where a Level 1 or Level 2 Learning Programme is appropriate, I’d record evidence against the relevant learning outcome and check whether the student can use that skill in another setting."
   ],
   "headings": [
     {
-      "heading": "Student priorities",
-      "recall": "I start with the student’s strengths, interests and current learning. I’d agree a…"
+      "heading": "Start with the pupil",
+      "recall": "Agree one meaningful priority with the pupil and team."
     },
     {
-      "heading": "Accessible pathway",
-      "recall": "For example, in a shared shopping activity, one student might choose an item and match…"
+      "heading": "Choose an outcome",
+      "recall": "Together for turn-taking. Paying for a snack for managing money."
     },
     {
-      "heading": "Check progress",
-      "recall": "Where a Level 1 or Level 2 Learning Programme is appropriate, I’d record evidence against…"
+      "heading": "Check transfer",
+      "recall": "Look for the same skill in a different setting."
     }
   ],
   "sourceLabel": "Department of Education · Autism Good Practice Guidance for Schools",
-  "sourceHref": "https://ncseproductionsa.blob.core.windows.net/assets/2026/01/Autism_Good_Practice_Guidance_for_Schools.pdf#page=146"
+  "sourceHref": "https://ncseproductionsa.blob.core.windows.net/assets/2026/01/Autism_Good_Practice_Guidance_for_Schools.pdf#page=146",
+  "activities": [
+    "together",
+    "snack"
+  ],
+  "searchAliases": [
+    "L1LP",
+    "L2LP",
+    "Together",
+    "Paying for a snack",
+    "PLU",
+    "numeracy"
+  ]
 }

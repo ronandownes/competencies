@@ -1,24 +1,63 @@
 {
   "cue": "Strengths, Needs, Difficulties and Interests",
-  "cardTitle": "Strengths, Needs, Difficulties and Interests",
+  "cardTitle": "Strengths and Needs",
   "question": "How do you identify a student’s strengths, needs, difficulties and interests?",
   "domain": "Autism",
   "practice_order": 2,
   "created_at": "2026-12-12",
   "headingPrompts": true,
   "answer": [
-    "I review the Student Support File and consult the student, parents, SNAs and special education team. I ask which interests encourage participation and what facilitates or impedes learning."
+    "I start by getting to know the student. I ask what they enjoy, what they find difficult and what helps them learn. I read the Student Support File and compare what I’m hearing with what the family, the special education teacher and the SNA have noticed.",
+    "I learn a lot by sitting beside a pupil as they work. One thing I took from my autism training was to ask one clear question and then give the pupil time. “Show me where you’d start.” I can learn as much from what they point to or draw as from what they say.",
+    "I agree a support with the pupil and the team, then check it on a fresh task. Can they get started and make the next decision themselves? I ask the pupil what made the difference."
   ],
   "headings": [
     {
-      "heading": "Documentation",
-      "recall": "Student Support File: strengths, needs, difficulties and interests."
+      "heading": "Know the pupil",
+      "recall": "Interests, strengths, difficulties and the supports already agreed."
     },
     {
-      "heading": "Consultation",
-      "recall": "SEN team, SNAs, parents and, most importantly, student voice."
+      "heading": "Sit beside them",
+      "recall": "“Show me where you’d start.” Give them time to show me."
+    },
+    {
+      "heading": "Check independence",
+      "recall": "Try a fresh task. Ask what helped and share it with the team."
     }
   ],
   "sourceLabel": "Department of Education · Autism Good Practice Guidance for Schools",
-  "sourceHref": "https://ncseproductionsa.blob.core.windows.net/assets/2026/01/Autism_Good_Practice_Guidance_for_Schools.pdf#page=40"
+  "sourceHref": "https://ncseproductionsa.blob.core.windows.net/assets/2026/01/Autism_Good_Practice_Guidance_for_Schools.pdf#page=40",
+  "searchAliases": [
+    "Autism training",
+    "Middletown Centre for Autism",
+    "Navan",
+    "NCSE",
+    "Sustained Support Training",
+    "Autism CPD",
+    "What did you learn from your autism training?"
+  ],
+  "deepDiveTitle": "Autism training",
+  "phraseWall": [
+    "What helps you learn?",
+    "Show me where you’d start.",
+    "Give the pupil time to respond.",
+    "What can they do independently?"
+  ],
+  "highlightedReading": [
+    {
+      "document": "Autism",
+      "page": 71,
+      "source": "Department of Education",
+      "heading": "Language and communication",
+      "shortLabel": "Communication · p. 71",
+      "focus": "Think about how you give an instruction and how the pupil can respond."
+    },
+    {
+      "document": "Autism",
+      "page": 114,
+      "source": "Department of Education",
+      "heading": "Emotional development",
+      "focus": "Connect the training on prevention with how you plan for a difficult transition."
+    }
+  ]
 }

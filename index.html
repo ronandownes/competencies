@@ -17,7 +17,7 @@ layout: null
 <body>
   <header id="lookup-bar">
     <div class="lookup-row">
-      <h1 class="site-title"><img src="./well-connected-mark.svg" width="26" height="26" alt="">Competencies</h1>
+      <h1 class="site-title"><a id="competencies-home" href="./" aria-label="Competencies home" title="Home · clear the current selection"><img src="./well-connected-mark.svg" width="26" height="26" alt="">Competencies</a></h1>
 
       <button id="rehearse" type="button" class="primary-action" aria-haspopup="dialog">Rehearse</button>
 
@@ -61,6 +61,7 @@ layout: null
   <aside id="topics" aria-label="Subdomains" hidden></aside>
   <main>
     <div class="catalogue-meta"><span id="result-count" role="status"></span><a id="open-applications" href="#/applications">Applications and Interviews</a><a id="build-stamp" href="https://github.com/ronandownes/competencies/commits/main/" target="_blank" rel="noopener" title="View repository change history. The timestamp is the GitHub Pages build time.">Build {{ site.time | date: "%d %b %Y %H:%M %Z" }}</a></div>
+    <p id="home-prompt" hidden>Choose a domain above or search all questions.</p>
     <div id="question-area"></div>
     <p id="no-matches" hidden><span id="empty-label"></span> <button type="button" id="clear-search">Clear filter</button></p>
     <section id="posts-panel" aria-label="Teaching posts" hidden></section>
@@ -75,10 +76,12 @@ layout: null
         <h2 id="jc-programmes" style="font-size:1.08rem;margin:1.1rem 0 .55rem">Junior Cycle · Level 1 and Level 2 Learning Programmes</h2>
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:.8rem;line-height:1.7">
           <div><strong>Level 1 · L1LP</strong><br>
+            <a data-activity="together" href="/apps/l1lp-l2lp/together/" target="_blank" rel="noopener">Together · PLU 1</a> · Joint attention and turn-taking<br>
             <a data-programme="jc-l1lp" href="/learning-outcomes/?from=competencies&amp;subject=jc-l1lp">Priority Learning Units and learning outcomes</a><br>
             <a href="https://www.curriculumonline.ie/getmedia/74d3de56-ec38-40d4-9d97-f5c5cc7e9a6e/JC-L1-Programme-Statement-ENG-INT-p2.pdf">2026 Programme Statement</a><br>
             <a href="https://www.curriculumonline.ie/getmedia/13b94835-df1b-4b4d-9b02-8c01f0f66dab/L1LPs-Guidelinesforteachers.pdf">Earlier teacher guidelines</a> · <a href="https://www.curriculumonline.ie/junior-cycle/level-1-learning-programmes-(l1lps)/">NCCA resources</a></div>
           <div><strong>Level 2 · L2LP</strong><br>
+            <a data-activity="snack" href="/apps/number/paying-for-a-snack/" target="_blank" rel="noopener">Paying for a snack · PLU 2</a> · Money and change<br>
             <a data-programme="jc-l2lp" href="/learning-outcomes/?from=competencies&amp;subject=jc-l2lp">Priority Learning Units and learning outcomes</a><br>
             <a href="https://curriculumonline.ie/getmedia/1aab3bcc-562d-4bf2-9b9e-73176d57ef7e/JC-L2-Programme-Statement-ENG-INT-p2.pdf">2026 Programme Statement</a><br>
             <a href="./reading/L2LP-Highlighted-V2.pdf">Earlier guidelines · highlighted V2</a> · <a href="https://curriculumonline.ie/Junior-cycle/Level-2-LPs">NCCA resources</a></div>

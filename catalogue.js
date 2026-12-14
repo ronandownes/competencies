@@ -399,12 +399,13 @@ function updateLocationTrail() {
   const entry = entries.find(({card}) => !card.hidden && card.querySelector('.question-toggle[aria-expanded="true"]'));
   prepareOpenCard(entry);
   const question = entry?.question;
+  syncQuestionMenu(question?.id);
   const domain = question?.domain || (view === "domains" ? selectedDomain : "");
   inspectionReading.show(domainSlug(domain) === "contribution" ? "inspection" : domainSlug(domain), question);
   showWordWall(domain, question);
   resources.show(domainSlug(domain), domainNavNames.get(domain) || domain, question);
   showStudyMaterial(domain,entry);
-  const sectionName = domainNames.get(domain) || domain || (view === "cues" ? "Cues" : "Domains");
+  const sectionName = domainNames.get(domain) || domain || (view === "cues" ? "Cues" : "Home");
   const cardName = question?.cardTitle || question?.cue;
   const text = (value, className = "") => {
     const span = document.createElement("span");
@@ -443,13 +444,14 @@ function updateLocationTrail() {
 }
 
 function filterCues() {
-  const waitingForDomain = view === "domains" && !selectedDomain;
+  const waitingForDomain = view === "domains" && !selectedDomain && !search.value.trim();
+  document.getElementById("home-prompt").hidden = !waitingForDomain;
   const selectedPanel = view === "domains" && contentPanels.get(selectedDomain);
   for (const panel of contentPanels.values()) panel.hidden = panel !== selectedPanel;
   postsPanel.hidden = selectedPanel !== applicationsPanel;
   cpdPanel.hidden = view !== "domains" || selectedDomain !== "CPD";
   area.hidden = Boolean(selectedPanel);
-  search.hidden = document.getElementById("search-label").hidden = waitingForDomain || area.hidden;
+  search.hidden = document.getElementById("search-label").hidden = area.hidden;
   const prefix = cueKey(search.value);
   let count = 0;
   const visibleDomains = new Set();
@@ -457,7 +459,7 @@ function filterCues() {
     const candidate = [key, shortCue(question), question.question, question.topic, ...(question.searchAliases||[])];
     const matches = !prefix || candidate.some(term => cueKey(term||"").replaceAll("visualiz","visualis").includes(prefix.replaceAll("visualiz","visualis")));
     const show = !waitingForDomain && !area.hidden && (letterFilter ? key.startsWith(prefix) : matches)
-      && (view !== "domains" || (question.domain === selectedDomain && (!selectedTopic || question.topic === selectedTopic)));
+      && (view !== "domains" || !selectedDomain || (question.domain === selectedDomain && (!selectedTopic || question.topic === selectedTopic)));
     if (!show && !card.hidden) card.querySelector('.question-toggle[aria-expanded="true"]')?.click();
     card.hidden = !show;
     if (show) {
@@ -515,6 +517,11 @@ function arrangeCards() {
         heading.append(cbas);
       }
       if (domainSlug(domain) === "planning") {
+        for(const activity of document.querySelectorAll("#subjects-panel a[data-activity]")){
+          const link=activity.cloneNode(true);
+          link.className="ty-jump";
+          heading.append(link);
+        }
         const ty = document.createElement("a");
         ty.className = "ty-jump";
         ty.href = "#/planning/ty";
@@ -557,7 +564,8 @@ function showDomain(domain, topic = "") {
 
 function selectView(next, destination, topic) {
   const active = openCardPosition?.card.id;
-  const domain = destination || questionById.get(active)?.domain || (selectedDomain !== "Applications" && selectedDomain) || interviewMap[0].key;
+  // An explicit empty destination is home. Other view changes may keep their current domain.
+  const domain = destination ?? (questionById.get(active)?.domain || (selectedDomain !== "Applications" && selectedDomain) || "");
   collapseCard();
   view = next;
   search.value = "";
@@ -594,6 +602,24 @@ function focusCBAs() {
   title.scrollIntoView({block:"start"});
 }
 
+function showHome() {
+  stopListening();
+  if(activeRecorder?.state==="recording")activeRecorder.stop();
+  closeQuestionScreen();
+  for(const dialog of document.querySelectorAll("dialog[open]"))dialog.close();
+  for(const details of document.querySelectorAll("details[open]"))details.open=false;
+  for(const dive of area.querySelectorAll('.deep-dive-toggle[aria-expanded="true"]'))dive.click();
+  sort.value="priority";
+  selectView("domains","");
+  domains.scrollLeft=0;
+  document.getElementById("competencies-home").focus({preventScroll:true});
+}
+document.getElementById("competencies-home").addEventListener("click",event=>{
+  if(event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button!==0)return;
+  event.preventDefault();
+  showHome();
+});
+
 function openLinkedQuestion() {
   // Legacy ?subjects=1 links now lead straight to the curriculum links.
   const here = new URL(location.href);
@@ -604,6 +630,10 @@ function openLinkedQuestion() {
     history.replaceState(history.state, "", here);
   }
   const hash = location.hash;
+  if(!hash || hash==="#/"){
+    selectView("domains","");
+    return;
+  }
   const path = hash.startsWith("#/") ? hash.slice(2).split("/").filter(Boolean) : [];
   let section = "", id = "";
   try {
@@ -780,7 +810,7 @@ for (const {key:domain, label} of interviewMap) {
 for (const button of document.getElementById("views").children) {
   button.addEventListener("click", () => selectView(button.dataset.view));
 }
-sort.addEventListener("change", () => { collapseCard(); arrangeCards(); });
+sort.addEventListener("change", () => { collapseCard(); renderTopics(selectedDomain); arrangeCards(); });
 search.addEventListener("input", () => { letterFilter = false; applySearch(); });
 document.getElementById("clear-search").addEventListener("click", () => {
   search.value = "";

@@ -1,30 +1,40 @@
 {
   "cue": "Language and Communication",
-  "cardTitle": "Language and Communication",
-  "question": "How do you support language and communication?",
+  "cardTitle": "Communication and AAC",
+  "question": "How do you support language and communication, including AAC?",
   "domain": "Autism",
   "practice_order": 4,
   "created_at": "2026-12-12",
   "headingPrompts": true,
   "answer": [
-    "I find out how the student understands information and how they express themselves. I use clear language, allow processing time and respond to speech, gestures, signs or the student’s own system of augmentative and alternative communication, or AAC.",
-    "If a student uses a communication board, I’d keep it within reach and model how to ask for help, express a preference or say ‘stop’. Then I’d pause and give the student time to respond.",
-    "I’d check whether the student can initiate communication with different people during an ordinary school day."
+    "I find out how the student understands information and how they prefer to communicate. I give one clear instruction, use a visual cue if it helps and allow time for a response.",
+    "AAC stands for Augmentative and Alternative Communication. Augmentative means it adds to speech. Alternative means it can be used in place of speech. A student might use signs, a communication board or a speech-generating device.",
+    "If a pupil uses a board, I’d keep it within reach and model how to ask for help or say “stop”. I’d honour that message. I’d also look for opportunities for them to start a conversation, make a choice or disagree with me."
   ],
   "headings": [
     {
-      "heading": "Listen and observe",
-      "recall": "I find out how the student understands information and how they express themselves. I use…"
+      "heading": "Listen and wait",
+      "recall": "How does the pupil understand and express themselves?"
     },
     {
-      "heading": "Model AAC",
-      "recall": "If a student uses a communication board, I’d keep it within reach and model how to ask…"
+      "heading": "AAC",
+      "recall": "Augmentative and Alternative Communication. It adds to speech or provides another way to communicate."
     },
     {
-      "heading": "Allow time",
-      "recall": "I’d check whether the student can initiate communication with different people during an…"
+      "heading": "Act on the message",
+      "recall": "Model a choice, wait and respect the response. Can the pupil initiate?"
     }
   ],
   "sourceLabel": "Department of Education · Autism Good Practice Guidance for Schools",
-  "sourceHref": "https://ncseproductionsa.blob.core.windows.net/assets/2026/01/Autism_Good_Practice_Guidance_for_Schools.pdf#page=71"
+  "sourceHref": "https://ncseproductionsa.blob.core.windows.net/assets/2026/01/Autism_Good_Practice_Guidance_for_Schools.pdf#page=71",
+  "searchAliases": [
+    "Augmentative and Alternative Communication",
+    "What does AAC stand for?"
+  ],
+  "glossary": {
+    "AAC": "Augmentative and Alternative Communication. It can supplement speech or provide another way to communicate, for example through signs, pictures or a device."
+  },
+  "activities": [
+    "together"
+  ]
 }

@@ -20,7 +20,8 @@ const schoolSet = [
 const relatedQuestions = {
   "aen":["adhd-support","working-in-a-special-class","literacy"],
   "adhd-support":["aen","adhd"], "adhd":["adhd-support","aen"],
-  "working-in-a-special-class":["aen","joint-attention","collaboration"],
+  "working-in-a-special-class":["autism-strengths-and-needs","aen","joint-attention","collaboration"],
+  "autism-strengths-and-needs":["autism-communication","autism-sensory-needs","autism-emotional-regulation"],
   "exceptionally-able":["differentiating-upwards","assessment-cat4-iq"],
   "differentiating-upwards":["exceptionally-able","assessment-recognise-maths-potential"],
   "literacy-numeracy":["literacy","numeracy","scientific-literacy"],
@@ -33,7 +34,7 @@ const relatedQuestions = {
   "school-community":["living-school-ethos","ai-plan","school-systems"],
   "digital-tools":["visualiser-teaching","school-systems"],
   "assessment-cat4-iq":["cat4","assessment-ppad-e","exceptionally-able"],
-  "development":["reflection","effectiveness","digital-ai-current"]
+  "development":["autism-strengths-and-needs","reflection","effectiveness","digital-ai-current"]
 };
 const readPreference = (key, fallback) => {
   try {return JSON.parse(localStorage.getItem("competencies."+key)) ?? fallback;} catch {return fallback;}
@@ -62,10 +63,67 @@ function questionLink(id) {
   a.textContent = shortCue(q);
   return a;
 }
+// Keep topic filters for rehearsal and old links. Here each choice opens its answer directly.
+function buildQuestionMenu(domain,select,list) {
+  const all=document.createElement("button");
+  all.type="button";
+  all.textContent="All questions";
+  all.dataset.question="";
+  const count=document.createElement("small");
+  count.dataset.topic="";
+  all.append(count);
+  list.append(all);
+  select.add(new Option("All questions",""));
+  select.setAttribute("aria-label","Choose a question");
+  list.setAttribute("aria-label",domain.label+" questions");
+  const choose=id=>{
+    if(!id)return showDomain(domain.key);
+    if(selectedTopic || search.value)showDomain(domain.key);
+    const q=questionById.get(id);
+    goToQuestion(q);
+    const panel=byElementId(id+"-answer");
+    if(q.answer.length && !q.starOnly)displayRecallMode(panel,"paragraphs");
+  };
+  all.onclick=()=>choose("");
+  select.onchange=()=>choose(select.value);
+  const numbered=byElementId("number-cues").checked;
+  const rows=orderedEntries().filter(({question:q})=>q.domain===domain.key);
+  rows.forEach(({question:q},i)=>{
+    const label=shortCue(q);
+    const button=document.createElement("button");
+    button.type="button";
+    button.dataset.question=q.id;
+    button.setAttribute("aria-controls",q.id+"-answer");
+    button.title=q.question;
+    button.onclick=()=>choose(q.id);
+    if(numbered){
+      const num=document.createElement("span");
+      num.className="question-index";
+      num.textContent=i+1;
+      button.append(num);
+    }
+    const check=document.createElement("span");
+    check.className="question-check";
+    button.append(label,check);
+    list.append(button);
+    const option=new Option((numbered?(i+1)+". ":"")+label,q.id);
+    option.dataset.label=option.textContent;
+    select.add(option);
+  });
+}
+function syncQuestionMenu(id="") {
+  const aside=byElementId("topics");
+  if(!aside.hasAttribute("data-questions"))return;
+  for(const button of aside.querySelectorAll("button[data-question]"))
+    button.setAttribute("aria-current",String(button.dataset.question===id));
+  aside.querySelector("select").value=id;
+}
 function renderTopics(name) {
   const aside=byElementId("topics"), domain=interviewMap.find(d=>d.key===name);
   aside.replaceChildren();
   aside.hidden=!domain;
+  aside.toggleAttribute("data-questions",!!domain?.questionMenu);
+  aside.setAttribute("aria-label",domain?.questionMenu?domain.label+" questions":"Subdomains");
   byElementId("number-control").hidden=name==="Applications";
   if(!domain) return;
   const heading=document.createElement("strong");
@@ -75,7 +133,8 @@ function renderTopics(name) {
   select.onchange=()=>showDomain(name,select.value);
   const list=document.createElement("nav");
   list.setAttribute("aria-label",domain.label+" topics");
-  for(const title of ["",...domain.topics.map(t=>t.title)]) {
+  if(domain.questionMenu)buildQuestionMenu(domain,select,list);
+  else for(const title of ["",...domain.topics.map(t=>t.title)]) {
     const n=questions.filter(q=>q.domain===name && (!title||q.topic===title)).length;
     if(!n)continue;
     const label=title||"All questions";
@@ -112,6 +171,10 @@ function addInterviewTools(panel,q) {
   panel.querySelector(".question-heading").after(box);
   const links=document.createElement("div");
   links.className="study-links";
+  for(const key of q.activities || []){
+    const activity=document.querySelector('#subjects-panel a[data-activity="'+key+'"]');
+    if(activity)links.append(activity.cloneNode(true));
+  }
   for(const id of relatedQuestions[q.id]||[]) if(questionById.has(id)) links.append(questionLink(id));
   const sources=document.createElement("details");
   const title=document.createElement("summary");
@@ -162,6 +225,11 @@ function setupInterview() {
   numbers.onchange=()=>{
     area.classList.toggle("numbered",numbers.checked);
     savePreference("numbers",numbers.checked);
+    if(byElementId("topics").hasAttribute("data-questions")){
+      renderTopics(selectedDomain);
+      paintReview();
+      syncQuestionMenu(openCardPosition?.card.id);
+    }
   };
   numbers.onchange();
   byElementId("rehearse").onclick=()=>startRehearsal(selectedDomain==="Applications"?{school:true}:
@@ -342,7 +410,16 @@ function paintReview() {
     const t=counter.dataset.topic;
     counter.textContent=reviewTally(questions.filter(q=>q.domain===selectedDomain&&(!t||q.topic===t)));
   }
+  for(const check of byElementId("topics").querySelectorAll(".question-check")){
+    const read=!!reviewed[check.parentElement.dataset.question];
+    check.textContent=read?"✓":"";
+    check.setAttribute("aria-label",read?"Read":"Unread");
+  }
   for(const opt of byElementId("topics").querySelectorAll("option")){
+    if(opt.dataset.label){
+      opt.textContent=opt.dataset.label+(reviewed[opt.value]?" ✓":"");
+      continue;
+    }
     const members=questions.filter(q=>q.domain===selectedDomain&&(!opt.value||q.topic===opt.value));
     opt.textContent=(opt.value||"All questions")+" · "+reviewTally(members)+" read";
   }

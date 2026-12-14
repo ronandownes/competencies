@@ -260,6 +260,8 @@ const resources = (() => {
         const term = meanings.get(keyOf(match[0])).term;
         // The safeguarding definition of baseline does not apply to assessment data.
         if (term === "Baseline" && !question?.glossary?.Baseline) continue;
+        // AAC also denotes an Additional Assessment Component in curriculum discussions.
+        if (term === "AAC" && !question?.glossary?.AAC) continue;
         // Don't mark ordinary words that happen to spell an abbreviation.
         if (/^[A-Z]+$/.test(term) && term !== match[0]) continue;
         const button = termButton(match[0], question);

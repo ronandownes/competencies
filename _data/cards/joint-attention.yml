@@ -1,25 +1,37 @@
 {
   "cue": "Joint Attention",
-  "cardTitle": "Joint Attention",
+  "cardTitle": "Joint Attention and Turns",
   "question": "What might joint attention and turn-taking look like in a special class?",
   "domain": "Autism",
   "created_at": "2026-12-14",
   "answer": [
-    "I might start by rolling a ball between us. I pause and watch for the student to anticipate or signal another turn. They can do that without speech or eye contact.",
-    "I gradually reduce my prompts and see whether the student initiates a turn with somebody else."
+    "I built a two-player activity called Together. Two pupils share a screen. One chooses a shape and the other matches it. Together they remove a brick from a wall. Then they swap who leads.",
+    "I’d pause before prompting. Does the pupil notice their partner’s choice, wait for a turn or invite the other person to continue? They can show that without speaking or making eye contact.",
+    "I’d try the same exchange away from the screen, perhaps rolling a ball between us. I’m looking for the pupil to notice and respond to another person. The app can count taps, but it can’t tell me that."
   ],
   "headings": [
     {
-      "heading": "Shared activity",
-      "recall": "I might start by rolling a ball between us. I pause and watch for the student to…"
+      "heading": "Together",
+      "recall": "One shared goal. Choose a shape, match it and swap roles."
     },
     {
-      "heading": "Wait for a response",
-      "recall": "I gradually reduce my prompts and see whether the student initiates a turn with somebody…"
+      "heading": "Pause",
+      "recall": "Watch for an invitation or a response to the partner."
     },
     {
-      "heading": "Fade the prompt",
-      "recall": "Fade the prompt"
+      "heading": "Try it elsewhere",
+      "recall": "Can they initiate or respond when we roll a ball?"
     }
-  ]
+  ],
+  "activities": [
+    "together"
+  ],
+  "searchAliases": [
+    "Together",
+    "PLU 1",
+    "L1LP",
+    "L2LP",
+    "turn-taking"
+  ],
+  "headingPrompts": true
 }

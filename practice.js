@@ -543,6 +543,7 @@ function setupExtraReading(panel,question) {
  inspectionReading.addShortcuts(panel.querySelector(".practice-modes"), question);
  const dive=document.createElement("button");
  dive.type="button";dive.textContent="Deep Dive";dive.className="deep-dive-toggle";
+ if(question.deepDiveTitle)dive.append(" · "+question.deepDiveTitle);
  extras.id=question.id+"-deep-dive";extras.hidden=true;
  dive.setAttribute("aria-controls",extras.id);dive.setAttribute("aria-expanded","false");
  addGuide(extras,question,dive);
@@ -1552,7 +1553,7 @@ async function recordToggle(buttonId,panelId,questionId) {
  const liveMeter=createMicrophoneMeter(button);
  try {
   localStream=await navigator.mediaDevices.getUserMedia({audio:true});
-  if(!button.isConnected){liveMeter.stop();localStream.getTracks().forEach(track=>track.stop());return;}
+  if(!button.isConnected || button.closest(".answer")?.hidden){liveMeter.stop();localStream.getTracks().forEach(track=>track.stop());return;}
   const captured=[];
   const mediaRecorder=new MediaRecorder(localStream);
   mediaRecorder.ondataavailable=event=>{if(event.data.size)captured.push(event.data);};

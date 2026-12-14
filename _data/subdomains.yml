@@ -280,6 +280,7 @@
     "slug": "autism",
     "label": "Autism",
     "key": "Autism",
+    "questionMenu": true,
     "topics": [
       {
         "title": "Individualised Provision",

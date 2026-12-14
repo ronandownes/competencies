@@ -13,6 +13,14 @@
 #topics a{display:block;font-size:14px;color:var(--blue);margin-top:.7rem}
 #topics a:after{content:" ↗"}
 #topics select{display:none}
+#competencies-home{display:inline-flex;align-items:center;gap:inherit;color:inherit;text-decoration:none;padding-block:4px}
+#competencies-home:hover{text-decoration:underline;text-underline-offset:4px}
+#competencies-home:focus-visible{outline:3px solid #d09323;outline-offset:3px}
+#home-prompt{margin:1rem 0 2rem;font-size:1.08rem;font-weight:600;color:var(--blue)}
+#topics button[data-question]{justify-content:flex-start;gap:6px;line-height:1.2}
+#topics .question-index{width:1.3em;flex:none;text-align:right;font-size:.88em;font-weight:500;opacity:.8;font-variant-numeric:tabular-nums}
+#topics .question-check{margin-left:auto;color:#08724b;font-weight:700}
+#topics .question-check:empty{display:none}
 .catalogue-meta{flex-wrap:wrap;font-size:13px;align-items:center}
 #open-applications{font-weight:600;color:var(--blue)}
 #number-control{margin-right:auto;cursor:pointer}

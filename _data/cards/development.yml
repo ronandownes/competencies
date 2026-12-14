@@ -6,24 +6,26 @@
   "created_at": "2026-12-14",
   "answer": [
     "I take considerable personal responsibility for my professional development. I combine formal CPD with professional reading and learning from colleagues.",
-    "In a school with special classes, I’d prioritise relevant autism training. I’d try an agreed strategy and review whether it helped a student participate more independently."
+    "For example, I attended the NCSE autism training in Navan and four follow-up sessions with the Middletown Centre for Autism and the NCSE at Thomond. Their communication checklist made me examine my own questioning.",
+    "When I sit beside a pupil now, I ask them to show me where they’d start and I wait. Then I give them a similar problem and check how much they can do without my prompting. I share what helps with the pupil and the team."
   ],
   "headings": [
     {
-      "heading": "Formal CPD",
-      "recall": "I take considerable personal responsibility for my professional development. I combine…"
+      "heading": "Professional learning",
+      "recall": "Formal courses, reading and colleagues."
     },
     {
-      "heading": "Independent learning",
-      "recall": "In a school with special classes, I’d prioritise relevant autism training. I’d try an…"
+      "heading": "Navan and Thomond",
+      "recall": "A communication checklist focused on my own teaching."
     },
     {
-      "heading": "Collaboration",
-      "recall": "Collaboration"
+      "heading": "Change in practice",
+      "recall": "Ask once, wait and observe."
     },
     {
       "heading": "Impact",
-      "recall": "Impact"
+      "recall": "Check the next task and discuss it with the pupil and team."
     }
-  ]
+  ],
+  "headingPrompts": true
 }

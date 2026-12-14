@@ -1,6 +1,6 @@
 {
   "cue": "Independence and Daily Living",
-  "cardTitle": "Independence and Daily Living",
+  "cardTitle": "Independent Living",
   "question": "How do you develop independence and activities of daily living?",
   "domain": "Autism",
   "practice_order": 8,
@@ -26,5 +26,8 @@
     }
   ],
   "sourceLabel": "Department of Education · Autism Good Practice Guidance for Schools",
-  "sourceHref": "https://ncseproductionsa.blob.core.windows.net/assets/2026/01/Autism_Good_Practice_Guidance_for_Schools.pdf#page=135"
+  "sourceHref": "https://ncseproductionsa.blob.core.windows.net/assets/2026/01/Autism_Good_Practice_Guidance_for_Schools.pdf#page=135",
+  "activities": [
+    "snack"
+  ]
 }
