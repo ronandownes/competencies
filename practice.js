@@ -8,6 +8,19 @@ function spokenParagraphs(blocks) {
  return blocks.flatMap(blockLines).map(line => typeof line === "string" ? line : line.lead + " " + line.text);
 }
 
+// Store offsets in the plain text used for speech, search and signpost matching.
+function parseAnswerBold(line) {
+ const bold=[];
+ let removed=0;
+ const text=line.replace(/\*\*([^*\r\n]+)\*\*/g, (match,words,index)=>{
+  const start=index-removed;
+  bold.push({start,end:start+words.length});
+  removed+=match.length-words.length;
+  return words;
+ });
+ return {text,bold};
+}
+
 // Keep the wording, punctuation and order of the spoken answer in every view.
 function locateSignposts(answer, phrases) {
  const result=[];
@@ -28,14 +41,15 @@ function locateSignposts(answer, phrases) {
 
 const questions = Object.entries(cardData || {}).map(([id, fields]) => {
  const blocks = {short: fields.answer || [], medium: fields.mediumAnswer || [], long: fields.longAnswer || []};
- const answer = spokenParagraphs(blocks.short);
+ const paragraphs = spokenParagraphs(blocks.short).map(parseAnswerBold);
+ const answer = paragraphs.map(line=>line.text);
  const phrases=answerSignposts[id] || (fields.headings||[]).map(h=>h.heading);
  const signposts=locateSignposts(answer,phrases);
  if(signposts.length!==phrases.length)console.warn("Check signpost wording and order for "+id);
  return {
   ...fields, highlightedReading: fields.highlightedReading ?? cardData[fields.guideFor]?.highlightedReading, domain: fields.domain === "Assessment and Feedback" ? "Assessment, Reporting and Feedback" : fields.domain, id, blocks, answer, mediumAnswer: spokenParagraphs(blocks.medium),
   longAnswer: spokenParagraphs(blocks.long), promptOnly: answer.length === 0,
-  signposts,
+  signposts, bold: paragraphs.map(line=>line.bold),
   rows: (fields.headings || []).map(({heading, recall}) => [heading, recall])
  };
 });
@@ -404,18 +418,31 @@ function setupCueNotes(panel, question) {
  };
 }
 
-function renderSignpostedLine(element, text, marks) {
- if(!marks.length)return;
+function renderSignpostedLine(element, question, i, marks=question.signposts.filter(m=>m.paragraph===i)) {
+ const text=question.answer[i], bold=question.bold[i];
+ if(!marks.length && !bold.length)return;
+ // Keep each signpost intact for links, even when **bold** crosses its boundary.
+ function appendRun(parent, start, end){
+  for(const span of bold){
+   if(span.end<=start || span.start>=end)continue;
+   const b=document.createElement("b");
+   b.textContent=text.slice(Math.max(start,span.start),Math.min(end,span.end));
+   parent.append(text.slice(start,Math.max(start,span.start)),b);
+   start=Math.min(end,span.end);
+  }
+  parent.append(text.slice(start,end));
+ }
  const fragment=document.createDocumentFragment();
  let cursor=0;
  for(const mark of marks){
+  appendRun(fragment,cursor,mark.start);
   const strong=document.createElement("strong");
   strong.className="signpost-phrase";
-  strong.textContent=text.slice(mark.start,mark.end);
-  fragment.append(text.slice(cursor,mark.start),strong);
+  appendRun(strong,mark.start,mark.end);
+  fragment.append(strong);
   cursor=mark.end;
  }
- fragment.append(text.slice(cursor));
+ appendRun(fragment,cursor,text.length);
  element.replaceChildren(fragment);
 }
 function setSignpostEmphasis(enabled){
@@ -472,7 +499,7 @@ function renderTypesetAnswer(container, question) {
   }
  }
  body.querySelectorAll("[data-answer-line]").forEach((line,i)=>{
-  renderSignpostedLine(line,question.answer[i],question.signposts.filter(mark=>mark.paragraph===i));
+  renderSignpostedLine(line,question,i);
  });
  container.append(body);
 }
@@ -635,7 +662,7 @@ function addGuide(extras,question,dive) {
    node.className="guide-anchor";
    node.textContent=line.lead;
    node.setAttribute("aria-label","From your answer");
-   renderSignpostedLine(node,line.lead,question.signposts.filter(m=>m.paragraph===i));
+   renderSignpostedLine(node,question,i);
   }else node.textContent=line.title || line.heading || line;
   if(question.report && line.heading && line===deepDives.questions[question.guideFor][0]){
    node.dataset.historyStart="";node.tabIndex=-1;
@@ -980,6 +1007,7 @@ function prepareAnswer(card, question) {
  const edit = panel.querySelector(".edit-card");
  edit.href = "https://github.com/ronandownes/competencies/edit/main/_data/cards/" + encodeURIComponent(question.id) + ".yml";
  edit.setAttribute("aria-label", "Edit " + question.cue + " in GitHub");
+ if(question.answer.length)edit.title='In the "answer" text, put **two asterisks** on each side of the words you want in bold.';
  if (question.schoolNote) {
   const note=document.createElement("p");
   note.className="sources";
@@ -1030,6 +1058,7 @@ function prepareAnswer(card, question) {
  const long=panel.querySelector(".long-answer");
  const detailed=question.longAnswer.length?question.blocks.long:question.rows.map(([heading,recall])=>heading+": "+recall);
  renderAnswer(long, detailed.length?detailed:question.blocks.short, question.phraseWall || []);
+ if(!detailed.length)long.querySelectorAll("[data-answer-line]").forEach((line,i)=>renderSignpostedLine(line,question,i,[]));
  if(!conciseBullying&&Array.isArray(question.phraseWall)&&question.phraseWall.length){
   const wall=document.createElement("details");
   wall.className="phrase-wall";
@@ -1331,7 +1360,7 @@ function setupStepRecall(panel,question){
     context.className="signpost-context";
     context.id=question.id+"-context-"+n;
     context.hidden=true;
-    renderSignpostedLine(context,question.answer[value.paragraph],[value]);
+    renderSignpostedLine(context,question,value.paragraph,[value]);
     button.setAttribute("aria-controls",context.id);
     button.onclick=()=>{
      context.hidden=!context.hidden;

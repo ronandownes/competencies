@@ -7,6 +7,12 @@ Choose a domain and select a numbered question to open its answer. The sidebar, 
 - In rehearsal, use H for signposts or answer, Q for the question, Left and Right for steps, Home to restart the current question, and Escape to close. Advancing past the final answer paragraph marks it read. Revealing signposts leaves reading progress unchanged.
 - [Applications and Interviews](https://ronandownes.github.io/competencies/#/applications) includes public research and anonymised examples. Sign in to your own Drive to find private records. Keep private links, application documents, results and identifying student details out of Git.
 
+## Bold words in an answer
+
+Choose **Edit in GitHub** on the question. In the `"answer"` section, put two asterisks on each side of the words, as in `the **mathematical concepts** or key ideas`. Keep the quotation marks and commas in place. Choose **Commit changes** and confirm. Refresh the question once GitHub Pages has published the change. Remove the asterisks to undo your own bold.
+
+This formatting stays visible when **Bold signposts** is off. The tick box controls the automatic bold from [the rehearsal prompts](_data/signposts.yml). Adding asterisks leaves those prompts and their order unchanged.
+
 ## Interview answers
 
 Write for a panel of practising principals and teachers. Use concise, spoken professional English and established Irish educational terminology. Lead with the professional judgement or action. Name the practice precisely, then give one telling classroom detail and the observed outcome where available.

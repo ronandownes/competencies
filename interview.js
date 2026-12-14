@@ -301,7 +301,7 @@ function addInterviewTools(panel,q) {
       if(!target)continue;
       const link=questionLink(target.id);
       link.title=target.domain+" · "+questionTitle(target);
-      link.textContent=phrase.textContent;
+      link.replaceChildren(...phrase.childNodes);
       phrase.replaceChildren(link);
     }
   }
@@ -504,7 +504,7 @@ function setupRehearsal() {
       }
     }else{
       text.textContent=q.answer[part];
-      renderSignpostedLine(text,q.answer[part],q.signposts.filter(mark=>mark.paragraph===part));
+      renderSignpostedLine(text,q,part);
     }
     text.classList.toggle("heading-list",map);
     const body=ui("slide-body");
