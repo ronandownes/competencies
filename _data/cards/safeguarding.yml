@@ -5,18 +5,20 @@
   "created_at": "2026-12-10",
   "headingPrompts": false,
   "answer": [
-    "I am pastorally aware and professionally prepared.",
-    "I know my students, supervise actively at changeover and notice changes in behaviour. I keep my training current and know the school’s child protection procedures.",
-    "I report concerns without delay to the DLP or, in their absence, the Deputy DLP. I retain my individual duty as a mandated person. I act on concerns without waiting for a disclosure."
+    "As a subject teacher, I have a pastoral role throughout the school. For me, that means being pastorally aware and professionally prepared.",
+    "At changeover, I stand at my classroom door and supervise actively. As I walk through the corridors, I’m still looking out for students. I know what’s usual for each of them, so I notice when someone isn’t quite themselves.",
+    "I check in with students regularly, both in class and during pastoral care. On one occasion, a quiet check-in led to a student telling me about bullying.",
+    "I keep my Children First training up to date and know the school’s child protection procedures. I don’t wait for a disclosure. I record the facts and report concerns without delay to the DLP or, in their absence, the Deputy DLP.",
+    "As a mandated person, I have a personal statutory duty to report to Tusla as soon as practicable when the threshold for mandated reporting is met. I can make that report jointly with the DLP."
   ],
   "headings": [
     {
       "heading": "Pastoral awareness",
-      "recall": "Know students and recognise changes in behaviour."
+      "recall": "My pastoral role extends throughout the school."
     },
     {
       "heading": "Active supervision",
-      "recall": "Maintain visibility during transitions."
+      "recall": "Classroom door, corridors, changes in behaviour and quiet check-ins."
     },
     {
       "heading": "Professional preparation",
@@ -24,7 +26,7 @@
     },
     {
       "heading": "Prompt reporting",
-      "recall": "Act on concerns and discharge individual reporting duties."
+      "recall": "Report to the DLP or Deputy DLP. Remember my own statutory duty to report to Tusla when the threshold is met."
     }
   ],
   "highlightPhrases": [
