@@ -5,44 +5,54 @@
   "created_at": "2026-12-10",
   "headingPrompts": true,
   "answer": [
-    "I’ve done CPD on positive mental health for children with dyspraxia. I draw on Dyspraxia/DCD Ireland’s guidance and the student’s support plan. I ask privately, “What comes easily to you in Maths? Where do you get stuck?”",
+    "My CPD includes positive mental health for children with dyspraxia. I draw on Dyspraxia/DCD Ireland’s guidance, read the Student Support Plan and ask the student what helps them in Maths.",
     {
-      "heading": "Five things I check",
+      "heading": "Seven things I check",
       "points": [
-        "Is handwriting slow, or do they struggle to read their own figures?",
-        "Does fine motor coordination affect how they use a ruler or calculator?",
-        "Is spatial organisation difficult? Can they line up decimal points or plot coordinates?",
-        "Is fatigue a factor? Does the writing deteriorate as the lesson goes on?",
-        "Is it sequencing? Can they get started and follow the steps in order?"
+        "If handwriting is difficult, the student can type their working and answers directly into a digital worksheet.",
+        "If fine motor coordination makes it difficult to get the calculator out of the pencil case, they can use my online calculator emulator on the same device.",
+        "For spatial organisation, I use squared paper to help them line up decimal points.",
+        "To reduce transcription, I put my copy of their worksheet under the visualiser. They can follow each step on their own page.",
+        "For motor planning and sequencing, I model the first move and let them take the next step.",
+        "For personal organisation, I use an equipment checklist and post homework on OneNote.",
+        "If I notice fatigue, I ask how their hand feels, reduce repetitive writing and allow a short break."
       ]
     },
-    "I agree one change with the student. If copying is the difficulty, I print the question. I review the next piece of independent work with the student and the special education teacher."
+    "I keep the mathematical challenge the same and review the next piece of independent work with the student and the special education teacher."
   ],
   "headings": [
     {
       "heading": "Handwriting",
-      "recall": "Can the student read back the figures and symbols they wrote?"
+      "recall": "The pen. Type the answer beside the question."
     },
     {
       "heading": "Fine motor coordination",
-      "recall": "Watch the student use a ruler, compass or calculator on a familiar task."
+      "recall": "The pencil case. Use the online calculator emulator on the same device."
     },
     {
       "heading": "Spatial organisation",
-      "recall": "Look at columns, signs, coordinates and the space available for working."
+      "recall": "The grid. Line up decimal points on squared paper."
+    },
+    {
+      "heading": "Transcription",
+      "recall": "The board. Model on the identical worksheet under the visualiser."
+    },
+    {
+      "heading": "Motor planning and sequencing",
+      "recall": "The blank page. Model the first move and pause."
+    },
+    {
+      "heading": "Personal organisation",
+      "recall": "The schoolbag. Use an equipment checklist and put homework on OneNote."
     },
     {
       "heading": "Fatigue",
-      "recall": "Ask what changes between the first and last few lines."
-    },
-    {
-      "heading": "Sequencing",
-      "recall": "Can the student identify the first move and keep track of the next one?"
+      "recall": "The last line. Compare it with the first and ask about comfort."
     }
   ],
   "mediumAnswer": [
     "Dyspraxia, or developmental coordination disorder, can affect the planning and execution of movements. My professional learning includes positive mental health for children with dyspraxia. I am conscious of the effect on confidence when effort is mistaken for carelessness.",
-    "I read the Student Support Plan and ask the student to show me a piece of work they are happy with and one they found frustrating. I check handwriting, the use of equipment, spatial organisation, fatigue and the sequence of steps.",
+    "I ask the student to show me where a task becomes difficult. I check handwriting, fine motor coordination, spatial organisation, transcription, motor planning and sequencing, personal organisation and fatigue. A student can type their answers into a digital worksheet and use my online calculator emulator if taking out the physical calculator is difficult.",
     "I agree a practical adjustment with the student and the special education teacher. For example, if the aim is to interpret a graph, I can supply the graph. If the aim is to construct one, I teach the steps explicitly. I ask the student to try a fresh example and explain their choices."
   ],
   "longAnswer": [
@@ -51,7 +61,7 @@
       "points": [
         "Dyspraxia/DCD Ireland’s secondary classroom guide links everyday difficulties to practical adjustments. Its first page covers writing and layout, page three covers organisation and page six covers handling equipment.",
         "The international recommendations from Blank and colleagues focus on participation in meaningful tasks. In school I can apply that principle by watching the student do the particular task, agreeing one adjustment and reviewing it together.",
-        "The five questions are classroom prompts. They cannot establish a diagnosis. I use the student’s account, their work, the agreed support plan and any relevant occupational therapy advice."
+        "The seven checks are classroom prompts. They cannot establish a diagnosis. I use the student’s account, their work, the agreed support plan and any relevant occupational therapy advice."
       ]
     },
     {
@@ -93,7 +103,11 @@
     "task initiation",
     "equipment",
     "organisation",
-    "five checks"
+    "seven checks",
+    "online calculator emulator",
+    "pencil case",
+    "digital worksheet",
+    "transcription"
   ],
   "glossary": {
     "DCD": "Developmental coordination disorder, often called dyspraxia. It affects the acquisition and execution of coordinated motor skills. Its impact on school tasks varies from student to student.",

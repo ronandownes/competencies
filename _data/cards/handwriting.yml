@@ -1,40 +1,44 @@
 {
   "cue": "Handwriting",
-  "question": "How do you tell when handwriting is masking a student’s mathematical understanding, and what do you do about it?",
+  "question": "How do you support a student with dysgraphia or other handwriting difficulties in Maths?",
   "domain": "Inclusion and Student Support",
   "created_at": "2026-12-10",
   "headingPrompts": true,
   "answer": [
-    "I ask the student to talk me through a calculation and then read back what they’ve written. Can they tell their own 1 from a 7? Can they see the minus sign they meant to put in?",
-    "I check writing speed, legibility and fatigue. I ask whether writing is uncomfortable and compare the first few lines with the last. I also check whether the difficulty arises when copying from the board.",
-    "I can print the question, use squared paper or leave space for one step per line. If I’m assessing reasoning, I can take an oral explanation. If the notation matters, I teach it explicitly.",
-    "I try a fresh calculation with the student. Can they record it, read it back and spot their own errors?"
+    "If handwriting is getting in the way, I give the student a digital worksheet. They can type their working and fill in their answers directly beside each question.",
+    "I also look at what happens before they start. If getting the calculator out of the pencil case is a difficulty, they can use my online calculator emulator on the same device.",
+    "I ask the student to talk me through their method. If they say “minus seven” and I see a seven, I ask them to read it back and show me where the sign belongs.",
+    "On the next question, I check whether they can record and check their work independently. I ask which format they find easier and agree the support with them and the special education teacher."
   ],
   "headings": [
     {
-      "heading": "Read back",
-      "recall": "Listen to the explanation and compare it with the written symbols."
+      "heading": "Handwriting",
+      "recall": "Ask the student what gets in the way of recording an answer."
     },
     {
-      "heading": "Speed and legibility",
-      "recall": "Look at the first and last lines and ask about effort and comfort."
+      "heading": "Digital worksheet",
+      "recall": "Type the working and answer beside the question."
     },
     {
-      "heading": "Copying",
-      "recall": "Compare working from a printed question with copying from a board."
+      "heading": "Pencil case",
+      "recall": "Is getting the calculator out a separate difficulty?"
     },
     {
-      "heading": "Recording",
-      "recall": "Agree a format that preserves the skill being assessed."
+      "heading": "Online calculator emulator",
+      "recall": "Offer the calculator on the device already in use."
     },
     {
-      "heading": "Review",
-      "recall": "Can the student check their own work?"
+      "heading": "Method",
+      "recall": "Ask the student to explain the sign and read the answer back."
+    },
+    {
+      "heading": "Independence",
+      "recall": "Can the student check their next answer with their agreed supports?"
     }
   ],
   "mediumAnswer": [
     "I ask the student to explain a calculation and point to each number and sign as they read it back. A symbol I find unclear may make perfect sense to them. I ask how writing feels and when it gets difficult.",
-    "I check the agreed supports with the special education teacher. If copying is taking time, I supply the question. For alignment I offer squared paper. If writing becomes tiring, I break up longer written tasks and agree a suitable alternative where appropriate.",
+    "I check writing speed, legibility, discomfort and fatigue with the student. If copying is the difficulty, I provide the question. They can type their working directly into a digital worksheet. If handling the calculator is a separate obstacle, they can use my online calculator emulator on the same device.",
     "I judge the method and reasoning against the same criteria. If writing an expression correctly is part of the learning, I model that specific skill and ask the student to try it again."
   ],
   "longAnswer": [
@@ -42,7 +46,7 @@
       "heading": "A useful distinction",
       "points": [
         "An unclear digit, a missing minus sign and a misunderstanding of negative numbers can look similar on paper. Ask the student to read the line and explain the operation before deciding what to teach.",
-        "Handwriting difficulties alone do not establish dyspraxia. Ask about comfort, check the support plan and discuss persistent difficulties with the special education teacher.",
+        "I ask what the student finds difficult and check their agreed supports. A difficulty with handwriting alone does not establish dysgraphia or dyspraxia. I discuss persistent difficulties with the special education teacher.",
         "Test a digital option on the actual task. A keyboard may help with prose while making fractions or powers harder to enter. Ask the student to compare the two formats.",
         "The NCSE handwriting booklet is written for primary teachers. Its questions about comfort and purpose also make useful starting points for a conversation with a post-primary student."
       ]
@@ -75,6 +79,13 @@
     "hand fatigue",
     "handwriting support",
     "DCD",
-    "dyspraxia and handwriting"
-  ]
+    "dyspraxia and handwriting",
+    "dysgraphia",
+    "dysgraphy",
+    "digital worksheet",
+    "online calculator emulator",
+    "pencil case",
+    "typing answers"
+  ],
+  "cardTitle": "Handwriting · Dysgraphia"
 }
