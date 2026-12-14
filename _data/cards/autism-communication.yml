@@ -7,32 +7,41 @@
   "created_at": "2026-12-12",
   "headingPrompts": true,
   "answer": [
-    "I find out how the student understands information and how they prefer to communicate. I give one clear instruction, use a visual cue if it helps and allow time for a response.",
-    "AAC stands for Augmentative and Alternative Communication. Augmentative means it adds to speech. Alternative means it can be used in place of speech. A student might use signs, a communication board or a speech-generating device.",
-    "If a pupil uses a board, I’d keep it within reach and model how to ask for help or say “stop”. I’d honour that message. I’d also look for opportunities for them to start a conversation, make a choice or disagree with me."
+    "I start by gathering information about the student’s functional language and communication style. I ask myself two questions. How does the student respond to verbal direction or instruction? How does the student express their needs and wants?",
+    "In terms of receptive language, I keep instructional language clear and concrete. Can the student follow an instruction when aided by a visual prompt such as a written list or picture?",
+    "In terms of expressive language, I look at how the student seeks clarification, expresses preferences and views and makes requests. Do they use gestures? Do they use an exchange system, for example, the Picture Exchange Communication System (PECS)?",
+    "AAC stands for Augmentative and Alternative Communication. If a student uses a communication board, for example, they can express their knowledge by pointing to words, photos or symbols. I want that student to be able to communicate as effectively as possible, in as many situations as possible."
   ],
   "headings": [
     {
-      "heading": "Listen and wait",
-      "recall": "How does the pupil understand and express themselves?"
+      "heading": "functional language and communication style",
+      "recall": "How does the student respond to verbal direction or instruction? How does the student express their needs and wants?"
     },
     {
-      "heading": "AAC",
-      "recall": "Augmentative and Alternative Communication. It adds to speech or provides another way to communicate."
+      "heading": "receptive language",
+      "recall": "In terms of receptive language, I keep instructional language clear and concrete. Can the student follow an instruction when aided by a visual prompt such as a written list or picture?"
     },
     {
-      "heading": "Act on the message",
-      "recall": "Model a choice, wait and respect the response. Can the pupil initiate?"
+      "heading": "expressive language",
+      "recall": "In terms of expressive language, I look at how the student seeks clarification, expresses preferences and views and makes requests. Do they use gestures? Do they use an exchange system, for example, the Picture Exchange Communication System (PECS)?"
+    },
+    {
+      "heading": "Augmentative and Alternative Communication",
+      "recall": "Augmentative and Alternative Communication includes a range of strategies and tools to help people who struggle with speech. These may be letter or picture boards or computer-based systems. AAC helps someone to communicate as effectively as possible, in as many situations as possible."
+    },
+    {
+      "heading": "as effectively as possible, in as many situations as possible",
+      "recall": "AAC stands for Augmentative and Alternative Communication. If a student uses a communication board, for example, they can express their knowledge by pointing to words, photos or symbols."
     }
   ],
-  "sourceLabel": "Department of Education · Autism Good Practice Guidance for Schools",
-  "sourceHref": "https://ncseproductionsa.blob.core.windows.net/assets/2026/01/Autism_Good_Practice_Guidance_for_Schools.pdf#page=71",
+  "sourceLabel": "Autism Good Practice Guidance for Schools · Glossary p. 11 and Language and Communication Development pp. 65–66, 68–69, 71–73",
+  "sourceHref": "https://ncseproductionsa.blob.core.windows.net/assets/2026/01/Autism_Good_Practice_Guidance_for_Schools.pdf#page=65",
   "searchAliases": [
     "Augmentative and Alternative Communication",
     "What does AAC stand for?"
   ],
   "glossary": {
-    "AAC": "Augmentative and Alternative Communication. It can supplement speech or provide another way to communicate, for example through signs, pictures or a device."
+    "AAC": "Augmentative and Alternative Communication includes a range of strategies and tools to help people who struggle with speech. These may be letter or picture boards or computer-based systems. AAC helps someone to communicate as effectively as possible, in as many situations as possible."
   },
   "activities": [
     "together"
