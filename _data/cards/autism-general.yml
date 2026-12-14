@@ -1,0 +1,68 @@
+{
+  "cue": "Autism General",
+  "kind": "General knowledge and approach",
+  "question": "What is your understanding of autism and how would you use the Continuum of Support in your classroom?",
+  "domain": "Autism",
+  "created_at": "2026-12-14",
+  "answer": [
+    "The World Health Organization estimates that about one in 127 people worldwide were autistic in 2021. Some girls mask difficulties by copying their peers. I want to know how much effort it takes that student to get through my lesson.",
+    "Autism can affect communication, social interaction, sensory experience and how someone manages change. I ask, “What works well for you? What gets in the way?” I give the student time to answer in their own way.",
+    "In a Science practical, Support for All might mean showing the sequence and demonstrating the first step before anyone moves.",
+    "With School Support for Some, I might rehearse the change to paired work with a small group and agree roles in advance.",
+    "With School Support Plus for a Few, I’d work with the student, family and team on an individual priority in the Student Support Plan. That might be a reliable way to ask for a pause and decide when to rejoin.",
+    "I’d ask how the lesson felt and check what the student could contribute. The student’s needs and response to teaching guide the level of support."
+  ],
+  "cardTitle": "Autism General",
+  "searchAliases": [
+    "autism",
+    "autism general",
+    "autism continuum of support",
+    "ASD",
+    "masking",
+    "support for all some few",
+    "school support plus autism",
+    "all some a few",
+    "autism and learning disability",
+    "special class",
+    "sensory needs"
+  ],
+  "highlightedReading": [
+    {
+      "document": "Autism",
+      "page": 71,
+      "source": "Department of Education",
+      "heading": "Language and communication",
+      "shortLabel": "Communication · p. 71",
+      "focus": "Think about how you give an instruction and how the pupil can respond."
+    },
+    {
+      "document": "Autism",
+      "page": 114,
+      "source": "Department of Education",
+      "heading": "Emotional development",
+      "focus": "Connect the training on prevention with how you plan for a difficult transition."
+    },
+    {
+      "document": "Mainstream-Support",
+      "page": 46,
+      "source": "Post-primary guidelines",
+      "heading": "School Support Plus",
+      "focus": "Read both highlights under “Planning and Intervention”. Who plans with the student and family? What can you adapt in your maths class?"
+    },
+    {
+      "document": "Continuum-of-Support",
+      "page": 57,
+      "printed": 52,
+      "source": "NEPS Continuum of Support",
+      "heading": "School Support Plus (for a Few)",
+      "focus": "Read section 4.1 on when students with complex needs may need more intensive support."
+    }
+  ],
+  "sourceHref": "https://www.who.int/news-room/fact-sheets/detail/Autism-spectrum-disorders",
+  "sourceLabel": "WHO · Autism worldwide",
+  "resourceHref": "https://www2.hse.ie/conditions/autism/about-autism/autism-in-children/",
+  "resourceLabel": "HSE · Autism in children and masking",
+  "glossary": {
+    "Masking": "Concealing or compensating for differences, for example by copying peers. A student may appear at ease while expending considerable effort."
+  }
+}

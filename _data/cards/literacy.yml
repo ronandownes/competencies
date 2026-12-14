@@ -1,15 +1,16 @@
 {
-  "cue": "Literacy",
-  "cardTitle": "Literacy · Reading",
-  "question": "How do you support a student who finds it difficult to read a Maths question?",
+  "cue": "Low Literacy General",
+  "cardTitle": "Low Literacy General",
+  "question": "How do you distinguish low literacy from dyslexia when a student struggles to read a Maths question?",
   "domain": "Inclusion and Student Support",
   "created_at": "2026-12-11",
   "headingPrompts": true,
   "answer": [
+    "In PISA 2022, about 11% of 15-year-olds in Ireland scored below the reading baseline, with a higher proportion of boys than girls. That’s a measure of reading attainment. Low literacy describes a current need. Dyslexia involves persistent difficulty with word reading or spelling, or both.",
     "I ask the student to tell me in their own words what the question is asking. Then I read it aloud. If they can now explain the problem, that tells me where to start.",
-    "If the difficulty is the vocabulary, I teach it explicitly. We put ‘at least 12’ beside ‘12 or more’ on our word wall. I ask, ‘Would 11 do? Would 12? How do you know?’",
+    "If the difficulty is the vocabulary, I teach it explicitly. We put “at least 12” beside “12 or more” on our word wall. I ask, “Would 11 do? Would 12? How do you know?”",
     "I agree reading supports with the student and the special education teacher. That might mean shorter sentences, larger print or the option to listen. I keep the mathematical challenge the same.",
-    "Then I change the context. ‘You need at least 15 points. You have 11. What’s the minimum number of extra points you need?’ I listen for the student’s explanation."
+    "Then I change the context. “You need at least 15 points. You have 11. What’s the minimum number of extra points you need?” I listen for the student’s explanation."
   ],
   "headings": [
     {
@@ -106,6 +107,9 @@
     }
   ],
   "highlightPhrases": [
+    "11%",
+    "Low literacy",
+    "Dyslexia",
     "in their own words",
     "read it aloud",
     "vocabulary",
@@ -120,6 +124,13 @@
     "readability",
     "reading support",
     "language of maths",
-    "literacy in maths"
-  ]
+    "literacy in maths",
+    "low literacy vs dyslexia",
+    "low literacy general",
+    "word reading",
+    "vocabulary",
+    "literacy difficulties"
+  ],
+  "sourceHref": "https://www.oecd.org/en/publications/pisa-2022-results-volume-i-and-ii-country-notes_ed6fbcc5-en/ireland_01173012-en.html",
+  "sourceLabel": "OECD · PISA 2022 in Ireland"
 }

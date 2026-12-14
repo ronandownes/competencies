@@ -630,6 +630,101 @@ function interceptGraph(){
  return figure;
 }
 
+// The answer stays hidden while the student estimates. The same eight fills
+// a different proportion of the line when its endpoint changes.
+function numberSenseLine(){
+ const figure=document.createElement("figure");
+ figure.className="score-model";
+ figure.innerHTML=`<figcaption>Where would you put eight?</figcaption>
+  <label>End of the line <select><option>10</option><option>20</option></select></label>
+  <svg viewBox="0 0 400 82" role="img"></svg>
+  <label>Move the marker <input type="range" min="0" max="10" value="5" step="1"></label>
+  <button type="button" class="dive-back" aria-pressed="false">Show eight counters</button>
+  <output aria-live="polite"></output>`;
+ const svg=figure.querySelector("svg"), end=figure.querySelector("select");
+ const marker=figure.querySelector("input"), button=figure.querySelector("button");
+ const result=figure.querySelector("output");
+ let revealed=false;
+ function draw(){
+  const max=Number(end.value), n=marker.valueAsNumber, unit=360/max;
+  const x=value=>20+unit*value;
+  let picture='<path d="M20 39H380" fill="none" stroke="#193e55" stroke-width="2"/>';
+  for(let i=0;i<=max;i++){
+   const major=i%(max/2)===0;
+   if(major||revealed)picture+='<path d="M'+x(i)+' 39v'+(major?12:6)+'" stroke="#193e55" stroke-width="2"/>';
+   if(major)picture+='<text x="'+x(i)+'" y="69">'+i+'</text>';
+  }
+  picture+='<path d="M'+x(n)+' 36l-8 -14h16Z" fill="#a54b13"/>';
+  if(revealed){
+   picture+='<path d="M20 39H'+x(8)+'" stroke="#087464" stroke-width="5"/><circle cx="'+x(8)+'" cy="39" r="5" fill="#087464"/>';
+   // Two rows of five per frame. Each frame spans ten units of the line.
+   for(let i=0;i<max;i++){
+    const cx=20+unit*(10*Math.floor(i/10)+2*(i%5)+1), cy=i%10<5?94:126;
+    picture+='<rect x="'+(cx-unit+1)+'" y="'+(cy-15)+'" width="'+(unit*2-2)+'" height="30" fill="white" stroke="#68828f"/>';
+    if(i<8)picture+='<circle cx="'+cx+'" cy="'+cy+'" r="10" fill="#087464"/>';
+   }
+  }
+  const cue='The marker is at '+n+' on a line from 0 to '+max+'.';
+  svg.setAttribute("viewBox","0 0 400 "+(revealed?148:80));
+  svg.setAttribute("aria-label",cue+(revealed?" Eight counters are grouped as five and three.":""));
+  svg.innerHTML='<g font-size="16" fill="#193e55" text-anchor="middle">'+picture+'</g>';
+  marker.setAttribute("aria-valuetext",cue);
+  button.setAttribute("aria-pressed",String(revealed));
+  button.textContent=revealed?"Hide counters":"Show eight counters";
+  const delta=Math.abs(n-8);
+  const position=n===8?"The marker is on eight.":'Move '+delta+(delta===1?' step':' steps')+(n<8?' right.':' left.');
+  result.textContent=revealed?position+(max===10?' Five and three make eight. Two spaces are empty.':' Eight is two short of the midpoint, ten.'):
+   'Estimate first. Is eight to the left or right of '+(max/2)+'?';
+ }
+ marker.addEventListener("input",draw);
+ end.addEventListener("change",()=>{
+  marker.max=end.value;
+  marker.value=String(Number(end.value)/2);
+  revealed=false;
+  draw();
+ });
+ button.addEventListener("click",()=>{revealed=!revealed;draw();});
+ draw();
+ return figure;
+}
+
+function intervalScale(){
+ const figure=document.createElement("figure");
+ figure.className="score-model";
+ figure.innerHTML=`<figcaption>How much is one space worth?</figcaption>
+  <label>Scale <select><option>Measuring cylinder</option><option>Thermometer</option></select></label>
+  <svg viewBox="0 0 360 162" role="img"></svg>
+  <button type="button" class="dive-back" aria-pressed="false">Show the intervals</button>
+  <output aria-live="polite"></output>`;
+ const svg=figure.querySelector("svg"), select=figure.querySelector("select");
+ const button=figure.querySelector("button"), result=figure.querySelector("output");
+ let show=false;
+ function draw(){
+  const temp=select.selectedIndex===1;
+  const start=temp?10:20, count=temp?5:4, target=temp?2:3, units=temp?"°C":"mL";
+  const step=20/count, y=i=>141-120*i/count;
+  let picture='<path d="M158 21V141" stroke="#193e55" stroke-width="3"/>';
+  for(let i=0;i<=count;i++){
+   const val=start+i*step;
+   picture+='<path d="M144 '+y(i)+'h28" stroke="#193e55" stroke-width="2"/>';
+   if(!i||i===count||show)picture+='<text x="135" y="'+(y(i)+5)+'" text-anchor="end">'+val+' '+units+'</text>';
+   if(show&&i<count)picture+='<text fill="#087464" x="178" y="'+(y(i+.5)+5)+'">+'+step+'</text>';
+  }
+  picture+='<path d="M178 '+y(target)+'l11 -6v12Z" fill="#a54b13"/><text x="202" y="'+(y(target)+5)+'">'+(show?(start+step*target)+' '+units:'?')+'</text>';
+  svg.innerHTML='<g font-size="15" fill="#193e55">'+picture+'</g>';
+  const prompt='From '+start+' to '+(start+20)+' '+units+' in '+count+' equal spaces. Read the '+(temp?'second':'third')+' mark above '+start+'.';
+  const answer='20 ÷ '+count+' = '+step+' '+units+' per interval. '+start+' + '+target+' × '+step+' = '+(start+step*target)+' '+units+'.';
+  svg.setAttribute("aria-label",prompt+(show?' '+answer:''));
+  button.setAttribute("aria-pressed",String(show));
+  button.textContent=show?'Hide the intervals':'Show the intervals';
+  result.textContent=show?answer:prompt;
+ }
+ select.addEventListener("change",()=>{show=false;draw();});
+ button.addEventListener("click",()=>{show=!show;draw();});
+ draw();
+ return figure;
+}
+
 function supportGraph(kind){
  const scores=kind==="scores";
  const figure=document.createElement("figure");
@@ -719,8 +814,17 @@ function addGuide(extras,question,dive) {
   if(question.report && line.heading && line===deepDives.questions[question.guideFor][0]){
    node.dataset.historyStart="";node.tabIndex=-1;
   }
+  if(line.heading && line.jump){
+   const jump=document.createElement("button");
+   jump.type="button";jump.className="dive-back";jump.textContent=line.jump;
+   jump.title=line.heading;node.tabIndex=-1;
+   jump.onclick=()=>{node.focus({preventScroll:true});node.scrollIntoView({block:"center"});};
+   bar.append(jump);
+  }
   guide.append(node);
   if(line.graph==="standard-score")guide.append(scoreModel(100));
+  else if(line.graph==="number-sense")guide.append(numberSenseLine());
+  else if(line.graph==="intervals")guide.append(intervalScale());
   else if(line.graph==="intercept")guide.append(interceptGraph());
   else if(line.graph)guide.append(supportGraph(line.graph));
   if(line.source==="dyslexia"||line.source==="dcd"){

@@ -323,6 +323,23 @@ questions:
   - heading: How do you bring the class together?
   - One student can offer a pair. A second can organise the pairs systematically. Someone else can challenge the claim that the list is complete. Ask which argument convinced them that negative pairs were impossible. That gives the student who spotted the pattern quickly an opportunity to listen and refine a proof.
   - Keep grouping flexible. The evidence that someone was ready for this challenge came from their work on this topic. Check again when the mathematics changes.
+  autism-general:
+  - {"heading": "Start with a strength and one question"}
+  - "A student may predict a cooling curve accurately and still find the move to a busy bench difficult. At a calm time I might ask, “Which part would you change?” Then I wait. They might tell me, point to a photograph, draw or use their usual communication system."
+  - "The WHO figure is a worldwide estimate for all ages. It cannot predict how many students in one Irish classroom will need support. The HSE highlights that some girls may copy peers to mask difficulties. Quiet participation can take considerable effort."
+  - {"heading": "Support for All · Make the next step clear", "jump": "All"}
+  - "Before anyone moves, I show the sequence on the board. Predict, take a reading, record, compare. I model the first reading and make sure everyone knows where they are going, who they will work with and how the practical ends."
+  - {"heading": "School Support for Some · Teach the difficult transition", "jump": "Some"}
+  - "Where several students still find the change hard, I plan with the special education teacher. We might practise the move with a small group, agree roles and rehearse how to ask a partner to wait. I would check the effect during the next practical and seek each student’s view."
+  - {"heading": "School Support Plus for a Few · Agree an individual priority", "jump": "A few"}
+  - "Suppose the student wants to be able to request a pause before noise becomes overwhelming. The student, family and team agree how that message will be expressed, how adults will respond and what options the student has for continuing. Record the target, responsibilities and review date in the Student Support Plan."
+  - "If the student uses augmentative and alternative communication, keep it available throughout the lesson. Model a useful message, allow processing time and act on the communication. Access to communication belongs at every level."
+  - {"heading": "Does autism mean School Support Plus?", "jump": "Placement"}
+  - "An autism diagnosis alone does not determine the level of support, academic potential or curriculum. A special class describes a placement. School Support Plus describes intensive, individualised support, which can also be provided in a mainstream class. I check the student’s actual plan with the team."
+  - "Autism and intellectual disability can occur together. Each student has an individual pattern of strengths and needs. I check understanding through a response method that works for the student and avoid inferring ability from speech or eye contact."
+  - {"heading": "What would count as progress?", "jump": "Review"}
+  - "I might record whether the student initiated a request, whether adults responded as agreed and whether the student could share a conclusion comfortably. Ask what to keep or change. A student who communicates a need to stop has given me important information, even if they decide against returning that day."
+  - "For a personal example, use the Maths experience in Individual Progress. The family valued independence. The evidence was greater ease in returning to work and more opportunity to see the student’s strengths. The Science practical here is a rehearsal scenario."
   autism-strengths-and-needs:
   - heading: What did you learn from your autism training, and how has it changed your teaching?
   - I did the two-day NCSE course in Navan, followed by four sessions with the Middletown Centre for Autism and the NCSE at Thomond. What stayed with me was a communication checklist. The person being asked to change something was me.
@@ -595,6 +612,8 @@ questions:
   - example: movement
   - heading: What would make you change it?
   - If the student spends more time waiting to check than working, reconsider the arrangement together. Look for a more independent start, a return to the mathematics and a chance to use the feedback. Keep the student’s own view in the review.
+  - {"heading": "How much help with starting?"}
+  - "Support for All might be a visible first instruction. At School Support for Some, we might practise using a short checklist in a group. For School Support Plus for a Few, we might agree an individual way to signal a need for a break and a return routine across lessons. Ask the student how it feels. Check whether they can start and resume with less adult prompting."
   adhd:
   - heading: Tell the story in order
   - The panel has asked for an occasion. Keep the pupil anonymous. Begin with the difficulty of getting started and sustaining work while managing the reading demand. Your task was to keep the mathematics challenging and give the student more control over the routine.
@@ -634,6 +653,9 @@ questions:
   - example: language
   - heading: How do you avoid lowering the demand?
   - Give a different context with the same decision to make. Keep audio or an uncluttered layout available where useful. Ask for the student’s reason. They are still responsible for finding the relevant information, using it and defending the decision. Discuss the outcome with the student and support teacher.
+  - {"heading": "Where does low literacy fit?"}
+  - "Low literacy is a broad description of present skills. A student may need help understanding vocabulary without having dyslexia. A student with dyslexia may grasp complex ideas and still find word reading or spelling effortful. Compare the student’s oral explanation, reading and written work over time."
+  - "For Support for All I teach the language of the task. School Support for Some might add a focused reading intervention. At School Support Plus for a Few we might coordinate intensive individual teaching and access supports across subjects. I keep checking what helps the student read and what helps them show their Maths."
   dyslexia-star:
   - {"heading": "What can I honestly claim?"}
   - "This is the same classroom experience as the ADHD example. The visual starting point and worked model gave access to the task. Standing and walking to the solutions reflected this student’s preferences. The observed change was self-checking and returning to work. A separate reading assessment would be needed to claim improved fluency."
@@ -678,6 +700,8 @@ questions:
   - "In a cooling investigation, separate reading the scale, handling equipment, recording the value and interpreting the trend. Ask which part the student wants to practise. A stable stand and a prepared time column may help. Rotate roles so the student also gets to observe, measure and explain."
   - {"heading": "A follow-up question for the panel"}
   - "What if the digital version is slower? Watch the student enter a fraction, move between fields and correct an error. Ask them to compare the effort with using paper. A keyboard or touchscreen is another motor task. Keep the tool that works for this student."
+  - {"heading": "How do the levels apply to the page?"}
+  - "Support for All might include a printed grid beside the question. School Support for Some could add guided practice laying out the first calculation. For School Support Plus for a Few, the team might agree a personalised method for recording work across subjects. Ask the student to compare effort and accuracy. Keep the method that gives them greater independence."
   dyspraxia-star:
   - {"heading": "A separate illustration for graph work", "graph": "motion"}
   - "Ask which section is steeper. Compare the student’s spoken reasoning with the effort of drawing the line. This example illustrates how the same approach might transfer beyond algebra."
@@ -707,9 +731,57 @@ questions:
   - Try the actual task. A student who types prose readily may find a fraction or an index awkward to enter. The international DCD recommendations discuss keyboarding as a skill that can itself need teaching. Ask the student to demonstrate their usual way of entering the expression.
   - heading: What counts as evidence?
   - A spoken explanation can show understanding of negative numbers. If mathematical notation is the target, model how to record the sign and let the student try a new example. Agree the approach with the student and special education teacher. Check formal examination arrangements separately.
+  dyscalculia:
+  - {"heading": "What do I mean by number sense?"}
+  - "Give the student eight counters, the numeral 8 and a line from zero to ten. Can they make a set of eight, choose the matching numeral and show roughly where it belongs? Notice which connection costs the most effort. Give time to think."
+  - {"heading": "Try it with the panel", "jump": "Number line", "graph": "number-sense"}
+  - "Ask for an estimate before showing the ten-frame. An interval is the space between consecutive marks. Imagine laying the counters in a row from zero, one in each space. The eighth space ends at the mark for eight. Ask why the point lies closer to ten than to five."
+  - "Change the endpoint to twenty and keep the target at eight. It now belongs to the left of the midpoint. A student who moves it and explains why has shown you something important about scale."
+  - {"heading": "What else might explain the difficulty?", "jump": "Other explanations"}
+  - "Listen to the same problem read aloud. Compare a practical task with a written one and allow an untimed attempt. Check prior teaching, absences, unfamiliar language and anxiety about Maths. A student may experience more than one of these difficulties alongside dyscalculia."
+  - "Look for a pattern across lessons. Can the student estimate, compare quantities and recognise different ways to make ten after explicit teaching and practice? A single low test score cannot settle that question."
+  - {"heading": "How would I plan support?", "jump": "Support"}
+  - "For Support for All I model one number in several ways. With School Support for Some we might agree short, frequent teaching on making ten and try it in shopping and measurement. School Support Plus for a Few may involve an individual target taught across settings with the student, family and team."
+  - "For example, agree to revisit five unfamiliar quantities in three weeks. Record what the student explains independently and which supports help. If marked difficulty persists, share the evidence through the school’s support process and discuss further assessment with the team."
+  - {"heading": "How firm are the figures?"}
+  - "The 6 to 8% estimate varies with the definition and assessment used. Research on differences between boys and girls also depends on the criteria. Ask about the individual student’s experience, including the effort behind a correct answer."
+  low-numeracy:
+  - {"heading": "Ask the student to draw what they mean"}
+  - "A student who reads 23 mL may be counting correctly in ones. Ask them to label every mark, including the last one. If they reach 24 where the scale says 40, give them time to notice the conflict. What needs to change?"
+  - {"heading": "Count spaces, then give each space a value", "jump": "Scale", "graph": "intervals"}
+  - "Five marks enclose four spaces. The change from 20 to 40 is twenty. Share that change equally over the four spaces. Each step represents five millilitres. Ask the student to check backwards from forty as well as forwards from twenty."
+  - {"heading": "What if the arithmetic is sound?", "jump": "Language"}
+  - "Try “fill to 35 mL” and “add 35 mL” when a cylinder already holds 20 mL. In the first case the student adds 15 mL. In the second the total is 55 mL. Ask them to sketch the two finishing levels on a scale that goes to 60 mL."
+  - {"heading": "How do the three levels apply?", "jump": "Support"}
+  - "Support for All includes estimates, talk about units and a worked example. For School Support for Some, I might plan brief practice with a special education teacher on reading unfamiliar scales. At School Support Plus for a Few, a student might use a personalised scale overlay and communicate the value in their usual way across lessons."
+  - "At review, compare fresh readings with the starting point. Record accuracy, whether a prompt was needed and how the student checked. Low numeracy covers many skills. Improvement on one task is evidence about that skill."
+  - {"heading": "Where does the figure come from?"}
+  - "PISA 2022 measured mathematical literacy. In Ireland, 19% of boys and 20% of girls scored below Level 2. That benchmark describes performance on the assessment and cannot identify the cause of an individual difficulty."
+  general-learning-disability:
+  - {"heading": "Which terms would I use?"}
+  - "Irish curriculum guidance uses general learning disability, often shortened to GLD. Its materials group mild, moderate, and severe and profound needs. You may also hear intellectual disability. In conversation I follow the language preferred by the student and family and use the wording of the report accurately."
+  - "A specific difficulty can centre on word reading or number. A general learning disability affects a wider range of learning and adaptive skills. Adaptive skills include making everyday decisions, communicating with others and managing practical tasks. A single IQ score or weak Maths result cannot establish that profile."
+  - {"heading": "Mild GLD · Reading a scale", "jump": "Mild"}
+  - "In a plant investigation we need equal amounts of water. I would model finding 150 mL between 100 and 200 mL and explain why it is halfway. I would give the student time to try, then change the interval markings. Can they find 150 mL again and explain why the amounts should be equal?"
+  - {"heading": "Moderate GLD · Matching a level", "jump": "Moderate"}
+  - "I might use two identical transparent containers with a clear band at the target. Model one action at a time. Pour, pause and compare at eye level. Let the student check the second container against the first. Later try matching the amounts without my verbal cue, keeping the band if useful."
+  - {"heading": "Severe GLD · Directing a partner", "jump": "Severe"}
+  - "If a student already communicates a choice, we could agree how they will tell a partner to add more or stop. I would model both messages, pause and honour the response. On a second turn, can the student direct the action before I offer a prompt?"
+  - {"heading": "Profound GLD · Making an action happen", "jump": "Profound"}
+  - "I would ask the family and team how this student shows interest, discomfort, choice or refusal. Suppose they already use an accessible switch. With agreed equipment and positioning, they could use it to play a recorded message asking a partner to pour more water. Pause and allow the student time to initiate a repeat. Check interpretations across occasions. Respect a refusal immediately."
+  - {"heading": "How do these descriptions relate to the Continuum of Support?", "jump": "All, some, a few"}
+  - "Keep two questions separate. What does the student need to learn? How much coordinated help will make that possible? There is no one-to-one match between the GLD descriptions and the levels of school support."
+  - "Support for All can include modelling the investigation. School Support for Some could add targeted practice comparing levels. School Support Plus for a Few may involve an individual communication goal practised across settings with family and specialist input. The student still belongs in the shared activity."
+  - {"heading": "What would I record?"}
+  - "Record the decision the student made, the access equipment available, the prompt needed and whether the skill carried over. Agree a review date with the student, family and team. Reduce unnecessary adult prompting and keep effective access supports."
+  - "The Census figure refers to the whole population reporting intellectual disability to any extent. The CSO also found that reports of disability to a great extent were more common among males under 70. These population figures cannot tell me about an individual student’s needs."
   literacy:
-  - {"heading": "STAR rehearsal • Reading a condition", "graph": "scores"}
-  - "Situation. A student reads both questions accurately but gives the same answer. Task. Find out what the boundary means to them. Action. I would ask them to decide whether a player on 12 qualifies each time and to explain the decision. Result to check. Can they apply the distinction to a new threshold without a cue?"
+  - {"heading": "Low literacy and dyslexia can overlap"}
+  - "A student may need help with vocabulary, comprehension or writing for many reasons. Someone with dyslexia may understand complex ideas and read successfully with support while word reading or spelling still takes considerable effort. I check the individual profile and start teaching where help is needed."
+  - "In PISA 2022 in Ireland, 14% of boys and 8% of girls scored below Level 2 in reading. That result describes performance on a reading assessment. It gives no diagnosis."
+  - {"heading": "What changes across the continuum?"}
+  - "For Support for All I teach the key words beside a diagram. At School Support for Some we might pre-teach a small set of phrases and revisit them across subjects. School Support Plus for a Few may include intensive individual teaching and reliable access to text-to-speech or another agreed communication support. A student can use audio at any level."
+  - {"heading": "Who qualifies when the rule changes?", "graph": "scores"}
   - heading: Is it reading the words or interpreting the condition?
   - Ask the student to tell you what they have to find. Offer to read the question aloud without rephrasing it. If that helps, try the same text with audio. If the phrase “at least” still causes difficulty, teach its meaning explicitly and ask whether exactly twelve qualifies.
   - example: language
@@ -796,6 +868,8 @@ questions:
   - example: shop
   - heading: Where does the learning travel?
   - A student might want to practise a choice in the school canteen or use the same skills with peers in Maths. Plan that opportunity with the student and colleagues. Ask how it felt and what support should follow them into the next setting.
+  - {"heading": "Does the class tell me the level?"}
+  - "A special class is a placement. A high level of individual support is common there. I would check the current Student Support Plan with the team. Support for All continues across lessons, School Support for Some adds targeted teaching and School Support Plus for a Few coordinates intensive individual support. The level alone cannot tell me which Maths the student is ready for."
   autism-sensory-needs:
   - heading: Start with the student’s experience
   - An environment that feels ordinary to you may take considerable effort for someone else to manage. Ask about specific moments and consult the agreed plan. Take account of family knowledge and relevant professional advice. Avoid assuming a preference from a label.

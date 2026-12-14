@@ -1,5 +1,23 @@
 {
   "documents": {
+    "gld-overview": {
+      "title": "Guidelines for Teachers of Students with General Learning Disabilities · Overview",
+      "issuer": "NCCA",
+      "url": "https://ncse.ie/wp-content/uploads/2023/11/overview_guidelines.pdf",
+      "localPath": null,
+      "passages": [
+        {
+          "page": 6,
+          "label": "Selecting material for the individual",
+          "note": "Select a starting point from the student’s strengths and needs. Check what they can do in a second setting."
+        },
+        {
+          "page": 7,
+          "label": "Terminology in the GLD guidelines",
+          "note": "The guidance covers mild, moderate, and severe and profound general learning disabilities. These headings describe the resources. The Continuum of Support describes provision."
+        }
+      ]
+    },
     "dcd-secondary": {
       "title": "Dyspraxia – Secondary Classroom Strategies",
       "issuer": "Dyspraxia/DCD Ireland",
@@ -1673,6 +1691,33 @@
     }
   },
   "references": {
+    "general-learning-disability": {
+      "gld-overview": [
+        0,
+        1
+      ],
+      "sen-mainstream": [
+        0
+      ]
+    },
+    "low-numeracy": {
+      "literacy-strategy": [
+        1
+      ]
+    },
+    "dyscalculia": {
+      "sen-mainstream": [
+        1
+      ],
+      "literacy-strategy": [
+        1
+      ]
+    },
+    "autism-general": {
+      "sen-mainstream": [
+        2
+      ]
+    },
     "dyspraxia": {
       "dcd-secondary": [
         0,

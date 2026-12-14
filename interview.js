@@ -70,19 +70,28 @@ const relatedQuestions = {
   "school-support-for-some":["continuum","school-support-plus","student-support-file"],
   "school-support-plus":["continuum","complex-needs","collaboration"],
   "aen":["assessment-cat4-iq","adhd-support","working-in-a-special-class","literacy"],
-  "dyslexia":["dyslexia-star"],
+  "dyslexia":["dyslexia-star","dyslexia-study","literacy","assessment-ppad-e"],
+  "dyscalculia":["dyscalculia-star","dyscalculia-study","low-numeracy","assessment-numeracy-interpret"],
+  "dyscalculia-star":["dyscalculia-study","low-numeracy"],
+  "low-numeracy":["low-numeracy-star","low-numeracy-study","dyscalculia","numeracy"],
+  "low-numeracy-star":["low-numeracy-study","dyscalculia"],
+  "general-learning-disability":["general-learning-disability-star","general-learning-disability-study","complex-needs","assessment-cat4-iq"],
+  "general-learning-disability-star":["general-learning-disability-study","school-support-plus"],
+  "autism-general":["autism-star","autism-study","autism-strengths-and-needs","autism-review","continuum"],
+  "autism-star":["autism-study","autism-review","autism-sensory-needs"],
   "dyslexia-star":["dyslexia"],
   "dyspraxia":["dyspraxia-star","handwriting","visualiser-inclusion"],
   "dyspraxia-star":["dyspraxia","handwriting"],
   "handwriting":["dyspraxia","dyspraxia-star"],
   "visualiser-inclusion":["dyspraxia","scaffolding","visualiser-teaching"],
   "adhd-support":["aen","adhd"], "adhd":["adhd-support","aen"],
-  "working-in-a-special-class":["autism-strengths-and-needs","aen","joint-attention","collaboration"],
+  "working-in-a-special-class":["autism-general","school-support-plus","general-learning-disability","autism-strengths-and-needs","aen","joint-attention","collaboration"],
   "autism-strengths-and-needs":["autism-communication","autism-sensory-needs","autism-emotional-regulation"],
   "exceptionally-able":["differentiating-upwards","assessment-cat4-iq"],
   "differentiating-upwards":["exceptionally-able","assessment-recognise-maths-potential"],
   "literacy-numeracy":["literacy","numeracy","scientific-literacy"],
-  "literacy":["literacy-numeracy","assessment-ppad-e"],
+  "literacy":["literacy-star","literacy-study","dyslexia","assessment-ppad-e"],
+  "literacy-star":["literacy-study","dyslexia"],
   "reluctant":["school-avoidance","prevention","motivation"],
   "school-avoidance":["clare-toolkit","prevention","reluctant"],
   "clare-toolkit":["school-avoidance","prevention"],
@@ -98,7 +107,19 @@ const relatedQuestions = {
   "assessment-ppad-e-star":["assessment-ppad-e","assessment-ppad-e-study","scientific-literacy"],
   "development":["autism-strengths-and-needs","reflection","effectiveness","digital-ai-current"]
 };
+const supportLinks = {
+  "Support for All":"support-for-all",
+  "School Support for Some":"school-support-for-some",
+  "School Support Plus for a Few":"school-support-plus"
+};
 const signpostLinks = {
+  aen:supportLinks, continuum:supportLinks, "autism-general":supportLinks,
+  "working-in-a-special-class":{"School Support Plus for a Few":"school-support-plus"},
+  "dyspraxia-star":{"School Support Plus for a Few":"school-support-plus"},
+  dyslexia:{"Low literacy":"literacy"},
+  literacy:{Dyslexia:"dyslexia"},
+  dyscalculia:{"Low numeracy":"low-numeracy",dyslexia:"dyslexia"},
+  "low-numeracy":{dyscalculia:"dyscalculia"},
   development: {"communication checklist":"autism-communication"}
 };
 const readPreference = (key, fallback) => {
@@ -335,10 +356,16 @@ function addInterviewTools(panel,q) {
   }
   const prevalenceLinks={
     "adhd-support":[["ADHD Ireland · Prevalence (p. 12)","https://adhdireland.ie/wp-content/uploads/2024/11/ADHD-Ireland-Annual-Report-2023-2.pdf#page=12"],["NICE · Recognising ADHD in girls","https://www.nice.org.uk/guidance/ng87/chapter/recommendations#recognition-identification-and-referral"]],
-    dyslexia:[["Dyslexia Ireland · Second-level factsheets (p. 4)","https://dyslexia.ie/wp-content/uploads/2024/03/Factsheets-for-second-level-school-2024.pdf#page=4"],["Quinn & Wagner · Identifying reading difficulties","https://pubmed.ncbi.nlm.nih.gov/24153403/"]],
+    dyslexia:[["Dyslexia Ireland · What is dyslexia?","https://dyslexia.ie/info-hub/about-dyslexia/what-is-dyslexia/"],["Dyslexia Ireland · Second-level factsheets (p. 4)","https://dyslexia.ie/wp-content/uploads/2024/03/Factsheets-for-second-level-school-2024.pdf#page=4"],["Quinn & Wagner · Identifying reading difficulties","https://pubmed.ncbi.nlm.nih.gov/24153403/"]],
     dyspraxia:[["Canadian Paediatric Society · DCD prevalence and co-occurrence","https://cps.ca/en/documents/position/developmental-coordination-disorder"]]
   };
-  for(const [label,url] of prevalenceLinks[q.guideFor || q.id] || []){
+  const readingId=q.guideFor || q.exampleFor || q.id;
+  const parent=["Inclusion and Student Support","Autism"].includes(q.domain) && cardData[readingId];
+  const sharedLinks=readingId===q.id || !parent ? [] : [
+    [parent.sourceLabel || "Source",parent.sourceHref],
+    [parent.resourceLabel || "Further reading",parent.resourceHref]
+  ].filter(([,url])=>url?.startsWith("https://"));
+  for(const [label,url] of [...(prevalenceLinks[readingId] || []),...sharedLinks]){
     const ref=document.createElement("a");
     ref.textContent=label;
     ref.href=url;

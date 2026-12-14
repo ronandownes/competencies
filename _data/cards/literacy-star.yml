@@ -1,0 +1,39 @@
+{
+  "cue": "Low Literacy STAR",
+  "kind": "STAR · Illustrative scenario",
+  "question": "Suppose a student can read “at least” and “more than” aloud but gives the same answer for both. How would you teach the difference?",
+  "domain": "Inclusion and Student Support",
+  "created_at": "2026-12-14",
+  "answer": [
+    {
+      "heading": "Situation",
+      "paragraphs": [
+        "Suppose a student says that a player with exactly 12 points qualifies under both rules."
+      ]
+    },
+    {
+      "heading": "Task",
+      "paragraphs": [
+        "I’d want the student to recognise when twelve counts and explain the rule to a classmate."
+      ]
+    },
+    {
+      "heading": "Action",
+      "paragraphs": [
+        "I’d give them three scores, 11, 12 and 13. “Who qualifies with at least 12?” I’d change just the words to “more than 12”. We’d move the score cards and discuss why only one player changes groups. I’d add their wording to the word wall."
+      ]
+    },
+    {
+      "heading": "Result I would look for",
+      "paragraphs": [
+        "In Science I’d ask whether a reading of exactly 20 degrees meets each condition. I’d look for a decision and the reason, with the student free to listen to the question."
+      ]
+    }
+  ],
+  "exampleFor": "literacy",
+  "headingPrompts": true,
+  "searchAliases": [
+    "Low Literacy example",
+    "Low Literacy strategy"
+  ]
+}

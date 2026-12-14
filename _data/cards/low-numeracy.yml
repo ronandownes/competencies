@@ -1,0 +1,43 @@
+{
+  "cue": "Low Numeracy General",
+  "kind": "General knowledge and approach",
+  "question": "What would you do if a student struggled with everyday number work in Maths or Science?",
+  "domain": "Inclusion and Student Support",
+  "created_at": "2026-12-14",
+  "answer": [
+    "In PISA 2022, about 19% of 15-year-olds in Ireland scored below the baseline in Maths. The proportions were similar for boys and girls. That tells me about attainment. It doesn’t tell me who has dyscalculia.",
+    "I’d ask the student to show me where it gets difficult. Can they estimate the quantity, read the scale, choose the operation and explain what the answer means?",
+    "In Science, I might show a measuring cylinder with four equal spaces between 20 and 40 millilitres. “How much is one space worth?” We’d mark the halfway point first and work out why each interval is five millilitres.",
+    "I’d ask them to read a different scale and explain how they checked it. If the difficulty persists, I’d agree a target and review date with the student, family and special education teacher."
+  ],
+  "cardTitle": "Low Numeracy General",
+  "searchAliases": [
+    "low numeracy",
+    "poor numeracy",
+    "weak numeracy",
+    "numeracy difficulties",
+    "maths difficulties",
+    "reading scales",
+    "low numeracy vs dyscalculia",
+    "intervals"
+  ],
+  "highlightedReading": [
+    {
+      "document": "Community-School-SEN-Policy",
+      "page": 26,
+      "source": "A Community School SEN Policy",
+      "heading": "Numeracy provision",
+      "focus": "Read across the three columns. Pick one universal approach, one targeted intervention and one individualised support."
+    },
+    {
+      "document": "Community-School-SEN-Policy",
+      "page": 15,
+      "source": "A Community School SEN Policy",
+      "heading": "Student Support Plans",
+      "focus": "Find the priority, target, teaching strategies and review date. For more complex needs, notice the additional Behavioural Care Needs Plan.",
+      "printed": 14
+    }
+  ],
+  "sourceHref": "https://www.oecd.org/en/publications/pisa-2022-results-volume-i-and-ii-country-notes_ed6fbcc5-en/ireland_01173012-en.html",
+  "sourceLabel": "OECD · PISA 2022 in Ireland"
+}

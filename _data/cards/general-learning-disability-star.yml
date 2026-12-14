@@ -1,0 +1,39 @@
+{
+  "cue": "GLD STAR",
+  "kind": "STAR · Illustrative scenario",
+  "question": "How would you help a student with a moderate general learning disability take an active part in a Science practical?",
+  "domain": "Inclusion and Student Support",
+  "created_at": "2026-12-14",
+  "answer": [
+    {
+      "heading": "Situation",
+      "paragraphs": [
+        "Suppose a student can recognise a marked level on a jug. In paired work their partner tends to take over the pouring."
+      ]
+    },
+    {
+      "heading": "Task",
+      "paragraphs": [
+        "I’d agree a job with the student. They’d prepare equal amounts of water for two plants so the class could investigate the effect of light."
+      ]
+    },
+    {
+      "heading": "Action",
+      "paragraphs": [
+        "I’d mark the same level on two identical containers. I’d demonstrate once, then swap roles. The student would fill the containers or direct the pouring. Their partner would wait for the signal. I’d ask, “Are they the same?” and give time to compare."
+      ]
+    },
+    {
+      "heading": "Result I would look for",
+      "paragraphs": [
+        "I’d check whether the student could spot an unequal pair and direct a correction next time, using their usual communication supports. I’d record the help needed and ask how the partnership worked for them."
+      ]
+    }
+  ],
+  "exampleFor": "general-learning-disability",
+  "headingPrompts": true,
+  "searchAliases": [
+    "GLD example",
+    "GLD strategy"
+  ]
+}

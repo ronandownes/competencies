@@ -1,0 +1,39 @@
+{
+  "cue": "Autism STAR",
+  "kind": "STAR · Illustrative scenario",
+  "question": "Suppose a student understands the Science but finds the move into group work overwhelming. What would you do?",
+  "domain": "Autism",
+  "created_at": "2026-12-14",
+  "answer": [
+    {
+      "heading": "Situation",
+      "paragraphs": [
+        "Imagine a student who can predict which cup will cool faster. As soon as chairs start moving, they cover their ears and step away."
+      ]
+    },
+    {
+      "heading": "Task",
+      "paragraphs": [
+        "I’d want them to feel comfortable enough to test their prediction with a partner. I’d first give them space and follow the agreed support plan."
+      ]
+    },
+    {
+      "heading": "Action",
+      "paragraphs": [
+        "At a calm time I’d ask what happened. If the noise of moving chairs was the problem, I’d arrange the room beforehand. We’d agree who would record the temperatures, how to ask for a pause and how to come back. I’d show the sequence and give them time to respond."
+      ]
+    },
+    {
+      "heading": "Result I would look for",
+      "paragraphs": [
+        "I’d ask the student what helped. Could they take a reading, share a conclusion or ask for a break when they needed one? I’d review that with them and the team before the next practical."
+      ]
+    }
+  ],
+  "exampleFor": "autism-general",
+  "headingPrompts": true,
+  "searchAliases": [
+    "Autism example",
+    "Autism strategy"
+  ]
+}

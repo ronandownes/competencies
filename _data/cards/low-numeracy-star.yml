@@ -1,0 +1,39 @@
+{
+  "cue": "Low Numeracy STAR",
+  "kind": "STAR · Illustrative scenario",
+  "question": "Imagine a student reads the third mark after 20 mL as 23 mL. What would you teach next?",
+  "domain": "Inclusion and Student Support",
+  "created_at": "2026-12-14",
+  "answer": [
+    {
+      "heading": "Situation",
+      "paragraphs": [
+        "Imagine the scale runs from 20 to 40 millilitres in four equal intervals. The student reads the third mark after 20 as 23."
+      ]
+    },
+    {
+      "heading": "Task",
+      "paragraphs": [
+        "I’d find out why they think each step is one and help them work out the size of a step on any evenly spaced scale."
+      ]
+    },
+    {
+      "heading": "Action",
+      "paragraphs": [
+        "I’d draw the scale horizontally under the visualiser. “What’s halfway?” We’d label 30, then count the four spaces between 20 and 40. Twenty divided by four gives five. The student could now check that the third step lands on 35 millilitres."
+      ]
+    },
+    {
+      "heading": "Result I would look for",
+      "paragraphs": [
+        "I’d turn the scale upright. On a thermometer from 10 to 30 degrees with five equal intervals, I’d ask for the second mark after ten. I’d listen for 18 degrees and an explanation of where the four came from."
+      ]
+    }
+  ],
+  "exampleFor": "low-numeracy",
+  "headingPrompts": true,
+  "searchAliases": [
+    "Low Numeracy example",
+    "Low Numeracy strategy"
+  ]
+}

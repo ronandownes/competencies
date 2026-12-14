@@ -16,6 +16,11 @@ inspection:
   Follow-through: "We agree an action, name who will take it and set a date to review the impact on learning."
 
 inclusion:
+  Low literacy: "Can the student explain the idea after hearing the question? What changes if we teach the key phrase?"
+  Dyslexia: "Word reading or spelling may take real effort even when the student understands the idea."
+  Low numeracy: "I check the estimate, the scale, the operation and the unit. Which part needs teaching?"
+  Dyscalculia: "Can they connect eight counters, the numeral and a position on a line?"
+  General learning disability: "I ask where a new skill will be useful and check whether it carries over to another setting."
   Universal Design for Learning: "A diagram that is essential for one student can give the whole class a way to explain the idea."
   Continuum of Support: "All, some, a few. Support for All. School Support for Some. School Support Plus for a Few."
   Support for All: "Whole-school and classroom support for all. I anticipate barriers, teach explicitly and check everyone’s understanding."
@@ -36,6 +41,9 @@ inclusion:
   SNA team meeting: "I would draw on the SNA team’s observations when setting targets and reviewing progress with the SEN coordinator."
 
 autism:
+  Support for All: "I show everyone the sequence and model the first step before we move."
+  School Support for Some: "We can practise the transition with a small group and agree who will do what."
+  School Support Plus for a Few: "We agree how the student can ask for a pause and how adults will respond. We check that it works across lessons."
   Predictability: "I make the sequence of the lesson clear and give advance notice of a change where I can."
   Sensory environment: "I ask the student whether noise, lighting or where they sit makes it harder to concentrate."
   Processing time: "I give a clear instruction and allow time for a response before I rephrase it."

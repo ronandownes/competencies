@@ -1,0 +1,39 @@
+{
+  "cue": "Dyscalculia STAR",
+  "kind": "STAR · Illustrative scenario",
+  "question": "Suppose a student counts accurately but cannot judge where eight belongs on a number line. How would you help?",
+  "domain": "Inclusion and Student Support",
+  "created_at": "2026-12-14",
+  "answer": [
+    {
+      "heading": "Situation",
+      "paragraphs": [
+        "Suppose a student counts eight counters correctly, then puts eight near the middle of a line from zero to ten."
+      ]
+    },
+    {
+      "heading": "Task",
+      "paragraphs": [
+        "I’d want them to estimate a position and explain it without having to count every mark."
+      ]
+    },
+    {
+      "heading": "Action",
+      "paragraphs": [
+        "I’d ask where five belongs. We’d fill a ten-frame with eight counters and look at the two empty spaces. I’d line the frame up with the number line. “What would two short of ten look like here?” Then I’d let the student move the marker and talk me through it."
+      ]
+    },
+    {
+      "heading": "Result I would look for",
+      "paragraphs": [
+        "On a fresh line I’d ask for seven. I’d listen for two beyond five or three short of ten. I’d check again another day and note what the student could do without an adult prompt."
+      ]
+    }
+  ],
+  "exampleFor": "dyscalculia",
+  "headingPrompts": true,
+  "searchAliases": [
+    "Dyscalculia example",
+    "Dyscalculia strategy"
+  ]
+}

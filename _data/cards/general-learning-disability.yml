@@ -1,0 +1,72 @@
+{
+  "cue": "GLD General",
+  "kind": "General knowledge and approach",
+  "question": "What is a general learning disability, and how would you adapt the same lesson for students with different levels of need?",
+  "domain": "Inclusion and Student Support",
+  "created_at": "2026-12-14",
+  "answer": [
+    "In Ireland’s 2022 Census, 2% of people reported an intellectual disability to some extent. In school guidance I also come across the term general learning disability, or GLD. This can affect learning across several areas and the use of skills in everyday life.",
+    "I’d ask the student and family what would make a useful difference, check the Student Support Plan and see what the student already does independently. Take a Science lesson on measuring water.",
+    "For a student with a mild general learning disability, I might model how to read the scale, then ask them to measure 150 millilitres using a different jug.",
+    "For a student with a moderate general learning disability, I might start with a marked fill line, model when to stop and let them practise with a partner.",
+    "For a student with severe or profound needs, I might work on a reliable way to signal “more” or “stop” while a partner pours. I’d act on that signal straight away.",
+    "Those are possible starting points. I’d choose the next step from what the student shows me and review it with them and the team."
+  ],
+  "cardTitle": "General Learning Disability",
+  "searchAliases": [
+    "GLD",
+    "general learning disability",
+    "general learning disabilities",
+    "general learning difficulties",
+    "intellectual disability",
+    "intellectual disabilities",
+    "mild general learning disability",
+    "moderate general learning disability",
+    "mild to moderate learning disability",
+    "mild GLD",
+    "moderate GLD",
+    "severe GLD",
+    "profound GLD",
+    "severe and profound general learning disabilities",
+    "MGLD",
+    "ModGLD",
+    "mild intellectual disability",
+    "moderate intellectual disability",
+    "severe or profound intellectual disability",
+    "higher support needs",
+    "adaptive functioning"
+  ],
+  "highlightedReading": [
+    {
+      "document": "Community-School-SEN-Policy",
+      "page": 15,
+      "source": "A Community School SEN Policy",
+      "heading": "Student Support Plans",
+      "focus": "Find the priority, target, teaching strategies and review date. For more complex needs, notice the additional Behavioural Care Needs Plan.",
+      "printed": 14
+    },
+    {
+      "document": "Mainstream-Support",
+      "page": 46,
+      "source": "Post-primary guidelines",
+      "heading": "School Support Plus",
+      "focus": "Read both highlights under “Planning and Intervention”. Who plans with the student and family? What can you adapt in your maths class?"
+    },
+    {
+      "document": "Special-Classes",
+      "page": 17,
+      "printed": 15,
+      "source": "NCSE special classes",
+      "heading": "Individualised Planning",
+      "focus": "Look for the two highlights on setting clear goals and building independence and communication."
+    }
+  ],
+  "sourceHref": "https://www.cso.ie/en/releasesandpublications/ep/p-cpp4/censusofpopulation2022profile4-disabilityhealthandcarers/typeofdisability/",
+  "sourceLabel": "CSO · Census 2022, intellectual disability",
+  "resourceLabel": "AAIDD · Intellectual disability and adaptive skills",
+  "resourceHref": "https://www.aaidd.org/intellectual-disability/definition",
+  "glossary": {
+    "GLD": "General learning disability. Learning across a range of areas and applying skills in daily life may require additional teaching and support.",
+    "Adaptive skills": "Conceptual, social and practical skills used in everyday life, such as managing time, communicating choices and paying for items."
+  }
+}

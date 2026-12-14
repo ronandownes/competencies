@@ -59,6 +59,7 @@ publishers:
     works:
       - jc-maths
       - ncca-exceptional
+      - gld-overview
       - maths-hol-draft
       - maths-fl-draft
       - primary-mathematics-toolkit

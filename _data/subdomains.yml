@@ -232,6 +232,38 @@
         ]
       },
       {
+        "title": "Dyscalculia",
+        "cards": [
+          "dyscalculia",
+          "dyscalculia-star",
+          "dyscalculia-study"
+        ]
+      },
+      {
+        "title": "Low Numeracy",
+        "cards": [
+          "low-numeracy",
+          "low-numeracy-star",
+          "low-numeracy-study"
+        ]
+      },
+      {
+        "title": "Low Literacy",
+        "cards": [
+          "literacy",
+          "literacy-star",
+          "literacy-study"
+        ]
+      },
+      {
+        "title": "General Learning Disability",
+        "cards": [
+          "general-learning-disability",
+          "general-learning-disability-star",
+          "general-learning-disability-study"
+        ]
+      },
+      {
         "title": "IQ and learning support",
         "cards": [
           "assessment-cat4-iq",
@@ -249,12 +281,6 @@
         "title": "Writing and Assistive Technology",
         "cards": [
           "handwriting"
-        ]
-      },
-      {
-        "title": "Low Literacy",
-        "cards": [
-          "literacy"
         ]
       },
       {
@@ -311,6 +337,14 @@
     "label": "Autism",
     "key": "Autism",
     "topics": [
+      {
+        "title": "Autism and the Continuum of Support",
+        "cards": [
+          "autism-general",
+          "autism-star",
+          "autism-study"
+        ]
+      },
       {
         "title": "Individualised Provision",
         "cards": [
