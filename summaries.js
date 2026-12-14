@@ -478,13 +478,94 @@ const readingSummaries = {
     example: "I’d ask for four invented examples of equivalent fractions, check the answers myself and select one that reveals a common misconception."
   },
   "ai-schools-v2": {
-    lead: "Version 2 asks schools to judge risk and learning impact. Better performance with a tool does not automatically mean a student has learned more.",
-    points: [
-      [6, "Assessment", "Check the current subject instructions and examination rules before allowing AI in assessed work.", "The guidance distinguishes teaching support from generating coursework. A school’s general permission to use a tool cannot override the conditions of an assessment."],
-      [12, "Four Ps", "Consider Purpose, Planning, Policies and Practice together.", "Start with a learning need, check the school’s procedures and plan how to evaluate the effect. Page 19 emphasises human responsibility for decisions."],
-      [21, "Data protection", "Use personal or confidential information only where the school has authorised that specific use and established adequate safeguards.", "Check what the provider can access, retain and share. Consider whether a DPIA is required. PDF p. 29 covers account conditions, sensitive information and intellectual property."]
+    "lead": "Published on 10 December 2026, Version 2 strengthens the Department’s guidance on educational purpose, professional judgement, risk-based planning and human oversight. It expands support for the classroom and school leadership, and provides a new practical checklist and regulatory overview.",
+    "points": [
+      [
+        3,
+        "What V2 adds",
+        "The October 2025 foundations remain. V2 expands applications and planning, adds an education-specific regulatory overview and a practical matrix for staff.",
+        "Use V2 as the current guidance. It is an evolving document, not a requirement to adopt AI."
+      ],
+      [
+        8,
+        "Learning and literacy",
+        "AI literacy is part of digital literacy. Learners need to understand, question and evaluate results, including errors and bias.",
+        "Compare what a student can produce with AI to what they can explain and apply independently."
+      ],
+      [
+        9,
+        "Ethical principles",
+        "Consider human oversight, technical safety, privacy, transparency, fairness, social and environmental wellbeing, and accountability.",
+        "Age and account conditions are an additional practical consideration, not an eighth ethical principle."
+      ],
+      [
+        12,
+        "Four Ps",
+        "Purpose, Planning, Policies, Practice.",
+        "Identify the learning need first. Use existing Digital Learning Planning, SSE and governance structures. Review impact and safeguards."
+      ],
+      [
+        14,
+        "Risk-based planning",
+        "The scale of review increases with privacy, learner access, monitoring and significant decisions.",
+        "Check age, consent, data, accessibility, provider information, human oversight, communication and how the school will monitor and respond."
+      ],
+      [
+        15,
+        "Policies",
+        "Review the AUP, privacy policy, Code of Behaviour and Bí Cineálta alongside assessment and other relevant policies.",
+        "A standalone AI policy is optional. Agree expectations under school governance rather than creating conflicting procedures."
+      ],
+      [
+        16,
+        "Teaching preparation",
+        "AI may help draft examples, lesson sequences, questions, vocabulary and differentiated materials.",
+        "Review correctness, the level of challenge, safety and curriculum alignment. Examples are illustrative rather than mandatory."
+      ],
+      [
+        17,
+        "UDL and feedback",
+        "Use AI to support accessible instructions, multiple means of response and learner reflection.",
+        "Preserve the intended learning and assessment criteria. The learner still does the intellectual work."
+      ],
+      [
+        18,
+        "Leadership",
+        "AI can help draft summaries, visual materials and identify scheduling clashes.",
+        "School leaders review results, protect information and decide what to implement."
+      ],
+      [
+        6,
+        "State coursework",
+        "AI must not generate the content submitted for certification. Permitted assistance with ideas, research or clarity must be appropriately documented.",
+        "Consult the latest NCCA guidance, SEC coursework rules and subject-specific instructions. A school's permission cannot supersede State assessment conditions."
+      ],
+      [
+        19,
+        "Assessment integrity",
+        "Differentiate formative, school-based summative and State assessment use. A human teacher retains final grading responsibility.",
+        "Do not undermine authenticity, validity or school records. Check independent understanding."
+      ],
+      [
+        21,
+        "Regulation and privacy",
+        "The EU AI Act applies according to intended purpose and risk. Most routine uses are unlikely to be high-risk, but GDPR and school policies still matter.",
+        "Prohibited uses cannot proceed. Seek further guidance for potentially high-risk systems. Use personal or confidential information only for specifically authorised purposes with safeguards."
+      ],
+      [
+        22,
+        "High-risk decisions and reporting",
+        "Admissions, education level, evaluating learning outcomes and exam monitoring may be high-risk.",
+        "Check provider information and consult appropriate school, sectoral or regulatory support before deployment. Report concerns to relevant channels."
+      ],
+      [
+        30,
+        "Day-to-day checklist",
+        "Use the dos and don’ts matrix and print-ready Appendix E as a staff discussion resource.",
+        "Stop and report unreliable or harmful systems. Provide CPD, communicate expectations, support inclusion and review use regularly."
+      ]
     ],
-    example: "I’d prepare two explanations of the same error, verify both and ask students to critique them. Later I’d check the idea on an unfamiliar question without AI."
+    "example": "In a Maths or Science lesson I use authorised AI to develop fictional examples of misconceptions, verify them myself, ask students to critique the reasoning and check their understanding independently. In coursework, I use the current SEC instructions to define permitted use and document it appropriately."
   },
   "Student-Voice": {
     lead: "Ask about a specific moment in learning, act on the feedback and show students what changed.",

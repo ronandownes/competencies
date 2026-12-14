@@ -15,6 +15,14 @@
         ]
       },
       {
+        "title": "Have you any questions for us?",
+        "cards": [
+          "ask-panel-lunchtime",
+          "ask-panel-ai",
+          "ask-panel-skills-for-life"
+        ]
+      },
+      {
         "title": "Values, Philosophy and Ethos",
         "cards": [
           "living-school-ethos",

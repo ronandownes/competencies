@@ -1,0 +1,17 @@
+{
+  "cue": "AI and assessment priorities",
+  "cardTitle": "AI and assessment priorities",
+  "question": "Have you any questions for us?",
+  "domain": "Ethos and School Community",
+  "created_at": "2026-12-14",
+  "answer": [
+    "I noticed that the school’s current improvement plan addresses AI in teaching and assessment. With Version 2 of the Department’s guidance published on 10 December, how are you approaching the development of a consistent whole-school practice, particularly around authentic student work and assessment?"
+  ],
+  "searchAliases": [
+    "have you any questions for us",
+    "AI V2",
+    "school improvement plan"
+  ],
+  "sourceLabel": "Department of Education and Youth, AI Guidance V2",
+  "sourceHref": "https://assets.gov.ie/static/documents/639047e3/Final_2nd_Edition_Guidance_on_Artificial_Intelligence_in_Schools_2_2.pdf"
+}

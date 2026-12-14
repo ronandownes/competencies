@@ -1,0 +1,20 @@
+{
+  "cue": "Lunchtime clubs and wellbeing",
+  "cardTitle": "Lunchtime clubs and wellbeing",
+  "question": "Have you any questions for us?",
+  "domain": "Ethos and School Community",
+  "created_at": "2026-12-14",
+  "answer": [
+    "I noticed in your 2024–2025 School Improvement Plan that you wanted to evaluate whether non-competitive lunchtime activities improved students’ wellbeing, sense of belonging and engagement in school. Where do you see the greatest unmet need now?",
+    "I’d be very happy to offer one lunchtime a week when I’m not on scheduled supervision duty. Coding is something I particularly enjoy teaching, but I’d be guided by the needs and interests of the students.",
+    "If asked about AI and coding: I value the transferable computational thinking involved in programming: abstraction, decomposition, pattern recognition and algorithm design. AI can remove some of the tedium of syntax and help students undertake more ambitious projects, but students still need to read, trace, execute, test, debug and iteratively refine the code. I want to see that they understand their own solutions."
+  ],
+  "searchAliases": [
+    "have you any questions for us",
+    "coding club",
+    "computational thinking",
+    "lunchtime clubs"
+  ],
+  "sourceLabel": "St Caimin’s SSE Improvement Plan 2024–2025, pp. 2 and 4",
+  "sourceHref": "https://www.saintcaimins.ie/_files/ugd/7faa15_0e9e00250de647bbacdfb9d17fbce81c.pdf"
+}
