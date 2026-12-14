@@ -643,7 +643,9 @@ function guideLines(question) {
  if(!entries?.length)return [];
  const sections=entries.flatMap(part=>part.example ? deepDives.examples[part.example]||[] : [part]);
  const lead=question.answer[question.guideParagraph ?? 0];
- return [{title:question.question}, ...(lead?[{lead}]:[]), ...(question.report || []), ...sections];
+ const report=question.report || [];
+ const content=question.reportAfterGuide ? [...sections,...report] : [...report,...sections];
+ return [{title:question.question}, ...(lead?[{lead}]:[]), ...content];
 }
 function readGuide(question) {
  return guideLines(question).map(item=>item.title || item.lead || (item.heading ? item.heading.replace(/([^.!?])$/,"$1.") : item));

@@ -1,27 +1,52 @@
 {
-  "cue": "SIP Evolution",
-  "cardTitle": "School improvement at St Caimin’s, 2012–2027",
-  "kind": "St Caimin’s · School improvement since 2012",
-  "question": "What struck you about the way our school improvement priorities have developed, and how would you contribute now?",
+  "cue": "SIP STAR",
+  "cardTitle": "SIP STAR · Differentiated assessment",
+  "kind": "STAR · St Caimin’s 2024–25 priority",
+  "question": "Can you give us an example of how you have worked with a colleague on one of our school improvement priorities?",
   "domain": "Community and Wider School Contribution",
   "created_at": "2026-12-14",
   "answer": [
-    "I went back to your first cycle in 2012. As a Maths teacher, I loved the graph template in the student journal. Students could track their own progress across subjects.",
-    "You developed that independence through Managing Myself and the work on homework in 2022–23. You listened to students in 2023–24 and built choice and differentiation into the following year’s plan.",
-    "What interests me about the 2026–27 focus on AI is that I’d use a graph again. This time I’d ask a Science class, “Does your graph support what the AI is telling you? Show me the evidence.”"
+    {
+      "heading": "Situation",
+      "paragraphs": [
+        "Your 2024–25 plan identifies differentiated assessment as a priority. At Glenstal, a colleague and I were preparing Christmas examinations for two Second Year Mathematics classes with different learning needs."
+      ]
+    },
+    {
+      "heading": "Task",
+      "paragraphs": [
+        "We needed to distinguish between difficulty interpreting a question and difficulty with the mathematics itself."
+      ]
+    },
+    {
+      "heading": "Action",
+      "paragraphs": [
+        "We agreed on separate papers for our two classes. I used labelled diagrams and concise prompts on mine. We then reviewed the questions my colleague had selected. We broke longer questions into stages and paired a worked example with a problem students had to solve independently."
+      ]
+    },
+    {
+      "heading": "Result",
+      "paragraphs": [
+        "The review changed both papers and clarified what we could infer from a correct answer. If I’ve modelled the method, I can assess whether a student can apply it. To assess whether they can select it, I need a fresh problem without that prompt."
+      ]
+    }
   ],
   "headings": [
     {
-      "heading": "Cycle 1",
-      "recall": "Students tracked results in their journals."
+      "heading": "Situation",
+      "recall": "St Caimin’s 2024–25 plan and a joint review of Second Year Mathematics assessment at Glenstal."
     },
     {
-      "heading": "Student voice",
-      "recall": "Link goal setting, homework and participation."
+      "heading": "Task",
+      "recall": "Separate the language demands of the question from the mathematical demand."
     },
     {
-      "heading": "Current priority",
-      "recall": "Use evidence to test an AI claim."
+      "heading": "Action",
+      "recall": "Two papers. Labelled diagrams, short prompts, staged questions and independent practice."
+    },
+    {
+      "heading": "Result",
+      "recall": "Both papers changed. Distinguish applying a demonstrated method from selecting one independently."
     }
   ],
   "searchAliases": [
@@ -31,13 +56,39 @@
     "St Caimins timeline",
     "Managing Myself",
     "SIP history",
-    "student voice"
+    "student voice",
+    "SIP Evolution",
+    "school improvement STAR",
+    "SIP priorities",
+    "differentiated assessment",
+    "teacher professional learning",
+    "collaborative practice",
+    "CPD STAR",
+    "school self-evaluation"
   ],
-  "sourceLabel": "St Caimin’s · Dated reports and improvement plans",
-  "sourceHref": "https://www.saintcaimins.ie/sse",
+  "sourceLabel": "St Caimin’s 2024–25 plan · Differentiated assessment, p. 5",
+  "sourceHref": "https://www.saintcaimins.ie/_files/ugd/7faa15_0e9e00250de647bbacdfb9d17fbce81c.pdf#page=5",
   "glossary": {
     "SIP": "School Improvement Plan",
     "SSE": "School self-evaluation",
     "AACs": "Additional Assessment Components"
-  }
+  },
+  "headingPrompts": true,
+  "deepDiveTitle": "SIP priorities 2012–2027",
+  "resourceLabel": "St Caimin’s · All published SSE reports and improvement plans",
+  "resourceHref": "https://www.saintcaimins.ie/sse",
+  "longAnswer": [
+    {
+      "heading": "How would you assess the impact?",
+      "paragraphs": [
+        "I’d bring two anonymised samples of student work to the department. I’d ask colleagues to look first at where the student needed support, then at the first step the student chose on an unfamiliar problem. Can the student explain why that method is appropriate?"
+      ]
+    },
+    {
+      "heading": "How does that relate to this year’s priority?",
+      "paragraphs": [
+        "Your 2026–27 plan raises the same question about independence when students use AI. In a Science lesson I’d give students a graph and an AI-generated conclusion to evaluate. Which measurements support the conclusion? Which, if any, call it into question? I’d then ask each student to justify a conclusion from a fresh set of data, unaided."
+      ]
+    }
+  ]
 }

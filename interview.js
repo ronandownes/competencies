@@ -76,7 +76,7 @@ const relatedQuestions = {
   "inspection-sse":["sip-2026","sip-evolution","sse-numeracy","sse-reading","digital-responsibilities"],
   "sip-2026":["digital-ai-classroom"],
   "digital-ai-classroom":["sip-2026","ai-plan","digital-ai-current"],
-  "sip-evolution":["sip-2026","inspection-sse","ai-plan","digital-ai-classroom","digital-ai-current"],
+  "sip-evolution":["sip-2026","inspection-sse","cpd-selection","reassessment","ai-plan","digital-ai-classroom","digital-ai-current"],
   "ai-plan":["sip-2026","sip-evolution","digital-ai-classroom","digital-ai-current"],
   "digital-ai-current":["ai-approach","ai-authenticity","sip-2026"],
   "digital-responsibilities":["school-systems","ai-plan","ai-authenticity"],
@@ -142,7 +142,7 @@ const relatedQuestions = {
   "assessment-ppad-e-star":["assessment-ppad-e","assessment-ppad-e-study","scientific-literacy"],
   "development":["cpd-current","cpd-selection","autism-training","reflection","effectiveness"],
   "cpd-current":["development","cpd-selection","physics-assessment","maths-reform-current","digital-ai-current"],
-  "cpd-selection":["development","cpd-current","autism-training","inspection-looking-at-our-school","effectiveness"]
+  "cpd-selection":["development","cpd-current","sip-evolution","autism-training","inspection-looking-at-our-school","effectiveness"]
 };
 const supportLinks = {
   "Support for All":"support-for-all",

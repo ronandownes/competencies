@@ -1445,7 +1445,8 @@
         {
           "page": 6,
           "label": "How could assessment be differentiated?",
-          "phrase": ""
+          "phrase": "Looking at differentiating assessment",
+          "note": "The original plan lists this classroom action on page 5 alongside differentiated teaching and homework. The study copy includes a cover page."
         }
       ],
       "localPath": "./reading/SIP-2024-2025.pdf",
@@ -2949,39 +2950,88 @@
     },
     "sip-2026": {
       "caimins-sse": [
+        0,
         1,
         2,
         3,
         4
       ],
-      "ai-schools-v2": [
+      "sse-2024": [
+        3,
+        0,
+        2
+      ],
+      "sse-cycle": [
+        0,
+        2
+      ],
+      "sse-managing": [
         1,
         2
       ],
-      "sse-2021": [
+      "sse-2018": [
+        2,
+        3
+      ],
+      "sse-2019": [
         2
       ],
-      "sse-2024": [
-        0
+      "sse-2020": [
+        0,
+        2
+      ],
+      "sse-2021": [
+        2,
+        3
+      ],
+      "sse-2025": [
+        0,
+        1
+      ],
+      "ai-schools-v2": [
+        1,
+        2
       ]
     },
     "sip-evolution": {
+      "sse-2024": [
+        3,
+        0,
+        2
+      ],
       "sse-cycle": [
+        0,
+        2
+      ],
+      "sse-managing": [
+        1,
+        2
+      ],
+      "sse-2018": [
+        2,
+        3
+      ],
+      "sse-2019": [
+        2
+      ],
+      "sse-2020": [
+        0,
         2
       ],
       "sse-2021": [
-        2
-      ],
-      "sse-2024": [
-        0
+        2,
+        3
       ],
       "sse-2025": [
+        0,
         1
       ],
       "caimins-sse": [
         0,
         1,
-        2
+        2,
+        3,
+        4
       ]
     },
     "cob": {
