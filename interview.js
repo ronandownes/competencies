@@ -229,6 +229,14 @@ function renderQuestionMenu(domain, cards) {
     }
   }
   aside.replaceChildren(heading,select,list);
+  if(domain?.slug==="ethos"){
+    const link=document.createElement("a");
+    link.className="ethos-reading";
+    link.href="#/ethos/reading";
+    link.textContent="Ethos PDFs and reading notes";
+    link.onclick=()=>{if(location.hash===link.hash)focusReading();};
+    select.after(link);
+  }
   if(domain?.slug==="planning"){
     const row=document.createElement("div");
     row.className="planning-title";
@@ -265,6 +273,10 @@ function syncQuestionMenu(id="") {
   }
   aside.querySelector("select").value=id;
 }
+function readingUrl(doc){
+  return doc.localPath ? doc.localPath+"?v="+(doc.version || "guide2") : doc.url.split("#")[0];
+}
+
 function addInterviewTools(panel,q) {
   const box=document.createElement("div");
   box.className="answer-map";
@@ -358,19 +370,21 @@ function addInterviewTools(panel,q) {
   for(const [id,indices] of Object.entries(sourceRegistry?.references?.[q.id]||{})) {
     const doc=sourceRegistry.documents[id];
     if(!doc)continue;
+    // The Ethos reading notes already display these passages under the covers.
+    if(sourceRegistry.ethosGuide[id] && interviewMap.find(d=>d.key===q.domain)?.slug==="ethos")continue;
     const block=document.createElement("div");
     // The cover and the school source list already link to both editions.
-    if(!doc.localPath){
+    if(!doc.localPath && !doc.cover){
       addFile(referenceLink(doc.url,[doc.title,doc.issuer,doc.date].filter(Boolean).join(" · ")));
     }else{
       seen.add(new URL(doc.url,document.baseURI).href);
-      seen.add(new URL(doc.localPath+"?v=guide2",document.baseURI).href);
+      seen.add(new URL(readingUrl(doc),document.baseURI).href);
     }
     for(const i of indices) {
       const p=doc.passages[i];
       if(!p)continue;
       const row=document.createElement("p");
-      const url=(doc.localPath ? doc.localPath+"?v=guide2" : doc.url).split("#")[0]+"#page="+p.page;
+      const url=readingUrl(doc)+"#page="+p.page;
       const link=referenceLink(url,"PDF p. "+p.page+" · "+p.label,doc.title);
       row.append(link);
       if(p.phrase) {

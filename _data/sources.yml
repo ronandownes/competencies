@@ -434,12 +434,32 @@
           "originalPage": 2,
           "label": "Section 4 · Characteristic spirit and general objectives",
           "phrase": "care, respect, community, inclusion, equality, justice and fairness",
-          "shortcut": "St Caimin’s seven values · PDF p. 2"
+          "shortcut": "St Caimin’s seven values · PDF p. 2",
+          "note": "In a Science practical, I’d rotate who sets up the apparatus, takes the measurements and explains the result. I’d check who still needs a turn. That’s how I’d make inclusion visible."
+        },
+        {
+          "page": 3,
+          "originalPage": 2,
+          "label": "Community School · Joint patronage",
+          "phrase": "joint patronage",
+          "note": "St Caimin’s describes itself as a co-educational, multi-denominational Community School. The Bishop of Killaloe and Limerick and Clare Education and Training Board (LCETB) share patronage. The school draws on both the Bishop’s Christian tradition and the ETB’s values. “Comprehensive” describes the breadth of education offered."
+        },
+        {
+          "page": 4,
+          "originalPage": 3,
+          "label": "How the school sums up its ethos",
+          "phrase": "care and respect for self, others and our environment",
+          "note": "In the laboratory, that includes looking after one another and leaving the bench ready for the next group."
         }
       ],
       "localPath": "./reading/Community-Admission.pdf",
       "shelfLabel": "Admission Policy",
-      "focus": "School values and admissions"
+      "focus": "St Caimin’s · Section 4",
+      "profile": {
+        "url": "https://www.gov.ie/en/department-of-education/schools/st-caimins-community-school/",
+        "label": "Department school profile · Community School · Non-DEIS ↗"
+      },
+      "version": "ethos3"
     },
     "caimins-materials": {
       "title": "Required Classroom Resources",
@@ -1507,6 +1527,118 @@
       "url": "https://nrich.maths.org/problems/counting-factors",
       "localPath": null,
       "passages": []
+    },
+    "etbi-ethos": {
+      "title": "ETBI Patrons’ Framework on Ethos",
+      "issuer": "Education and Training Boards Ireland",
+      "url": "https://www.etbi.ie/wp-content/uploads/2022/11/ETBI-Patrons-Framework-Digi.pdf?x78209=",
+      "localPath": null,
+      "cover": "/policy/documents/front-pages/9ae97295939704fd094a.webp",
+      "focus": "LCETB’s values",
+      "passages": [
+        {
+          "page": 13,
+          "label": "Care · 3(k) and 3(l)",
+          "phrase": "strengths, interests and challenges",
+          "note": "Ask the student what helps and what gets in the way. Use their work to decide where they need support and where they need a greater challenge."
+        },
+        {
+          "page": 6,
+          "label": "The five ETB values",
+          "phrase": "excellence in education, care, equality, community and respect",
+          "note": "Four of the five also appear in St Caimin’s list. The school names inclusion, justice and fairness separately and links all seven to excellence in teaching and learning."
+        },
+        {
+          "page": 14,
+          "label": "Equality · 4(i), 4(m) and 4(n)",
+          "phrase": "high expectations",
+          "note": "Keep the mathematical challenge. If reading is the barrier, offer a diagram and let the student explain their reasoning aloud."
+        }
+      ]
+    },
+    "ceist-charter": {
+      "title": "CEIST Charter",
+      "issuer": "CEIST",
+      "url": "https://www.ceist.ie/wp-content/uploads/2024/06/48821_Ceist-Charter-Booklet-2024_PROOF.pdf",
+      "localPath": null,
+      "cover": "/policy/documents/front-pages/8d1d6e6fdee8007ea0e0.webp",
+      "focus": "Catholic schools · comparison",
+      "passages": [
+        {
+          "page": 14,
+          "label": "The five CEIST values",
+          "phrase": "Showing Respect for Every Person",
+          "note": "CEIST (Catholic Education, an Irish Schools Trust) links respect with spiritual and human growth, good teaching, community and acting justly. Use this Charter for comparison. St Caimin’s has its own joint patrons."
+        },
+        {
+          "page": 16,
+          "label": "Teaching and learning · (e)",
+          "phrase": "participate with dignity and confidence",
+          "note": "Plan the task so that a student who needs help can contribute without having to disclose a difficulty to the class."
+        },
+        {
+          "page": 17,
+          "label": "Respect · (b) and (e)",
+          "phrase": "individual excellence",
+          "note": "A welcome matters. So does giving each student work that stretches them."
+        }
+      ]
+    },
+    "teaching-council-code": {
+      "title": "Code of Professional Conduct for Teachers",
+      "issuer": "Teaching Council",
+      "url": "https://www.teachingcouncil.ie/assets/uploads/2023/09/code-of-professional-conduct-for-teachers1.pdf",
+      "localPath": null,
+      "cover": "/policy/documents/front-pages/916e8ddceda3e4d98cc7.webp",
+      "focus": "Professional standards",
+      "passages": [
+        {
+          "page": 8,
+          "label": "Four professional values",
+          "phrase": "Respect, Care, Integrity and Trust",
+          "note": "If I spot a marking error, I’d speak to the student privately, correct the mark and check the same question across the class. The student sees that I’m prepared to put a mistake right."
+        },
+        {
+          "page": 9,
+          "label": "Relationships, confidentiality and conduct · 1–3",
+          "phrase": "mutual trust and respect",
+          "note": "Listen privately and protect personal information. The Code recognises limits to confidentiality where disclosure is legally required or there is a legitimate welfare concern."
+        },
+        {
+          "page": 10,
+          "label": "Practice, learning and collaboration · 4–6",
+          "phrase": "challenging and achievable expectations",
+          "note": "Adapt how students show what they know, review their work and share the approach with colleagues."
+        }
+      ]
+    },
+    "cosan": {
+      "title": "Cosán — Framework for Teachers’ Learning",
+      "issuer": "Teaching Council",
+      "url": "https://www.teachingcouncil.ie/assets/uploads/2023/08/cosan-framework-for-teachers-learning.pdf",
+      "localPath": null,
+      "cover": "/policy/documents/front-pages/1bca5f1c48dad4e2dfa3.webp",
+      "focus": "Professional learning",
+      "passages": [
+        {
+          "page": 24,
+          "label": "Individual reflection · 7.2",
+          "phrase": "learning and its impact",
+          "note": "What can students now do independently? After trying a new way to teach factorising, give a fresh example without prompts and compare it with their earlier work."
+        },
+        {
+          "page": 25,
+          "label": "Collaborative reflection · 7.3",
+          "phrase": "collective reflection",
+          "note": "Compare anonymous samples with a colleague. Agree what to change in the next lesson and how to check whether it helped."
+        },
+        {
+          "page": 20,
+          "label": "Ways teachers learn · Figure 3",
+          "phrase": "Mentoring",
+          "note": "Reading, mentoring and working with colleagues all offer opportunities to learn. Pick one and explain what changed in your teaching."
+        }
+      ]
     }
   },
   "references": {
@@ -1577,6 +1709,12 @@
     "pastoral": {
       "neps-attendance": [
         2
+      ],
+      "teaching-council-code": [
+        1
+      ],
+      "etbi-ethos": [
+        0
       ]
     },
     "motivation": {
@@ -1591,6 +1729,13 @@
     },
     "aen": {
       "sen-mainstream": [
+        1
+      ],
+      "etbi-ethos": [
+        0,
+        2
+      ],
+      "teaching-council-code": [
         1
       ]
     },
@@ -1693,6 +1838,9 @@
       "caimins-safeguarding": [
         0,
         1
+      ],
+      "teaching-council-code": [
+        1
       ]
     },
     "disclosure": {
@@ -1756,6 +1904,15 @@
     "teaching-philosophy": {
       "caimins-admission": [
         0
+      ],
+      "teaching-council-code": [
+        2
+      ],
+      "cosan": [
+        0
+      ],
+      "ceist-charter": [
+        1
       ]
     },
     "living-school-ethos": {
@@ -1763,6 +1920,19 @@
         0
       ],
       "caimins-code": [
+        0
+      ],
+      "etbi-ethos": [
+        0,
+        1
+      ],
+      "teaching-council-code": [
+        0
+      ],
+      "ceist-charter": [
+        0
+      ],
+      "cosan": [
         0
       ]
     },
@@ -1784,6 +1954,10 @@
         2,
         3,
         4
+      ],
+      "etbi-ethos": [
+        1,
+        0
       ]
     },
     "inspection-sse": {
@@ -2203,6 +2377,9 @@
       "sse-2024": [
         0,
         3
+      ],
+      "cosan": [
+        0
       ]
     },
     "studentvoice": {
@@ -2266,9 +2443,20 @@
       "digital-example": [
         0,
         1
+      ],
+      "teaching-council-code": [
+        1
       ]
     },
     "development": {
+      "cosan": [
+        0,
+        2,
+        1
+      ],
+      "teaching-council-code": [
+        2
+      ],
       "caimins-induction": [
         3
       ]
@@ -2277,9 +2465,19 @@
       "caimins-induction": [
         0,
         2
+      ],
+      "cosan": [
+        1
+      ],
+      "teaching-council-code": [
+        2
       ]
     },
     "reflection": {
+      "cosan": [
+        0,
+        1
+      ],
       "sse-2024": [
         3
       ]
@@ -2298,6 +2496,9 @@
       "caimins-data": [
         0,
         3
+      ],
+      "teaching-council-code": [
+        1
       ]
     },
     "secure": {
@@ -2361,7 +2562,11 @@
       "caimins-code": [
         0
       ],
-      "newb-code": []
+      "newb-code": [],
+      "teaching-council-code": [
+        0,
+        1
+      ]
     },
     "code-expectations": {
       "caimins-code": [
@@ -2395,6 +2600,31 @@
         9
       ],
       "newb-code": []
+    },
+    "why-st-caimins": {
+      "caimins-admission": [
+        1,
+        0,
+        2
+      ],
+      "etbi-ethos": [
+        0
+      ]
+    },
+    "professional-conduct": {
+      "teaching-council-code": [
+        0,
+        1,
+        2
+      ]
+    },
+    "differentiation": {
+      "teaching-council-code": [
+        2
+      ],
+      "etbi-ethos": [
+        2
+      ]
     }
   },
   "sse": [
@@ -2421,7 +2651,6 @@
       "caimins-guidance",
       "caimins-safeguarding",
       "caimins-code",
-      "caimins-admission",
       "caimins-data"
     ],
     "teaching": [
@@ -2488,12 +2717,39 @@
       "caimins-assessment"
     ],
     "cpd": [
+      "cosan",
+      "teaching-council-code",
       "caimins-induction",
       "sse-2020",
       "sse-2024",
       "caimins-sse",
       "caimins-guidance",
       "sse-circular"
+    ]
+  },
+  "ethosGuide": {
+    "caimins-admission": [
+      1,
+      0,
+      2
+    ],
+    "etbi-ethos": [
+      0,
+      1,
+      2
+    ],
+    "teaching-council-code": [
+      0,
+      1,
+      2
+    ],
+    "ceist-charter": [
+      0,
+      1
+    ],
+    "cosan": [
+      0,
+      1
     ]
   }
 }

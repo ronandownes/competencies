@@ -206,22 +206,25 @@ const guidanceSource=sourceRegistry.documents["caimins-guidance"];
 studyFiles.push(guidanceSource.localPath.split("/").pop());
 markedPages.push([5,6,7,8,9,10,11,13,15,16,18,19,25,27,28,31,32,35,38,40,41,42,45,46,48,49,50,53,54,56,57,58,59,61,62,65,68,69,70,73,74,75,76,77,81,84,86,88,89,91,92,94,95,97,98,99,100,101,102,103,105,107,108,109,110,111,112,115,116]);
 documentsByTopic.contribution.unshift(guidancePlan);
-// Use the same school document for the card, its domain shelf and the page picker.
-const schoolBooks=new Map();
+// Each registered book has one destination for its cover, reading notes and page picker.
+const registeredBooks=new Map();
 const bookIndex=new Map();
 for(const [id,doc] of Object.entries(sourceRegistry.documents)){
-  if(!doc.localPath)continue;
-  const file=doc.localPath.split("/").pop();
+  if(!doc.localPath && !doc.cover)continue;
+  const file=doc.localPath ? doc.localPath.split("/").pop() : id;
   let i=studyFiles.indexOf(file);
   if(i<0){
     i=studyFiles.push(file)-1;
     markedPages.push([...new Set(doc.passages.map(p=>p.page))].sort((a,b)=>a-b));
   }
-  schoolBooks.set(i,doc);
+  registeredBooks.set(i,{...doc,id});
   bookIndex.set(id,i);
 }
 const studyIndex = new Map(studyFiles.map((file,i)=>[file.split("-Highlighted")[0],i]));
-const studyUrl = (i,page) => "./reading/"+studyFiles[i]+(schoolBooks.has(+i)?"?v=guide2":"")+(page?"#page="+page:"");
+function studyUrl(i,page){
+  const doc=registeredBooks.get(+i);
+  return (doc ? readingUrl(doc) : "./reading/"+studyFiles[i])+(page?"#page="+page:"");
+}
 // Keep the original publisher when a PDF is hosted by another organisation.
 // Resolve each publication once, including copies already used by the cards.
 const publications = new Map(Object.entries(nationalReading.other));
@@ -346,7 +349,7 @@ function policyLinks(key,doc){
     }
     const row=document.createElement("div");
     if(ref.schoolPage){
-      const page=referenceLink(doc.localPath+"#page="+ref.schoolPage,"p. "+ref.schoolPage);
+      const page=referenceLink(readingUrl(doc)+"#page="+ref.schoolPage,"p. "+ref.schoolPage);
       page.title=doc.shelfLabel+" · PDF p. "+ref.schoolPage;
       page.setAttribute("aria-label",page.title+" · "+(ref.label || ref.note));
       row.append(page);
@@ -375,7 +378,8 @@ function policyLinks(key,doc){
 function domainBooks(topic,domain,q) {
   const members=questions.filter(item=>item.domain===domain);
   const links=new Map();
-  const keys=new Set([...(sourceRegistry.domainPdfs[topic]||[]),
+  const guide=topic==="ethos" ? Object.keys(sourceRegistry.ethosGuide) : [];
+  const keys=new Set([...guide,...(sourceRegistry.domainPdfs[topic]||[]),
     ...members.flatMap(item=>Object.keys(sourceRegistry.references[item.id]||{}))]);
   const school=[], covered=new Set();
   for(const id of keys){
@@ -394,7 +398,7 @@ function domainBooks(topic,domain,q) {
   }
   const sse=["assessment","contribution"].includes(topic) ? sourceRegistry.sse.map(id=>bookIndex.get(id)) : [];
   const selected=Object.keys(sourceRegistry.references[q?.id]||{}).map(id=>bookIndex.get(id)).filter(i=>i!=null);
-  const other=[...new Set([...selected,...questionReadings(q).map(r=>r.index),...school,
+  const other=[...new Set([...guide.map(id=>bookIndex.get(id)),...selected,...questionReadings(q).map(r=>r.index),...school,
     ...(documentsByTopic[topic]||[]),...members.flatMap(m=>questionReadings(m).map(r=>r.index))])].filter(i=>!sse.includes(i));
   return {sse,other,links};
 }
@@ -457,6 +461,32 @@ function readingControls(name,documentKey) {
 
 for (const cover of document.querySelectorAll(".jc-cover[data-reading]")) {
   cover.append(readingControls(cover.querySelector("img").alt, "spec." + cover.dataset.reading));
+}
+
+function ethosNotes(){
+  const section=document.createElement("section");
+  section.className="ethos-notes";
+  section.innerHTML="<h3>Ethos in practice</h3>";
+  for(const [id,indices] of Object.entries(sourceRegistry.ethosGuide)){
+    const doc=sourceRegistry.documents[id];
+    const item=document.createElement("article");
+    const title=document.createElement("h4");
+    title.textContent=doc.localPath ? doc.issuer+" · "+doc.title : doc.title;
+    item.append(title);
+    for(const index of indices){
+      const p=doc.passages[index];
+      const row=document.createElement("p");
+      const link=referenceLink(readingUrl(doc)+"#page="+p.page,"p. "+p.page,p.label);
+      link.setAttribute("aria-label",doc.title+" · PDF p. "+p.page+" · "+p.label);
+      const mark=document.createElement("mark");
+      mark.textContent=p.phrase;
+      row.append(link," ",mark,document.createElement("br"),p.note);
+      item.append(row);
+    }
+    if(doc.profile) item.append(referenceLink(doc.profile.url,doc.profile.label));
+    section.append(item);
+  }
+  return section;
 }
 
 function showStudyMaterial(domain, entry){
@@ -542,14 +572,15 @@ function showStudyMaterial(domain, entry){
   size(0);
   const picker=document.createElement("details");
   picker.innerHTML='<summary>Jump to a highlighted page</summary><select aria-label="Document"></select> <select aria-label="Highlighted page"></select> <a target="_blank" rel="noopener">Open PDF ↗</a>';
+  const hasOriginal=ids.some(i=>registeredBooks.get(i)?.cover);
+  if(hasOriginal)picker.querySelector("summary").textContent="Jump to a reading page";
   const [book,page]=picker.querySelectorAll("select");
   const voicePages={0:3,3:21,13:11,10:79};
   const chosen=i=>readings.find(ref=>ref.index===Number(i));
   const first = i => {
-    if(schoolBooks.has(+i)){
-      const doc=schoolBooks.get(+i);
-      const key=[...bookIndex].find(([,index])=>index===+i)[0];
-      const index=sourceRegistry.references[selected?.id]?.[key]?.[0];
+    if(registeredBooks.has(+i)){
+      const doc=registeredBooks.get(+i);
+      const index=sourceRegistry.references[selected?.id]?.[doc.id]?.[0] ?? (doc.cover ? 0 : undefined);
       const p=doc.passages[index]?.page;
       if(p && markedPages[i].includes(p) && !chosen(i))return p;
     }
@@ -561,18 +592,27 @@ function showStudyMaterial(domain, entry){
     return (cue.includes("voice") && voicePages[i]) || markedPages[i][0];
   };
   for(const i of ids){
-    const doc=schoolBooks.get(i);
-    const name=doc?.shelfLabel || studyFiles[i].split("-Highlighted")[0].replace("PPAD-E","PPAD‑E").replaceAll("-"," ");
+    const doc=registeredBooks.get(i);
+    const name=doc?.shelfLabel || doc?.title || studyFiles[i].split("-Highlighted")[0].replace("PPAD-E","PPAD‑E").replaceAll("-"," ");
     book.add(new Option(name,i));
     const a=document.createElement("a");
-    a.href=studyUrl(i,doc ? null : first(i));
+    const direct=doc?.cover || (topic==="ethos" && sourceRegistry.ethosGuide[doc?.id]);
+    a.href=studyUrl(i,doc && !direct ? null : first(i));
     a.target="_blank";a.rel="noopener";
     const ref=chosen(i);
     a.title=ref ? ref.source+" · "+ref.heading+" · PDF p. "+ref.page : name;
-    a.setAttribute("aria-label",doc ? name+" · Highlighted reading guide" : ref ? a.title : name+" — highlighted page "+first(i));
+    a.setAttribute("aria-label",direct ? name+" · PDF p. "+first(i) : doc ? name+" · Highlighted reading guide" : ref ? a.title : name+" — highlighted page "+first(i));
     const cover=document.createElement("span");
     cover.style.backgroundPosition=(i%5*25)+"% "+Math.floor(i/5)*50+"%";
-    if(i>=15)cover.style.background="white url("+studyUrl(i,1).split("#")[0].replace(".pdf",".png")+") center/contain no-repeat";
+    if(doc?.cover){
+      cover.className="publisher-cover";
+      cover.textContent=name;
+      const image=new Image();
+      image.alt="";
+      image.onerror=()=>image.remove();
+      image.src=doc.cover;
+      cover.append(image);
+    }else if(i>=15)cover.style.background="white url("+studyUrl(i,1).split("#")[0].replace(".pdf",".png")+") center/contain no-repeat";
     const tile = readingTile(a,cover,name,studyFiles[i].split("-Highlighted")[0]);
     const label=a.cloneNode(false);
     label.removeAttribute("aria-label");
@@ -582,10 +622,14 @@ function showStudyMaterial(domain, entry){
     if(doc){
       const focus=document.createElement("small");
       focus.textContent=doc.focus;
-      const key=[...bookIndex].find(([,index])=>index===i)[0];
-      tile.dataset.book=key;
+      if(direct){
+        const page=document.createElement("mark");
+        page.textContent="PDF p. "+first(i);
+        label.append(page);
+      }
+      tile.dataset.book=doc.id;
       label.after(focus);
-      citations.append(policyLinks(key,doc));
+      if(doc.localPath)citations.append(policyLinks(doc.id,doc));
       (sse.includes(i)?reports:grid).append(tile);
     }else{
       const institution=document.createElement("small");
@@ -596,8 +640,8 @@ function showStudyMaterial(domain, entry){
   }
   page.onchange=()=>picker.querySelector("a").href=studyUrl(book.value,page.value);
   book.onchange=()=>{
-    const doc=schoolBooks.get(+book.value);
-    const key=[...bookIndex].find(([,index])=>index===+book.value)?.[0];
+    const doc=registeredBooks.get(+book.value);
+    const key=doc?.id;
     page.replaceChildren(...markedPages[book.value].map(p=>{
       const topic=sourceRegistry.references[selected?.id]?.[key]?.map(i=>doc.passages[i]).find(item=>item?.page===p)
         || doc?.passages.find(item=>item.page===p);
@@ -611,7 +655,7 @@ function showStudyMaterial(domain, entry){
   book.onchange();
   const sections=[
     [reports,"School self-evaluation · "+sse.length+" reports and plans"],
-    [grid,"Highlighted PDFs"]
+    [grid,topic==="ethos" ? "Ethos · Reference files" : hasOriginal ? "Reference files" : "Highlighted PDFs"]
   ].filter(([node])=>node.childElementCount);
   let firstShelf=true;
   for(const [node,title] of sections){
@@ -629,6 +673,7 @@ function showStudyMaterial(domain, entry){
     study.append(node);
   }
   // Keep the entire cover collection first, including reports on the SSE pages.
+  if(topic==="ethos")study.append(ethosNotes());
   study.append(notes,picker);
   if(citations.childElementCount){
     const heading=document.createElement("h3");
@@ -895,6 +940,12 @@ function applySearch() {
   window.scrollTo(0, 0);
 }
 
+function focusReading(){
+  study.tabIndex=-1;
+  study.focus({preventScroll:true});
+  study.scrollIntoView({block:"start"});
+}
+
 function focusTY() {
   const title = document.getElementById("ty-title");
   title.focus({preventScroll:true});
@@ -979,6 +1030,10 @@ function openLinkedQuestion() {
     readingRoute = false;
   }
   updateLocationTrail();
+  if (route === "ethos" && id === "reading" && !entry) {
+    history.replaceState(history.state, "", hash);
+    requestAnimationFrame(focusReading);
+  }
   if (section === "inspection" && id === "reports" && !entry) {
     history.replaceState(history.state, "", hash);
     inspectionReading.openReports(path[2]);
