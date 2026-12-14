@@ -1,37 +1,38 @@
 {
-  "cue": "AEN",
-  "cardTitle": "AEN",
-  "question": "How do you prepare to support a student with additional educational needs in your classroom?",
+  "cue": "SEN – General Approach",
+  "cardTitle": "SEN – General Approach",
+  "question": "What is your general approach to supporting students with special educational needs?",
   "domain": "Inclusion and Student Support",
   "created_at": "2026-12-10",
   "headingPrompts": true,
   "answer": [
-    "As the subject teacher, I take responsibility for every student’s learning from the outset. Before the first lesson, I review any Student Support Plan and consult the student and the special education team.",
-    "My subject expertise helps identify the precise barrier. A student may understand gradient yet misread a graph. I model rise and run with an auxiliary triangle. The student then determines and explains the gradient independently on a new graph.",
-    "We use that evidence to agree targeted support and define our respective roles in team teaching."
+    "Every student has a right to an appropriate education and to reach their full potential. As a subject teacher, I take responsibility for every student’s learning.",
+    "My provision is student-centred, needs-based and evidence-informed, underpinned by the Continuum of Support.",
+    "I use the school’s student information system, review Student Support Files and current Student Support Plans, liaise with the SET team and SNAs, and consult the student to identify strengths, barriers and priority learning needs.",
+    "Universal Design for Learning underpins my classroom practice, complemented by targeted individual interventions. I differentiate provision, remove unnecessary barriers, maintain appropriate academic challenge and promote independence.",
+    "I implement agreed strategies, document progress in the Student Support File and review provision collaboratively, adapting it as needs evolve."
   ],
   "headings": [
     {
-      "heading": "Advance planning",
-      "recall": "Review the plan and consult the student and team."
+      "heading": "Rights and full potential",
+      "recall": "Appropriate education; responsibility for every learner."
     },
     {
-      "heading": "Subject expertise",
-      "recall": "Distinguish conceptual understanding from difficulty interpreting a graph."
+      "heading": "Principles",
+      "recall": "Student-centred, needs-based, evidence-informed; Continuum of Support."
     },
     {
-      "heading": "Targeted support",
-      "recall": "Model an auxiliary triangle and assess transfer."
+      "heading": "Identify needs",
+      "recall": "Student information system, support files, SET, SNAs and student voice."
     },
     {
-      "heading": "Joint review",
-      "recall": "Agree teaching roles and evaluate independent performance."
+      "heading": "Provision",
+      "recall": "UDL complemented by targeted interventions; differentiate and maintain challenge."
+    },
+    {
+      "heading": "Review",
+      "recall": "Document, monitor, review and adapt."
     }
-  ],
-  "mediumAnswer": [
-    "I anticipate barriers to participation and adapt my teaching from the outset. I review any Student Support Plan, consult the student and liaise with the special education team before the first lesson.",
-    "My contribution is a precise assessment of mathematical understanding. If a student can explain gradient but struggles to read a graph, I model an auxiliary triangle. I then assess independent application on an unfamiliar graph.",
-    "We use that evidence to agree priority learning needs, plan team teaching and review the impact of any specialist support."
   ],
   "phraseWall": [
     "Responsibility from the outset",
@@ -78,6 +79,16 @@
       "source": "NEPS · Resource Pack",
       "heading": "Interview with student",
       "focus": "Ask what the student does well, what they find difficult and what might help."
+    }
+  ],
+  "longAnswer": [
+    {
+      "heading": "Subject-specific example",
+      "paragraphs": [
+        "I anticipate barriers to participation and adapt my teaching from the outset. I review any Student Support Plan, consult the student and liaise with the special education team before the first lesson.",
+        "My contribution is a precise assessment of mathematical understanding. If a student can explain gradient but struggles to read a graph, I model an auxiliary triangle. I then assess independent application on an unfamiliar graph.",
+        "We use that evidence to agree priority learning needs, plan team teaching and review the impact of any specialist support."
+      ]
     }
   ]
 }
