@@ -1,0 +1,60 @@
+{
+  "cue": "PPAD-E STAR",
+  "kind": "Illustrative STAR · Science",
+  "question": "How would a PPAD-E result change the way you teach a Science lesson?",
+  "domain": "Assessment, Reporting and Feedback",
+  "created_at": "2026-12-14",
+  "searchAliases": [
+    "PPAD E STAR",
+    "PPADE STAR",
+    "PPAD‑E STAR",
+    "PPAD-E example",
+    "science writing"
+  ],
+  "answer": [
+    {
+      "heading": "Situation",
+      "paragraphs": [
+        "Imagine a First Year student who explains a graph clearly to a partner but writes only “flat” on the page. Their PPAD-E reading comprehension is around average, but the writing sample also contains very short answers."
+      ]
+    },
+    {
+      "heading": "Task",
+      "paragraphs": [
+        "I’d want the student to put the science into words. What stayed the same, and for how long?"
+      ]
+    },
+    {
+      "heading": "Action",
+      "paragraphs": [
+        "I’d look at the writing with the student and the special education teacher. On a distance–time graph I’d ask them to trace the horizontal section and talk me through it.",
+        "We’d build one sentence together. “From minute two to minute three, the walker stayed four metres from the start.” Then I’d take away the sentence starter and give them a cooling graph."
+      ]
+    },
+    {
+      "heading": "Result",
+      "paragraphs": [
+        "I’d look for a sentence such as “The temperature stayed at 20 degrees Celsius from minute five to minute eight.” I’d check a second piece of work the following week to see whether they could do that independently."
+      ]
+    }
+  ],
+  "headingPrompts": true,
+  "headings": [
+    {
+      "heading": "Situation",
+      "recall": "A clear oral explanation and one written word."
+    },
+    {
+      "heading": "Task",
+      "recall": "Name the quantity and the interval."
+    },
+    {
+      "heading": "Action",
+      "recall": "Trace, rehearse, write and transfer."
+    },
+    {
+      "heading": "Result",
+      "recall": "Check precision on a new graph and again later."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "cue": "IQ in Depth",
+  "kind": "Independent study",
+  "question": "How do seven task scores become a Full Scale IQ of 100, and what can that number hide?",
+  "domain": "Assessment, Reporting and Feedback",
+  "created_at": "2026-12-14",
+  "guideFor": "assessment-cat4-iq",
+  "searchAliases": [
+    "IQ in depth",
+    "WISC-V UK",
+    "WISC V",
+    "WISC‑V",
+    "Wechsler",
+    "FSIQ",
+    "IQ measurement",
+    "IQ scoring"
+  ],
+  "answer": [
+    "In Pearson’s worked example, seven scaled scores add to 70. That total converts to an IQ of 100, with a 95% confidence interval of 94 to 106."
+  ]
+}

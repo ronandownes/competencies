@@ -86,7 +86,10 @@ const relatedQuestions = {
   "formative-star":["formative","questioning","effectiveness"],
   "school-community":["living-school-ethos","ai-plan","school-systems"],
   "digital-tools":["visualiser-teaching","school-systems"],
-  "assessment-cat4-iq":["cat4","assessment-ppad-e","exceptionally-able"],
+  "assessment-cat4-iq":["assessment-iq-star","assessment-iq-study","cat4","assessment-ppad-e","exceptionally-able"],
+  "assessment-iq-star":["assessment-cat4-iq","assessment-iq-study","visualiser-inclusion"],
+  "assessment-ppad-e":["assessment-ppad-e-star","assessment-ppad-e-study","literacy","dyslexia"],
+  "assessment-ppad-e-star":["assessment-ppad-e","assessment-ppad-e-study","scientific-literacy"],
   "development":["autism-strengths-and-needs","reflection","effectiveness","digital-ai-current"]
 };
 const signpostLinks = {
@@ -202,6 +205,28 @@ function renderQuestionMenu(domain, cards) {
     const option=new Option(questionTitle(q),q.id);
     option.dataset.label=option.textContent;
     (group || select).append(option);
+  }
+  // Support links to the same numbered Assessment cards, including on phones.
+  if(domain?.slug==="inclusion"){
+    const related=["assessment-cat4-iq","assessment-iq-star","assessment-iq-study",
+      "assessment-ppad-e","assessment-ppad-e-star","assessment-ppad-e-study"]
+      .map(id=>questionById.get(id)).filter(Boolean);
+    if(related.length){
+      const label=document.createElement("strong");
+      label.textContent="Related assessment questions";
+      const shortcuts=document.createElement("optgroup");
+      shortcuts.label=label.textContent;
+      list.append(label);
+      for(const q of related){
+        const link=questionLink(q.id);
+        link.title=q.question;
+        list.append(link);
+        const option=new Option(questionTitle(q),q.id);
+        option.dataset.label=option.textContent;
+        shortcuts.append(option);
+      }
+      select.append(shortcuts);
+    }
   }
   aside.replaceChildren(heading,select,list);
   if(domain?.slug==="planning"){

@@ -951,20 +951,63 @@ questions:
   - heading: "How would you act on the information?"
   - "Teach the link between the two views, then ask for an unfamiliar diagram independently. If spatial thinking is a strength, ask the student to design a net that almost works and explain why it fails. Use that evidence alongside the profile when discussing appropriate challenge."
   assessment-cat4-iq:
-  - heading: "What can I say to a parent?"
-  - "“This result suggests a particular strength in quantitative reasoning. I can show you where I’ve seen it in class.” Name the battery and the comparison group. Avoid converting the CAT4 average into a Full Scale IQ. A psychologist can advise on a broader individual assessment where appropriate."
-  - heading: "How can an average conceal a strength?"
-  - "Imagine four scores of 130, 110, 90 and 90. Their arithmetic mean is 105. Four scores of 105 give the same mean. Those patterns raise different questions. These are invented figures, not a way to calculate a new clinical score."
-  - heading: "How would I test my interpretation?"
-  - "If 130 was quantitative, offer the odd-number proof from Recognising Potential. If it was spatial, ask for a prediction about a folded net. Allow a diagram or an oral response. A student should have access to challenge while you gather evidence over time."
+  - {"heading":"What is WISC-V?"}
+  - "Say “Wisk Five”. WISC stands for Wechsler Intelligence Scale for Children. V is the Roman numeral for five, the edition. A psychologist administers the UK edition individually from age 6 to 16 years and 11 months. The same instructions and scoring rules allow comparison with children of a similar age in the UK standardisation sample."
+  - {"heading":"What does the child actually do?"}
+  - "Verbal comprehension. Explain how two ideas are alike or what a word means. The child has to express a relationship in words."
+  - "Visual spatial ability. Recreate a design with blocks, working out how the parts fit together."
+  - "Fluid reasoning. Find the missing part of an unfamiliar pattern or reason about what would balance a set of scales."
+  - "Working memory. Hold a sequence of numbers in mind and say it back in a different order."
+  - "Processing speed. Use a key to copy symbols quickly and accurately. A timed pencil task also draws on visual scanning and fine motor control. Take care when interpreting a slow response."
+  - {"heading":"How does the psychologist calculate the score?"}
+  - "First, the psychologist awards points on each task using the scoring rules. Those points give a raw score. In Pearson’s sample report, 25 raw points on Similarities convert to a scaled score of 13 for that child’s age. Subtest scaled scores have a mean of 10 and a standard deviation of 3."
+  - "Ten primary subtests produce five index scores, two subtests per index. Seven specified subtests contribute to the Full Scale IQ, or FSIQ. Averaging the five index scores would give the wrong calculation."
+  - {"heading":"Work through Pearson’s sample report"}
+  - "On PDF page 15, take Similarities 13, Vocabulary 11, Block Design 13, Matrix Reasoning 9, Figure Weights 10, Digit Span 8 and Coding 6."
+  - "13 + 11 + 13 + 9 + 10 + 8 + 6 = 70. This is a sum of scaled scores. On PDF page 16 the conversion gives a Full Scale IQ of 100, a percentile rank of 50 and a 95% confidence interval from 94 to 106. The interval reflects uncertainty in the estimate."
+  - {"heading":"How unusual is 115?","graph":"standard-score"}
+  - "The IQ scale has a mean of 100 and a standard deviation of 15. Move the score to 115. That’s one standard deviation above the mean, around the 84th percentile. A score of 130 is around the 98th percentile. The graph illustrates a normal distribution. Use the actual report for the percentile and confidence interval."
+  - {"heading":"What would I miss if I stopped at 100?"}
+  - "In that same report, the visual spatial index is 117 and processing speed is 83. I’d ask whether the student can see how a net folds into a cube but needs more time to draw it. I’d let them predict which faces meet, explain why and try a fresh net. I’d check what helped with the student and review it with the special education teacher."
+  - "Language, attention, the demands of the task and the conditions on the day can affect performance. I’d take the psychologist’s interpretation seriously, keep the report confidential and use the recommendations alongside the student’s work. A single score cannot set a ceiling on what I teach."
+  - {"heading":"Can CAT4 identify a student with a high IQ?"}
+  - "The Cognitive Abilities Test, Fourth Edition, gives a school a profile of verbal, quantitative, non-verbal and spatial reasoning. It can flag a strength worth exploring. Its overall score cannot be converted into a Wechsler Full Scale IQ."
+  - "Four hypothetical reasoning scores of 130, 110, 90 and 90 average 105. So do four scores of 105. If the 130 were quantitative, I might ask why consecutive odd numbers starting at one add up to a square. I’d invite a diagram as well as an algebraic argument."
+  assessment-iq-star:
+  - {"heading":"How would I check the student’s understanding?"}
+  - "Ask the student to show which rectangle represents each product. For (x + 2)(x + 3), the four areas are x², 3x, 2x and 6. The two strips have areas that add to 5x. The whole area is x² + 5x + 6."
+  - {"heading":"What counts as independent work?"}
+  - "For (x + 3)(x + 4), look for x² + 7x + 12 and a reason for the 7x. The student can choose to keep using a grid. Record whether they select and use it without a cue. If they only multiply the two constants, revisit the four partial products."
+  - {"heading":"What can I claim in an interview?"}
+  - "This is a rehearsal scenario. If asked for a past example, use the classroom work you actually observed. Only mention a psychologist’s report if you used one."
   assessment-ppad-e:
-  - heading: What do you read in the profile?
-  - Think of the route from a printed question to a written explanation. Can the student recognise the words, read at a manageable pace and make sense of the relationship? Can they express the idea in writing? PPAD-E brings together word reading, spelling, reading speed, reading comprehension and samples of writing.
-  - heading: Why is the writing sample interesting to a Maths teacher?
-  - A student may have an excellent idea and need help putting it on paper. Look with the special education teacher at features such as ideas, vocabulary, spelling and punctuation. Then look at the student’s own Maths work. A short written answer may conceal a convincing oral argument.
-  - Imagine the student can explain why a graph levels out but writes only “flat”. Model one sentence. “The volume stays the same between two and four minutes.” Ask them to adapt the sentence to a different graph. Offer time to rehearse with a partner before writing.
-  - heading: What would you check?
-  - Keep necessary access supports available. Ask for a new explanation independently and compare it with the oral one. You have used the literacy profile to decide what to teach. Stay with that purpose if the panel asks about IQ.
+  - {"heading":"Who uses PPAD-E in Ireland?"}
+  - "The Post-Primary Assessment and Diagnosis – English is a literacy assessment for teachers. The National Educational Psychological Service and the Educational Research Centre developed it together. Schools use it to identify strengths and difficulties and plan support."
+  - "Use the correct year group and testing window. The Irish norms are for First Year and Third Year in September, October or November. The original 2020 scoring manual covers First Year. The Educational Research Centre’s current guidance also covers Third Year."
+  - {"heading":"What does each task tell me?"}
+  - "Word reading. The student reads words aloud individually. Can they identify the printed words accurately?"
+  - "Spelling. The student writes words. I’d look at patterns in the errors and compare them with everyday writing."
+  - "Reading speed. How efficiently does the student read under time limits? Accuracy matters as well as pace."
+  - "Reading comprehension. Can the student make sense of the text and answer questions about it? A fluent oral reading alone cannot tell me that."
+  - "Writing samples. Can the student organise ideas and express them clearly? Look at the content, vocabulary and spelling separately. A short answer can conceal a good idea."
+  - "The last four tasks are normally given to a group. Follow the current administration and marking guide for sequence, timing and instructions. Keep the teaching supports in the examples below separate from the standardised test procedure."
+  - {"heading":"How are marks converted into scores?"}
+  - "The raw score usually counts correct responses. In the published scoring example for reading speed, incorrect responses are deducted. For instance, 24 correct and 3 incorrect would give a raw score of 21. You need the relevant norms to interpret 21."
+  - "The secure scoring tool converts the raw results for the four reading and spelling measures to standard scores and percentile ranks for the relevant year group. A standard score of 100 is the mean and 15 is one standard deviation. Teachers compare writing with a rubric and benchmark samples. Writing has no percentile rank."
+  - {"heading":"What if reading speed is 85 but comprehension is 115?"}
+  - "On the standard scale, those illustrative scores are around the 16th and 84th percentiles respectively. The 16th percentile describes a position in the comparison group. It doesn’t mean the student understood 16% of the text."
+  - "I’d ask whether time spent reading the instructions is getting in the way. I’d compare two equally demanding problems, allow enough reading time and listen to the student explain their method. I’d check the results with the special education teacher before drawing conclusions."
+  - {"heading":"Try the Science example","graph":"motion"}
+  - "Ask the student to trace the horizontal section. What stayed the same? Between which times? A precise answer is “The walker stayed four metres from the start from minute two to minute three.” Now ask them to describe the last section. Can they give the change in distance and the time taken?"
+  - "If they explain it aloud but struggle to write, model a sentence and let them rehearse it with a partner. On a new graph, check whether they can name the quantity, units and interval independently. Agree a review date and compare a later sample of their work."
+  - {"heading":"Can this tell me the student’s IQ or diagnose dyslexia?"}
+  - "PPAD-E measures English literacy. A reading score of 100 describes performance on that reading task. It tells me nothing directly about the student’s IQ. A low literacy score on its own cannot establish dyslexia. I’d consider the student’s language background, earlier work, teaching and response to support with the student and the team."
+  assessment-ppad-e-star:
+  - {"heading":"What did the student mean by “flat”?","graph":"motion"}
+  - "Invite the student to point to the section they mean. Ask, “What does four measure? What do two and three tell you?” Check whether they can explain the change orally before you supply any wording."
+  - {"heading":"How would you judge the next answer?"}
+  - "On a fresh graph look for the quantity, value, units and time interval. If the student writes “the temperature stayed the same”, acknowledge the correct idea and ask what a reader would still need to know. Keep a second example for the review."
+  - "This is an illustrative scenario. In a competency answer about past experience, give only the evidence you saw and the assessment information you actually used."
   assessment-numeracy-interpret:
   - heading: "Which Drumcondra test is on the report?"
   - "Read the full title. The Post-Primary Maths Test samples curriculum achievement. The separate Drumcondra Reasoning Test looks at general reasoning. A standard score is a way of reporting a result. It does not turn a Maths assessment into an IQ test."

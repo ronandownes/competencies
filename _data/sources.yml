@@ -662,6 +662,52 @@
       ],
       "localPath": null
     },
+    "pearson-wisc-v-example": {
+      "title": "WISC-V UK · Sample interpretive report",
+      "issuer": "Pearson Clinical",
+      "date": "2016",
+      "url": "https://www.pearsonclinical.co.uk/content/dam/school/global/clinical/uk-clinical/files/wisc5-sample-interpretive-report.pdf",
+      "passages": [
+        {
+          "page": 16,
+          "label": "Full Scale IQ",
+          "note": "Read across the bottom row. A total of 70 scaled points converts to 100, the 50th percentile. The 95% confidence interval is 94–106."
+        },
+        {
+          "page": 15,
+          "label": "Seven contributing subtests",
+          "note": "Follow the bold rows from raw points to age-scaled scores. Add only the seven scores in bold."
+        },
+        {
+          "page": 3,
+          "label": "How the scales work",
+          "note": "Subtests have a mean of 10 and a standard deviation of 3. Index scores and Full Scale IQ use 100 and 15."
+        }
+      ],
+      "localPath": null
+    },
+    "erc-ppad-e-faq": {
+      "title": "PPAD-E · Administration and norms",
+      "issuer": "Educational Research Centre",
+      "date": null,
+      "url": "https://www.erc.ie/erc-drumcondra-tests/information-for-schools/test-administration/ppade-faqs-2/",
+      "passages": [],
+      "localPath": null
+    },
+    "erc-ppad-e-scores": {
+      "title": "PPAD-E · Manual 3 · Scoring and interpretation",
+      "issuer": "NEPS and Educational Research Centre",
+      "date": "2020",
+      "url": "https://www.erc.ie/wp-content/uploads/2020/11/PPAD-E-Manual-3_Scoring-Reporting-Interpretation-and-Intervention.pdf",
+      "passages": [
+        {
+          "page": 24,
+          "label": "Understanding PPAD-E scores",
+          "note": "Compare the raw score, standard score and percentile. See the footnote on the writing rubric. This edition predates Third Year norms. Use current ERC guidance for year groups and timing."
+        }
+      ],
+      "localPath": null
+    },
     "pearson-wisc-v": {
       "title": "Wechsler Intelligence Scale for Children • Fifth UK Edition",
       "issuer": "Pearson Clinical",
@@ -1795,17 +1841,57 @@
       ]
     },
     "assessment-cat4-iq": {
-      "gl-cat4-ireland": [
+      "pearson-wisc-v-example": [
+        0,
         1,
         2
       ],
+      "pearson-wisc-v": [],
+      "gl-cat4-ireland": [
+        1,
+        2
+      ]
+    },
+    "assessment-iq-star": {
+      "pearson-wisc-v-example": [
+        0
+      ],
       "pearson-wisc-v": []
+    },
+    "assessment-iq-study": {
+      "pearson-wisc-v-example": [
+        0,
+        1,
+        2
+      ],
+      "pearson-wisc-v": [],
+      "gl-cat4-ireland": [
+        1,
+        2
+      ]
     },
     "assessment-ppad-e": {
       "erc-ppad-e": [],
+      "erc-ppad-e-scores": [
+        0
+      ],
+      "erc-ppad-e-faq": [],
       "dey-instruments": [
         0
       ]
+    },
+    "assessment-ppad-e-star": {
+      "erc-ppad-e-scores": [
+        0
+      ],
+      "erc-ppad-e": []
+    },
+    "assessment-ppad-e-study": {
+      "erc-ppad-e-scores": [
+        0
+      ],
+      "erc-ppad-e": [],
+      "erc-ppad-e-faq": []
     },
     "assessment-numeracy-interpret": {
       "erc-maths-report": [

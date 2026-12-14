@@ -1,51 +1,43 @@
 {
-  "cue": "PPAD-E and Literacy",
-  "cardTitle": "PPAD-E and Literacy",
-  "question": "What does PPAD-E assess and how would it inform your teaching?",
+  "cue": "PPAD-E",
+  "kind": "General knowledge and approach",
+  "question": "What does PPAD-E measure and how would you use the results in Maths or Science?",
   "domain": "Assessment, Reporting and Feedback",
   "created_at": "2026-12-14",
-  "answer": [
-    "PPAD-E assesses English literacy.",
-    "It covers word reading, spelling, reading speed, reading comprehension and writing samples.",
-    "It gives me no IQ score.",
-    "I’d look at the pattern of strengths and difficulties with the special education teacher and agree one practical response."
+  "searchAliases": [
+    "PPAD-E general",
+    "PPAD-E in general",
+    "PPAD E",
+    "PPADE",
+    "PPAD‑E",
+    "PPAD-E and literacy",
+    "word reading",
+    "literacy screening"
   ],
+  "studyHref": "https://ronandownes.github.io/competencies/reading/PPAD-E-Highlighted-V2.pdf#page=2",
+  "answer": [
+    "PPAD-E stands for Post-Primary Assessment and Diagnosis – English. It helps teachers identify which aspects of English literacy a student finds difficult. We use it in First and Third Year between September and November.",
+    "The teacher assesses word reading individually by listening to the student read aloud. The other four tasks usually take place in a group and cover spelling, reading speed, reading comprehension and samples of writing.",
+    "I’d look at the results separately with the special education teacher. A student might read slowly and still understand a demanding Science text given enough time.",
+    "I’d ask the student what helps, allow time to read and then ask them to explain a new graph in their own words. I’d listen for what changed, by how much and over what interval."
+  ],
+  "headingPrompts": true,
   "headings": [
     {
-      "heading": "Word reading",
-      "recall": ""
+      "heading": "Purpose",
+      "recall": "Identify particular literacy strengths and needs."
     },
     {
-      "heading": "Spelling",
-      "recall": ""
+      "heading": "Five tasks",
+      "recall": "Word reading individually and four tasks usually in a group."
     },
     {
-      "heading": "Reading speed",
-      "recall": ""
+      "heading": "Interpretation",
+      "recall": "Check reading speed alongside comprehension."
     },
     {
-      "heading": "Reading comprehension",
-      "recall": ""
-    },
-    {
-      "heading": "Writing samples",
-      "recall": ""
-    },
-    {
-      "heading": "Literacy profile and targeted support",
-      "recall": ""
+      "heading": "Follow-up",
+      "recall": "Can the student explain a fresh graph?"
     }
-  ],
-  "longAnswer": [
-    {
-      "heading": "If asked for more detail",
-      "paragraphs": [
-        "The Educational Research Centre specifies September to November for First and Third Years. I’d check the year group and the timing before interpreting a result.",
-        "If reading speed is a barrier, I’d reduce unnecessary text in a maths question, teach the key vocabulary and keep the mathematical challenge. I’d check whether the student can then interpret a new problem independently."
-      ]
-    }
-  ],
-  "sourceHref": "https://www.erc.ie/erc-drumcondra-tests/information-for-schools/post-primary/ppad-e-mdli-g/",
-  "sourceLabel": "Educational Research Centre · PPAD-E",
-  "studyHref": "https://ronandownes.github.io/competencies/reading/PPAD-E-Highlighted-V2.pdf#page=2"
+  ]
 }

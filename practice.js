@@ -505,7 +505,7 @@ function readGuide(question) {
  return guideLines(question).map(item=>item.title || item.lead || (item.heading ? item.heading.replace(/([^.!?])$/,"$1.") : item));
 }
 // The example uses a normal reference model, never a student's record or a test norm table.
-function scoreModel(){
+function scoreModel(initialScore=115){
  const figure=document.createElement("figure");
  figure.className="score-model";
  figure.innerHTML=`<figcaption>Illustration · Mean 100, standard deviation 15</figcaption>
@@ -532,6 +532,7 @@ function scoreModel(){
   find(".ticks").append(tick);
  }
  const [score,margin]=figure.querySelectorAll("input");
+ score.value=String(initialScore);
  function draw(){
   const v=score.valueAsNumber, m=margin.valueAsNumber, low=x(v-m), high=x(v+m);
   find(".area").setAttribute("d",path(v)+" L"+x(v)+" 128H24Z");
@@ -640,7 +641,8 @@ function addGuide(extras,question,dive) {
    node.dataset.historyStart="";node.tabIndex=-1;
   }
   guide.append(node);
-  if(line.graph)guide.append(supportGraph(line.graph));
+  if(line.graph==="standard-score")guide.append(scoreModel(100));
+  else if(line.graph)guide.append(supportGraph(line.graph));
   if(line.source==="dyslexia"||line.source==="dcd"){
    const source=document.createElement("a");
    const dys=line.source==="dyslexia";

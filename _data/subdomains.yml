@@ -418,7 +418,11 @@
           "assessment-diagnostic-choice",
           "cat4",
           "assessment-cat4-iq",
+          "assessment-iq-star",
+          "assessment-iq-study",
           "assessment-ppad-e",
+          "assessment-ppad-e-star",
+          "assessment-ppad-e-study",
           "assessment-numeracy-interpret",
           "assessment-reading-in-maths"
         ]

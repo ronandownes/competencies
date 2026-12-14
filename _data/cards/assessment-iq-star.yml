@@ -1,0 +1,60 @@
+{
+  "cue": "IQ STAR",
+  "kind": "Illustrative STAR · Maths",
+  "question": "How would you use an uneven cognitive profile to support a student in algebra?",
+  "domain": "Assessment, Reporting and Feedback",
+  "created_at": "2026-12-14",
+  "searchAliases": [
+    "IQ example",
+    "IQ STAR",
+    "binomial expansion",
+    "area model",
+    "WISC-V profile"
+  ],
+  "answer": [
+    {
+      "heading": "Situation",
+      "paragraphs": [
+        "Suppose a psychologist’s report highlights strong visual reasoning and slower processing speed. In Maths the student spots patterns quickly, but their written expansions are often unfinished."
+      ]
+    },
+    {
+      "heading": "Task",
+      "paragraphs": [
+        "I’d want to find out whether they understood where the middle term came from, while keeping the same algebra for everyone."
+      ]
+    },
+    {
+      "heading": "Action",
+      "paragraphs": [
+        "I’d ask the student to show me where they got stuck. I’d agree with them and the special education teacher how to reduce copying in line with the report.",
+        "For (x + 2)(x + 3), I’d give them a blank two-by-two grid with the factors already on the edges. Once they’d filled the four boxes, I’d ask, “Where can you see the 5x?”"
+      ]
+    },
+    {
+      "heading": "Result",
+      "paragraphs": [
+        "I’d look for the student to point to 2x and 3x and explain why they combine. On (x + 3)(x + 4), could they set up their own grid and justify the 7x without a prompt? That’s the evidence I’d bring back to the team."
+      ]
+    }
+  ],
+  "headingPrompts": true,
+  "headings": [
+    {
+      "heading": "Situation",
+      "recall": "Strong visual reasoning and unfinished work."
+    },
+    {
+      "heading": "Task",
+      "recall": "Keep the algebra and isolate the difficulty."
+    },
+    {
+      "heading": "Action",
+      "recall": "Use an area model and ask about the middle term."
+    },
+    {
+      "heading": "Result",
+      "recall": "Check transfer on a different pair of factors."
+    }
+  ]
+}
