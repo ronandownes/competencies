@@ -6,8 +6,9 @@
   "created_at": "2026-12-10",
   "headingPrompts": true,
   "answer": [
-    "As the subject teacher, I take responsibility for every student’s learning. I ask what helps them learn and what gets in the way.",
-    "Universal Design for Learning starts when I plan. I create my teaching materials digitally and I can print them. What’s essential for one student can benefit the whole class.",
+    "As the subject teacher, I have primary responsibility for teaching, learning and assessment for all young people in my classes, including those with special educational needs.",
+    "Within the Continuum of Support, my first response is Subject Classroom Support–All. I consult the young person, their parents or guardians and the special education teaching team to identify strengths and priority learning needs. Where there is a Student Support Plan, I adapt my teaching to help the young person achieve the agreed targets.",
+    "I use Universal Design for Learning to plan for meaningful participation. In Maths, I provide different ways to access a question and to demonstrate understanding.",
     {
       "supports": [
         {
@@ -37,21 +38,21 @@
         }
       ]
     },
-    "That’s Support for All. With the student and the team, I review their Student Support File. School Support for Some adds targeted teaching. School Support Plus for a Few adds intensive, individualised support.",
-    "I keep the learning challenging and check what the student can now do independently. We review the support together."
+    "I monitor progress and review the impact of these adaptations with the young person, their parents or guardians and the special education teaching team. Where further support is needed, we consider School Support–Some or, for more intensive, individualised support, School Support Plus–Few.",
+    "In Maths, I check whether the young person can apply what they have learned independently to an unfamiliar problem."
   ],
   "headings": [
     {
-      "heading": "Know the student",
-      "recall": "Ask what helps and what gets in the way."
+      "heading": "Primary responsibility",
+      "recall": "Teaching, learning and assessment for everyone in my classes."
     },
     {
-      "heading": "Plan for everyone",
-      "recall": "Place a diagram beside the question."
+      "heading": "Subject Classroom Support–All",
+      "recall": "Identify strengths and priority learning needs. Adapt teaching to the agreed targets."
     },
     {
-      "heading": "Agree the support",
-      "recall": "Review the file and plan with the student and support team."
+      "heading": "Meaningful participation",
+      "recall": "How can the young person access the question and demonstrate understanding?"
     },
     {
       "heading": "Check independence",
@@ -59,8 +60,8 @@
     }
   ],
   "phraseWall": [
-    "Responsibility from the outset",
-    "Subject-specific assessment",
+    "Primary responsibility for teaching, learning and assessment",
+    "Meaningful participation",
     "Priority learning needs",
     "Collaborative planning",
     "Independent application"
