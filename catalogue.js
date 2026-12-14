@@ -742,6 +742,11 @@ function renderPosts() {
       summary.append(" · ", date);
     }
     group.append(summary);
+    if(post.documents){
+      const links=document.createElement("p");
+      links.innerHTML='<a href="./science-maths-cv.html">Submitted CV</a> · <a href="./science-maths-cover-letter.html">Corrected letter</a> · Identifying details removed';
+      group.append(links);
+    }
     if (Array.isArray(post.specification) && post.specification.length) {
       const heading = document.createElement("h3");
       heading.textContent = "Job specification";
