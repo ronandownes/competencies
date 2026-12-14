@@ -19,16 +19,14 @@ headings:
   - heading: "Review"
     recall: "Follow up personally and observe the 20-school-day review period."
 star:
-  - heading: "Situation"
-    recall: "During a tutor check-in, a student accompanied by a friend reported repeated mockery and imitation."
-  - heading: "Task"
-    recall: "I needed to protect the student, document the concern and secure a prompt response."
-  - heading: "Action"
-    recall: "I listened, reassured both students and established what had happened. The student wanted the behaviour to stop. I explained the reporting process, signed a factual account and informed the Year Head and chaplain immediately. They coordinated the response with pupils and parents."
-  - heading: "Result"
-    recall: "Two weeks later, the student told me there had been no recurrence."
-  - heading: "Reflection"
-    recall: "As tutor, I retained responsibility for personal follow-up after referral."
+  - heading: Situation
+    recall: "A passing comment during a check-in."
+  - heading: Task
+    recall: "Find out what he meant in private."
+  - heading: Action
+    recall: "Listen, record the account electronically and follow up with the colleague handling it."
+  - heading: Result
+    recall: "The school acted on the concern and kept the parents and me informed over ten days to two weeks."
 mediumAnswer:
   - "I challenge ridicule and monitor exclusion during pair and group work. On supervision duty, I remain visible and attentive to changes in behaviour."
   - "I would stop the incident, ensure safety and listen privately. My record would distinguish direct observations from reported events. I would follow the school’s Bí Cineálta procedure and involve parents early."
