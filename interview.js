@@ -537,7 +537,7 @@ function setupInterview() {
 let startRehearsal;
 function setupRehearsal() {
   const ui=byElementId, dialog=ui("rehearsal"), domain=ui("set-domain"), topic=ui("set-topic"), picker=ui("set-question");
-  let deck=[], index=0, part=0, headings=true, reveal=false, resumeFocus;
+  let deck=[], index=0, part=0, headings=false, allSigns=true, reveal=false, resumeFocus;
   const bank=questions.filter(q=>q.answer.length && !q.guideFor).sort(byPriority);
   const scope=()=>domain.value==="school" ? schoolSet.map(id=>questionById.get(id)).filter(q=>q?.answer.length)
     : bank.filter(q=>!domain.value||q.domain===domain.value);
@@ -553,17 +553,18 @@ function setupRehearsal() {
     if(!q)return;
     const map=isMap(q);
     const total=partCount(q);
-    const lastPart=part===total-1;
+    const full=map && allSigns;
+    const lastPart=full || part===total-1;
     markStudied(q.id);
     ui("set-label").textContent=domainNames.get(q.domain)+"   /   "+(q.kind||q.topic||"");
     ui("set-title").textContent=questionTitle(q,reveal?q.question:shortCue(q));
     const text=ui("set-text");
     text.replaceChildren();
     if(map){
-      for(const [i,mark] of q.signposts.slice(0,part+1).entries()){
+      for(const [i,mark] of q.signposts.slice(0,full?total:part+1).entries()){
         const span=document.createElement("span");
         span.textContent=(i+1)+". "+mark.text;
-        if(i===part)span.setAttribute("aria-current","step");
+        if(!full && i===part)span.setAttribute("aria-current","step");
         text.append(span);
       }
     }else{
@@ -572,35 +573,37 @@ function setupRehearsal() {
     }
     text.classList.toggle("heading-list",map);
     const body=ui("slide-body");
-    body.scrollTop=map?body.scrollHeight:0;
+    body.scrollTop=map && !full?body.scrollHeight:0;
     ui("set-count").textContent=(index+1)+" of "+deck.length+" in set"+" · "+
-      (map?"Signpost ":"Paragraph ")+(part+1)+" / "+total;
-    ui("set-progress").firstElementChild.style.width=(100*(index+(part+1)/total)/deck.length)+"%";
+      (full?(total===1?"1 signpost":"All "+total+" signposts"):(map?"Signpost ":"Paragraph ")+(part+1)+" / "+total);
+    ui("set-progress").firstElementChild.style.width=(100*(index+(full?1:(part+1)/total))/deck.length)+"%";
     ui("show-question").textContent=reveal?"Hide question":"Show question";
     ui("show-question").setAttribute("aria-pressed",String(reveal));
     ui("set-mode").textContent=map?"Show answer":"Show signposts";
     ui("set-mode").disabled=!q.signposts.length;
     ui("set-mode").setAttribute("aria-pressed",String(map));
     showAll.hidden=!map;
-    showAll.disabled=lastPart;
+    showAll.textContent=full?"Step through":"Show all";
+    ui("restart-set").hidden=full;
     emphasis.hidden=map || !q.signposts.length;
     previous.disabled=index===0 && part===0;
     next.textContent=!lastPart?(map?"Reveal next →":"Next →"):index===deck.length-1?"Finish ✓":"Next question →";
   }
   function move(step) {
     const q=deck[index];
-    if(part+step>=0 && part+step<partCount(q)){part+=step;paint();return;}
+    if(!(isMap(q) && allSigns) && part+step>=0 && part+step<partCount(q)){part+=step;paint();return;}
     if(index+step<0)return;
     if(step>0 && !isMap(q))setRead(q,true);
     if(index+step===deck.length){dialog.close();return;}
     index+=step;
-    part=step<0?partCount(deck[index])-1:0;
+    allSigns=true;
+    part=step<0 && !isMap(deck[index])?partCount(deck[index])-1:0;
     paint();
   }
-  showAll.onclick=()=>{part=partCount(deck[index])-1;paint();next.focus({preventScroll:true});};
+  showAll.onclick=()=>{allSigns=!allSigns;part=0;paint();next.focus({preventScroll:true});};
   function reset(){
     deck=available().filter(q=>!picker.value||q.id===picker.value);
-    index=part=0;paint();
+    allSigns=true;index=part=0;paint();
   }
   function chooseQuestion(id) {
     picker.replaceChildren(new Option("All questions",""));
@@ -622,11 +625,11 @@ function setupRehearsal() {
   domain.onchange=()=>chooseTopic();
   topic.onchange=()=>chooseQuestion();
   picker.onchange=reset;
-  ui("restart-set").onclick=()=>{part=0;paint();};
+  ui("restart-set").onclick=()=>{allSigns=false;part=0;paint();};
   previous.onclick=()=>move(-1);
   next.onclick=()=>move(1);
   ui("show-question").onclick=()=>{reveal=!reveal;paint();};
-  ui("set-mode").onclick=()=>{headings=!headings;part=0;paint();};
+  ui("set-mode").onclick=()=>{headings=!headings;allSigns=true;part=0;paint();};
   ui("close-set").onclick=()=>dialog.close();
   ui("choose-set").onclick=()=>filters(ui("rehearsal-filters").hidden);
   dialog.addEventListener("keydown",event=>{
@@ -653,7 +656,7 @@ function setupRehearsal() {
     resumeFocus=document.activeElement;
     const q=questionById.get(id);
     domain.value=school?"school":q?.domain||name||"";
-    headings=true;reveal=false;filters(false);
+    headings=false;allSigns=true;reveal=false;filters(false);
     chooseTopic(title,id);
     if(!deck.length){domain.value="";chooseTopic();}
     if(!dialog.open)dialog.showModal();
