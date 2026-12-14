@@ -1,0 +1,51 @@
+{
+  "cue": "Choosing CPD",
+  "cardTitle": "Choosing CPD",
+  "question": "How do you decide which CPD courses to undertake?",
+  "domain": "CPD",
+  "created_at": "2026-12-14",
+  "headingPrompts": true,
+  "answer": [
+    "Where I have discretion, I select professional learning on the basis of an identified need, the quality of the research underpinning the programme and the opportunity to apply and evaluate what I learn.",
+    "I consider students’ work alongside departmental priorities and the school improvement plan. If students calculate a gradient accurately but struggle to explain its physical significance, I’d look for professional learning that deepens my pedagogical content knowledge of rate of change across Mathematics and Science.",
+    "I look at the expertise of the facilitator and the design of the programme. Will I see the approach modelled, have an opportunity to rehearse it, receive feedback and refine it in my own classroom?",
+    "I’d then review samples of students’ work with colleagues in both departments. Can students interpret the gradient of an unfamiliar graph, explain its units and justify their interpretation? That evidence would inform our next planning decision."
+  ],
+  "headings": [
+    {
+      "heading": "Relevance",
+      "recall": "Identify the need and the intended change in practice."
+    },
+    {
+      "heading": "School priorities",
+      "recall": "Relate evidence of understanding to subject planning and school self-evaluation."
+    },
+    {
+      "heading": "Programme quality",
+      "recall": "Examine the research, facilitator expertise, modelling, rehearsal and follow-up."
+    },
+    {
+      "heading": "Transfer",
+      "recall": "Review students’ explanations of rate of change in an unfamiliar context."
+    }
+  ],
+  "searchAliases": [
+    "How do you pick your CPD courses?",
+    "How do you choose CPD?",
+    "course selection",
+    "SSE",
+    "school self-evaluation",
+    "teacher professional learning",
+    "Cosán",
+    "professional development courses",
+    "Sims",
+    "EEF"
+  ],
+  "recallPrompt": "What aspect of teaching needs development? What does the programme offer? How would we judge its impact?",
+  "sourceLabel": "Sims et al. (2025) · Effective Teacher Professional Development",
+  "sourceHref": "https://doi.org/10.3102/00346543231217480",
+  "resourceLabel": "EEF · Effective Professional Development",
+  "resourceHref": "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/effective-professional-development",
+  "studyHref": "https://oide.ie/wp-content/uploads/2023/10/Looking-at-Our-School-2022-A-Quality-Framework-for-Post-Primary-Schools.pdf#page=33",
+  "showSourcesInPractice": true
+}

@@ -1,31 +1,52 @@
 {
-  "cue": "Professional Development",
-  "cardTitle": "Professional Development",
-  "question": "How do you develop professionally?",
+  "cue": "Approach to CPD",
+  "cardTitle": "Approach to CPD",
+  "question": "How do you approach continuing professional development?",
   "domain": "CPD",
   "created_at": "2026-12-14",
+  "headingPrompts": true,
   "answer": [
-    "I take considerable personal responsibility for my professional development. I combine formal CPD with professional reading and learning from colleagues.",
-    "For example, I attended the NCSE autism training in Navan and four follow-up sessions with the Middletown Centre for Autism and the NCSE at Thomond. Their communication checklist made me examine my own questioning.",
-    "When I sit beside a pupil now, I ask them to show me where they’d start and I wait. Then I give them a similar problem and check how much they can do without my prompting. I share what helps with the pupil and the team."
+    "I’m a very self-directed learner. The more experienced I’ve become, the more precise the questions I bring to my professional learning.",
+    "I use students’ work to identify an aspect of my teaching that warrants closer examination. I draw on published research and specialist training, and I test my interpretation with colleagues. That balance between individual enquiry and collaborative reflection is what I value in the Teaching Council’s Cosán framework.",
+    "Take the timing of my interventions in Mathematics. If I suggest factorisation to a student solving a quadratic equation, I can assess their fluency in factorising, but I’ve made the choice of method for them.",
+    "That distinction has changed my questioning. I allow time after I pose the question and again after the student’s initial response. It’s often in that second pause that the student begins to justify the answer.",
+    "A colleague observing that exchange can help me distinguish between eliciting a student’s reasoning and inadvertently directing it. On a subsequent problem, I look for evidence that the student can select a method and justify that decision independently."
   ],
   "headings": [
     {
-      "heading": "Professional learning",
-      "recall": "Formal courses, reading and colleagues."
+      "heading": "Professional autonomy",
+      "recall": "Frame a precise question about my own practice."
     },
     {
-      "heading": "Navan and Thomond",
-      "recall": "A communication checklist focused on my own teaching."
+      "heading": "Assessment validity",
+      "recall": "Distinguish choosing a method from executing it."
     },
     {
-      "heading": "Change in practice",
-      "recall": "Ask once, wait and observe."
+      "heading": "Questioning",
+      "recall": "Allow time for a response and for the reasoning to develop."
     },
     {
-      "heading": "Impact",
-      "recall": "Check the next task and discuss it with the pupil and team."
+      "heading": "Collaborative review",
+      "recall": "Examine when I intervene and what the student can subsequently do independently."
     }
   ],
-  "headingPrompts": true
+  "searchAliases": [
+    "How do you develop professionally?",
+    "How do you approach CPD?",
+    "teacher professional learning",
+    "TPL",
+    "continuous professional development",
+    "Cosan",
+    "teacher autonomy",
+    "NCSE training in Navan",
+    "Middletown",
+    "communication checklist",
+    "wait time"
+  ],
+  "recallPrompt": "What does my questioning allow me to infer about a student’s mathematical reasoning?",
+  "sourceLabel": "Timperley (2008) · Teacher Professional Learning and Development",
+  "sourceHref": "https://eric.ed.gov/?id=ED540736",
+  "resourceLabel": "Rowe (1986) · Research on wait time",
+  "resourceHref": "https://eric.ed.gov/?id=EJ333700",
+  "showSourcesInPractice": true
 }

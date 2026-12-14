@@ -829,7 +829,9 @@
       {
         "title": "Professional Learning",
         "cards": [
-          "development"
+          "development",
+          "cpd-current",
+          "cpd-selection"
         ]
       },
       {

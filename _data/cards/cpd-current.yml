@@ -1,0 +1,52 @@
+{
+  "cue": "Keeping Current",
+  "cardTitle": "Keeping Current",
+  "question": "How do you keep your professional knowledge and practice current?",
+  "domain": "CPD",
+  "created_at": "2026-12-14",
+  "headingPrompts": true,
+  "answer": [
+    "I distinguish between changes in curriculum and assessment, where I need to establish precisely what applies to a particular cohort, and developments in pedagogy, where I need to exercise critical judgement about the evidence.",
+    "I consult Department circulars, the relevant NCCA specifications and guidelines, and the State Examinations Commission’s instructions. I use Oide’s subject-specific materials to consider the implications for our planning.",
+    "Take the Physics in Practice Investigation. In preparing students, I can explicitly teach them how to evaluate an experimental method. During the assessed investigation, I keep my feedback general and non-directive. I’d want us to agree within the Science department where that boundary lies.",
+    "In my professional reading, I give particular weight to systematic reviews. I consider who participated, what was actually measured and how far the findings are applicable to the students I teach."
+  ],
+  "headings": [
+    {
+      "heading": "Authority and evidence",
+      "recall": "Establish what applies to the cohort and appraise research critically."
+    },
+    {
+      "heading": "Primary sources",
+      "recall": "Check the circular, specification and SEC instructions before planning."
+    },
+    {
+      "heading": "Physics in Practice",
+      "recall": "Distinguish explicit teaching of investigative skills from feedback during assessment."
+    },
+    {
+      "heading": "Critical appraisal",
+      "recall": "Examine the population, outcome measures and relevance to this class."
+    }
+  ],
+  "searchAliases": [
+    "How do you keep current?",
+    "How do you stay up to date?",
+    "How do you keep abreast of developments in education?",
+    "CPD",
+    "professional reading",
+    "curricular reform",
+    "SEC",
+    "AAC",
+    "Oide",
+    "NCCA",
+    "professional knowledge"
+  ],
+  "recallPrompt": "Which source governs this cohort? What has to change in departmental practice?",
+  "sourceHref": "https://curriculumonline.ie/getmedia/661fe09e-2b93-4f55-b548-ff87d7e38331/AAC_Guidelines_Physics_Final.pdf#page=16",
+  "sourceLabel": "NCCA · Physics in Practice · Role of the teacher, PDF pp. 16–17",
+  "studyHref": "https://oide.ie/post-primary/home/science/physics-senior-cycle/resources/",
+  "resourceHref": "https://www.teachingcouncil.ie/professional-learning/research/guide-to-online-library/",
+  "resourceLabel": "Teaching Council · Research library",
+  "showSourcesInPractice": true
+}

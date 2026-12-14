@@ -1746,11 +1746,35 @@ questions:
   - heading: What protects the working relationship?
   - You have listened, given a reason for your view and kept the focus on a fair outcome for the student. If your interpretation changes, say why. A useful result might be adding an alternative valid method to the department’s examples for the next common assessment.
   development:
-  - heading: Start at the point where training changed your behaviour
-  - You have specific professional learning to name. The NCSE course in Navan and follow-up sessions with Middletown and the NCSE gave you a communication checklist. The strongest interview detail is the question it made you ask about yourself. How quickly do I ask a second question?
-  - example: wait
-  - heading: Bring the training back to one pupil
-  - Describe sitting beside a pupil, asking where they would start and allowing them time to respond. Keep their usual means of communication available. A similar problem gives you a way to see what they can initiate independently. Talk to the pupil and team about what helped. That closes the gap between attending training and improving practice.
+  - heading: "What does experience contribute to professional learning?"
+  - "Experience gives me a substantial repertoire of teaching approaches. It also gives me a responsibility to examine the assumptions behind them. I can explain a method with considerable precision and still be mistaken about what a student has understood. That is where a second professional judgement is particularly valuable."
+  - heading: "Where does that sit within the professional standards?"
+  - "Section 5.1 of the Teaching Council’s Code addresses personal responsibility for professional knowledge, critical evaluation of practice and career-long development. Sections 6.1 and 6.4 extend that responsibility to collaboration with colleagues and the planning, implementation and evaluation of the curriculum."
+  - "Figure 1 in Cosán presents four overlapping dimensions. Learning can be individual and collaborative, formal and informal, personal and professional, school-based and external. A shared departmental priority can therefore lead one teacher to undertake independent study and another to observe a colleague. The value of bringing the two together lies in what each can contribute to a common question."
+  - heading: "What precisely am I trying to establish in Mathematics?"
+  - "Timperley’s synthesis of research on professional learning invites teachers to infer their own learning needs from evidence of students’ understanding. In this example I need to establish whether my questioning allows students to demonstrate strategic competence as well as procedural fluency."
+  - "Rowe’s work on wait time distinguishes the pause after a teacher’s question from the pause following a student’s response. The second is particularly pertinent when a student names a method and is still formulating a justification."
+  - heading: "What would a colleague contribute?"
+  - "I’d ask a colleague to record my exact question, the student’s initial response and my next intervention. We could then identify who first proposed the mathematical strategy. If I supplied it, a correct solution gives us limited evidence of independent selection."
+  - "I’d retain the student’s usual access supports, vary the equation and invite a justification. A student who chooses a different valid method and can defend it may offer particularly persuasive evidence of independent decision-making."
+  cpd-current:
+  - heading: "How do I establish which guidance applies?"
+  - "I check the issuing authority, publication date, status and cohort. A consultation draft can inform professional debate. For planning and assessment, I establish the requirements of the specification in operation and the relevant Department and State Examinations Commission instructions."
+  - heading: "What would that mean in a Science department?"
+  - "The NCCA guidelines for the Physics in Practice Investigation address the teacher’s role in supporting students and authenticating their work. The section on feedback is particularly important. General, non-directive feedback preserves the student’s responsibility for the decisions, analysis and report."
+  - "I’d use a departmental meeting to consider two situations. In a preparatory practical I can model how to evaluate the reliability of measurements. In assessed work, I can invite a student to explain a decision. Selecting the readings for them or editing their analysis would compromise the independence of the work. I’d check the current SEC brief and instructions before agreeing our approach."
+  - heading: "How do I evaluate research?"
+  - "I consider the research question, the comparison group where appropriate, the outcome measures and the context. If a study reports longer student responses, I want to know whether the quality of the reasoning improved as well. That distinction determines what I would look for in my own classroom."
+  - "The Teaching Council’s online library provides access to research. Oide’s subject materials support professional dialogue about implementation. I’d bring a specific implication to colleagues and agree what warrants a change in our subject plan."
+  cpd-selection:
+  - heading: "How do I establish the professional learning priority?"
+  - "Looking at Our School 2022 places professional learning within teachers’ collective or collaborative practice. I consider what I need to develop individually, which students stand to benefit and what the department could learn from the work. If the necessary expertise is already in the school, joint planning and peer observation may address that need directly."
+  - heading: "What distinguishes a well-designed programme?"
+  - "Section 9 of Cosán discusses possible quality criteria, including the research underpinning a programme, facilitator expertise, modelling and continuity of support. These are useful considerations when exercising professional judgement. They are presented in the framework as proposals for quality assurance."
+  - "The Education Endowment Foundation’s guidance identifies mechanisms such as modelling, rehearsal and feedback. Sims and colleagues examined 104 randomised trials. Their findings give qualified support to combining insight and motivation with the development of teaching techniques and support for embedding them in practice. No single feature guarantees an improvement."
+  - heading: "How would I evaluate transfer?"
+  - "Consider students who can calculate the gradient of a distance–time graph. On a graph of volume against time, can they interpret the gradient as a rate of change of volume, explain why the units might be litres per minute and account for a change in steepness?"
+  - "I’d compare explanations of similar difficulty with colleagues and examine the prompts students needed. An accurate calculation accompanied by an incorrect physical interpretation would lead us to revisit how we connect the two quantities in the classroom."
   effectiveness:
   - heading: "Which part of my teaching am I evaluating?"
   - "Start with your claim that students can interpret rate of change. Ask everyone individually what the slope of a distance–time graph means. Listen for a quantity and a unit. Record who explains it without prompting and how many still need the axis labels pointed out."

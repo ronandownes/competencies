@@ -28,7 +28,8 @@ const schoolSet = [
   "differentiation","aen","sen-policy","continuum","support-for-all","school-support-for-some","school-support-plus","complex-needs","adhd-support","adhd","working-in-a-special-class","formative","formative-star","feedback","reassessment","parent-teacher-meeting",
   "assessment-recognise-maths-potential","sse-numeracy","sse-reading","digital-tools","digital-tools-star","digital-responsibilities",
   "relate","relate-star","names-star","entry-routine","challenging","code-values","code-expectations","code-homework","code-recognition","code-disruption",
-  "safeguarding","disclosure","bi-cinealta","sip-evolution","ai-plan","digital-ai-classroom","digital-ai-current","contribution-school","whole-school-guidance","effectiveness"
+  "safeguarding","disclosure","bi-cinealta","sip-evolution","ai-plan","digital-ai-classroom","digital-ai-current","contribution-school","whole-school-guidance","effectiveness",
+  "development","cpd-current","cpd-selection"
 ];
 const relatedQuestions = {
   "know-our-school":["why-st-caimins","living-school-ethos","autism-asiam","ai-plan"],
@@ -136,7 +137,9 @@ const relatedQuestions = {
   "assessment-iq-star":["assessment-cat4-iq","assessment-iq-study","visualiser-inclusion"],
   "assessment-ppad-e":["assessment-ppad-e-star","assessment-ppad-e-study","literacy","dyslexia"],
   "assessment-ppad-e-star":["assessment-ppad-e","assessment-ppad-e-study","scientific-literacy"],
-  "development":["autism-strengths-and-needs","reflection","effectiveness","digital-ai-current"]
+  "development":["cpd-current","cpd-selection","autism-training","reflection","effectiveness"],
+  "cpd-current":["development","cpd-selection","physics-assessment","maths-reform-current","digital-ai-current"],
+  "cpd-selection":["development","cpd-current","autism-training","inspection-looking-at-our-school","effectiveness"]
 };
 const supportLinks = {
   "Support for All":"support-for-all",
@@ -167,7 +170,9 @@ const signpostLinks = {
   literacy:{Dyslexia:"dyslexia"},
   dyscalculia:{"Low numeracy":"low-numeracy",dyslexia:"dyslexia"},
   "low-numeracy":{dyscalculia:"dyscalculia"},
-  development: {"NCSE autism training":"autism-training","communication checklist":"autism-communication"}
+  development: {"timing of my interventions":"autism-training","changed my questioning":"questioning"},
+  "cpd-current": {"Physics in Practice Investigation":"physics-assessment"},
+  "cpd-selection": {"school improvement plan":"inspection-sse","identified need":"autism-training"}
 };
 const readPreference = (key, fallback) => {
   try {return JSON.parse(localStorage.getItem("competencies."+key)) ?? fallback;} catch {return fallback;}

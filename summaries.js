@@ -451,13 +451,13 @@ const readingSummaries = {
     example: "A shared practical can show both community and respect when everyone has a meaningful role and every student can explain the result."
   },
   "cosan": {
-    lead: "Cosán connects professional learning to a change in practice and its effect on students. Reflection makes that connection visible.",
+    lead: "Cosán recognises teachers’ professional autonomy and shared responsibility for the quality of teaching and learning. It connects professional learning with critical reflection on practice and its impact on students.",
     points: [
-      [20, "Ways to learn", "Reading, mentoring, collaboration and formal study can all contribute.", "Start with something students find difficult. Choose professional learning that might help you address that particular need."],
-      [24, "Individual reflection", "Ask what changed in your teaching and what the learner can now do.", "Keep a small piece of evidence, such as a before-and-after work sample, and consider competing explanations for the change."],
-      [25, "Shared reflection", "Discuss evidence with colleagues and agree a next step.", "A colleague may spot a pattern you missed. Plan a fresh task or observation to see whether the improvement transfers."]
+      [17, "Dimensions of teachers’ learning", "Figure 1 presents four overlapping dimensions. Learning may be individual and collaborative, formal and informal, personal and professional, school-based and external.", "Colleagues pursuing a shared priority can follow different paths. Independent engagement with research can inform joint planning, peer observation and collective review."],
+      [24, "Planning and critical reflection", "Teachers identify their own learning needs in the context of school planning and wider educational priorities.", "Sections 7.1–7.3 address planning and individual and collaborative reflection. Evidence may include student explanations, participation, samples of work and the teacher’s own interventions."],
+      [27, "Quality of professional learning", "Section 9 considers the research underpinning a programme, modelling of practice and provision for follow-up.", "The discussion continues on PDF page 28 with critical enquiry, purposeful collaboration and facilitator expertise. These are proposed quality considerations. The central evaluative question concerns what changed in practice and with what consequences for learners."]
     ],
-    example: "After trying an area model for factorising, compare independent work with a colleague and check whether students can explain the factors without the template."
+    example: "If I suggest factorisation, I can assess procedural fluency. To assess strategic judgement, I invite the student to select and justify a method. A colleague observing the exchange can help establish who made the mathematical decision."
   },
   "droichead": {
     lead: "The 2017 framework describes induction as structured professional learning for a newly qualified teacher, combining school-based learning with wider professional engagement.",

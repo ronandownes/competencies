@@ -1812,6 +1812,12 @@
           "label": "Practice, learning and collaboration · 4–6",
           "phrase": "challenging and achievable expectations",
           "note": "Adapt how students show what they know, review their work and share the approach with colleagues."
+        },
+        {
+          "page": 10,
+          "label": "Professional development · 5.1",
+          "phrase": "critically evaluating",
+          "note": "Registered teachers are responsible for keeping their knowledge current, evaluating their practice critically and engaging in professional development throughout their careers. Section 6 addresses collegiality and collaboration."
         }
       ]
     },
@@ -1840,6 +1846,30 @@
           "label": "Ways teachers learn · Figure 3",
           "phrase": "Mentoring",
           "note": "Reading, mentoring and working with colleagues all offer opportunities to learn. Pick one and explain what changed in your teaching."
+        },
+        {
+          "page": 17,
+          "label": "Figure 1 · Dimensions of teachers’ learning",
+          "phrase": "",
+          "note": "Cosán recognises four overlapping dimensions. Individual and collaborative learning can be formal or informal, personal and professional, school-based or external. Figure 1 appears on printed page 13."
+        },
+        {
+          "page": 27,
+          "label": "Programme design · Section 9",
+          "phrase": "Design and evaluation",
+          "note": "The Council considers how research, modelling, sustained engagement and follow-up might inform quality assurance. These are proposed considerations for evaluating provision."
+        },
+        {
+          "page": 28,
+          "label": "Methodologies and expertise · Section 9",
+          "phrase": "Facilitators",
+          "note": "Consider the facilitator’s expertise, opportunities for critical engagement with evidence, the relevance of the content and the scope for purposeful collaboration."
+        },
+        {
+          "page": 24,
+          "label": "Planning for professional learning · 7.1",
+          "phrase": "Planning for learning",
+          "note": "Use evidence from teaching to identify a professional learning priority within the context of school planning and wider educational developments."
         }
       ]
     }
@@ -2788,12 +2818,40 @@
     },
     "development": {
       "cosan": [
+        3,
+        6,
         0,
+        1,
+        2
+      ],
+      "teaching-council-code": [
+        3
+      ],
+      "jc-maths": [
+        0
+      ],
+      "caimins-induction": [
+        3
+      ]
+    },
+    "cpd-current": {
+      "teaching-council-code": [
+        3
+      ],
+      "cosan": [
         2,
+        1
+      ]
+    },
+    "cpd-selection": {
+      "cosan": [
+        4,
+        5,
+        6,
         1
       ],
       "teaching-council-code": [
-        2
+        3
       ],
       "caimins-induction": [
         3
