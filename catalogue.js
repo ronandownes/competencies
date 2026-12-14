@@ -405,6 +405,11 @@ function showStudyMaterial(domain, entry){
   book.onchange();
   study.append(bar,grid,picker);
   if (topic === "teaching") {
+    for (const original of document.querySelectorAll('#subjects-panel a[data-programme]')) {
+      const reader = original.cloneNode(false);
+      reader.textContent = original.dataset.programme.slice(3).toUpperCase() + " · Priority Learning Units and learning outcomes";
+      study.append(reader);
+    }
     const source = document.querySelector('#subjects-panel a[href*="/JC-L1-Programme-Statement-"]');
     if (source) {
       const link = source.cloneNode(false);
