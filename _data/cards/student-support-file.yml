@@ -6,8 +6,9 @@
   "created_at": "2026-12-12",
   "headingPrompts": true,
   "answer": [
-    "The Student Support File records provision and progress over time. The Student Support Plan within it specifies agreed targets and strategies.",
-    "As a subject teacher, I review those targets, consult the student and implement the agreed supports. I document their impact on participation and independent learning through the school’s confidential procedures."
+    "The Student Support File gives me the history of the supports tried and the progress made. I start with the current Student Support Plan and ask the student what’s helping and what’s still getting in the way.",
+    "I work with the student, parents and the SEN team to agree a priority need, a specific target and the strategies we’ll use. I value the SNA’s observations about what the student can do independently.",
+    "In Maths, I’d record how much prompting the student needs and bring examples of their work to the review. We can then decide together whether to keep, change or gradually withdraw a support."
   ],
   "headings": [
     {
@@ -28,6 +29,19 @@
       "heading": "What the file looks like",
       "paragraphs": [
         "The National Educational Psychological Service model brings together a checklist, a log of actions, the Student Support Plan and a review record. Schools can adapt the format. Use the school’s own process and keep student information confidential."
+      ]
+    },
+    {
+      "heading": "What would a target look like?",
+      "paragraphs": [
+        "For example, the student currently waits for an adult prompt to start. Over the next four weeks, using a visual checklist, the student will begin the first task without a verbal prompt in four out of five lessons. I’d agree who records progress and set a review date."
+      ]
+    },
+    {
+      "heading": "Is that an internal SEN meeting?",
+      "paragraphs": [
+        "The 2021 SNA advert describes a weekly internal meeting between the SNA team and the SEN coordinator. It says SNAs contribute to Student Support Plans and target setting. It does not say the full SEN team attends or that every plan is formally reviewed weekly.",
+        "I’d ask the SNA what they’ve noticed. When does the student get started independently? What helps on those days? I’d use those observations alongside the student’s own view and my classroom evidence."
       ]
     }
   ],
