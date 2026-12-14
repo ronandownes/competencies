@@ -251,6 +251,13 @@ for(const slug of ["Student-Voice","Reluctant-Learner"]){
   markedPages.push([1]);
 }
 // Cards refer to the shared PDF by name. The first valid highlight is the main reading.
+const aiV2=studyFiles.length, aiV1=aiV2+1;
+studyFiles.push("AI-in-Schools-V2-Highlighted.pdf","AI-in-Schools-V1-Highlighted.pdf");
+markedPages.push([29,6,16,17],[21,5,15,16]);
+for(const topic of ["assessment","teaching","planning","safeguarding","experience","inclusion","contribution"]){
+  documentsByTopic[topic].unshift(aiV2);
+}
+documentsByTopic.assessment.splice(1,0,aiV1);
 const studyIndex = new Map(studyFiles.map((file,i)=>[file.split("-Highlighted")[0],i]));
 const studyUrl = (i,page) => "./reading/"+studyFiles[i]+"#page="+page;
 function questionReadings(question){
@@ -365,10 +372,12 @@ function showStudyMaterial(domain, entry){
   const cue=entry ? cueKey(shortCue(entry.question)) : cueKey(search.value);
   const selected=entry?.question ?? entries.find(item=>item.key===cue)?.question;
   const readings=questionReadings(selected);
-  const ids=readings.length
+  let ids=readings.length
     ? [...new Set(readings.map(ref=>ref.index))]
     : matches.find(([pattern])=>pattern.test(cue))?.[1] ??
       (topic && topic !== "cpd" ? documentsByTopic[topic] : (!search.value.trim() ? studyFiles.map((_,i)=>i) : []));
+  if(topic==="assessment" || /\bai\b|genai|artificial intelligence|chatgpt/i.test(cue))
+    ids=[...new Set([aiV2,aiV1,...(ids||[])])];
   if(!ids?.length)return;
   const bar=document.createElement("div");
   bar.className="cover-tools";
@@ -390,6 +399,7 @@ function showStudyMaterial(domain, entry){
   const voicePages={0:3,3:21,13:11,10:79};
   const chosen=i=>readings.find(ref=>ref.index===Number(i));
   const first = i => {
+    if(Number(i)===aiV2) return ({planning:6,teaching:16,inclusion:17})[topic] || 29;
     const reading=chosen(i);
     if (reading) return reading.page;
     if (Number(i) === 5 && topic === "inclusion" && !cue.includes("differentiation")) return 80;
@@ -408,6 +418,13 @@ function showStudyMaterial(domain, entry){
     cover.style.backgroundPosition=(i%5*25)+"% "+Math.floor(i/5)*50+"%";
     if(i>=15)cover.style.background="white url("+studyUrl(i,1).split("#")[0].replace(".pdf",".png")+") center/contain no-repeat";
     const tile = readingTile(a,cover,name,studyFiles[i].split("-Highlighted")[0]);
+    if(i===aiV1 || i===aiV2){
+      const label=document.createElement("strong");
+      label.textContent=i===aiV2?"V2 · AI in Schools":"V1 · AI in Schools";
+      label.style.cssText="display:block;font-size:.84rem;line-height:1.2;padding:.35rem 0;color:#183a50";
+      a.title=label.textContent+" · Guidance on Artificial Intelligence in Schools";
+      tile.insertBefore(label,a.nextSibling);
+    }
     grid.append(tile);
   }
   page.onchange=()=>picker.querySelector("a").href=studyUrl(book.value,page.value);
