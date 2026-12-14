@@ -56,8 +56,8 @@
   function lookup(a) {
     const path = key(a.href);
     const file = path.split("/").pop();
-    const id = paths.get(path) || byFile[file] || file;
-    if (!docs.has(id) && readingSummaries[id]) register(id, a.textContent.trim() || file, a.href);
+    const id = a.dataset.publication || paths.get(path) || byFile[file] || file;
+    if (!docs.has(id) && readingSummaries[id]) register(id, a.dataset.title || a.textContent.trim() || file, a.href, a.dataset.issuer);
     return id;
   }
 
@@ -382,7 +382,7 @@
     }
   }
   function lists(root) {
-    const links = root.querySelectorAll("#publication-list li>a, .further-pdfs li>a, .resource-page a[href*='.pdf'], #subjects-panel a[href*='.pdf']:not([href*='#']):not(.jc-cover a), #subjects-panel a[href*='0062-2026'], .study-links a[href], .policy-sources div>a:last-child");
+    const links = root.querySelectorAll(".assessment-guide a[data-publication], #publication-list li>a, .further-pdfs li>a, .resource-page a[href*='.pdf'], #subjects-panel a[href*='.pdf']:not([href*='#']):not(.jc-cover a), #subjects-panel a[href*='0062-2026'], .study-links a[href], .policy-sources div>a:last-child");
     for (const a of links) {
       if (a.nextElementSibling?.classList.contains("qr-buttons")) continue;
       const id = lookup(a);

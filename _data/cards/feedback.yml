@@ -1,31 +1,31 @@
 {
   "domain": "Assessment, Reporting and Feedback",
   "created_at": "2026-12-14",
-  "cue": "Closing the Feedback Loop",
+  "cue": "Formative Feedback",
   "kind": "General approach",
-  "question": "How do you make sure students act on your feedback?",
+  "question": "How do you give formative feedback and establish whether it has improved learning?",
   "answer": [
-    "I build time into the lesson for students to use my feedback. I want the student to be able to tell me, “This is what I changed, this is why, and now I can do it on my own.”",
-    "Take a distance–time graph. Suppose I ask for the average speed between 20 and 30 seconds. A student might read both points correctly but divide the total distance by 30. I’d say, “You’ve read both points accurately. Show me the part of the journey we’re interested in. How far did they travel in those ten seconds?”",
-    "If they’re stuck, I’d draw a right-angled triangle using the two points. The student labels the two changes, corrects the calculation and explains what the answer means. Then they try a different graph without my prompt.",
-    "That’s how I close the feedback loop. We compare the two attempts and celebrate the progress. “You chose the right interval yourself this time. How did you spot it?” That gives the student a strategy they can use again and gives me something specific to report."
+    "I relate formative feedback to the success criteria. I identify what the student has done well, pinpoint the difficulty and give them time to improve the work while I’m there.",
+    "For example, on a distance–time graph, a student might read both points accurately but divide the total distance by the total time. We’re interested in the average speed between 20 and 30 seconds.",
+    "I’d say, “You’ve read both points correctly. How far did they travel in those ten seconds?” If necessary, I sketch a triangle and ask the student to label the changes in distance and time.",
+    "Then I give them a graph of a tank filling. When they select the interval themselves and explain the rate in litres per minute, I have evidence that the learning has transferred."
   ],
   "headings": [
     {
-      "heading": "Time to respond",
-      "recall": "Give the student time to improve the work during the lesson."
+      "heading": "Feedback",
+      "recall": "Relate the comment to an agreed criterion and give time to act on it."
     },
     {
-      "heading": "Locate the barrier",
-      "recall": "Acknowledge the accurate reading and ask about the interval."
+      "heading": "Misconception",
+      "recall": "The student can read the graph but uses the totals."
     },
     {
-      "heading": "Adapt",
-      "recall": "Sketch a triangle if needed. The student labels, calculates and explains."
+      "heading": "Prompt",
+      "recall": "Ask about the ten seconds. Add the triangle only if needed."
     },
     {
-      "heading": "Check independently",
-      "recall": "Change the graph. Ask what helped and recognise exactly what improved."
+      "heading": "Transfer",
+      "recall": "Listen for an independent explanation of the rate in litres per minute."
     }
   ],
   "searchAliases": [
@@ -40,12 +40,16 @@
     "acting on feedback",
     "celebrating achievement",
     "reapplying learning",
-    "effective feedback"
+    "effective feedback",
+    "closing the feedback loop",
+    "How do you make sure students act on your feedback?",
+    "formative feedback prompts",
+    "distance–time graph"
   ],
   "glossary": {
-    "Feedback loop": "The student acts on feedback and both student and teacher look at the new work to see what has improved and what still needs attention.",
-    "Formative feedback": "Information about what is working and how to improve, given in time for the student to use it."
+    "Formative feedback": "Information about the quality of the work in relation to the intended learning and how the student can improve it while there is time to act.",
+    "Feedback loop": "The learner acts on feedback and both student and teacher examine the new work to judge progress."
   },
-  "sourceLabel": "NCCA · Focus on Learning · Formative Feedback",
-  "sourceHref": "https://ncca.ie/media/1925/assessment-booklet-3_en.pdf#page=27"
+  "sourceLabel": "NCCA · Formative Feedback · Three types of prompt · PDF p. 9",
+  "sourceHref": "https://ncca.ie/media/1925/assessment-booklet-3_en.pdf#page=9"
 }

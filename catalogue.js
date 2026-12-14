@@ -512,10 +512,29 @@ function showStudyMaterial(domain, entry){
     for(const [node] of openCardPosition.reading){node.hidden=false;notes.append(node);}
   }
   if(topic==="assessment"){
-    const link=document.createElement("a");
-    link.href="./assessment-resources.html";
-    link.textContent="Official assessment resources";
-    notes.append(link);
+    const question=entry?.question;
+    const topicId=question?.guideFor || question?.exampleFor || question?.id;
+    const groups=[...document.getElementById("assessment-reading").content.querySelectorAll(".assessment-guide")];
+    const chosen=groups.find(group=>group.dataset.cards.split(" ").includes(topicId)) || (!question && groups[0]);
+    const links=document.createElement("nav");
+    links.className="assessment-links";
+    links.setAttribute("aria-label","Assessment reading");
+    for(const group of groups.slice(0,3)){
+      const a=document.createElement("a");
+      a.href="#/assessment/"+group.dataset.cards.split(" ")[0];
+      a.textContent=group.querySelector("h2").textContent;
+      if(group===chosen)a.setAttribute("aria-current","true");
+      links.append(a);
+    }
+    const all=document.createElement("a");
+    all.href="./assessment-resources.html";
+    all.textContent="All assessment resources →";
+    links.append(all);
+    if(chosen){
+      study.querySelector("h2")?.remove();
+      study.append(chosen.cloneNode(true));
+    }
+    study.append(links);
   }
   // Cross-domain links are study resources, separate from the numbered questions.
   const related={
@@ -687,7 +706,7 @@ function showStudyMaterial(domain, entry){
     }
     study.append(node);
   }
-  // Keep the entire cover collection first, including reports on the SSE pages.
+  // Preserve the full report collection and the original source notes.
   if(topic==="ethos")study.append(ethosNotes(selected));
   study.append(notes,picker);
   if(citations.childElementCount){
@@ -699,7 +718,7 @@ function showStudyMaterial(domain, entry){
     study.append(heading,hint,citations);
   }
   // Expose the remaining PDFs without repeating a source already next to a policy.
-  for(const link of study.querySelectorAll(".policy-sources a,.study-links a")){
+  for(const link of study.querySelectorAll(".policy-sources a,.study-links a,.assessment-guide a")){
     links.delete(link.href.split("#")[0]);
   }
   if(links.size){

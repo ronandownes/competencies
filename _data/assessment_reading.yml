@@ -1,0 +1,57 @@
+# The first card is the rehearsal link. Pages count the PDF cover as page one.
+- title: Formative assessment
+  cards: [formative, formative-star, formative-study]
+  summary: "What do the students’ explanations reveal, and how does that evidence change the lesson?"
+  items:
+    - {issuer: Department, id: junior-framework, page: 38, note: "Section 5.2 and Figure 3 connect classroom evidence, feedback and planning."}
+    - {issuer: NCCA, id: assessment-booklet-2_en.pdf, page: 6, note: "Elicit reasoning from the whole class. Allow thinking time before taking answers."}
+    - {issuer: NCCA, id: assessment-workshop-1_en.pdf, page: 5, note: "Distinguish the intended learning from the activity. Agree what success looks like."}
+    - {issuer: NCCA, id: feedback, page: 12, note: "Check whether students have time to consider feedback and improve their work."}
+    - {issuer: Department, id: laos, page: 31, note: "The Inspectorate describes assessment, questioning and developmental feedback side by side."}
+- title: Formative feedback
+  cards: [feedback, reassessment, feedback-study, self-assessment]
+  summary: "Where did the student succeed, what needs attention and what did the student subsequently do with the advice?"
+  items:
+    - {issuer: NCCA, id: feedback, page: 9, note: "Choose a reminder, scaffold or example prompt. The practice checklist is on page 12."}
+    - {issuer: NCCA, id: workshop-3-slides_en.pdf, page: 13, note: "A single slide on how to turn feedback into an opportunity to improve."}
+    - {issuer: Department, id: laos, page: 31, note: "The Inspectorate links oral and written feedback to clear strategies for improvement."}
+    - {issuer: NCCA, id: assessment-booklet-4_en.pdf, page: 7, note: "Prompts that help students explain what they learned and where they still need help."}
+    - {issuer: NCCA, id: jan07_asessment_for_learning.pdf, page: 2, note: "An earlier classroom example. Compare your feedback on a student’s work with the teacher’s response."}
+- title: Summative assessment
+  cards: [summative, visualiser-assessment]
+  summary: "What has the student achieved against agreed criteria? What can the same evidence tell us about subsequent teaching?"
+  items:
+    - {issuer: Department, id: junior-framework, page: 39, note: "Written tests can support judgements of achievement, formative feedback and reporting."}
+    - {issuer: Department, id: laos, page: 34, note: "How colleagues develop consistent judgements and dependable assessment practices."}
+    - {issuer: Department, id: circular-number-0062-2026-arrangements-for-the-implementation-for-junior-cycle-2026-2027.pdf, page: 17, note: "Current CBA arrangements and the implications for in-house examinations. See also sections 3.5–3.8."}
+    - {issuer: NCCA, id: review-meeting_en.pdf, page: 2, note: "Use the Features of Quality to reach a provisional judgement and review samples with colleagues."}
+    - {issuer: NCCA, id: reporting_guidelines.pdf, page: 8, note: "Report achievement clearly and explain the progress the student has made."}
+- title: Mathematics and Science
+  cards: []
+  summary: "Read the subject guidance alongside Circular 0062/2026 for the current arrangements."
+  items:
+    - {issuer: NCCA, id: assessment_guidelines_mathematics.pdf, course: jc-maths, title: Junior Cycle Mathematics · Assessment Guidelines, page: 23, note: "Feedback on the mathematical investigation after review. See also the formative questions on pages 38–39."}
+    - {issuer: NCCA, id: assessment-guidelines_science_oct_2018.pdf, course: jc-science, title: Junior Cycle Science · Assessment Guidelines, page: 13, note: "Distinguish the summative judgement on the investigation from ongoing formative practice. Feedback is on page 22."}
+    - {issuer: NCCA, id: learning-outcomes-booklet_en.pdf, page: 6, note: "Plan from a curriculum outcome to the intended learning and the evidence students will produce."}
+- title: Reporting and professional practice
+  cards: [parent-teacher-meeting]
+  summary: "How does evidence gathered in the classroom inform a conversation with a student, a parent or a colleague?"
+  items:
+    - {issuer: NCCA, id: reporting, page: 5, note: "Connect everyday conversations, written feedback and formal reports throughout the year."}
+    - {issuer: NCCA, id: reporting_guidelines.pdf, page: 6, note: "Invite students to reflect on progress. Use language that makes the learning explicit."}
+    - {issuer: Department, id: inspection-guide, page: 14, note: "Classroom visits, conversations with students and the review of their work."}
+    - {issuer: NCCA, id: facilitators-guide-final-en.pdf, page: 6, note: "Use the workshops with colleagues and identify a change in classroom practice to review."}
+- title: NCCA workshop slides
+  cards: []
+  summary: "Open the full presentations or use the summaries to go straight to a particular slide."
+  items:
+    - {issuer: NCCA, id: workshop-1_designed-slides_en.pdf, page: 1, note: "Identify the learning and agree how the class will recognise success."}
+    - {issuer: NCCA, id: workshop2_designed-slides-en.pdf, page: 1, note: "Plan a sequence of questions and follow up on the reasoning in an answer."}
+    - {issuer: NCCA, id: workshop-3-slides_en.pdf, page: 1, note: "Compare oral, written and peer feedback. Make time for a response."}
+    - {issuer: NCCA, id: workshop4_designed-slides-en.pdf, page: 1, note: "Model reflection and help students assess their own work."}
+- title: Inclusive assessment and transition
+  cards: []
+  summary: "These examples belong to particular programmes and phases of education. Use the relevant programme guidance when judging achievement."
+  items:
+    - {issuer: NCCA, id: scl1l2lp-assessment-guidelines_en.pdf, page: 13, note: "Use the progression continuum to inform teaching. Page 4 explains the role of the portfolio in certification."}
+    - {issuer: NCCA, id: assessment_in_the_primary_school_curriculum_guidelines_for_schools.pdf, page: 9, note: "Historical primary guidance on assessment for and of learning. Useful background for transition into First Year."}

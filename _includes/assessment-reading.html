@@ -1,0 +1,28 @@
+{% for group in site.data.assessment_reading %}
+<section class="assessment-guide" id="reading-{{ group.title | slugify }}" data-cards="{{ group.cards | join: ' ' }}">
+  <h2>{{ group.title | escape }}</h2>
+  <p>{{ group.summary | escape }}</p>
+  <ul>
+    {% for item in group.items %}
+      {% if item.course %}
+        {% assign subject = site.data.jc_assessment | where: "course", item.course | first %}
+        {% assign url = subject.guide %}
+        {% assign title = item.title %}
+      {% else %}
+        {% assign publisher = site.data.national.publishers[item.issuer] %}
+        {% assign publication = publisher.works | where: "id", item.id | first %}
+        {% assign title = publication.title %}
+        {% assign url = publication.url %}
+        {% if publication.card %}
+          {% assign field = publication.field | default: "sourceHref" %}
+          {% assign url = site.data.cards[publication.card][field] | split: "#" | first %}
+        {% endif %}
+      {% endif %}
+      <li>
+        <a data-publication="{{ item.id }}" data-title="{{ title | escape }}" data-issuer="{{ item.issuer }}" href="{{ url | escape }}#page={{ item.page }}" target="_blank" rel="noopener noreferrer"><span>{{ item.issuer }}</span> {{ title | remove_first: "Focus on Learning · " | escape }} <b>PDF p. {{ item.page }} ↗</b></a>
+        <small>{{ item.note | escape }}</small>
+      </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endfor %}

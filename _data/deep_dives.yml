@@ -1085,6 +1085,8 @@ questions:
   - heading: How would you review progress fairly?
   - Use the prompting example as a possible comparison. In your own story, stay with what you actually observed. Compare similar tasks over time, including the amount of prompting, the student’s comfort and their own view. Agree with the team what to retain and the next step to try.
   formative:
+  - heading: "What makes a classroom check formative?"
+  - "The purpose lies in how we use the evidence. I might collect thirty correct calculations and still have no indication that students understand the underlying relationship. A prediction with a reason lets me identify the assumption a student has made. I then adapt the teaching and students reconsider their own reasoning."
   - heading: "What would you ask the whole class?"
   - "Suppose the learning intention is to explain percentage change. Agree a success criterion with the class. “I can identify the amount that represents 100% at each step and explain why.” Ask everyone to find 10% of 80, then predict whether a 10% increase followed by a 10% decrease brings them back to 80."
   - heading: "Where is the barrier?"
@@ -1095,6 +1097,8 @@ questions:
   - "Ask everyone to increase 100 mL by 20% and then decrease the new volume by 20%. Ask for the working before revealing the answer. The student who explains why the decrease is 24 mL has identified 120 mL as the new whole. The final volume is 96 mL."
   - heading: "What do you do with that evidence?"
   - "Ask the student to compare their attempts. “You spotted the new whole yourself. What helped you see it?” If the difficulty persists, let them measure out the volumes in a graduated cylinder and explain each change. Revisit the idea in a price problem next lesson."
+  - heading: "How would you assess the same depth of understanding in Science?"
+  - "Before a practical investigation, I might ask students to sketch the result they expect and justify the shape of the graph. I compare their predictions with their explanations after the investigation. If the class describes a trend but offers no evidence, I model how to support a claim with two measurements. Students then justify a conclusion from a different set of data."
   formative-star:
   - heading: What changed when the signs changed?
   - Compare x² + 5x + 6 = (x + 2)(x + 3) with x² − 5x + 6 = (x − 2)(x − 3). The constants in the brackets changed sign. Both brackets still started with x. Success here gave me very little evidence about how students would choose between two different patterns.
@@ -1119,11 +1123,19 @@ questions:
   - heading: Give them a reader
   - Ask a partner to follow a solution without any spoken explanation. Have them mark the first place they need to ask a question. Give the author a chance to revise that line. Then let each student present a fresh solution on the actual page layout.
   summative:
+  - heading: "Can the same test serve both purposes?"
+  - "Yes. A judgement against agreed criteria at the end of the unit is summative. When I use the responses to adjust my teaching and students use the feedback to improve, we are making formative use of that evidence. The distinction is the purpose for which the evidence is used."
+  - heading: "How do you establish validity and consistency?"
+  - "I map the questions and allocation of marks to the intended learning. A task that only asks for a calculation tells me very little about a student’s ability to interpret the result. For a common test, I would review a sample of scripts with colleagues, including alternative valid solutions, and resolve differences in how we apply the marking scheme."
   - heading: Read across and down
   - Look across a paper to see where one student’s understanding broke down. Then look down the class results for a particular item. If many students calculated a gradient and few could explain its meaning, you have a reason to revisit interpretation with the whole class.
   - example: gradient
   - heading: What comes after the mark?
   - For the gradient example, ask students to explain what a rise of two litres per minute means for a filling tank. Use a new graph later. Distinguish the attainment recorded on the original paper from what you learn after teaching the idea again.
+  - heading: "Can you compare personalised reassessment scores?"
+  - "Students attempted different sets of questions. I can compare a student’s original response with their later solution to a comparable problem. I would not use the personalised totals to rank students. In reporting, I distinguish achievement on the common assessment from the progress evident in subsequent work."
+  - heading: "How does that apply to a Science CBA?"
+  - "Students can use feedback on earlier investigations to refine how they justify a conclusion. For the Classroom-Based Assessment, I make a provisional on-balance judgement using the published Features of Quality. Following the Subject Learning and Assessment Review meeting I reconsider the judgement in light of the discussion and give feedback on the evidence in the work."
   self-assessment:
   - heading: "What would a student say about their own graph?"
   - "“I put time on the horizontal axis and volume on the vertical axis. I can read a point, but I’m not sure what the slope tells me.” That identifies a next step you can act on. Agree that a good interpretation names the two quantities and the unit of rate."
@@ -1132,6 +1144,8 @@ questions:
   - heading: "Where is the evidence of self-assessment?"
   - "The student identifies the error, corrects the working and chooses a check for next time. Close the guide. Ask for the rate on a fresh line with a non-zero intercept. Let the student explain how they now know their answer is reasonable. The Managing Myself plan links this habit to goal setting."
   feedback:
+  - heading: "How much support do you give?"
+  - "The NCCA distinguishes reminder, scaffold and example prompts. On a graph I might begin by asking which interval matters. If that is insufficient, I might mark the two times and ask the student to draw the triangle. If the difficulty persists, I can model a different interval and ask the student to explain how the same reasoning applies to their own."
   - heading: "What does closing the feedback loop look like?"
   - "There are two responses to look for. The teacher changes the explanation or support in light of the evidence. The student uses the feedback to improve the work. Look at the next attempt together and decide what to do next."
   - heading: "What would you actually say?"

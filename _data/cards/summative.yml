@@ -1,25 +1,50 @@
 {
   "cue": "Summative Assessment",
   "cardTitle": "Summative Assessment",
-  "question": "How do you use the results of a class test?",
+  "question": "How do you use summative assessment to judge achievement and inform your teaching?",
   "domain": "Assessment, Reporting and Feedback",
   "created_at": "2026-12-14",
   "answer": [
-    "I look at which questions students attempted and where the marks were lost. Several students might calculate a gradient correctly but struggle to interpret it.",
-    "I’d use that evidence to plan a short follow-up lesson, then ask them to interpret a different graph."
+    "I use summative assessment to make a professional judgement about what students have achieved at the end of a unit of learning. I align the questions and the marking criteria with the intended learning outcomes.",
+    "In Maths, for example, if the outcome requires students to interpret a rate of change, I award marks for explaining what the gradient means in context as well as for calculating it.",
+    "After a Second Year test, I analysed the scripts question by question. I gave each student a worked solution guide and a personalised reassessment. I changed the numbers and kept the mathematical demand the same.",
+    "The original test recorded attainment. Comparing the two attempts showed me which steps each student could now complete independently and where further teaching was needed."
   ],
   "headings": [
     {
-      "heading": "Look beyond the total",
-      "recall": "I look at which questions students attempted and where the marks were lost. Several…"
+      "heading": "Attainment",
+      "recall": "Judge achievement against the intended outcomes and agreed criteria."
     },
     {
-      "heading": "Find a pattern",
-      "recall": "I’d use that evidence to plan a short follow-up lesson, then ask them to interpret a…"
+      "heading": "Validity",
+      "recall": "A question on interpretation must give credit for meaning and units."
     },
     {
-      "heading": "Plan a response",
-      "recall": "Plan a response"
+      "heading": "Second Year",
+      "recall": "Review each script and set a comparable task for each student."
+    },
+    {
+      "heading": "Formative use",
+      "recall": "Distinguish the original attainment from subsequent independent improvement."
     }
-  ]
+  ],
+  "kind": "General approach",
+  "sourceLabel": "Department · Framework for Junior Cycle 2015 · Tests and reporting · PDF p. 39",
+  "sourceHref": "https://ncca.ie/media/3249/framework-for-junior-cycle-2015-en.pdf#page=39",
+  "searchAliases": [
+    "How do you use the results of a class test?",
+    "assessment of learning",
+    "summative and formative assessment",
+    "validity",
+    "reliability",
+    "marking scheme",
+    "question analysis",
+    "attainment and progress",
+    "AoL"
+  ],
+  "glossary": {
+    "Summative assessment": "A judgement of achievement against agreed criteria at the end of a period of learning.",
+    "Validity": "How well the evidence supports the intended interpretation of the assessment result.",
+    "Reliability": "How consistently an assessment produces results under comparable conditions."
+  }
 }

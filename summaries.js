@@ -715,13 +715,13 @@ const readingSummaries = {
     example: "Show an early solution, the feedback given and the student’s independent second attempt. Explain the decision you made for the next lesson."
   },
   "junior-framework": {
-    lead: "The 2015 Framework sets out how subjects, short courses, other learning experiences and Wellbeing contribute to a broad Junior Cycle education.",
+    lead: "Chapter 5 of the 2015 Framework explains how formative and summative assessment complement each other. Use the current circular for operational arrangements.",
     points: [
-      [0, "Learning", "Statements of learning and key skills connect work across subjects.", "Start with a subject learning outcome. Decide which key skill students will actually practise while working towards it."],
-      [0, "Assessment", "Classroom learning, feedback and assessment form a continuing process.", "Use the subject guidelines for Classroom-Based Assessments and consult current arrangements for the relevant cohort."],
-      [0, "Reporting", "The Junior Cycle Profile of Achievement presents a broader picture of achievement.", "Distinguish an examination result, a classroom assessment descriptor and other areas of learning when speaking to families."]
+      [37, "Purpose", "Both forms of assessment support learning.", "Plan opportunities for students to demonstrate understanding, practical skills and application across a range of tasks."],
+      [38, "Formative use", "Interpret responses in relation to the intended learning.", "Figure 3 connects planning, teaching, review and reporting. Students can also give teachers feedback on their progress."],
+      [39, "Summative judgement", "Use a body of evidence to judge achievement at a point in time.", "Written tests can also inform the teaching that follows. Plan time for students to consider and use feedback."]
     ],
-    example: "A Science class tests insulation. Students plan a fair test, graph the results in Maths and explain what the evidence allows them to conclude."
+    example: "The class test records attainment. A second question with different numbers shows whether the student can now apply the method without the worked solution."
   },
   "platforms": {
     lead: "Circular 0074/2020 addresses continuity of learning through agreed communication and teaching platforms. It was written in the context of school disruption.",
@@ -796,13 +796,13 @@ const readingSummaries = {
     example: "If students struggle to explain calculations, model one explanation approach across classes, compare later examples and ask students what changed."
   },
   "laos": {
-    lead: "Looking at Our School 2022 describes effective and highly effective practice in learning and teaching, and in leadership and management.",
+    lead: "The Inspectorate’s post-primary framework sets out effective and highly effective practice. The assessment standards cover what students can explain, what teachers do with evidence and how colleagues reach consistent judgements.",
     points: [
-      [0, "Learners", "Pay attention to both learner outcomes and learner experiences.", "Look for what students understand and can do, how they engage and how much responsibility they take for learning."],
-      [0, "Teachers", "Consider individual practice and collective or collaborative practice.", "Describe your own teaching decision, then show how shared planning or review with colleagues improved it."],
-      [0, "Leadership", "The framework includes leading learning, managing the organisation, developing the school and building leadership capacity.", "Use the statements of practice to guide a focused review and identify the next improvement."]
+      [28, "Learner experience", "Can students evaluate their own progress?", "Invite a student to identify a strength and an area for development in a recent piece of work."],
+      [31, "Individual practice", "Plan formative and summative assessment and involve students in developing success criteria.", "Use oral and written feedback to agree a strategy for improvement. Adapt the assessment to the learner and keep useful records."],
+      [34, "Collective practice", "Develop a consistent approach to assessment across the school.", "Discuss what counts as evidence in student work and how a shared approach to feedback can support improvement."]
     ],
-    example: "Bring two anonymous samples to a Maths meeting, agree what a convincing justification contains and use that shared understanding in the next lesson."
+    example: "In a departmental review, compare two anonymous explanations of gradient. Agree what distinguishes a calculation from a convincing interpretation, then use that distinction in the next common assessment."
   },
   "jc-maths": {
     lead: "Junior Cycle Maths connects fluency, understanding, reasoning and problem-solving. The unifying strand runs through every area of the course.",
@@ -915,20 +915,92 @@ const readingSummaries = {
   "reporting": {
     lead: "Ongoing reporting is a conversation about learning. Students and families should know what is going well, what needs attention and what to do next.",
     points: [
-      [0, "Evidence", "Refer to something the student has actually demonstrated.", "Choose a recent piece of work and relate it to a learning intention. Avoid vague comments about general ability."],
-      [0, "Dialogue", "Invite students to reflect on their progress and explain their next step.", "Use student-friendly language. A parent should be able to understand the advice without knowing the course terminology."],
-      [0, "Continuity", "Connect everyday feedback, conversations and written reports.", "Revisit earlier advice at the next opportunity. A later work sample can show whether the feedback changed anything."]
+      [6, "Evidence", "Refer to something the student has actually demonstrated.", "Choose a recent piece of work and relate it to a learning intention. Avoid vague comments about general ability."],
+      [6, "Dialogue", "Invite students to reflect on their progress and explain their next step.", "Use student-friendly language. A parent should be able to understand the advice without knowing the course terminology."],
+      [5, "Continuity", "Connect everyday feedback, conversations and written reports.", "Revisit earlier advice at the next opportunity. A later work sample can show whether the feedback changed anything."]
     ],
     example: "Your graph has a consistent scale. Next time, include the units on both axes and use two plotted points to describe the change."
   },
-  "feedback": {
-    lead: "Formative feedback closes the gap between what a learner can do now and the intended learning. Plan time for the learner to act on it.",
+  "workshop-1_designed-slides_en.pdf": {
+    lead: "The first NCCA workshop separates the purpose of learning from the activity used to teach it.",
     points: [
-      [0, "Goal", "Clarify what successful work looks like.", "Use an example or agreed success criteria so the student can recognise quality in their own work."],
-      [0, "Evidence", "Name the part that works and identify a specific improvement.", "Focus on the work, process or strategy. Prioritise a change the student can make on the next attempt."],
-      [0, "Action", "Build correction, redrafting or a fresh attempt into the lesson.", "Ask the learner to explain what changed. Check a related question to see whether the improvement transfers."]
+      [5, "Intention", "State the intended learning and why it matters.", "Explain the thinking students are expected to develop."],
+      [7, "Criteria", "Agree what successful work will show.", "Make the intended standard visible through an example."],
+      [9, "Participation", "Discuss specific criteria with the class.", "Invite students to apply the same criteria to their own attempts."]
     ],
-    example: "A student chose the right formula but mixed centimetres and metres. Ask them to underline the units, convert and check a second example."
+    example: "Students compare two graphs of the same data and decide which scale better communicates the change."
+  },
+  "workshop2_designed-slides-en.pdf": {
+    lead: "Effective questioning depends on how a question is framed, who has time to respond and how the teacher uses the answer.",
+    points: [
+      [5, "Evidence", "Identify the understanding the question should uncover.", "A plausible incorrect answer can help reveal an assumption."],
+      [8, "Participation", "Allow everyone time to think before inviting contributions.", "Pair discussion gives students an opportunity to rehearse an explanation."],
+      [9, "Response", "Follow up on the reasoning.", "Invite another explanation or a counterexample before resolving the issue."]
+    ],
+    example: "Ask whether a rectangle with a greater perimeter must have a greater area. Invite students to challenge the claim with measurements."
+  },
+  "workshop-3-slides_en.pdf": {
+    lead: "The NCCA slides connect the quality of the work, the intended standard and the action a student can take next.",
+    points: [
+      [5, "Direction", "Make the goal and the present quality of the work clear.", "Identify the particular change most likely to improve this attempt."],
+      [7, "Dialogue", "Use oral feedback while the student is working.", "Ask the learner to explain what they will revise."],
+      [13, "Follow-through", "Provide time for students to make the improvement.", "Check their response against the criterion and review a subsequent task."]
+    ],
+    example: "A student has an accurate table but a weak conclusion. Ask which two measurements justify the claim, then invite a revised conclusion."
+  },
+  "workshop4_designed-slides-en.pdf": {
+    lead: "Reflection becomes useful when students can explain how they learned, assess their progress and decide what to try next.",
+    points: [
+      [4, "Metacognition", "Help students recognise the strategies they used.", "Ask them to identify a decision that changed their understanding."],
+      [7, "Self-assessment", "Make the criteria explicit before asking for a judgement.", "Invite students to justify their evaluation with evidence from their own work."],
+      [11, "Modelling", "Demonstrate the process of reflecting on an attempt.", "Think aloud about a revision and explain how you decided on it."]
+    ],
+    example: "After factorising, ask which feature of the expression suggested a particular method and how the student checked the result."
+  },
+  "jan07_asessment_for_learning.pdf": {
+    lead: "This 2007 NCCA article uses a Junior Cycle History assignment to illustrate how a teacher translates a professional judgement into advice for a student.",
+    points: [
+      [1, "Shared criteria", "Make the intended learning explicit before evaluating the work.", "The same evidence can be used to identify both achievement and a point for development."],
+      [2, "Feedback to the learner", "Acknowledge a precise strength before prompting revision.", "Questions direct attention to a criterion the student has only partly addressed."],
+      [2, "Commentary for colleagues", "Professional analysis and a student-facing prompt have different audiences.", "A full analysis of the work can inform one concise question that leaves the thinking with the student."]
+    ],
+    example: "Professional judgement in Maths might identify confusion between a final value and a change. The prompt to the student might simply be “How much was in the tank at the start?”"
+  },
+  "review-meeting_en.pdf": {
+    lead: "A Subject Learning and Assessment Review meeting develops a shared understanding of standards through discussion of samples of student work.",
+    points: [
+      [2, "Before", "Use the Features of Quality to make a provisional judgement.", "Be ready to point to evidence in the work that supports your choice of descriptor."],
+      [3, "During", "Compare judgements with colleagues using the published criteria.", "Where a sample appears to sit between descriptors, discuss how well the work as a whole fits each one."],
+      [4, "After", "Review your own provisional judgements in light of the discussion.", "Adjust judgements where warranted and use the discussion to improve feedback. The facilitator reports the outcomes to the principal."]
+    ],
+    example: "In Science, two reports may both contain accurate tables. Compare how convincingly each student evaluates the evidence and justifies a conclusion."
+  },
+  "scl1l2lp-assessment-guidelines_en.pdf": {
+    lead: "These guidelines concern Senior Cycle Level 1 and Level 2 Learning Programmes. They explain the relationship between ongoing assessment and the portfolio used for certification.",
+    points: [
+      [4, "Evidence", "Select evidence that demonstrates the learning outcomes.", "A portfolio can support reflection during learning and an overall judgement for certification."],
+      [7, "Validation", "Internal and external validation support fair and consistent assessment.", "Apply the programme criteria when reviewing evidence of achievement."],
+      [13, "Progression", "Use the progression continuum to guide formative assessment.", "Record what the student can do, in what context and with what level of support."]
+    ],
+    example: "In practical numeracy, compare two samples of a student making a purchase. Record how the student selected the coins and what prompting was needed."
+  },
+  "assessment_in_the_primary_school_curriculum_guidelines_for_schools.pdf": {
+    lead: "This earlier NCCA primary guide illustrates assessment for learning and assessment of learning. It provides background for transition work with First Years.",
+    points: [
+      [9, "Purpose", "The way evidence is used determines the purpose of the assessment.", "A conversation about a strategy can inform immediate feedback. A review of achievement over time serves another purpose."],
+      [46, "Teacher-designed tasks", "Written, oral and practical tasks can reveal different aspects of understanding.", "Match the response required to the particular knowledge or skill you want to examine."],
+      [68, "Selection", "Consider suitability for the learner and for the purpose.", "Review the demands a task places on language, reading and written expression."]
+    ],
+    example: "At the start of First Year, ask a student to model equivalent fractions, explain the model orally and then express the same relationship symbolically."
+  },
+  "feedback": {
+    lead: "Formative feedback helps a student recognise what already meets the criteria, identify a specific improvement and act on it while the work is still in progress.",
+    points: [
+      [6, "Specificity", "Identify the successful feature of the work.", "General praise gives the student little information about the strategy worth repeating."],
+      [9, "Level of support", "Choose a reminder, a scaffold or an example.", "Begin with the least support that enables this student to move forward. Leave the reasoning and the revision with the student."],
+      [12, "Response", "Plan time for students to use the feedback.", "Look at the revised work and listen to the student’s explanation. A new task gives further evidence of independence."]
+    ],
+    example: "On a distance–time graph, ask how far the person travelled in the specified ten seconds. Follow with a tank-filling graph and listen for a rate expressed in litres per minute."
   },
   "clare-avoidance": {
     lead: "This local guide helps schools respond to school avoidance through a trusted relationship, family contact and a return plan the young person helps shape.",
@@ -1101,54 +1173,54 @@ const readingSummaries = {
   "assessment-workshop-1_en.pdf": {
     lead: "A learning intention names the learning. Success criteria help students recognise when they have achieved it.",
     points: [
-      [0, "Intention", "Express the learning in language students can use.", "An activity such as completing a worksheet may contribute to several different learning goals."],
-      [0, "Criteria", "Show what quality looks like.", "Compare two examples and ask the class to identify the features of the stronger one."],
-      [0, "Review", "Use the criteria during and after the task.", "Ask students to identify their evidence and improve one feature before finishing."]
+      [8, "Intention", "Express the learning in language students can use.", "An activity such as completing a worksheet may contribute to several different learning goals."],
+      [11, "Criteria", "Show what quality looks like.", "Compare two examples and ask the class to identify the features of the stronger one."],
+      [10, "Review", "Use the criteria during and after the task.", "Ask students to identify their evidence and improve one feature before finishing."]
     ],
     example: "For explaining a trend, agree that a good answer names the direction, gives two values and includes the units."
   },
   "assessment-booklet-2_en.pdf": {
-    lead: "Effective questioning reveals how students think and gives the teacher information to act on during the lesson.",
+    lead: "A good question makes students’ reasoning available to the teacher. Its value lies in the response it elicits and how that response influences the lesson.",
     points: [
-      [0, "Plan", "Choose a question that exposes a likely misconception.", "Prepare a follow-up that asks for reasoning or a counterexample."],
-      [0, "Participation", "Give everyone thinking time before taking answers.", "Use a short individual response or pair discussion to hear beyond the quickest volunteers."],
-      [0, "Respond", "Use the pattern of answers to decide the next move.", "Ask why a plausible wrong answer is tempting, then check a new example."]
+      [7, "Purpose", "Decide what the answer needs to reveal.", "A prediction followed by a justification can expose a misconception that a routine calculation leaves hidden."],
+      [6, "Participation", "Give everyone an opportunity to think and respond.", "A simultaneous response on mini-whiteboards lets the teacher see the distribution of answers before inviting explanations."],
+      [19, "Thinking time", "Allow students to formulate and reconsider their answers.", "Give a student time to think after a follow-up question. Listen for the reasoning that led to the original response."]
     ],
-    example: "Ask whether a larger perimeter always gives a larger area. Allow drawing time and invite a counterexample."
+    example: "Does a 10% rise followed by a 10% fall restore the original price? Ask students to identify the amount they used as the base at each stage."
   },
   "assessment-booklet-4_en.pdf": {
     lead: "Reflection helps students recognise their own progress and decide what to do next.",
     points: [
-      [0, "Evidence", "Return to the original learning intention.", "Ask the learner to point to a feature of their work that shows progress."],
-      [0, "Judgement", "Use examples and clear criteria to support self-assessment.", "Model a balanced comment, including what worked and a specific uncertainty."],
-      [0, "Next step", "Give time to put reflection into action.", "Revisit the learner’s choice on the next task and check its effect."]
+      [4, "Evidence", "Return to the original learning intention.", "Ask the learner to point to a feature of their work that shows progress."],
+      [7, "Judgement", "Use examples and clear criteria to support self-assessment.", "Model a balanced comment, including what worked and a specific uncertainty."],
+      [13, "Next step", "Give time to put reflection into action.", "Revisit the learner’s choice on the next task and check its effect."]
     ],
     example: "After a practical, ask which measurement was least reliable and what the student would change next time."
   },
   "learning-outcomes-booklet_en.pdf": {
-    lead: "Use curriculum learning outcomes to plan a sequence of learning, then translate the intended progress into manageable lesson goals.",
+    lead: "Learning outcomes inform planning across a period of learning. Teachers translate them into intentions and criteria students can use to evaluate their work.",
     points: [
-      [0, "Read", "Identify the content, action verb and intended depth.", "Explain, justify and calculate call for different forms of evidence."],
-      [0, "Connect", "Group related outcomes in a meaningful sequence.", "Consider prior knowledge, connections between topics and opportunities to revisit concepts."],
-      [0, "Assess", "Plan how learners will demonstrate the intended understanding.", "Derive clear intentions and success criteria while keeping the original curriculum wording available."]
+      [5, "Outcome", "Identify the knowledge, skills and understanding students should demonstrate.", "In a problem-solving outcome, the reasoning used to select a strategy may be as important as the solution."],
+      [6, "Intention and criteria", "Connect the outcome to the particular learning and to evidence of success.", "In a graphing lesson, students might explain why the units of the gradient depend on both axes."],
+      [9, "Student perspective", "Help students recognise and monitor their own progress.", "Ask what they can now explain and which part still needs attention."]
     ],
-    example: "Work backwards from justifying a generalisation. First ask for examples, then a conjecture and finally an argument."
+    example: "For an investigation, ask students to identify one measurement that supports their conclusion and one limitation of that evidence."
   },
   "facilitators-guide-final-en.pdf": {
     lead: "This guide helps a facilitator run professional learning on formative assessment and connect staff discussion to classroom practice.",
     points: [
-      [0, "Prepare", "Select a focus in response to a learning need.", "Choose a relevant workshop and examples of student work that can be shared appropriately."],
-      [0, "Discuss", "Make time for teachers to compare approaches and rehearse a change.", "Invite specific examples of what students might say, do or produce."],
-      [0, "Follow up", "Agree a classroom trial and a date to review it.", "Compare evidence of the effect rather than simply recording attendance at the session."]
+      [7, "Prepare", "Select a focus in response to a learning need.", "Choose a relevant workshop and examples of student work that can be shared appropriately."],
+      [6, "Discuss", "Make time for teachers to compare approaches and rehearse a change.", "Invite specific examples of what students might say, do or produce."],
+      [7, "Follow up", "Agree a classroom trial and a date to review it.", "Compare evidence of the effect rather than simply recording attendance at the session."]
     ],
     example: "Try a common exit question in two classes and bring the different strategies to the next department meeting."
   },
   "reporting_guidelines.pdf": {
     lead: "Junior Cycle reporting should communicate achievement, progress and how learning can develop to students and families.",
     points: [
-      [0, "Purpose", "Make reports understandable and useful to the recipient.", "Explain the learning being described in language a family can recognise."],
-      [0, "Range", "Draw on evidence across a period of learning.", "Keep the meaning of classroom descriptors, examination grades and other areas of learning clear."],
-      [0, "Action", "Offer a specific, achievable next step.", "Connect formal reports with earlier conversations and later feedback. Check current reporting arrangements for the cohort."]
+      [8, "Purpose", "Make reports understandable and useful to the recipient.", "Explain the learning being described in language a family can recognise."],
+      [4, "Range", "Draw on evidence across a period of learning.", "Keep the meaning of classroom descriptors, examination grades and other areas of learning clear."],
+      [6, "Action", "Offer a specific, achievable next step.", "Connect formal reports with earlier conversations and later feedback. Check current reporting arrangements for the cohort."]
     ],
     example: "Describe what a learner can already do with data and identify the next skill, such as selecting a suitable graph."
   },
@@ -1234,13 +1306,13 @@ const readingSummaries = {
     example: "Reserve the investigation period, time for provisional judgements and a SLAR meeting before committing to the classroom start date."
   },
   "circular-number-0062-2026-arrangements-for-the-implementation-for-junior-cycle-2026-2027.pdf": {
-    lead: "Circular 0062/2026 sets out Junior Cycle implementation for 2026/27. Use it with the NCCA dates for the relevant cohort.",
+    lead: "Section 3 sets out Junior Cycle assessment and reporting arrangements for 2026/27. Consult the current arrangements alongside the relevant subject guidance.",
     points: [
-      [0, "Planning", "Check the school year, the cohort and the subject concerned.", "An older subject assessment booklet may describe arrangements that have since changed."],
-      [17, "CBAs", "Section 3.4 explains the current arrangements for classroom assessment.", "For Maths and Science, agree the selected investigation or investigations and ensure each student meets the applicable minimum."],
-      [0, "Review", "Plan the Subject Learning and Assessment Review meeting as part of the assessment cycle.", "Use the Features of Quality and the current deadlines when agreeing final descriptors."]
+      [14, "Assessment arrangements", "Classroom assessment and feedback complement the external examination.", "For assessment of a CBA, page 16 explains how the teacher makes an on-balance judgement using the Features of Quality."],
+      [17, "Planning the year", "Check the arrangements for the particular subject and cohort.", "Consider the cumulative assessment burden. Schools must plan for CBAs to replace in-house examinations where relevant."],
+      [18, "Review and reporting", "Schedule the Subject Learning and Assessment Review meeting.", "Consult sections 3.6 and 3.7 on page 19 for the current examination arrangements and section 3.8 on page 20 for reporting."]
     ],
-    example: "Before briefing a class, compare the school calendar with the current circular and NCCA dates."
+    example: "When preparing the departmental assessment calendar, check which CBA is planned, the relevant dates and how the work will be reviewed and reported."
   },
   "scsec25_maths_syllabus_examination-2015_english.pdf": {
     lead: "This Leaving Certificate Mathematics syllabus sets out the course for Foundation, Ordinary and Higher Levels under the established syllabus.",

@@ -1,36 +1,31 @@
 {
   "cue": "Formative Assessment",
   "cardTitle": "Formative Assessment",
-  "question": "How do you assess learning during a lesson?",
+  "question": "How do you use formative assessment during a lesson?",
   "domain": "Assessment, Reporting and Feedback",
   "created_at": "2026-12-14",
   "answer": [
-    "I use formative assessment to make two decisions. What do I need to change in my teaching, and what does the student need to do next?",
-    "I start with a question that checks prior learning. I share the learning intention and we agree what success will look like. I use mini-whiteboards or a quick digital quiz to get an answer from the whole class, then ask, “How do you know?” A correct answer can hide a misconception.",
-    "If one student is unsure, I sit alongside them and ask them to talk me through their thinking. If several hit the same barrier, I change my approach. I might draw a diagram and ask them to show me what each number represents.",
-    "I point out what they’ve done well and give them one specific next step. Then I give them time to act on it. They correct their own work, explain the change and try a fresh question independently.",
-    "We go back to the success criteria and celebrate what they can now do. I can report that progress with a concrete example. If they’re still stuck, I try a different approach and check again. Exit tickets and homework help me plan the next lesson."
+    "I use formative assessment to establish what students understand and to adapt my teaching as the lesson unfolds. In Maths, a correct calculation can conceal a misconception.",
+    "Take percentage change. I ask everyone to respond on mini-whiteboards. “A price goes up by 10% and then down by 10%. Are we back to the original price? Explain your reasoning.”",
+    "If several students say yes, I draw two bars representing the original price of €80 and the increased price of €88. I ask, “Which amount represents 100% when the price comes down?”",
+    "Students revise their answers and explain why the increase is €8 and the reduction is €8.80. I know they’ve understood when they can identify and justify the correct base independently in a new problem."
   ],
   "headings": [
     {
-      "heading": "Two decisions",
-      "recall": "What will I change? What will the student do next?"
+      "heading": "Purpose",
+      "recall": "Use evidence of understanding to adapt the lesson."
     },
     {
-      "heading": "Evidence",
-      "recall": "Check prior learning, agree success criteria and listen to the reasoning behind an answer."
+      "heading": "Question",
+      "recall": "Ask the whole class to justify a prediction about two percentage changes."
     },
     {
-      "heading": "Adapt",
-      "recall": "Identify the barrier. Decide who needs a different explanation or representation."
+      "heading": "Response",
+      "recall": "Compare the original and increased prices using two bars."
     },
     {
-      "heading": "Student action",
-      "recall": "Give time for a correction, an explanation and a fresh independent attempt."
-    },
-    {
-      "heading": "Check again",
-      "recall": "Name the achievement, report a specific example and use the evidence to plan the next lesson."
+      "heading": "Independent application",
+      "recall": "Ask students to justify their choice of base on a fresh problem."
     }
   ],
   "kind": "General approach",
@@ -43,9 +38,16 @@
     "closing the feedback loop",
     "adaptive teaching",
     "success criteria",
-    "assessment for learning AfL"
+    "assessment for learning AfL",
+    "How do you assess learning during a lesson?",
+    "percentage change",
+    "hinge question",
+    "changing percentage base"
   ],
   "glossary": {
-    "Formative assessment": "Teachers and students use evidence of learning to decide what to do next while there is still time to improve the work."
-  }
+    "Formative assessment": "Teachers and students interpret evidence while learning is under way and use it to adapt teaching and improve learning.",
+    "Hinge question": "A question at a key point in a lesson. The pattern of responses helps the teacher decide whether to proceed or revisit an idea."
+  },
+  "sourceLabel": "Department · Framework for Junior Cycle 2015 · §5.2 · PDF p. 38",
+  "sourceHref": "https://ncca.ie/media/3249/framework-for-junior-cycle-2015-en.pdf#page=38"
 }

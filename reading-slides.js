@@ -359,8 +359,101 @@ const readingSlides = {
   "reporting": [
     [6, "Reporting is the part of the assessment process that provides feedback in support of student learning.", "", "", "", ""]
   ],
+  "workshop-1_designed-slides_en.pdf": [
+    [3, "", "Responsibility", "What will students need to know about the purpose of this lesson to take responsibility for their work?"],
+    [5, "", "Task and purpose", "Completing a graph is the task. Explaining what the gradient tells us is the learning."],
+    [6, "", "Scope", "A practical investigation can demonstrate knowledge, skill and the disposition to reconsider a prediction."],
+    [7, "", "Observable success", "Ask students to identify where a written solution gives a reason for a mathematical decision."],
+    [8, "", "Independence", "Can the student detect a missing unit before the teacher intervenes?"],
+    [9, "", "Agreement", "Compare two solutions and ask which features make the reasoning easier to follow."],
+    [10, "", "Student explanation", "Invite a student to explain what the class is learning, why it matters and how they will recognise success."],
+    [12, "", "Departmental discussion", "Bring one task to a department meeting and compare the intentions colleagues would set for it."]
+  ],
+  "workshop2_designed-slides-en.pdf": [
+    [3, "", "Design", "Where in the sequence would a question change your next teaching decision?"],
+    [5, "", "Prior learning", "Ask for a prediction first. The explanation reveals what students already believe."],
+    [6, "", "Classroom climate", "Welcome a conjecture that turns out to be false and examine why it was plausible."],
+    [7, "", "Sequence", "Move from a single case to a general claim and then to a challenge to that claim."],
+    [8, "", "Think time", "Let everyone sketch or calculate before the first answer is heard."],
+    [9, "", "Follow-up", "Which part of your diagram supports that conclusion?"],
+    [10, "", "Student questions", "Ask students to write a question that would distinguish two competing explanations."],
+    [11, "", "Reflection", "Whose reasoning did you hear today and whose do you still need to elicit?"]
+  ],
+  "workshop-3-slides_en.pdf": [
+    [4, "", "Focus", "Which quality of the student’s work deserves attention?"],
+    [5, "", "Standard", "Compare the current explanation with an agreed example of convincing reasoning."],
+    [7, "", "During the task", "Ask the student to show where they decided which quantity to divide by."],
+    [8, "", "Written feedback", "Consider what information a comment adds to a mark and how the learner will use it."],
+    [10, "", "Timing", "Would an earlier intervention have allowed the student to improve the work?"],
+    [11, "", "Peer feedback", "Give students practice in identifying relevant evidence in a partner’s explanation."],
+    [12, "Focus on the work not the student", "Precision", "Refer directly to the calculation, the graph or the conclusion."],
+    [13, "Allow time for students to make improvements", "Follow-up", "Plan when you will look at the revision with the learner."]
+  ],
+  "workshop4_designed-slides-en.pdf": [
+    [3, "", "Ownership", "Ask what the learner now feels able to attempt independently."],
+    [4, "", "Thinking about thinking", "Which step prompted you to abandon your first strategy?"],
+    [6, "", "Usable language", "Can students explain the feedback in their own words?"],
+    [7, "", "Evidence", "Point to one line in the solution that meets the agreed criterion."],
+    [8, "", "Mode", "Offer an oral explanation, a short note or another suitable way to capture the reasoning."],
+    [9, "", "Timing", "Pause during the investigation so that reflection can still affect the method."],
+    [12, "", "Process", "Distinguish the concept a student learned from how they arrived at it."],
+    [13, "", "Routine", "Return to a previous reflection at the start of the next task."]
+  ],
+  "jan07_asessment_for_learning.pdf": [
+    [1, "", "Plan the comment", "Identify the criterion before you decide which feature to comment on."],
+    [1, "", "Recognise achievement", "Point to something in the work that the student can deliberately repeat."],
+    [1, "", "Improvement", "What is the most important omission for this learner to address?"],
+    [1, "", "Practical advice", "What could the student do next without waiting for a second explanation?"],
+    [2, "", "Try it first", "Read the sample and compose your own feedback before reading the teacher’s response."],
+    [2, "", "Purposeful questioning", "How does the teacher refer the student back to the intended learning?"],
+    [2, "", "Professional judgement", "Compare the teacher’s detailed commentary with the shorter advice given to the student."]
+  ],
+  "review-meeting_en.pdf": [
+    [1, "", "Purpose", "The meeting develops a common understanding of the expected standard."],
+    [1, "", "Feedback", "What have we learned from this sample that would help students improve their next investigation?"],
+    [2, "", "Facilitation", "Bring the discussion back to what the student’s work demonstrates."],
+    [2, "", "Best fit", "Consider which descriptor best represents the complete piece of work."],
+    [2, "", "Preparation", "Record a provisional judgement before discussion."],
+    [3, "", "Sampling", "Where feasible, include samples illustrating the range of descriptors."],
+    [3, "", "Professional dialogue", "When colleagues disagree, identify the particular criterion behind the difference."],
+    [4, "", "Reconsideration", "Apply the learning from the meeting to other work already assessed."],
+    [5, "", "Record", "Use the facilitator’s report to capture what colleagues agreed."]
+  ],
+  "scl1l2lp-assessment-guidelines_en.pdf": [
+    [4, "", "Range", "Consider how the student can best demonstrate a particular outcome."],
+    [4, "", "Integration", "A practical activity may provide relevant evidence for more than one module."],
+    [4, "", "Portfolio", "Select material for what it demonstrates about learning."],
+    [5, "", "Achievement", "Apply the relevant descriptor separately to each module."],
+    [7, "", "Standards", "Review judgements against the expectations of the programme."],
+    [8, "", "Provisional judgement", "Use the assessment criteria when considering the assembled evidence."],
+    [9, "", "Shared understanding", "Explain which detail in the sample provides the evidence for a particular judgement."],
+    [13, "", "Planning", "Use the evidence of progression to choose an appropriate degree of support for the next task."]
+  ],
+  "assessment_in_the_primary_school_curriculum_guidelines_for_schools.pdf": [
+    [9, "", "Learner participation", "Agree what a successful explanation should include before asking the student to review it."],
+    [9, "", "Present understanding", "Ask the student to show how they know that two fractions represent the same quantity."],
+    [9, "", "Feedback", "Use the response to decide which representation would help the student progress."],
+    [9, "", "Achievement over time", "Bring together evidence from different points in the learning sequence."],
+    [46, "", "Oral evidence", "Invite the learner to justify a comparison before writing a formal solution."],
+    [46, "", "Practical evidence", "Ask for a demonstration with equal-sized strips of paper."],
+    [68, "", "Access", "Check that reading demands allow students to demonstrate the mathematics being assessed."]
+  ],
   "feedback": [
-    [6, "they do not highlight exactly what the student did well or provide any guidance for improvement.", "The limitation of praise alone", "", "", ""]
+    [6, "", "The work itself", "Identify the feature that meets the criterion. A student who has chosen a sensible scale needs to know why it helped the reader."],
+    [6, "", "Precision", "A comment such as “develop this” leaves the student to guess which part of the reasoning is missing. Identify it."],
+    [9, "", "Reminder prompt", "Where the student knows the method, a reminder may suffice. Which two times define this interval?"],
+    [9, "", "Scaffold prompt", "If the interval is still unclear, ask the learner to draw the horizontal and vertical changes between the two points."],
+    [9, "", "Example prompt", "Model the reasoning for another interval. Ask the student to apply the idea to the original problem."],
+    [12, "I give feedback that relates to the learning intention", "Criteria", "Tie the comment to the feature of the work that the class agreed to examine."],
+    [12, "", "Priorities", "When several issues compete for attention, select the one that most affects the quality of the reasoning."],
+    [12, "", "Feedback from students", "Ask which part of the explanation is still unclear. Use the answer to adapt what you demonstrate next."],
+    [12, "Students are given a chance to make improvements", "Time to respond", "Reserve part of the lesson for students to act on a comment and explain their revision."],
+    [15, "", "Visible evidence", "Ask students to indicate the precise line where a criterion has been satisfied."],
+    [15, "", "Model feedback", "Use a shared, anonymous example. Invite the class to compose a prompt that would help its author improve one part."],
+    [23, "", "Peer review", "Read the whole solution before commenting. A method that initially looks unfamiliar may be valid."],
+    [23, "", "Responsibility", "Identify the point where a partner’s argument became difficult to follow. Leave the revision with the author."],
+    [23, "", "Professional language", "Model the difference between evaluating a piece of reasoning and judging a classmate."],
+    [27, "", "Review the effect", "Compare the original and revised work. What can the student now explain without your prompt?"]
   ],
   "continuum": [
     [9, "The focus of the guidelines is on how post-primary schools may include all students in processes of learning and development.", "The purpose of the continuum", "I begin with what the student can do, what matters to them and the particular barrier to further learning."],

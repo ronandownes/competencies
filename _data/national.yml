@@ -54,6 +54,9 @@ publishers:
       - id: laos
         title: Looking at Our School 2022 · A Quality Framework for Post-Primary Schools
         url: https://oide.ie/wp-content/uploads/2023/10/Looking-at-Our-School-2022-A-Quality-Framework-for-Post-Primary-Schools.pdf
+      - id: circular-number-0062-2026-arrangements-for-the-implementation-for-junior-cycle-2026-2027.pdf
+        title: Circular 0062/2026 · Junior Cycle 2026/27
+        url: https://oide.ie/wp-content/uploads/2023/09/Circular-Number-0062-2026-Arrangements-for-the-implementation-for-Junior-Cycle-2026-2027.pdf
   NCCA:
     name: National Council for Curriculum and Assessment
     url: https://ncca.ie/en/
@@ -76,6 +79,48 @@ publishers:
       - id: feedback
         title: Focus on Learning · Formative Feedback
         url: https://ncca.ie/media/1925/assessment-booklet-3_en.pdf
+      - id: assessment-workshop-1_en.pdf
+        title: Focus on Learning · Learning Intentions and Success Criteria
+        url: https://ncca.ie/media/1927/assessment-workshop-1_en.pdf
+      - id: assessment-booklet-2_en.pdf
+        title: Focus on Learning · Effective Questioning
+        url: https://ncca.ie/media/1924/assessment-booklet-2_en.pdf
+      - id: assessment-booklet-4_en.pdf
+        title: Focus on Learning · Students Reflecting on Their Learning
+        url: https://ncca.ie/media/1926/assessment-booklet-4_en.pdf
+      - id: learning-outcomes-booklet_en.pdf
+        title: Focus on Learning · Learning Outcomes
+        url: https://ncca.ie/media/4107/learning-outcomes-booklet_en.pdf
+      - id: facilitators-guide-final-en.pdf
+        title: Focus on Learning · Facilitator’s Guide
+        url: https://ncca.ie/media/1929/facilitators-guide-final-en.pdf
+      - id: reporting_guidelines.pdf
+        title: Reporting Guidelines
+        url: https://ncca.ie/media/3467/reporting_guidelines.pdf
+      - id: workshop-1_designed-slides_en.pdf
+        title: Learning Intentions and Success Criteria · Slides
+        url: https://ncca.ie/media/1947/workshop-1_designed-slides_en.pdf
+      - id: workshop2_designed-slides-en.pdf
+        title: Effective Questioning · Slides
+        url: https://ncca.ie/media/1951/workshop2_designed-slides-en.pdf
+      - id: workshop-3-slides_en.pdf
+        title: Formative Feedback · Slides
+        url: https://ncca.ie/media/1955/workshop-3-slides_en.pdf
+      - id: workshop4_designed-slides-en.pdf
+        title: Students Reflecting on Their Learning · Slides
+        url: https://ncca.ie/media/1956/workshop4_designed-slides-en.pdf
+      - id: jan07_asessment_for_learning.pdf
+        title: Assessment for Learning · Supporting students through feedback (2007)
+        url: https://ncca.ie/media/2109/jan07_asessment_for_learning.pdf
+      - id: review-meeting_en.pdf
+        title: Subject Learning and Assessment Review Meeting
+        url: https://ncca.ie/media/1943/review-meeting_en.pdf
+      - id: scl1l2lp-assessment-guidelines_en.pdf
+        title: Senior Cycle Level 1 and Level 2 Learning Programmes · Assessment guidelines
+        url: https://www.curriculumonline.ie/getmedia/859e6821-b703-411b-8a61-ef8792089089/SCL1L2LP-Assessment-Guidelines_EN.pdf
+      - id: assessment_in_the_primary_school_curriculum_guidelines_for_schools.pdf
+        title: Assessment in the Primary School Curriculum · Guidelines for Schools (2007)
+        url: https://ncca.ie/media/1783/assessment_in_the_primary_school_curriculum_guidelines_for_schools.pdf
   NEPS:
     name: National Educational Psychological Service
     url: https://www.gov.ie/en/department-of-education/collections/national-educational-psychological-service-neps-resources-and-publications/
