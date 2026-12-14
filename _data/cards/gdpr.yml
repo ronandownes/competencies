@@ -1,5 +1,5 @@
 cue: GDPR
-cardTitle: "GDPR: Follow, Protect, Report"
+cardTitle: "GDPR and students’ data protection rights"
 question: What does GDPR mean to you, and how do you protect students’ personal information?
 domain: Safeguarding and Child Protection
 position: 9
@@ -16,18 +16,27 @@ glossary:
   ICT: Information and Communication Technology
   SAR: Subject Access Request
 answer:
-  - "My duty of care extends to student data. I limit access to those who need it, use school-approved systems and contact parents through the school phone."
-  - "I return scripts privately. To address a common misconception, I construct a fresh example for the class."
-  - "I report any suspected breach immediately to the principal or designated data protection contact and assist with containment. I prepare a signed and dated factual incident report for secure filing, recording what happened, when, who was affected and the action taken. The school, as data controller, notifies the Data Protection Commission without undue delay and, where feasible, within 72 hours of awareness unless the breach is unlikely to pose a risk to individuals. Where there is a high risk, affected individuals are informed without undue delay, subject to statutory exceptions. I understand that qualifying protected disclosures have separate statutory protections."
+  - "My duty of care extends to protecting each student’s personal data. The student is the data subject. The school, as data controller, must be able to demonstrate compliance with the GDPR."
+  - "Two Article 5 principles guide my practice. Purpose limitation means using assessment data for its intended purpose, such as planning the next lesson. Data minimisation means sharing only what a colleague needs to support a student."
+  - "In Mathematics, I return scripts privately and give feedback through school-approved systems. To address a common misconception, I construct a fresh example so nobody’s work is identifiable."
+  - "I report any suspected breach immediately to the school’s designated contact, document the facts and help contain it. The school assesses the risk to students’ rights and freedoms and decides who must be notified."
 headings:
-  - heading: "Follow the policy"
-    recall: "Ring parents from the school phone, not my personal mobile."
-  - heading: "Protect the information"
-    recall: "Hand back scripts privately; use a fresh example on the board."
-  - heading: "Report to the Principal"
-    recall: "Report immediately, contain, prepare a signed and dated factual report, and understand the 72-hour notification requirement."
-recallPrompt: How would you protect a pupil’s information when marking, projecting and sending feedback?
+  - heading: "Students’ rights and accountability"
+    recall: "The student is the data subject. The school is the data controller and must demonstrate compliance."
+  - heading: "Article 5 in practice"
+    recall: "What is the purpose? What information is necessary? Who needs access?"
+  - heading: "Confidential feedback"
+    recall: "Return scripts privately and teach from a fresh example."
+  - heading: "Responding to a breach"
+    recall: "Report immediately, record the facts and help contain the breach. The school assesses risk and decides on notification."
+recallPrompt: How do purpose limitation and data minimisation inform your decisions about student information?
 longAnswer:
+  - heading: "Children’s rights and accountability · pp. 11 and 14"
+    paragraphs:
+      - "Children have the same data protection rights as adults. As data controller, the school determines why and how it processes personal data. I work within school policy, keep accurate records, restrict access and follow the retention schedule."
+  - heading: "Health information in learning support · pp. 22–23"
+    paragraphs:
+      - "Health information is special category personal data. The school needs a lawful basis under Article 6 and an applicable condition under Article 9(2). If a colleague needs to know which classroom supports to put in place, I share the relevant recommendations without circulating an entire clinical report."
   - heading: "Digital resources"
     paragraphs:
       - "I use fictional data where possible. Before processing identifiable work, I verify school approval and access permissions."
@@ -36,7 +45,8 @@ longAnswer:
       - "I refer requests promptly to the school’s data protection contact. The school considers the requester’s authority, the student’s capacity to exercise their rights and third-party privacy."
   - heading: "Misdirected report"
     paragraphs:
-      - "I report the incident immediately, document the disclosure and assist with containment under school procedures. The data controller assesses risk and determines the required notifications."
+      - "If a report went to the wrong parent, I would immediately alert the principal or designated data protection contact, record what was disclosed, to whom and when, and assist with containment. Under school procedures, this could include seeking confirmation that the recipient has deleted the report."
+      - "The school documents the breach. Unless a risk to individuals’ rights and freedoms is unlikely, the school must notify the Data Protection Commission without undue delay and, where feasible, within 72 hours of becoming aware of the breach. If a high risk is likely, the school must also inform those affected without undue delay, subject to statutory exceptions."
 star:
   - heading: "Situation"
     recall: "I had marked a set of sixth-year examination scripts."
