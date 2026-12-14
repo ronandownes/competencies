@@ -216,7 +216,15 @@ function addInterviewTools(panel,q) {
   if(q.answer.length)box.append(go);
   panel.querySelector(".question-heading").after(box);
   const links=document.createElement("div");
-  links.className="study-links";
+  links.className="study-links question-files";
+  const direct=document.createElement("div");
+  direct.className="file-links";
+  const seen=new Set();
+  function addFile(link){
+    if(seen.has(link.href)){link.remove();return;}
+    seen.add(link.href);
+    direct.append(link);
+  }
   for(const key of q.activities || []){
     const activity=document.querySelector('#subjects-panel a[data-activity="'+key+'"]');
     if(activity)links.append(activity.cloneNode(true));
@@ -247,10 +255,11 @@ function addInterviewTools(panel,q) {
     if(doc.localPath){
       const highlighted=citation.cloneNode(false);
       highlighted.href=doc.localPath;
-      highlighted.textContent="Open highlighted PDF · Reading guide";
-      citation.textContent="School original";
-      block.append(highlighted," · ",citation);
-    }else block.append(citation);
+      highlighted.textContent=doc.title+" · Highlighted PDF";
+      citation.textContent="School original · Unmarked PDF";
+      addFile(highlighted);
+    }
+    addFile(citation);
     for(const i of indices) {
       const p=doc.passages[i];
       if(!p)continue;
@@ -272,9 +281,21 @@ function addInterviewTools(panel,q) {
       }
       block.append(row);
     }
-    sources.append(block);
+    if(block.childElementCount){
+      if(!q.sourceSummary){
+        const label=document.createElement("strong");
+        label.textContent=doc.title;
+        block.prepend(label);
+      }
+      sources.append(block);
+    }
   }
-  if(sources.childElementCount>1)links.prepend(sources);
+  // Keep the files in reach even when the passage list and Deep Dive are closed.
+  for(const link of panel.querySelectorAll(".policy-source a"))addFile(link.cloneNode(true));
+  for(const link of panel.querySelectorAll(".practice-modes a.highlighted-source,.practice-modes a.inspection-link,.answer-source-shortcut a"))addFile(link);
+  panel.querySelector(".answer-source-shortcut")?.remove();
+  if(direct.childElementCount)links.prepend(direct);
+  if(sources.childElementCount>1)links.append(sources);
   const actions=document.createElement("div");
   actions.className="review-actions";
   actions.innerHTML='<button type="button" class="primary-action read-next">Read &amp; next →</button><button type="button" class="toggle-read"></button>';

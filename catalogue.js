@@ -117,7 +117,7 @@ function prepareOpenCard(entry) {
   const focused = card.contains(document.activeElement) ? document.activeElement : null;
 
   // Keep the cards in the same order for the question menu and Read & next.
-  const reading = [...card.querySelectorAll(".answer-takeaways,.extra-reading")].filter(node=>!node.closest('[id$="-deep-dive"]')).map(node=>{
+  const reading = [...card.querySelectorAll(".question-files,.answer-takeaways,.extra-reading")].filter(node=>!node.closest('[id$="-deep-dive"]')).map(node=>{
     const place=document.createComment("study material");
     node.before(place);
     return [node,place];
@@ -175,7 +175,8 @@ function showWordWall(domain, question) {
 
 const study = document.createElement("section");
 study.className="domain-study";
-document.getElementById("domain-phrases").after(study);
+study.setAttribute("aria-label","Reference files");
+area.after(study);
 const documentsByTopic = {
  inclusion:[0,9,3,1,6,10,2,12,5,16,13],
  autism:[11,2,13], assessment:[14,8,0,9], teaching:[16,15,7,12,5,10],
@@ -201,6 +202,11 @@ const senPolicy=studyFiles.length;
 studyFiles.push("Community-School-SEN-Policy-Highlighted-V1.pdf");
 markedPages.push([3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,20,21,22,23,24,25,26]);
 documentsByTopic.inclusion.unshift(senPolicy);
+const guidancePlan=studyFiles.length;
+const guidanceSource=sourceRegistry.documents["caimins-guidance"];
+studyFiles.push(guidanceSource.localPath.split("/").pop());
+markedPages.push([5,6,7,8,9,10,11,13,15,16,18,19,25,27,28,31,32,35,38,40,41,42,45,46,48,49,50,53,54,56,57,58,59,61,62,65,68,69,70,73,74,75,76,77,81,84,86,88,89,91,92,94,95,97,98,99,100,101,102,103,105,107,108,109,110,111,112,115,116]);
+documentsByTopic.contribution.unshift(guidancePlan);
 const studyIndex = new Map(studyFiles.map((file,i)=>[file.split("-Highlighted")[0],i]));
 const studyUrl = (i,page) => "./reading/"+studyFiles[i]+(i===senPolicy?"?v=2":"")+"#page="+page;
 function questionReadings(question){
@@ -270,6 +276,9 @@ function showStudyMaterial(domain, entry){
   if(study.hidden)return;
   const topic=domainSlug(domain);
   if(entry && openCardPosition){
+    const heading=document.createElement("h2");
+    heading.textContent="Reference files";
+    study.append(heading);
     for(const [node] of openCardPosition.reading){node.hidden=false;study.append(node);}
   }
   if(topic==="assessment"){
@@ -284,7 +293,7 @@ function showStudyMaterial(domain, entry){
     safeguarding:["reluctant","gdpr"],assessment:["differentiating-upwards"],
     cpd:["collegiality","studentvoice"],experience:["development","effectiveness"]
   }[topic];
-  if(related){
+  if(related && !entry){
     const links=document.createElement("nav");
     links.className="study-links";
     links.setAttribute("aria-label","Related questions");
@@ -301,7 +310,7 @@ function showStudyMaterial(domain, entry){
     experience:["digital/ai-approach","AI · My approach"],
     contribution:["digital/ai-contribution","Digital · School contribution"]
   }[topic];
-  if(relatedAI){
+  if(relatedAI && !entry){
     const jump=document.createElement("a");
     jump.href="#/"+relatedAI[0];jump.textContent=relatedAI[1];
     jump.style.cssText="display:block;margin:.6rem 0;font-weight:600";
@@ -309,14 +318,9 @@ function showStudyMaterial(domain, entry){
   }
   resources.linkTerms(study, entry?.question);
   if (entry?.question.id === "dimensions") {
-    // Use the TY resource in Curriculum and Planning, including in the answer toolbar.
-    const modes = entry.card.querySelector(".practice-modes");
-    if (modes && !modes.querySelector(".highlighted-source")) {
-      const shortcut = document.querySelector(".ty-start").cloneNode(false);
-      shortcut.className = "highlighted-source";
-      shortcut.textContent = "Read the four Student Dimensions · PDF p. 6";
-      modes.append(shortcut);
-    }
+    const shortcut = document.querySelector(".ty-start").cloneNode(false);
+    shortcut.textContent = "Read the four Student Dimensions · PDF p. 6";
+    study.append(shortcut);
     return;
   }
   if (topic === "inspection") return;
@@ -357,7 +361,10 @@ function showStudyMaterial(domain, entry){
   }
   if(topic==="assessment" || /\bai\b|genai|artificial intelligence|chatgpt/i.test(cue))
     ids=[...new Set([aiV2,aiV1,...(ids||[])])];
-  if(!ids?.length)return;
+  if(!ids?.length){
+    if(entry && study.childElementCount===1)study.hidden=true;
+    return;
+  }
   const bar=document.createElement("div");
   bar.className="cover-tools";
   bar.innerHTML='<strong>Highlighted PDFs</strong><button type="button" aria-label="Smaller covers">−</button><button type="button" aria-label="Larger covers">+</button>';
@@ -386,30 +393,31 @@ function showStudyMaterial(domain, entry){
     return (cue.includes("voice") && voicePages[i]) || markedPages[i][0];
   };
   for(const i of ids){
-    const name=studyFiles[i].split("-Highlighted")[0].replace("PPAD-E","PPAD‑E").replaceAll("-"," ");
+    const name=i===guidancePlan ? guidanceSource.title : studyFiles[i].split("-Highlighted")[0].replace("PPAD-E","PPAD‑E").replaceAll("-"," ");
     book.add(new Option(name,i));
     const a=document.createElement("a");
-    a.href=studyUrl(i,first(i));
+    a.href=i===guidancePlan ? guidanceSource.localPath : studyUrl(i,first(i));
     a.target="_blank";a.rel="noopener";
     const ref=chosen(i);
     a.title=ref ? ref.source+" · "+ref.heading+" · PDF p. "+ref.page : name;
-    a.setAttribute("aria-label",ref ? a.title : name+" — highlighted page "+first(i));
+    a.setAttribute("aria-label",i===guidancePlan ? name+" · Highlighted reading guide" : ref ? a.title : name+" — highlighted page "+first(i));
     const cover=document.createElement("span");
     cover.style.backgroundPosition=(i%5*25)+"% "+Math.floor(i/5)*50+"%";
     if(i>=15)cover.style.background="white url("+studyUrl(i,1).split("#")[0].replace(".pdf",".png")+") center/contain no-repeat";
     const tile = readingTile(a,cover,name,studyFiles[i].split("-Highlighted")[0]);
-    if(i===aiV1 || i===aiV2 || i===senPolicy){
-      const label=document.createElement("strong");
-      label.textContent=i===senPolicy?"A Community School SEN Policy":i===aiV2?"V2 · AI in Schools":"V1 · AI in Schools";
-      label.style.cssText="display:block;font-size:.84rem;line-height:1.2;padding:.35rem 0;color:#183a50";
-      if(i!==senPolicy) a.title=label.textContent+" · Guidance on Artificial Intelligence in Schools";
-      tile.insertBefore(label,a.nextSibling);
-    }
+    const label=a.cloneNode(false);
+    label.removeAttribute("aria-label");
+    label.className="file-title";
+    label.textContent=i===senPolicy?"A Community School SEN Policy":i===aiV2?"V2 · AI in Schools":i===aiV1?"V1 · AI in Schools":name;
+    tile.insertBefore(label,a.nextSibling);
     grid.append(tile);
   }
   page.onchange=()=>picker.querySelector("a").href=studyUrl(book.value,page.value);
   book.onchange=()=>{
-    page.replaceChildren(...markedPages[book.value].map(p=>new Option("Page "+p,p)));
+    page.replaceChildren(...markedPages[book.value].map(p=>{
+      const topic=Number(book.value)===guidancePlan && guidanceSource.passages.find(item=>item.page===p);
+      return new Option("Page "+p+(topic ? " · "+topic.label : ""),p);
+    }));
     page.value=first(book.value);
     page.onchange();
   };

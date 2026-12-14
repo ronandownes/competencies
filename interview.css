@@ -121,9 +121,22 @@ body #lookup-bar{padding:7px max(14px,calc((100vw - 1352px)/2))}
 #study-layout #question-area{display:flex;flex-direction:column;align-items:stretch;gap:3px}
 #study-layout #question-area[hidden]{display:none}
 /* Keep [hidden] for filtering. The menu and Read & next use the full filtered list. */
-#study-layout .reading-question > :not(#question-area),
+/* Only the answer and its reading material accompany the question menu. */
+#study-layout .reading-question > :not(#question-area,.domain-study,#inspection-reading,#subjects-panel,#ty-reading,#cpd-panel),
 .reading-question #question-area > .domain-heading,
 #question-area > .card:has(> .question-toggle[aria-expanded=false]){display:none}
+.reading-question .domain-study{margin:1.3rem 0;padding-top:.8rem;border-top:2px solid #6c9790;overflow-wrap:anywhere}
+.reading-question .domain-study h2{margin:0 0 .6rem;font-size:1.1rem}
+.question-files{display:block;min-width:0}
+.question-files .file-links{display:flex;flex-wrap:wrap;gap:.45rem 1.4rem;padding:0;border:0}
+.question-files .file-links a{font-weight:600;line-height:1.55;text-underline-offset:3px}
+.question-files .file-links a:hover,.question-files .file-links a:focus-visible{background:#fff195}
+.question-files details[open]{margin:.6rem 0;background:var(--paper);padding:0 .8rem}
+.domain-study .cover-grid a.file-title{aspect-ratio:auto;font-weight:650;font-size:.83rem;line-height:1.25;padding:.4rem 0;text-decoration:none}
+.domain-study .cover-grid a.file-title:is(:hover,:focus-visible){text-decoration:underline}
+.domain-study .cover-grid>div{display:flex;flex-direction:column}
+.domain-study .reading-actions{margin-top:auto}
+.domain-study .cover-tools{flex-wrap:wrap}
 #question-area .card .question-toggle{min-height:38px;display:grid;grid-template-columns:minmax(180px,26%) minmax(0,1fr) auto;gap:12px;padding:6px 12px}
 #question-area .question-toggle[aria-expanded=true]{grid-template-columns:minmax(0,1fr) auto}
 #question-area .question-toggle[aria-expanded=true] .row-question{display:none}
