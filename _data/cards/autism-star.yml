@@ -1,32 +1,35 @@
 {
   "cue": "Autism STAR",
   "kind": "STAR · Illustrative scenario",
-  "question": "Suppose a student understands the Science but finds the move into group work overwhelming. What would you do?",
+  "question": "A student with autism stops working with their partner during a Science practical. How would you respond?",
   "domain": "Autism",
   "created_at": "2026-12-14",
   "answer": [
     {
       "heading": "Situation",
       "paragraphs": [
-        "Imagine a student who can predict which cup will cool faster. As soon as chairs start moving, they cover their ears and step away."
+        "Two students are comparing observations as I demonstrate the test for hydrogen. At the squeaky pop, one stops mid-sentence, watches my hands and asks, “Sir, are you going to do that again?”"
       ]
     },
     {
       "heading": "Task",
       "paragraphs": [
-        "I’d want them to feel comfortable enough to test their prediction with a partner. I’d first give them space and follow the agreed support plan."
+        "I’d answer that question first. My aim is for both students to feel safe and work out together how we know which gas we’ve got."
       ]
     },
     {
       "heading": "Action",
       "paragraphs": [
-        "At a calm time I’d ask what happened. If the noise of moving chairs was the problem, I’d arrange the room beforehand. We’d agree who would record the temperatures, how to ask for a pause and how to come back. I’d show the sequence and give them time to respond."
+        "I’d end the demonstration, make the apparatus safe and say, “That’s it. There’ll be no more pops today.”",
+        "I’d offer a break. We’d have practised this beforehand. They can show me their break card, I nod, and they move to a quiet seat away from the bench where I can still see them. I’d give them time without questions.",
+        "When they’re ready, I’d ask the pair, “You get bubbles in fizzy water too. How do you know this gas was hydrogen?” One describes what they observed. The other weighs up the evidence. They agree a conclusion."
       ]
     },
     {
-      "heading": "Result I would look for",
+      "heading": "Result I’d look for",
       "paragraphs": [
-        "I’d ask the student what helped. Could they take a reading, share a conclusion or ask for a break when they needed one? I’d review that with them and the team before the next practical."
+        "I’d listen for the distinction. Bubbles tell us a gas was given off. The pop is evidence for hydrogen.",
+        "Later I’d ask privately, “What would help next time?” If it’s the uncertainty, I’d show exactly when the sound is coming. If it’s the sound itself, I’d use a silent, captioned clip with the class."
       ]
     }
   ],
@@ -34,6 +37,50 @@
   "headingPrompts": true,
   "searchAliases": [
     "Autism example",
-    "Autism strategy"
-  ]
+    "Autism strategy",
+    "Science practical",
+    "hydrogen pop test",
+    "collaborative learning",
+    "sensory break",
+    "exit plan",
+    "time out",
+    "co-regulation",
+    "return to learning"
+  ],
+  "sourceHref": "https://edu.rsc.org/ideas/tackling-practicals-for-students-with-send/3010843.article",
+  "sourceLabel": "Rob Butler · Royal Society of Chemistry · The pupil who wanted warning",
+  "resourceHref": "https://www.curriculumonline.ie/junior-cycle/junior-cycle-subjects/science/expectations-for-students-learning-outcomes/",
+  "resourceLabel": "Junior Cycle Science · Nature of Science 4",
+  "highlightedReading": [
+    {
+      "document": "Autism",
+      "page": 52,
+      "source": "Department of Education",
+      "heading": "Calming space and break card",
+      "focus": "How does the student ask for a break, and how will I respond?"
+    },
+    {
+      "document": "Autism",
+      "page": 120,
+      "source": "Department of Education",
+      "heading": "Auditory processing",
+      "focus": "What difference would it make to know when the noise will start and finish?"
+    },
+    {
+      "document": "Autism",
+      "page": 107,
+      "source": "Department of Education",
+      "heading": "Mutual regulation and self-regulation",
+      "focus": "What can I do now, and what can we practise together when the student is ready?"
+    },
+    {
+      "document": "Autism",
+      "page": 126,
+      "source": "Department of Education",
+      "heading": "Planned sensory breaks",
+      "focus": "What can we put in place before the student feels overwhelmed?"
+    }
+  ],
+  "recallLabel": "Test my recall",
+  "recallPrompt": "What do I say straight away? How can the student take a break without speaking? How do both partners contribute? What if the sound itself is painful?"
 }

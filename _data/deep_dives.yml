@@ -370,12 +370,21 @@ questions:
   - heading: What followed?
   - At Thomond Community College the four Middletown and NCSE sessions covered communication, emotional regulation, sensory processing and Make and Take. The example to bring to the panel is the communication checklist and the time you now give a student to reply.
   autism-asiam:
-  - heading: What did the school publish?
-  - On 24 January 2022 St Caimin’s invited volunteers for a working group. The student leaflet names the Student Council as a route to volunteer. The parent leaflet describes monthly online meetings with school management, staff and student representatives.
-  - heading: What did the reflection tool cover?
-  - The 8 March 2022 notice identified four areas. Teaching and Learning. Building an Inclusive Culture. Leadership and Management. Staff Development. The aim was to agree priorities and targets. Ask what changed since then. The notice gives no audit results or current accreditation status.
-  - heading: What might I ask the panel?
-  - “How do students in the Hub and in mainstream classes let you know which changes are making a difference day to day?”
+  - {"heading":"What did the school invite students to do?"}
+  - "On 24 January 2022 St Caimin’s invited volunteers for a working group. The poster invites students from every year group to approach their year representative or any member of the Student Council. They could attend meetings with staff, parents and other students and suggest changes. The parent leaflet describes monthly online meetings with school management, staff and student representatives."
+  - {"heading":"What were the three aims on the poster?"}
+  - "Find and address barriers to teaching and learning. Build a school culture where students with autism feel included. Help students and staff understand autism better."
+  - {"heading":"How would I put those aims into practice?","jump":"Contribution"}
+  - "Teaching and learning. I’d ask students to mark the part of a practical that was hard to follow and invite them to help redesign one instruction. A private reply works as well as a suggestion at a meeting."
+  - "Inclusion. I’d teach every pair how to pause and pick up where they left off. Keep the observations for both partners, show the next step and leave the conclusion open for discussion. Nobody has to explain a personal need to the class."
+  - "Understanding. I’d show colleagues the revised sheet without identifying a student. I’d ask the class which cues helped them to concentrate and why different people might choose different supports. No one has to speak on behalf of everyone with autism."
+  - {"heading":"How do I give students an answer?","jump":"Report back"}
+  - "At the next lesson I’d show the two versions side by side. “You told me the warning came too early. We’ve marked the noisy step and the point where it ends. Did that help? What still gets in the way?” I’d bring the feedback to the Science department and report back on what we’re keeping."
+  - {"heading":"What did the school reflection tool cover?","jump":"Reflection"}
+  - "The school’s notice of 8 March 2022 identifies four areas for reflection. Teaching and learning, building an inclusive culture, leadership and management, and staff development. The aim was to identify priorities and agree targets. These notices confirm participation in 2022. They give no current award status or findings."
+  - {"heading":"What might I ask the panel?","jump":"Ask the panel"}
+  - "“Which change suggested by students has made the biggest difference here, and how could I build on it in Maths and Science?”"
+  - "“How do students in the Hub and in mainstream classes let you know which changes are making a difference day to day?”"
   autism-general:
   - {"heading": "Start with a strength and one question"}
   - "A student may predict a cooling curve accurately and still find the move to a busy bench difficult. At a calm time I might ask, “Which part would you change?” Then I wait. They might tell me, point to a photograph, draw or use their usual communication system."
@@ -393,6 +402,20 @@ questions:
   - {"heading": "What would count as progress?", "jump": "Review"}
   - "I might record whether the student initiated a request, whether adults responded as agreed and whether the student could share a conclusion comfortably. Ask what to keep or change. A student who communicates a need to stop has given me important information, even if they decide against returning that day."
   - "For a personal example, use the Maths experience in Individual Progress. The family valued independence. The evidence was greater ease in returning to work and more opportunity to see the student’s strengths. The Science practical here is a rehearsal scenario."
+  - {"heading":"What if a student needs to leave the lab?","jump":"Lab break"}
+  - "I’d agree the plan with the student and support team before the practical. We’d walk through it when the lab is quiet. How will you let me know? Where feels comfortable? Who will be there? How will you know it’s safe to come back?"
+  - "A student can show a card or use their usual signal. I can offer a pause myself if speaking or signalling is difficult. I acknowledge it quietly, make the work safe and reduce noise and demands. I stay calm and allow time. If quiet helps, the student doesn’t have to talk me through what happened."
+  - "If the student needs to leave, I follow the school’s agreed arrangements for a supervised space. I confirm the handover to the agreed adult while maintaining supervision of the class. If I’m on my own, I pause the practical, keep the group safe and call for support. I don’t send a distressed student into the corridor alone."
+  - {"heading":"How does the student get back into the investigation?","jump":"Rejoin"}
+  - "Agree a simple check-in. I might show two choices, “More time” or “Ready to join your partner”. The partner keeps both observations on the sheet. When the student is ready, I show where we are and invite them to choose which observation to explain. If they need longer, we can pick it up later."
+  - "Afterwards I’d ask privately, “Was there a point when you lost track of what we were doing?” Give time for the student’s account. They may have been waiting for the next pop, found the sound painful or needed something quite different. If the sound hurts, a countdown alone leaves the problem in place. A silent clip can display the observation as a caption so the pair can still reason from the evidence."
+  - "Before the next practical, agree what to change and check whether it helps. A student who asks for a break has communicated a need. I’d also want to know whether they felt comfortable and whether their reasoning shaped the pair’s conclusion."
+  - {"heading":"Another example from Physics","jump":"Physics"}
+  - "Suppose pairs are comparing how well materials muffle a buzzer. A student switches off theirs, but every other bench is still buzzing. The other buzzers also affect the sound level readings. I’d stop the class tests. If the student is comfortable with one predictable sound, we can use a single test station with a clear start and stop. If even one buzzer hurts, I’d use readings collected beforehand."
+  - "One partner checks that the sound source and the distance to the meter were the same in each trial. The other compares the readings with and without each material. Together they decide which result they trust and which trial they’d repeat. Both have a say in the science."
+  - {"heading":"Where did the example come from?","jump":"Source"}
+  - "In the Royal Society of Chemistry article Tackling practicals for students with SEND, Rob Butler describes a pupil who enjoyed the hydrogen test and wanted advance warning. The dialogue, partner task and response in this STAR are an illustrative interview scenario. For a question about personal experience, draw on a lesson you taught."
+  - "Autism Good Practice Guidance for Schools covers a calming space and break card on page 52, mutual regulation and self-regulation on page 107, auditory processing on page 120 and planned sensory breaks on page 126."
   autism-strengths-and-needs:
   - heading: What did you learn from your autism training, and how has it changed your teaching?
   - I did the two-day NCSE course in Navan, followed by four sessions with the Middletown Centre for Autism and the NCSE at Thomond. What stayed with me was a communication checklist. The person being asked to change something was me.

@@ -2,32 +2,37 @@
   "cue": "St Caimin’s and AsIAm",
   "cardTitle": "St Caimin’s and AsIAm",
   "kind": "School research",
-  "question": "What did you learn about our Autism Friendly Schools Project, and how would you contribute?",
+  "question": "What struck you about our work with AsIAm on the Autism Friendly Schools Project, and how would you contribute?",
   "domain": "Autism",
   "created_at": "2026-12-14",
   "headingPrompts": true,
   "answer": [
-    "I read about your work with **AsIAm** on the **Autism Friendly Schools Project** in 2022. What caught my attention was the **student voice**. You invited students from every year to get involved through their year representative or any member of the **Student Council**.",
-    "Students could sit down with **parents and staff** and suggest changes. Your **school reflection tool** asked the school community to help identify priorities.",
-    "I’d start with a **Science practical**. I’d ask a student, “Which part would you change?” If they tell me they lose the instructions when everyone moves, I’d put the steps at the bench before we move. Then I’d ask whether that helped and see if they could start with their partner.",
-    "My question for you would be, “**Which changes have students found most helpful**, and how could I build on them in Maths and Science?”"
+    "What struck me about your poster for AsIAm’s Autism Friendly Schools Project was that a first year could have a say in how I teach Science. You invited students from every year group, through their year rep or the Student Council, to sit down with parents and staff and suggest changes.",
+    "I’d ask students about their last Science practical. “Was there a point where you wanted to join in but found it difficult?” They could tell me privately or mark the step on the sheet.",
+    "Take the hydrogen test. If I warn the class at nine o’clock that there’ll be a pop, a student could spend half the lesson waiting for it. If that’s the difficulty, we could mark the exact step together and agree how I’ll signal it’s over.",
+    "I’d go back to the student after the next practical. “Did that help you work with your partner?” I’d share what worked with the Science department and the special education team.",
+    "For me, student voice means a student can point to something I’ve changed because I listened."
   ],
   "headings": [
     {
       "heading": "Student voice",
-      "recall": "Every year, through year representatives or the Student Council."
+      "recall": "Students from every year group can influence what happens in the lab."
     },
     {
-      "heading": "Reflection",
-      "recall": "Students, parents and staff identify priorities."
+      "heading": "Find the barrier",
+      "recall": "Invite students to mark the difficult step privately."
     },
     {
-      "heading": "Contribution",
-      "recall": "Ask about a practical, change one thing and check."
+      "heading": "Design a change together",
+      "recall": "A vague warning can leave someone waiting for half the lesson."
     },
     {
-      "heading": "Ask the panel",
-      "recall": "Which changes have students found most helpful?"
+      "heading": "Check and share",
+      "recall": "Did it help? What would you keep? Share useful practice with colleagues."
+    },
+    {
+      "heading": "Follow through",
+      "recall": "What changed because I listened?"
     }
   ],
   "searchAliases": [
@@ -39,10 +44,15 @@
     "student council",
     "reflection survey",
     "As I Am",
-    "St Caimins"
+    "St Caimins",
+    "student voice",
+    "student representatives",
+    "AsIAm poster",
+    "school reflection tool",
+    "working group priorities"
   ],
-  "sourceHref": "https://www.saintcaimins.ie/news",
-  "sourceLabel": "St Caimin’s · 24 January and 8 March 2022",
+  "sourceHref": "https://www.saintcaimins.ie/_files/ugd/7faa15_46f53e6977aa4bdeb4c931d7c9a8c243.pdf#page=1",
+  "sourceLabel": "St Caimin’s · Student invitation to the project",
   "resourceHref": "https://asiam.ie/what-we-do/training-accreditation-new/autism-friendly-schools-project",
   "resourceLabel": "AsIAm · Autism Friendly Schools Project",
   "highlightedReading": [
@@ -55,5 +65,6 @@
     }
   ],
   "recallLabel": "Test my recall",
-  "recallPrompt": "Which project? How could a student volunteer? What did the reflection tool cover? What would I ask the panel?"
+  "recallPrompt": "What did the poster invite students to do? How would I find a barrier, try a change and report back? Which changes have students found most helpful here?",
+  "studyHref": "https://www.saintcaimins.ie/news"
 }
