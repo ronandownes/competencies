@@ -99,8 +99,8 @@ function practiceStatus(id) {
  catch { return "Answer ready"; }
 }
 const defaultModeSelect=document.getElementById("default-answer-mode");
-const recallModes = new Map([["paragraphs","Answer"],["headings","Headings"],["blank","Blank"],["star","STAR/R"],["sentences","Sentences"],["medium","Further detail"],["long","Long notes"],["summary","Summary"]]);
-const mainModes = new Set(["paragraphs","headings","blank"]);
+const recallModes = new Map([["paragraphs","Answer"],["headings","Signposts"],["blank","Blank"],["star","STAR/R"],["sentences","Sentences"],["medium","Further detail"],["long","Long notes"],["summary","Summary"]]);
+const mainModes = new Set(["paragraphs","headings"]);
 const stepUnits = {headings: "heading", sentences: "sentence", medium: "paragraph", star: "step"};
 let defaultRecallMode = "paragraphs";
 const openingModeKey = "competencies-opening-answer-v3";
@@ -458,7 +458,7 @@ function setupExtraReading(panel,question) {
  };
  const summary=panel.querySelector(".summary-answer"),long=panel.querySelector(".long-answer");
  if(question.id==="disclosure"&&question.documentSummary?.length){summary.querySelector(".summary-kicker")?.remove();details("Follow-up questions",[summary]);}
- const references=[question.documentSummary?.length&&question.id!=="disclosure"?summary:null,question.longAnswer.length?long:null,panel.querySelector(".policy-source"),panel.querySelector(".case-studies")];
+ const references=[panel.querySelector(".answer-takeaways"),question.documentSummary?.length&&question.id!=="disclosure"?summary:null,question.longAnswer.length?long:null,panel.querySelector(".policy-source"),panel.querySelector(".case-studies")];
  if(question.star?.length&&!question.starOnly){
   const story=document.createElement("div");story.className="research-star";
   const label=document.createElement("h3");label.textContent="STAR/R example";story.append(label);
@@ -490,8 +490,18 @@ function setupExtraReading(panel,question) {
   }
   references.unshift(list);
  }
- details("Further reading",references);
+ details("Study notes and further reading",references);
  inspectionReading.addShortcuts(panel.querySelector(".practice-modes"), question);
+ const dive=document.createElement("button");
+ dive.type="button";dive.textContent="Deep Dive";dive.className="deep-dive-toggle";
+ extras.id=question.id+"-deep-dive";extras.hidden=true;
+ dive.setAttribute("aria-controls",extras.id);dive.setAttribute("aria-expanded","false");
+ dive.hidden=!extras.childElementCount;
+ dive.addEventListener("click",()=>{
+  extras.hidden=!extras.hidden;
+  dive.setAttribute("aria-expanded",String(!extras.hidden));
+ });
+ panel.querySelector(".step-modes").append(dive);
  panel.querySelector(".audio-workbench").before(extras);
 }
 
@@ -657,7 +667,7 @@ function prepareAnswer(card, question) {
       <button type="button" class="step-prev" hidden aria-label="Previous step" title="Previous step">‹</button>
       <button type="button" class="step-next" hidden aria-label="Next step" title="Next step">›</button>
       <button type="button" class="step-all" aria-pressed="false" hidden>Show all headings</button>
-      <button type="button" class="step-reset" aria-label="Reset to first step" title="Reset to first step">Reset</button>
+      <button type="button" class="step-reset" aria-label="Start over" title="Start over">Start over</button>
      </div>
     </div>
     <ol class="step-list"></ol>
@@ -859,6 +869,13 @@ function prepareAnswer(card, question) {
  }
  cueNext.addEventListener("click",()=>{if(blankIndex+1<blankHeadings.length){blankIndex++;paintBlankCue();if(cueNext.disabled)cueReset.focus();}});
  cueReset.addEventListener("click",()=>{blankIndex=-1;paintBlankCue();cueNext.focus();});
+ if(question.id==="primary-to-post-primary-maths"&&question.sourceHref){
+  const source=document.createElement("a");
+  source.href=question.sourceHref;source.target="_blank";source.rel="noopener";
+  source.textContent="Oide’s First Year Checkpoints · p. 8";
+  const row=document.createElement("p");row.className="answer-source-shortcut";
+  row.append(source);panel.querySelector(".short-answer").after(row);
+ }
  const advanceStep = setupStepRecall(panel, question);
  panel.querySelector('[data-mode="blank"]').hidden=!blankHeadings.length;
  cueBox.addEventListener("reset-blank-cue",()=>{blankIndex=-1;paintBlankCue();});
@@ -932,7 +949,7 @@ function prepareAnswer(card, question) {
  }
  setupExtraReading(panel,question);
  resources.linkTerms(panel, question);
- if(question.promptOnly)for(const x of panel.querySelectorAll(".mode-group,[data-mode],.audio-row"))x.hidden=true;
+ if(question.promptOnly)for(const x of panel.querySelectorAll(".mode-group,[data-mode],.audio-row,.deep-dive-toggle"))x.hidden=true;
 }
 function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 // Keep the original answer text and its paragraph boundaries. Split only for recall and read-aloud.
@@ -990,7 +1007,9 @@ function setupStepRecall(panel,question){
  function paint() {
   showAll.hidden=items.length<2;
   showAll.setAttribute("aria-pressed",String(expanded));
-  showAll.textContent=expanded?"Step through":mode==="headings"?"Show all headings":"Show all";
+  showAll.textContent=expanded?(mode==="headings"?"Work through":"Step through"):mode==="headings"?"Show all signposts":"Show all";
+  if(mode==="headings"){previous.hidden=expanded;next.hidden=expanded;reset.hidden=expanded;}
+  list.classList.toggle("progressive-signposts",mode==="headings"&&!expanded);
   list.style.maxHeight=expanded?"none":"";
   Array.from(list.children).forEach((row, n) => {
    row.hidden = !expanded && n > index;
@@ -998,7 +1017,7 @@ function setupStepRecall(panel,question){
    if (!expanded && n === index) line.setAttribute("aria-current", "step");
    else line.removeAttribute("aria-current");
   });
-  const unit = mode === "medium" && structuredMedium ? "point" : stepUnits[mode];
+  const unit = mode === "headings" ? "signpost" : mode === "medium" && structuredMedium ? "point" : stepUnits[mode];
   const label = recallModes.get(mode);
   const last = index === items.length - 1;
   count.textContent = expanded ? label + " · full view" : unit[0].toUpperCase() + unit.slice(1) + " " + (index + 1) + " of " + items.length;
@@ -1093,7 +1112,10 @@ function displayRecallMode(panel, mode) {
  }
  panel.querySelector(".short-answer").hidden = mode !== "paragraphs";
  const extras=panel.querySelector(".extra-reading");
- if(extras)extras.hidden=mode!=="paragraphs"&&mode!=="star";
+ if(extras)extras.hidden=true;
+ panel.querySelector(".deep-dive-toggle")?.setAttribute("aria-expanded","false");
+ const shortcut=panel.querySelector(".answer-source-shortcut");
+ if(shortcut)shortcut.hidden=mode!=="paragraphs";
  const printActions=panel.querySelector(".answer-print-actions");
  if(printActions)printActions.hidden=mode!=="paragraphs";
  const source=panel.querySelector(".policy-source");

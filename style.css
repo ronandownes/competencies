@@ -620,3 +620,6 @@ dialog.cue-notes{width:min(36rem,94vw);max-height:90dvh;overflow:auto;overscroll
   .jc-intro .jc-links a{padding:.28rem 0}
   .jc-intro .jc-links{column-gap:.55rem}
 }
+
+.progressive-signposts .step-line:not([aria-current="step"]){color:#53636b}
+.answer-source-shortcut{max-width:850px;margin:.25rem auto .75rem}

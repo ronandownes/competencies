@@ -104,16 +104,6 @@ function addInterviewTools(panel,q) {
   const type=document.createElement("strong");
   type.textContent=q.kind || (q.starOnly || /^STAR/.test(q.question) ? "Classroom example" : q.topic);
   box.append(type);
-  if(q.rows.length) {
-    const list=document.createElement("ol");
-    for(const [heading,recall] of q.rows) {
-      const item=document.createElement("li");
-      item.textContent=heading;
-      if(recall)item.title=recall;
-      list.append(item);
-    }
-    box.append(list);
-  }
   const go=document.createElement("button");
   go.type="button"; go.className="primary-action";
   go.textContent="Rehearse this answer";
@@ -239,11 +229,11 @@ function setupRehearsal() {
     text.classList.toggle("heading-list",!!map);
     ui("slide-body").scrollTop=0;
     ui("set-count").textContent="Question "+(index+1)+" / "+deck.length+" · "+
-      (map?"Headings":"Paragraph "+(part+1)+" / "+lines.length);
+      (map?"Signposts":"Paragraph "+(part+1)+" / "+lines.length);
     ui("set-progress").firstElementChild.style.width=(100*(index+(map?1:(part+1)/lines.length))/deck.length)+"%";
     ui("show-question").textContent=reveal?"Hide question":"Show question";
     ui("show-question").setAttribute("aria-pressed",String(reveal));
-    ui("set-mode").textContent=map?"Show answer":"Show headings";
+    ui("set-mode").textContent=map?"Show answer":"Show signposts";
     ui("set-mode").disabled=!q.rows.length;
     ui("set-mode").setAttribute("aria-pressed",String(!!map));
     previous.disabled=first;
