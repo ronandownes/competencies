@@ -198,6 +198,24 @@ const readingSummaries = {
     ],
     example: "Before a Science practical, preview the sequence with photographs. Let the student indicate the next step and check whether fewer adult prompts are needed next time."
   },
+  "autism-indicators": {
+    lead: "The Indicators help staff review what the school does. Choose one priority and ask what difference a change would make to the student’s day.",
+    points: [
+      [3, "Eight principles", "Start with the school as a whole. Where do students experience belonging and where do they miss out?", "Pages 4–11 cover ethos, awareness, collaboration, identifying needs, allocating support, the environment, curriculum and evidence. Use the Developed and Developing columns to discuss practice. A useful starting point is a time of day when participation varies."],
+      [12, "Eight domains", "Turn to the relevant page for the learning environment, communication, social or emotional development, sensory needs, daily living, academic learning or behaviour.", "Pages 13–20 take one domain each. Identify what helps and what gets in the way, agree a change and review the outcome. A difficulty getting started in a group might lead you to look at noise, the instructions or how partners take turns."],
+      [15, "Social development", "Ask the student and family about activities they enjoy. Observe how the student joins in and where they can use the skill again.", "Agree a specific opportunity to practise with a peer. Compare what happens in a familiar activity and in a new setting. Use the student’s experience and your observations to update the support plan and set the next review date."]
+    ],
+    example: "In Together, I’d pause after one pupil chooses a shape. Does their partner respond to that choice? Later, I’d try rolling a ball between them and watch for an invitation to take another turn."
+  },
+  "autism-note": {
+    lead: "The Department’s three-page note explains who the guidance is for and how the booklet and the Indicators work together. The aim is to help students feel well, learn and participate in school.",
+    points: [
+      [1, "Why it was written", "The Department developed the guidance following NCSE policy advice in 2016.", "The working group brought together NEPS, the Inspectorate, the NCSE, the Middletown Centre for Autism and the Department’s Special Education Section. It drew on research, classroom practice and consultation."],
+      [2, "Where to start", "The guidance applies in mainstream classes, special classes and special schools. Page 2 lists all eight areas of practice.", "Use the booklet to explore strategies for an individual student or a whole school. Use the Indicators to review what staff already do and agree where to improve. The booklet also covers transitions, anxiety, relationships and sexuality education, and technology."],
+      [3, "Who needs to know", "The Department asks schools to bring the note to the attention of all relevant staff.", "The guidance can inform professional learning for school leaders, teachers and other staff. Parents may also find it useful. A subject teacher can bring a specific classroom observation to the team and agree what to try next."]
+    ],
+    example: "Before a Science practical, I’d ask the student which part of moving into the lab is difficult. We could try a photo of the workstation and a picture of the first task. Next time I’d ask what helped and see whether they could start independently."
+  },
   "special-classes": {
     lead: "A special class provides intensive, individualised support within a mainstream school. The learner remains part of the wider school community.",
     points: [

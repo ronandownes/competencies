@@ -179,7 +179,7 @@ study.setAttribute("aria-label","Reference files");
 area.after(study);
 const documentsByTopic = {
  inclusion:[0,9,3,1,6,10,2,12,5,16,13],
- autism:[2,11,13,4,0,3,5,6], assessment:[7,14,8,5,12,15,0,9], teaching:[16,15,7,12,5,10],
+ autism:[2,13,4,0,3,5,6], assessment:[7,14,8,5,12,15,0,9], teaching:[16,15,7,12,5,10],
  classroom:[16,13,3], planning:[4,7,5], contribution:[10,3], experience:[15,9,13,0,3,1,6,10], ethos:[10,3], safeguarding:[3,0,13], cpd:[15,9,6,10,13]
 };
 let coverSize=112;
@@ -399,7 +399,11 @@ function domainBooks(topic,domain,q) {
   }
   const sse=["assessment","contribution"].includes(topic) ? sourceRegistry.sse.map(id=>bookIndex.get(id)) : [];
   const selected=Object.keys(sourceRegistry.references[q?.id]||{}).map(id=>bookIndex.get(id)).filter(i=>i!=null);
-  const other=[...new Set([...guide.map(id=>bookIndex.get(id)),...selected,...questionReadings(q).map(r=>r.index),...school,
+  // Keep the booklet and its two companions together even when the question has its own reading.
+  const featured=topic==="autism"
+    ? [studyIndex.get("Autism"),bookIndex.get("autism-indicators"),bookIndex.get("autism-note")]
+    : guide.map(id=>bookIndex.get(id));
+  const other=[...new Set([...featured.filter(i=>i!=null),...selected,...questionReadings(q).map(r=>r.index),...school,
     ...(documentsByTopic[topic]||[]),...members.flatMap(m=>questionReadings(m).map(r=>r.index))])].filter(i=>!sse.includes(i));
   return {sse,other,links};
 }
@@ -633,7 +637,7 @@ function showStudyMaterial(domain, entry){
       }
       tile.dataset.book=doc.id;
       label.after(focus);
-      if(doc.localPath)citations.append(policyLinks(doc.id,doc));
+      if(doc.localPath && nationalReading.policies[doc.id])citations.append(policyLinks(doc.id,doc));
       (sse.includes(i)?reports:grid).append(tile);
     }else{
       const institution=document.createElement("small");

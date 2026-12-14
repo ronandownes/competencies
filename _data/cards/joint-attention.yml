@@ -23,6 +23,15 @@
       "recall": "Can they initiate or respond when we roll a ball?"
     }
   ],
+  "highlightedReading": [
+    {
+      "document": "Autism",
+      "page": 84,
+      "source": "Department of Education",
+      "heading": "Joint attention through play",
+      "focus": "When one pupil chooses a shape, what tells you that the other has noticed and responded?"
+    }
+  ],
   "activities": [
     "together"
   ],

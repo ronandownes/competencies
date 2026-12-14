@@ -16,6 +16,8 @@ publishers:
       - dey-testing
       - dey-instruments
       - {id: autism-guide, title: Autism Good Practice Guidance for Schools, reading: Autism, originalCard: working-in-a-special-class}
+      - autism-indicators
+      - autism-note
       - {id: support-review, title: Strengthening Student Support Files, reading: Support-File-Review, originalCard: autism-review, field: studyHref}
       - {id: ai-original, title: Guidance on Artificial Intelligence in Schools (2025) · V1, reading: AI-in-Schools-V1}
       - {id: inspection-guide, title: A Guide to Inspection in Post-Primary Schools, card: inspection-whole-school, field: studyHref}

@@ -97,6 +97,120 @@
       ],
       "localPath": null
     },
+    "autism-indicators": {
+      "title": "Autism Good Practice Guidance for Schools · Indicators of Effective Practice",
+      "shelfLabel": "Indicators of Effective Practice",
+      "issuer": "Department of Education",
+      "date": "March 2022",
+      "url": "https://ncseproductionsa.blob.core.windows.net/assets/2026/01/Indicators-of-Effective-Practice.pdf",
+      "localPath": "./reading/Autism-Indicators-Highlighted-V1.pdf",
+      "version": "1",
+      "cover": "./reading/Autism-Indicators-Highlighted-V1.png",
+      "focus": "Whole-school review",
+      "passages": [
+        {
+          "page": 2,
+          "label": "Choosing priorities for review"
+        },
+        {
+          "page": 3,
+          "label": "Eight principles for the whole school"
+        },
+        {
+          "page": 4,
+          "label": "Inclusive ethos and belonging"
+        },
+        {
+          "page": 5,
+          "label": "Staff awareness and professional learning"
+        },
+        {
+          "page": 6,
+          "label": "Roles of teachers, students, parents and SNAs"
+        },
+        {
+          "page": 7,
+          "label": "Identifying strengths and needs"
+        },
+        {
+          "page": 8,
+          "label": "Matching teaching support to need"
+        },
+        {
+          "page": 9,
+          "label": "Participation with mainstream peers"
+        },
+        {
+          "page": 10,
+          "label": "Curriculum and certification"
+        },
+        {
+          "page": 11,
+          "label": "Evidence and the Student Support Plan"
+        },
+        {
+          "page": 12,
+          "label": "Eight domains of support"
+        },
+        {
+          "page": 13,
+          "label": "Learning environment and transitions"
+        },
+        {
+          "page": 14,
+          "label": "Language and communication"
+        },
+        {
+          "page": 15,
+          "label": "Social development and play"
+        },
+        {
+          "page": 16,
+          "label": "Emotional development"
+        },
+        {
+          "page": 17,
+          "label": "Sensory processing"
+        },
+        {
+          "page": 18,
+          "label": "Functional skills for daily living"
+        },
+        {
+          "page": 19,
+          "label": "Academic development"
+        },
+        {
+          "page": 20,
+          "label": "Behavioural development"
+        }
+      ]
+    },
+    "autism-note": {
+      "title": "Autism Good Practice Guidance for Schools · Information Note SE 0001/2022",
+      "shelfLabel": "Information Note SE 0001/2022",
+      "issuer": "Department of Education",
+      "date": "March 2022",
+      "url": "https://ncseproductionsa.blob.core.windows.net/assets/2026/01/Information-Note-on-the-publication-of-Autism-Good-Practice-Guidance-for-Schools.pdf",
+      "localPath": "./reading/Autism-Information-Note-Highlighted-V1.pdf",
+      "version": "1",
+      "cover": "./reading/Autism-Information-Note-Highlighted-V1.png",
+      "focus": "Purpose and scope",
+      "passages": [
+        {
+          "page": 1,
+          "label": "Why the Department published the guidance"
+        },
+        {
+          "page": 2,
+          "label": "Settings, eight areas and the Indicators"
+        },
+        {
+          "page": 3,
+          "label": "Staff awareness and professional learning"
+        }
+      ]
+    },
     "sen-mainstream": {
       "title": "Guidelines for Post-Primary Schools — Supporting Young People with Special Educational Needs in Mainstream Classes",
       "issuer": "Department of Education · Inspectorate, NEPS and NCSE",
@@ -1716,6 +1830,82 @@
     "autism-general": {
       "sen-mainstream": [
         2
+      ],
+      "autism-indicators": [
+        0,
+        10
+      ],
+      "autism-note": [
+        1,
+        0,
+        2
+      ]
+    },
+    "autism-strengths-and-needs": {
+      "autism-indicators": [
+        5
+      ]
+    },
+    "working-in-a-special-class": {
+      "autism-indicators": [
+        7,
+        6
+      ]
+    },
+    "autism-communication": {
+      "autism-indicators": [
+        12
+      ]
+    },
+    "joint-attention": {
+      "autism-indicators": [
+        13
+      ]
+    },
+    "autism-sensory-needs": {
+      "autism-indicators": [
+        15
+      ]
+    },
+    "autism-emotional-regulation": {
+      "autism-indicators": [
+        14
+      ]
+    },
+    "autism-positive-behaviour": {
+      "autism-indicators": [
+        18
+      ]
+    },
+    "autism-learning-environment": {
+      "autism-indicators": [
+        11
+      ]
+    },
+    "autism-belonging": {
+      "autism-indicators": [
+        2
+      ]
+    },
+    "autism-daily-living": {
+      "autism-indicators": [
+        16
+      ]
+    },
+    "autism-curriculum": {
+      "autism-indicators": [
+        8,
+        17
+      ]
+    },
+    "autism-collaboration": {
+      "autism-indicators": [
+        4
+      ]
+    },
+    "autism-review": {
+      "autism-indicators": [
+        9
       ]
     },
     "dyspraxia": {
