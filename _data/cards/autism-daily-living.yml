@@ -6,8 +6,25 @@
   "practice_order": 8,
   "created_at": "2026-12-12",
   "headingPrompts": true,
-  "answer": [],
-  "headings": [],
+  "answer": [
+    "I’d ask the student and family which everyday task would make the biggest difference to their independence. I’d watch what the student can already do, break the task into steps and teach the part where help is needed.",
+    "For example, a student packing for the next class might use a photograph of the materials needed. I’d give them time to check the photograph before offering a prompt.",
+    "I’d gradually reduce my prompts and see whether the student can get ready for a different class. They can keep using the photograph independently for as long as it helps."
+  ],
+  "headings": [
+    {
+      "heading": "Choose a skill",
+      "recall": "I’d ask the student and family which everyday task would make the biggest difference to…"
+    },
+    {
+      "heading": "Break it down",
+      "recall": "For example, a student packing for the next class might use a photograph of the materials…"
+    },
+    {
+      "heading": "Fade prompts",
+      "recall": "I’d gradually reduce my prompts and see whether the student can get ready for a different…"
+    }
+  ],
   "sourceLabel": "Department of Education · Autism Good Practice Guidance for Schools",
-  "sourceHref": "https://ncseproductionsa.blob.core.windows.net/assets/2026/01/Autism_Good_Practice_Guidance_for_Schools.pdf#page=1"
+  "sourceHref": "https://ncseproductionsa.blob.core.windows.net/assets/2026/01/Autism_Good_Practice_Guidance_for_Schools.pdf#page=135"
 }

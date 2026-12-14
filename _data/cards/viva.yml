@@ -1,0 +1,25 @@
+{
+  "cue": "Viva Voce",
+  "cardTitle": "Viva Voce",
+  "question": "How would you check that a student understands submitted work?",
+  "domain": "Assessment, Reporting and Feedback",
+  "created_at": "2026-12-14",
+  "answer": [
+    "I’d ask the student to talk me through one decision in their work. Why that graph? What would change if we removed this reading?",
+    "I’d compare their explanation with the work I’d seen develop in class and follow the assessment rules for that particular task."
+  ],
+  "headings": [
+    {
+      "heading": "Explain a decision",
+      "recall": "I’d ask the student to talk me through one decision in their work. Why that graph? What…"
+    },
+    {
+      "heading": "Change one condition",
+      "recall": "I’d compare their explanation with the work I’d seen develop in class and follow the…"
+    },
+    {
+      "heading": "Check the process",
+      "recall": "Check the process"
+    }
+  ]
+}

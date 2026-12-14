@@ -1,0 +1,651 @@
+[
+  {
+    "slug": "ethos",
+    "label": "Ethos",
+    "key": "Ethos and School Community",
+    "topics": [
+      {
+        "title": "Values in Practice",
+        "cards": [
+          "living-school-ethos"
+        ]
+      },
+      {
+        "title": "School Community",
+        "cards": [
+          "school-community"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "teaching",
+    "label": "Teaching",
+    "key": "Teaching and Learning",
+    "topics": [
+      {
+        "title": "Teaching Strategies and Pedagogy",
+        "cards": [
+          "pedagogy",
+          "visualiser-teaching"
+        ]
+      },
+      {
+        "title": "Differentiation",
+        "cards": [
+          "differentiation",
+          "needs"
+        ]
+      },
+      {
+        "title": "Engagement and Motivation",
+        "cards": [
+          "motivation"
+        ]
+      },
+      {
+        "title": "Reluctant Learners",
+        "cards": [
+          "reluctant"
+        ]
+      },
+      {
+        "title": "Literacy and Numeracy",
+        "cards": [
+          "literacy-numeracy",
+          "numeracy",
+          "scientific-literacy"
+        ]
+      },
+      {
+        "title": "Active Learning",
+        "cards": [
+          "active-learning"
+        ]
+      },
+      {
+        "title": "Collaborative Learning",
+        "cards": [
+          "group-work"
+        ]
+      },
+      {
+        "title": "Questioning",
+        "cards": [
+          "questioning"
+        ]
+      },
+      {
+        "title": "Explicit Instruction",
+        "cards": [
+          "explicit-instruction"
+        ]
+      },
+      {
+        "title": "Scaffolding",
+        "cards": [
+          "scaffolding"
+        ]
+      },
+      {
+        "title": "Independent Learning",
+        "cards": [
+          "independence"
+        ]
+      },
+      {
+        "title": "Problem-Solving",
+        "cards": [
+          "problem-solving"
+        ]
+      },
+      {
+        "title": "Metacognition",
+        "cards": [
+          "metacognition"
+        ]
+      },
+      {
+        "title": "Exceptional Ability",
+        "cards": [
+          "differentiating-upwards"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "planning",
+    "label": "Curriculum and Planning",
+    "key": "Curriculum and Planning",
+    "topics": [
+      {
+        "title": "Planning for Learning",
+        "cards": [
+          "planning-learning",
+          "primary-to-post-primary-maths"
+        ]
+      },
+      {
+        "title": "Mathematics Redevelopment",
+        "cards": [
+          "maths-reform-current",
+          "maths-reform-decision",
+          "curriculum-reform",
+          "maths-reform-objections",
+          "maths-reform-aac",
+          "maths-reform-ai",
+          "maths-reform-modelling",
+          "maths-reform-planning",
+          "maths-reform-professional"
+        ]
+      },
+      {
+        "title": "Transition Year",
+        "cards": [
+          "dimensions"
+        ]
+      },
+      {
+        "title": "Leaving Certificate Applied",
+        "cards": [
+          "lca"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "inclusion",
+    "label": "Support",
+    "key": "Inclusion and Student Support",
+    "topics": [
+      {
+        "title": "Inclusive Education",
+        "cards": [
+          "aen",
+          "sen-policy"
+        ]
+      },
+      {
+        "title": "Continuum of Support",
+        "cards": [
+          "continuum"
+        ]
+      },
+      {
+        "title": "Student Support Files",
+        "cards": [
+          "student-support-file"
+        ]
+      },
+      {
+        "title": "Learning Support",
+        "cards": [
+          "complex-needs"
+        ]
+      },
+      {
+        "title": "SEN Team and SNA Collaboration",
+        "cards": [
+          "collaboration"
+        ]
+      },
+      {
+        "title": "ADHD",
+        "cards": [
+          "adhd-support",
+          "adhd"
+        ]
+      },
+      {
+        "title": "Dyslexia",
+        "cards": [
+          "dyslexia"
+        ]
+      },
+      {
+        "title": "Dyspraxia",
+        "cards": [
+          "dyspraxia"
+        ]
+      },
+      {
+        "title": "Writing and Assistive Technology",
+        "cards": [
+          "handwriting"
+        ]
+      },
+      {
+        "title": "Low Literacy",
+        "cards": [
+          "literacy"
+        ]
+      },
+      {
+        "title": "Visual Supports",
+        "cards": [
+          "visualiser-inclusion"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "safeguarding",
+    "label": "Welfare",
+    "key": "Safeguarding and Child Protection",
+    "topics": [
+      {
+        "title": "Pastoral Care",
+        "cards": [
+          "pastoral"
+        ]
+      },
+      {
+        "title": "Safeguarding and Child Protection",
+        "cards": [
+          "safeguarding",
+          "disclosure"
+        ]
+      },
+      {
+        "title": "Bí Cineálta and Bullying",
+        "cards": [
+          "bi-cinealta",
+          "bullying",
+          "bi-cinealta-flowchart"
+        ]
+      },
+      {
+        "title": "Attendance and Absenteeism",
+        "cards": [
+          "attendance"
+        ]
+      },
+      {
+        "title": "School Avoidance",
+        "cards": [
+          "school-avoidance",
+          "prevention",
+          "clare-toolkit"
+        ]
+      },
+      {
+        "title": "Student Support Team",
+        "cards": [
+          "referral"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "autism",
+    "label": "Autism",
+    "key": "Autism",
+    "topics": [
+      {
+        "title": "Individualised Provision",
+        "cards": [
+          "autism-strengths-and-needs",
+          "working-in-a-special-class"
+        ]
+      },
+      {
+        "title": "Communication and AAC",
+        "cards": [
+          "autism-communication"
+        ]
+      },
+      {
+        "title": "Joint Attention and Turn-Taking",
+        "cards": [
+          "joint-attention"
+        ]
+      },
+      {
+        "title": "Sensory Needs",
+        "cards": [
+          "autism-sensory-needs"
+        ]
+      },
+      {
+        "title": "Regulation and Co-Regulation",
+        "cards": [
+          "autism-emotional-regulation",
+          "autism-positive-behaviour"
+        ]
+      },
+      {
+        "title": "Predictability and Transitions",
+        "cards": [
+          "autism-learning-environment"
+        ]
+      },
+      {
+        "title": "Belonging",
+        "cards": [
+          "autism-belonging"
+        ]
+      },
+      {
+        "title": "Functional Learning",
+        "cards": [
+          "autism-daily-living"
+        ]
+      },
+      {
+        "title": "L1LP and L2LP",
+        "cards": [
+          "autism-curriculum"
+        ]
+      },
+      {
+        "title": "Collaboration",
+        "cards": [
+          "autism-collaboration"
+        ]
+      },
+      {
+        "title": "Targets and Review",
+        "cards": [
+          "autism-review"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "assessment",
+    "label": "Assessment",
+    "key": "Assessment, Reporting and Feedback",
+    "topics": [
+      {
+        "title": "Formative Assessment",
+        "cards": [
+          "formative",
+          "visualiser-assessment"
+        ]
+      },
+      {
+        "title": "Summative Assessment",
+        "cards": [
+          "summative"
+        ]
+      },
+      {
+        "title": "Assessment as Learning",
+        "cards": [
+          "self-assessment"
+        ]
+      },
+      {
+        "title": "Diagnostic Assessment and Instruments",
+        "cards": [
+          "assessment-diagnostic-choice",
+          "cat4",
+          "assessment-cat4-iq",
+          "assessment-ppad-e",
+          "assessment-numeracy-interpret",
+          "assessment-reading-in-maths"
+        ]
+      },
+      {
+        "title": "Reporting",
+        "cards": [
+          "parent-teacher-meeting"
+        ]
+      },
+      {
+        "title": "Reassessment",
+        "cards": [
+          "reassessment"
+        ]
+      },
+      {
+        "title": "Authentication and Viva Voce",
+        "cards": [
+          "viva"
+        ]
+      },
+      {
+        "title": "Standardised Testing",
+        "cards": [
+          "assessment-cat4-percentile",
+          "assessment-outlier-followup"
+        ]
+      },
+      {
+        "title": "Exceptional Ability Identification",
+        "cards": [
+          "assessment-recognise-maths-potential",
+          "exceptionally-able"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "digital",
+    "label": "Digital",
+    "key": "Digital Learning Technologies and AI",
+    "topics": [
+      {
+        "title": "Digital Pedagogy",
+        "cards": [
+          "digital-tools"
+        ]
+      },
+      {
+        "title": "AI in the Classroom",
+        "cards": [
+          "ai-approach",
+          "digital-ai-classroom"
+        ]
+      },
+      {
+        "title": "School Contribution",
+        "cards": [
+          "ai-contribution"
+        ]
+      },
+      {
+        "title": "Differentiation and Accessibility",
+        "cards": [
+          "ai-differentiation"
+        ]
+      },
+      {
+        "title": "Academic Integrity",
+        "cards": [
+          "ai-authenticity"
+        ]
+      },
+      {
+        "title": "Risks and Governance",
+        "cards": [
+          "ai-privacy"
+        ]
+      },
+      {
+        "title": "Staying Current",
+        "cards": [
+          "digital-ai-current"
+        ]
+      },
+      {
+        "title": "AI-Assisted Assessment",
+        "cards": [
+          "ai-assessment"
+        ]
+      },
+      {
+        "title": "Learning Platforms and Tracking",
+        "cards": [
+          "school-systems"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "classroom",
+    "label": "Classroom",
+    "key": "Classroom Management and Relationships",
+    "topics": [
+      {
+        "title": "Entry Routines",
+        "cards": [
+          "entry-routine"
+        ]
+      },
+      {
+        "title": "Relationships and Student Names",
+        "cards": [
+          "names"
+        ]
+      },
+      {
+        "title": "Positive Reinforcement",
+        "cards": [
+          "positive"
+        ]
+      },
+      {
+        "title": "Expectations and Behaviour",
+        "cards": [
+          "cob",
+          "behaviours",
+          "reasons"
+        ]
+      },
+      {
+        "title": "De-escalation and Disruption",
+        "cards": [
+          "low",
+          "persistent-disruption",
+          "challenging",
+          "safety",
+          "backfire"
+        ]
+      },
+      {
+        "title": "Homework",
+        "cards": [
+          "homework"
+        ]
+      },
+      {
+        "title": "Laboratory Safety",
+        "cards": [
+          "lab-safety"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "contribution",
+    "label": "Whole School",
+    "key": "Community and Wider School Contribution",
+    "topics": [
+      {
+        "title": "Contribution",
+        "cards": [
+          "contribution-school",
+          "education-care-facilities"
+        ]
+      },
+      {
+        "title": "Collegiality",
+        "cards": [
+          "collegiality"
+        ]
+      },
+      {
+        "title": "School Self-Evaluation",
+        "cards": [
+          "inspection-sse"
+        ]
+      },
+      {
+        "title": "Looking at Our School",
+        "cards": [
+          "inspection-looking-at-our-school"
+        ]
+      },
+      {
+        "title": "Inspection",
+        "cards": [
+          "inspection-whole-school",
+          "inspection-classroom",
+          "inspection-evidence",
+          "inspection-subject-preparation",
+          "inspection-recommendations",
+          "science-aggregate-inspection-language"
+        ]
+      },
+      {
+        "title": "Digital Learning Plan",
+        "cards": [
+          "ai-plan"
+        ]
+      },
+      {
+        "title": "Student Voice",
+        "cards": [
+          "studentvoice"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "experience",
+    "label": "Professional Practice",
+    "key": "Professional Responsibilities and Reflective Practice",
+    "topics": [
+      {
+        "title": "Experience and Qualifications",
+        "cards": [
+          "tell-us-about-yourself",
+          "recent-science-maths",
+          "recent-science",
+          "recent-maths",
+          "referees"
+        ]
+      },
+      {
+        "title": "Professional Conduct",
+        "cards": [
+          "professional-conduct"
+        ]
+      },
+      {
+        "title": "GDPR and Confidentiality",
+        "cards": [
+          "gdpr",
+          "secure"
+        ]
+      },
+      {
+        "title": "Interpersonal Skills",
+        "cards": [
+          "conflict"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "cpd",
+    "label": "Professional Development",
+    "key": "CPD",
+    "topics": [
+      {
+        "title": "Professional Learning",
+        "cards": [
+          "development"
+        ]
+      },
+      {
+        "title": "Reflection and Evaluation",
+        "cards": [
+          "effectiveness",
+          "reflection"
+        ]
+      }
+    ]
+  }
+]

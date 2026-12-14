@@ -1,0 +1,992 @@
+{
+  "documents": {
+    "neps-attendance": {
+      "title": "Managing Reluctant Attendance and School Avoidance Behaviour — A Good Practice Guide for Post-Primary Schools",
+      "issuer": "Department of Education · NEPS",
+      "date": "2023",
+      "url": "https://www.cypsc.ie/_fileupload/Documents/Resources/school-avoidance/3-managing-reluctant-attendance-and-school-avoidance-behaviour-a-good-practice-guide-for-post-primary-schools.pdf",
+      "passages": [
+        {
+          "page": 39,
+          "label": "Appendix C · Preventing difficulties across the school",
+          "phrase": "preventative whole school approach to wellbeing"
+        },
+        {
+          "page": 39,
+          "label": "Appendix C · Predictable classrooms and reducing stress",
+          "phrase": "safe and predictable learning environment"
+        },
+        {
+          "page": 7,
+          "label": "Respond early with families",
+          "phrase": "act quickly and work with parents/guardians"
+        }
+      ],
+      "localPath": null
+    },
+    "sen-mainstream": {
+      "title": "Guidelines for Post-Primary Schools — Supporting Young People with Special Educational Needs in Mainstream Classes",
+      "issuer": "Department of Education · Inspectorate, NEPS and NCSE",
+      "date": "2024",
+      "url": "https://oide.ie/wp-content/uploads/2023/09/Guidelines-for-Post-Primary-Schools-1.pdf",
+      "passages": [
+        {
+          "page": 35,
+          "label": "Identifying needs · What motivates this student?",
+          "phrase": "strengths, interests, values, motivation and learning needs"
+        },
+        {
+          "page": 35,
+          "label": "Interpreting a standardised test alongside other evidence",
+          "phrase": "should not be used in isolation"
+        },
+        {
+          "page": 12,
+          "label": "Engagement · Involve students in decisions and targets",
+          "phrase": "Young people are empowered and motivated"
+        }
+      ],
+      "localPath": null
+    },
+    "sen-2017": {
+      "title": "Guidelines for Post-Primary Schools — Supporting Students with Special Educational Needs in Mainstream Schools",
+      "issuer": "Department of Education and Skills",
+      "date": "2017",
+      "url": "https://oide.ie/wp-content/uploads/2024/01/Guidelines-for-Post-Primary-Schools-Supporting-Students-with-Special-Educational-Needs-in-Mainstream-Schools-1-Copy.pdf",
+      "passages": [
+        {
+          "page": 30,
+          "label": "Earlier guidance · Build on interests and agree goals",
+          "phrase": "listen to and build on students’ interests"
+        }
+      ],
+      "localPath": null
+    },
+    "clare-avoidance": {
+      "title": "Clare School Avoidance Toolkit — Information for Schools and Parents",
+      "issuer": "Clare CYPSC and Tusla",
+      "date": "2021",
+      "url": "https://www.cypsc.ie/_fileupload/Clare%20CYPSC/ClareSATWebVersion%20Final.pdf",
+      "passages": [
+        {
+          "page": 12,
+          "label": "School response and one trusted adult · printed p. 11",
+          "phrase": "Monitor closely: Track and review progress"
+        },
+        {
+          "page": 13,
+          "label": "Involving the student in their return · printed p. 12",
+          "phrase": "The school should fully involve students"
+        }
+      ],
+      "localPath": null
+    },
+    "literacy-strategy": {
+      "title": "Ireland’s Literacy, Numeracy and Digital Literacy Strategy 2024–2033 — Every Learner from Birth to Young Adulthood",
+      "issuer": "Government of Ireland",
+      "date": "2024-05",
+      "url": "https://oide.ie/wp-content/uploads/2023/09/Irelands-Literacy-Numeracy-and-Digital-Strategy-2024-2033.pdf",
+      "passages": [
+        {
+          "page": 15,
+          "label": "Post-primary literacy across subjects · printed p. 28",
+          "phrase": "Every teacher is a teacher of literacy"
+        },
+        {
+          "page": 17,
+          "label": "Connecting numeracy to everyday decisions · printed p. 32",
+          "phrase": "Link numeracy learning to experiences across the curriculum"
+        },
+        {
+          "page": 17,
+          "label": "Digital literacy and critical thinking · printed p. 33",
+          "phrase": "respectful online communication"
+        }
+      ],
+      "localPath": null
+    },
+    "jc-maths": {
+      "title": "Junior Cycle Mathematics Specification",
+      "issuer": "NCCA",
+      "date": "2018",
+      "url": "https://curriculumonline.ie/getmedia/6a7f1ff5-9b9e-4d71-8e1f-6d4f932191db/JC_Mathematics_Specification.pdf",
+      "passages": [
+        {
+          "page": 8,
+          "label": "Key skills · Explain and justify reasoning",
+          "phrase": "using mathematical terminology"
+        },
+        {
+          "page": 6,
+          "label": "Statement of learning 1 · Visual communication",
+          "phrase": "diagrams, graphs, tables and mathematical symbols"
+        },
+        {
+          "page": 6,
+          "label": "Statement of learning 14 · Comparing real costs",
+          "phrase": "value-for-money calculations and judgements"
+        }
+      ],
+      "localPath": null
+    },
+    "child-protection": {
+      "title": "Child Protection Procedures for Schools 2025",
+      "issuer": "Department of Education and Youth",
+      "date": "2025",
+      "url": "https://assets.gov.ie/static/documents/09fe3ad4/Child_Protection_Procedures_for_Schools_2025.pdf",
+      "passages": [
+        {
+          "page": 49,
+          "label": "§5.1.1 · Report without delay and make a signed, dated record · printed p. 47",
+          "phrase": "Reporting to DLP"
+        },
+        {
+          "page": 43,
+          "label": "§§4.3.2–4 · Deputy and cover for absences · printed p. 41",
+          "phrase": "Appointment of DDLP"
+        },
+        {
+          "page": 50,
+          "label": "§§5.1.3–5 · Joint reporting, uncertainty and thresholds · printed p. 48",
+          "phrase": "Joint Reporting"
+        },
+        {
+          "page": 29,
+          "label": "§2.9 · Respond calmly and explain confidentiality · printed p. 27",
+          "phrase": "Listen carefully and attentively"
+        },
+        {
+          "page": 30,
+          "label": "§2.9 · Clarify, record and maintain support · printed p. 28",
+          "phrase": "leading questions"
+        },
+        {
+          "page": 39,
+          "label": "§4.2.5 · When a disclosure requires a mandated report · printed p. 37",
+          "phrase": "disclosure of harm"
+        },
+        {
+          "page": 51,
+          "label": "§5.1.6 · Written reasons and independent reporting · printed p. 49",
+          "phrase": "statement in writing"
+        },
+        {
+          "page": 61,
+          "label": "§§6.1.5–6 · Urgent intervention and reporting · printed p. 59",
+          "phrase": "immediate danger"
+        },
+        {
+          "page": 24,
+          "label": "§2.4 · When bullying raises a child protection concern · printed p. 22",
+          "phrase": "possibly abusive"
+        }
+      ],
+      "localPath": null
+    },
+    "bi-procedures": {
+      "title": "Bí Cineálta Procedures to Prevent and Address Bullying Behaviour for Primary and Post-Primary Schools",
+      "issuer": "Department of Education",
+      "date": "2024",
+      "url": "https://oide.ie/wp-content/uploads/2024/06/Bi-Cinealta.pdf",
+      "passages": [
+        {
+          "page": 17,
+          "label": "Chapter 2 · Targeting, harm, repetition and power",
+          "phrase": "an imbalance of power"
+        },
+        {
+          "page": 33,
+          "label": "Chapter 5 · Four areas for prevention",
+          "phrase": "Culture and Environment"
+        },
+        {
+          "page": 61,
+          "label": "Appendix C · Early parent contact and review deadline",
+          "phrase": "20 school days after the initial engagement"
+        },
+        {
+          "page": 62,
+          "label": "Appendix C · If the behaviour continues",
+          "phrase": "review the strategies used"
+        }
+      ],
+      "localPath": null
+    },
+    "caimins-safeguarding": {
+      "title": "Child Safeguarding Statement and Risk Assessment",
+      "issuer": "St Caimin’s Community School",
+      "date": "2026",
+      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_e130843528424b68833d036617f20503.pdf",
+      "passages": [
+        {
+          "page": 1,
+          "label": "School procedures · DLP and Deputy DLP · printed p. 4",
+          "phrase": "Deputy Designated Liaison Person"
+        },
+        {
+          "page": 3,
+          "label": "Staff training and reporting routes · printed p. 6",
+          "phrase": "all school personnel"
+        },
+        {
+          "page": 5,
+          "label": "Risk assessment · Safeguards in learning support · printed p. 8",
+          "phrase": "Learning Support"
+        }
+      ],
+      "localPath": null
+    },
+    "caimins-bi": {
+      "title": "Bí Cineálta Policy to Prevent and Address Bullying Behaviour",
+      "issuer": "St Caimin’s Community School",
+      "date": "2026",
+      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_a50c1a0084b04147a867a34a7db5843a.pdf",
+      "passages": [
+        {
+          "page": 5,
+          "label": "School values and prevention in practice",
+          "phrase": "core values"
+        },
+        {
+          "page": 10,
+          "label": "Section C · Use Appendix A and refer to the Year Head",
+          "phrase": "referral form"
+        },
+        {
+          "page": 12,
+          "label": "Contact with families, recording and follow-up",
+          "phrase": "initial contact"
+        },
+        {
+          "page": 14,
+          "label": "Appendix A · School referral form",
+          "phrase": "Referral Form for Alleged Bullying"
+        }
+      ],
+      "localPath": null
+    },
+    "caimins-code": {
+      "title": "Code of Behaviour",
+      "issuer": "St Caimin’s Community School",
+      "date": null,
+      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_f7f91241024a4f68aae220a822745b2a.pdf",
+      "passages": [
+        {
+          "page": 3,
+          "label": "Mission statement · Equality, care and respect",
+          "phrase": "Every person is valued equally"
+        }
+      ],
+      "localPath": null
+    },
+    "caimins-sse": {
+      "title": "School Self-Evaluation Report and Improvement Plan 2026–2027",
+      "issuer": "St Caimin’s Community School",
+      "date": "2026",
+      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_5a68a7bf06b6452c878e255285859e5a.pdf",
+      "passages": [
+        {
+          "page": 4,
+          "label": "TY for all · Wellbeing and Creativity in the revised programme",
+          "phrase": "Wellbeing and Creativity"
+        },
+        {
+          "page": 5,
+          "label": "Tracking growth · Reflection and portfolio work",
+          "phrase": "TY portfolios"
+        },
+        {
+          "page": 6,
+          "label": "Positive behaviour · Attendance and punctuality",
+          "phrase": "Positive Behaviour Strategy"
+        }
+      ],
+      "localPath": null
+    },
+    "dey-testing": {
+      "title": "Circular 0023/2026 • Assessment in Post-Primary Schools",
+      "issuer": "Department of Education and Youth (via ASTI)",
+      "date": "2026-02",
+      "url": "https://www.asti.ie/document-library/circulars-00232026-advice-on-the-use-of-assessment/circular-0023.26.pdf",
+      "passages": [
+        {
+          "page": 2,
+          "label": "Ability, attainment and diagnosis",
+          "phrase": "understanding of number concepts"
+        },
+        {
+          "page": 4,
+          "label": "Consent and qualifications",
+          "phrase": "specifically trained in specialised psychometric testing"
+        },
+        {
+          "page": 7,
+          "label": "Interpret results in context",
+          "phrase": "risks associated with early labelling"
+        }
+      ],
+      "localPath": null
+    },
+    "dey-instruments": {
+      "title": "Assessment Instruments for Post-Primary Schools • Circular 0023/2026",
+      "issuer": "Department of Education and Youth (via OTB)",
+      "date": "2026-07",
+      "url": "https://www.otb.ie/wp-content/uploads/2026/09/Psychometric_Assessments_List_2026.pdf",
+      "passages": [
+        {
+          "page": 5,
+          "label": "PPAD-E",
+          "phrase": "Word reading, spelling"
+        },
+        {
+          "page": 4,
+          "label": "Drumcondra reading",
+          "phrase": "reading vocabulary"
+        },
+        {
+          "page": 8,
+          "label": "York reading assessment",
+          "phrase": "York Assessment for Reading Comprehension"
+        }
+      ],
+      "localPath": null
+    },
+    "gl-cat4-ireland": {
+      "title": "CAT4 • Sample Group Report for Teachers in Ireland",
+      "issuer": "GL Assessment",
+      "date": "2019",
+      "url": "https://support.gl-assessment.co.uk/media/2795/group-report-for-teachers-c4i_grt_g.pdf",
+      "passages": [
+        {
+          "page": 5,
+          "label": "Scores, confidence bands and percentiles",
+          "phrase": "National Percentile Rank"
+        },
+        {
+          "page": 2,
+          "label": "Verbal and quantitative reasoning",
+          "phrase": "thinking with numbers"
+        },
+        {
+          "page": 3,
+          "label": "Non-verbal and spatial reasoning",
+          "phrase": "thinking with shape and space"
+        }
+      ],
+      "localPath": null
+    },
+    "pearson-wisc-v": {
+      "title": "Wechsler Intelligence Scale for Children • Fifth UK Edition",
+      "issuer": "Pearson Clinical",
+      "date": "2016",
+      "url": "https://www.pearsonclinical.co.uk/store/ukassessments/en/p/wechsler-intelligence-scale-for-children-fifth-uk-edition/P100009279",
+      "passages": [],
+      "localPath": null
+    },
+    "erc-ppad-e": {
+      "title": "Post-Primary Assessment and Diagnosis – English (PPAD-E)",
+      "issuer": "Educational Research Centre",
+      "date": null,
+      "url": "https://www.erc.ie/erc-drumcondra-tests/information-for-schools/post-primary/ppad-e-mdli-g/",
+      "passages": [],
+      "localPath": null
+    },
+    "erc-maths-report": {
+      "title": "Drumcondra Post-Primary Maths Test • Sample Individual Report",
+      "issuer": "Educational Research Centre",
+      "date": null,
+      "url": "https://www.erc.ie/wp-content/uploads/2025/07/Online-Drumcondra-Post-Primary-Maths-sample-individual-report.pdf",
+      "passages": [
+        {
+          "page": 1,
+          "label": "Year group, areas and scores",
+          "phrase": "near the end of Second Year"
+        },
+        {
+          "page": 2,
+          "label": "Interpreting differences between areas",
+          "phrase": "topics had been covered more fully"
+        }
+      ],
+      "localPath": null
+    },
+    "ncca-exceptional": {
+      "title": "Exceptionally Able Students • Draft Guidelines for Teachers",
+      "issuer": "NCCA and CCEA",
+      "date": "2007",
+      "url": "https://ncca.ie/media/1974/exceptionally_able_students_draft_guidelines_for_teachers.pdf",
+      "passages": [
+        {
+          "page": 26,
+          "label": "Mathematics checklist",
+          "phrase": "generalise from examples"
+        },
+        {
+          "page": 14,
+          "label": "Combining evidence",
+          "phrase": "combination of methods"
+        }
+      ],
+      "localPath": null
+    },
+    "ai-schools-v2": {
+      "title": "Guidance on Artificial Intelligence in Schools, Version 2",
+      "issuer": "Department of Education and Youth",
+      "date": "2026-12-10",
+      "url": "https://assets.gov.ie/static/documents/639047e3/Guidance_on_Artificial_Intelligence_in_Schools_version_2_1.pdf",
+      "passages": [
+        {
+          "page": 3,
+          "label": "What changed in Version 2 · printed pp. 2–3",
+          "phrase": "proportionate and risk-based approach"
+        },
+        {
+          "page": 6,
+          "label": "Coursework and SEC rules · printed pp. 8–9",
+          "phrase": "generate coursework content"
+        },
+        {
+          "page": 19,
+          "label": "Inclusion, oversight and assessment · printed pp. 34–35",
+          "phrase": "Remain the final decision maker"
+        }
+      ],
+      "localPath": null
+    },
+    "caimins-assessment": {
+      "title": "Assessment Policy",
+      "issuer": "St Caimin’s Community School",
+      "date": "2024-06-26",
+      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_9a6eaf12bb26459390e8b674c27726ec.pdf",
+      "passages": [
+        {
+          "page": 4,
+          "label": "Teacher responsibilities and results · Teams and VSware",
+          "phrase": "TEAMS/VS-ware/Teacher Journal"
+        },
+        {
+          "page": 9,
+          "label": "Attainment and tracking · CAT4 and Athena Tracker",
+          "phrase": "The Athena Tracker uses all past results"
+        }
+      ],
+      "localPath": null
+    },
+    "maths-schedule": {
+      "title": "Schedule of senior cycle subjects for redevelopment",
+      "issuer": "NCCA",
+      "date": null,
+      "url": "https://ncca.ie/en/senior-cycle/senior-cycle-redevelopment/schedule-of-senior-cycle-subjects-for-redevelopment/",
+      "passages": [],
+      "localPath": null
+    },
+    "maths-process": {
+      "title": "Mathematics development milestones and approval stages",
+      "issuer": "NCCA",
+      "date": null,
+      "url": "https://ncca.ie/en/senior-cycle/curriculum-developments/mathematics/",
+      "passages": [],
+      "localPath": null
+    },
+    "maths-consultation": {
+      "title": "Consultation on the draft specification for Leaving Certificate Mathematics",
+      "issuer": "NCCA",
+      "date": "2026-10-21",
+      "url": "https://ncca.ie/en/updates-and-events/latest-news/2026/october/consultation-on-the-draft-specification-for-leaving-certificate-mathematics/",
+      "passages": [],
+      "localPath": null
+    },
+    "maths-minister": {
+      "title": "Dáil written reply on school curriculum, questions 425–427",
+      "issuer": "Minister for Education and Youth via VoterConnect",
+      "date": "2026-12-08",
+      "url": "https://voterconnect.ie/proceedings/dail/2026-12-08/pq-87466-26",
+      "passages": [],
+      "localPath": null
+    },
+    "maths-asti": {
+      "title": "Concerns about the draft Mathematics curriculum",
+      "issuer": "ASTI",
+      "date": "2026-12-09",
+      "url": "https://www.asti.ie/news-campaigns/latest-news/concerns-over-new-leaving-cert-mathematics-curriculum-must-be/",
+      "passages": [],
+      "localPath": null
+    },
+    "maths-asti-review": {
+      "title": "Call to pause senior cycle redevelopment",
+      "issuer": "ASTI",
+      "date": "2026-12-11",
+      "url": "https://www.asti.ie/news-campaigns/latest-news/concerns-over-new-leaving-cert-curriculum-must-be-addressed-by/",
+      "passages": [],
+      "localPath": null
+    },
+    "maths-response": {
+      "title": "Minister’s response and calls for a pause",
+      "issuer": "Irish Examiner",
+      "date": "2026-12-11",
+      "url": "https://www.irishexaminer.com/news/arid-41949535.html",
+      "passages": [],
+      "localPath": null
+    },
+    "maths-rte": {
+      "title": "Maths problem – do the Leaving Cert curriculum changes add up?",
+      "issuer": "RTÉ Clarity",
+      "date": "2026-12-10",
+      "url": "https://www.rte.ie/news/primetime/2026/1210/1602385-clarity-maths-curriculum/",
+      "passages": [],
+      "localPath": null
+    },
+    "maths-hol-draft": {
+      "title": "Draft Leaving Certificate Mathematics Specification (Higher/Ordinary Level)",
+      "issuer": "NCCA",
+      "date": "2026-08-20",
+      "url": "https://ncca.ie/media/g0xpl3hl/draft-specification-for-lc-mathematics-hl_ol-for-consultation.pdf",
+      "passages": [
+        {
+          "page": 64,
+          "label": "Table 2 · component weightings",
+          "phrase": "Overview of assessment for certification"
+        },
+        {
+          "page": 65,
+          "label": "Timing, setting and data task",
+          "phrase": "single-day event"
+        },
+        {
+          "page": 69,
+          "label": "Evaluating a mathematical generalisation",
+          "phrase": "justify thinking using mathematical reasoning"
+        }
+      ],
+      "localPath": null
+    },
+    "maths-fl-draft": {
+      "title": "Draft Leaving Certificate Mathematics Specification (Foundation Level)",
+      "issuer": "NCCA",
+      "date": "2026-08-20",
+      "url": "https://ncca.ie/media/05xlm1yy/draft-specification-for-lc-mathematics-fl-for-consultation.pdf",
+      "passages": [
+        {
+          "page": 36,
+          "label": "Component weightings",
+          "phrase": "Investigating with Data"
+        },
+        {
+          "page": 37,
+          "label": "Timing, setting and data task",
+          "phrase": "single-day event"
+        }
+      ],
+      "localPath": null
+    }
+  },
+  "references": {
+    "reluctant": {
+      "neps-attendance": [
+        0,
+        1
+      ],
+      "sen-mainstream": [
+        0,
+        2
+      ],
+      "sen-2017": [
+        0
+      ]
+    },
+    "prevention": {
+      "neps-attendance": [
+        0,
+        1
+      ],
+      "clare-avoidance": [
+        0,
+        1
+      ]
+    },
+    "school-avoidance": {
+      "neps-attendance": [
+        0,
+        1
+      ],
+      "clare-avoidance": [
+        0,
+        1
+      ]
+    },
+    "attendance": {
+      "neps-attendance": [
+        2
+      ],
+      "caimins-sse": [
+        2
+      ]
+    },
+    "pastoral": {
+      "neps-attendance": [
+        2
+      ]
+    },
+    "motivation": {
+      "sen-mainstream": [
+        0,
+        2
+      ],
+      "jc-maths": [
+        1,
+        2
+      ]
+    },
+    "aen": {
+      "sen-mainstream": [
+        1
+      ]
+    },
+    "continuum": {
+      "sen-mainstream": [
+        1
+      ]
+    },
+    "assessment-diagnostic-choice": {
+      "sen-mainstream": [
+        1
+      ],
+      "dey-testing": [
+        0
+      ]
+    },
+    "clare-toolkit": {
+      "clare-avoidance": [
+        0,
+        1
+      ]
+    },
+    "literacy-numeracy": {
+      "literacy-strategy": [
+        0,
+        1
+      ],
+      "jc-maths": [
+        1,
+        2
+      ]
+    },
+    "literacy": {
+      "literacy-strategy": [
+        0
+      ]
+    },
+    "scientific-literacy": {
+      "literacy-strategy": [
+        0
+      ]
+    },
+    "numeracy": {
+      "literacy-strategy": [
+        1
+      ],
+      "jc-maths": [
+        1,
+        2
+      ]
+    },
+    "digital-tools": {
+      "literacy-strategy": [
+        2
+      ]
+    },
+    "pedagogy": {
+      "jc-maths": [
+        0
+      ]
+    },
+    "problem-solving": {
+      "jc-maths": [
+        0
+      ]
+    },
+    "questioning": {
+      "jc-maths": [
+        0
+      ]
+    },
+    "safeguarding": {
+      "child-protection": [
+        0,
+        1,
+        2
+      ],
+      "caimins-safeguarding": [
+        0,
+        1
+      ]
+    },
+    "disclosure": {
+      "child-protection": [
+        3,
+        4,
+        5,
+        0,
+        2,
+        6,
+        7
+      ],
+      "caimins-safeguarding": [
+        1,
+        2
+      ]
+    },
+    "bi-cinealta": {
+      "bi-procedures": [
+        0,
+        1,
+        2
+      ],
+      "caimins-bi": [
+        0,
+        1,
+        2
+      ]
+    },
+    "bullying": {
+      "bi-procedures": [
+        0,
+        1,
+        2
+      ],
+      "caimins-bi": [
+        0,
+        1,
+        2
+      ]
+    },
+    "bi-cinealta-flowchart": {
+      "bi-procedures": [
+        2,
+        3
+      ],
+      "caimins-bi": [
+        1,
+        2,
+        3
+      ],
+      "child-protection": [
+        8
+      ]
+    },
+    "living-school-ethos": {
+      "caimins-code": [
+        0
+      ]
+    },
+    "school-community": {
+      "caimins-code": [
+        0
+      ],
+      "caimins-bi": [
+        0
+      ],
+      "caimins-sse": [
+        0,
+        1,
+        2
+      ]
+    },
+    "inspection-sse": {
+      "caimins-sse": [
+        0,
+        1,
+        2
+      ]
+    },
+    "contribution-school": {
+      "caimins-sse": [
+        0,
+        1,
+        2
+      ]
+    },
+    "dimensions": {
+      "caimins-sse": [
+        0,
+        1
+      ]
+    },
+    "entry-routine": {
+      "caimins-sse": [
+        2
+      ]
+    },
+    "assessment-cat4-iq": {
+      "gl-cat4-ireland": [
+        1,
+        2
+      ],
+      "pearson-wisc-v": []
+    },
+    "assessment-ppad-e": {
+      "erc-ppad-e": [],
+      "dey-instruments": [
+        0
+      ]
+    },
+    "assessment-numeracy-interpret": {
+      "erc-maths-report": [
+        0,
+        1
+      ]
+    },
+    "assessment-reading-in-maths": {
+      "dey-instruments": [
+        1,
+        2
+      ]
+    },
+    "assessment-cat4-percentile": {
+      "gl-cat4-ireland": [
+        0
+      ]
+    },
+    "assessment-outlier-followup": {
+      "dey-testing": [
+        2,
+        1
+      ]
+    },
+    "assessment-recognise-maths-potential": {
+      "ncca-exceptional": [
+        0,
+        1
+      ]
+    },
+    "cat4": {
+      "gl-cat4-ireland": [
+        1,
+        2
+      ],
+      "caimins-assessment": [
+        1
+      ]
+    },
+    "exceptionally-able": {
+      "ncca-exceptional": [
+        0,
+        1
+      ]
+    },
+    "digital-ai-current": {
+      "ai-schools-v2": [
+        0
+      ]
+    },
+    "ai-approach": {
+      "ai-schools-v2": [
+        0
+      ]
+    },
+    "ai-contribution": {
+      "ai-schools-v2": [
+        0
+      ]
+    },
+    "ai-differentiation": {
+      "ai-schools-v2": [
+        2
+      ]
+    },
+    "digital-ai-classroom": {
+      "ai-schools-v2": [
+        2
+      ]
+    },
+    "ai-privacy": {
+      "ai-schools-v2": [
+        2
+      ]
+    },
+    "ai-assessment": {
+      "ai-schools-v2": [
+        2
+      ]
+    },
+    "ai-plan": {
+      "ai-schools-v2": [
+        2
+      ]
+    },
+    "ai-authenticity": {
+      "ai-schools-v2": [
+        1
+      ]
+    },
+    "viva": {
+      "ai-schools-v2": [
+        1
+      ]
+    },
+    "maths-reform-ai": {
+      "ai-schools-v2": [
+        1
+      ]
+    },
+    "school-systems": {
+      "caimins-assessment": [
+        0,
+        1
+      ]
+    },
+    "formative": {
+      "caimins-assessment": [
+        0,
+        1
+      ]
+    },
+    "curriculum-reform": {
+      "maths-asti": [],
+      "maths-rte": []
+    },
+    "maths-reform-current": {
+      "maths-schedule": [],
+      "maths-process": [],
+      "maths-consultation": []
+    },
+    "maths-reform-decision": {
+      "maths-minister": [],
+      "maths-asti": [],
+      "maths-asti-review": [],
+      "maths-response": [],
+      "maths-schedule": []
+    },
+    "maths-reform-aac": {
+      "maths-hol-draft": [
+        0,
+        1
+      ],
+      "maths-fl-draft": [
+        0,
+        1
+      ]
+    },
+    "maths-reform-modelling": {
+      "maths-hol-draft": [
+        1
+      ],
+      "maths-fl-draft": [
+        0,
+        1
+      ]
+    },
+    "maths-reform-planning": {
+      "maths-hol-draft": [
+        2
+      ],
+      "maths-process": []
+    },
+    "maths-reform-objections": {
+      "maths-asti": []
+    },
+    "maths-reform-professional": {
+      "maths-minister": []
+    }
+  }
+}

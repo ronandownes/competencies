@@ -1,0 +1,26 @@
+{
+  "cue": "Active Learning in Science",
+  "cardTitle": "Active Learning in Science",
+  "question": "How would you teach a practical Science lesson?",
+  "domain": "Teaching and Learning",
+  "created_at": "2026-12-14",
+  "answer": [
+    "I’d ask whether a longer pendulum swings more slowly. Everyone predicts first.",
+    "In pairs, students vary the length, keep the release angle small and time ten swings. They repeat their readings.",
+    "I’d finish by asking each student which measurement best supports their conclusion and what they would improve."
+  ],
+  "headings": [
+    {
+      "heading": "Predict",
+      "recall": "I’d ask whether a longer pendulum swings more slowly. Everyone predicts…"
+    },
+    {
+      "heading": "Test fairly",
+      "recall": "In pairs, students vary the length, keep the release angle small and time ten swings.…"
+    },
+    {
+      "heading": "Explain the evidence",
+      "recall": "I’d finish by asking each student which measurement best supports their conclusion and…"
+    }
+  ]
+}

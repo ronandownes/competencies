@@ -6,8 +6,25 @@
   "practice_order": 5,
   "created_at": "2026-12-12",
   "headingPrompts": true,
-  "answer": [],
-  "headings": [],
+  "answer": [
+    "I start with what the student enjoys and ask how they’d like to take part. I look for a shared interest that gives two students a genuine reason to interact and a way for each to contribute.",
+    "I’ve used a simple activity like passing a ball back and forth. There’s joint attention, turn-taking and a chance to share enjoyment, even when neither person speaks.",
+    "I’d watch for the student initiating another turn or inviting a partner to join in. I’d also respect their choice to stop."
+  ],
+  "headings": [
+    {
+      "heading": "Find an interest",
+      "recall": "I start with what the student enjoys and ask how they’d like to take part. I look for a…"
+    },
+    {
+      "heading": "Offer a role",
+      "recall": "I’ve used a simple activity like passing a ball back and forth. There’s joint attention,…"
+    },
+    {
+      "heading": "Ask the student",
+      "recall": "I’d watch for the student initiating another turn or inviting a partner to join in. I’d…"
+    }
+  ],
   "sourceLabel": "Department of Education · Autism Good Practice Guidance for Schools",
-  "sourceHref": "https://ncseproductionsa.blob.core.windows.net/assets/2026/01/Autism_Good_Practice_Guidance_for_Schools.pdf#page=1"
+  "sourceHref": "https://ncseproductionsa.blob.core.windows.net/assets/2026/01/Autism_Good_Practice_Guidance_for_Schools.pdf#page=85"
 }

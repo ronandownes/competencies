@@ -1,0 +1,25 @@
+{
+  "cue": "St Caimin’s Ethos",
+  "cardTitle": "St Caimin’s Ethos",
+  "question": "Why would you like to teach at St Caimin’s?",
+  "domain": "Ethos and School Community",
+  "created_at": "2026-12-14",
+  "answer": [
+    "I’ve taught here on short-term cover and I’d welcome the opportunity to return. Your emphasis on care, equality and respect fits the way I teach.",
+    "In a Science investigation I’d make sure every student has a meaningful role and an opportunity to explain what the evidence shows."
+  ],
+  "headings": [
+    {
+      "heading": "Experience of the school",
+      "recall": "I’ve taught here on short-term cover and I’d welcome the opportunity to return. Your…"
+    },
+    {
+      "heading": "Equality and care",
+      "recall": "In a Science investigation I’d make sure every student has a meaningful role and an…"
+    },
+    {
+      "heading": "Contribution",
+      "recall": "Contribution"
+    }
+  ]
+}

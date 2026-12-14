@@ -1,0 +1,25 @@
+{
+  "cue": "Reassessment",
+  "cardTitle": "Reassessment",
+  "question": "How do you give students a chance to act on feedback?",
+  "domain": "Assessment, Reporting and Feedback",
+  "created_at": "2026-12-14",
+  "answer": [
+    "I’ve prepared individual reassessments based on the questions where each student lost most marks. I kept the mathematical demand and changed the numbers.",
+    "Students could study the worked solutions and discuss methods beforehand. The important evidence was what each could then do independently."
+  ],
+  "headings": [
+    {
+      "heading": "Find the gap",
+      "recall": "I’ve prepared individual reassessments based on the questions where each student lost…"
+    },
+    {
+      "heading": "Practise",
+      "recall": "Students could study the worked solutions and discuss methods beforehand. The important…"
+    },
+    {
+      "heading": "Reassess",
+      "recall": "Reassess"
+    }
+  ]
+}

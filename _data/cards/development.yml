@@ -1,0 +1,29 @@
+{
+  "cue": "Professional Development",
+  "cardTitle": "Professional Development",
+  "question": "How do you develop professionally?",
+  "domain": "CPD",
+  "created_at": "2026-12-14",
+  "answer": [
+    "I take considerable personal responsibility for my professional development. I combine formal CPD with professional reading and learning from colleagues.",
+    "In a school with special classes, I’d prioritise relevant autism training. I’d try an agreed strategy and review whether it helped a student participate more independently."
+  ],
+  "headings": [
+    {
+      "heading": "Formal CPD",
+      "recall": "I take considerable personal responsibility for my professional development. I combine…"
+    },
+    {
+      "heading": "Independent learning",
+      "recall": "In a school with special classes, I’d prioritise relevant autism training. I’d try an…"
+    },
+    {
+      "heading": "Collaboration",
+      "recall": "Collaboration"
+    },
+    {
+      "heading": "Impact",
+      "recall": "Impact"
+    }
+  ]
+}

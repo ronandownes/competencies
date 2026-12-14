@@ -1,0 +1,37 @@
+{
+  "cue": "Ministerial position and objections",
+  "cardTitle": "Ministerial Response",
+  "question": "Did the Minister approve the draft, and did objections cause the delay?",
+  "domain": "Curriculum and Planning",
+  "created_at": "2026-12-14",
+  "answer": [
+    "The Minister confirmed that the specification was still open to change.",
+    "She outlined a review of the feedback and further work in 2027.",
+    "The ASTI called for a pause.",
+    "I wouldn’t attribute the delay to any one group without evidence."
+  ],
+  "headings": [
+    {
+      "heading": "Ministerial response",
+      "recall": "The Minister confirmed that the specification was still open to…"
+    },
+    {
+      "heading": "Review",
+      "recall": "She outlined a review of the feedback and further work in…"
+    },
+    {
+      "heading": "Objections",
+      "recall": "The ASTI called for a…"
+    }
+  ],
+  "longAnswer": [
+    {
+      "heading": "If asked for more detail",
+      "paragraphs": [
+        "In her Dáil reply on 8 December, Minister Hildegarde Naughton described an expert review before consultation and said the NCCA would publish a report on the feedback.",
+        "On 9 December the ASTI raised concerns about the breadth of the course and the weight given to one area. On 11 December it called for a wider pause in senior cycle redevelopment.",
+        "I’d want to see how the revised draft deals with each concern, particularly the progression from school mathematics to engineering and science."
+      ]
+    }
+  ]
+}

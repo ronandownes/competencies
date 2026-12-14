@@ -1,0 +1,36 @@
+{
+  "cue": "What changed in December?",
+  "cardTitle": "AI · Staying Current",
+  "question": "How do you keep up with changes in AI guidance and decide what to use?",
+  "domain": "Digital Learning Technologies and AI",
+  "created_at": "2026-12-14",
+  "answer": [
+    "I start with the latest Department guidance.",
+    "Version 2 of Guidance on Artificial Intelligence in Schools was published on 10 December 2026.",
+    "One practical change is the extra help it gives schools in judging how much scrutiny a proposed use needs.",
+    "I’d apply that to a specific classroom decision."
+  ],
+  "headings": [
+    {
+      "heading": "Department guidance",
+      "recall": "I start with the latest Department…"
+    },
+    {
+      "heading": "Version 2",
+      "recall": "Version 2 of Guidance on Artificial Intelligence in Schools was published on 10 December…"
+    },
+    {
+      "heading": "Evaluate the use",
+      "recall": "One practical change is the extra help it gives schools in judging how much scrutiny a…"
+    }
+  ],
+  "longAnswer": [
+    {
+      "heading": "If asked for more detail",
+      "paragraphs": [
+        "The four Ps are purpose, planning, policies and practice. What learning problem am I trying to solve? How will I plan for risks? What does our school allow? How will I check the impact?",
+        "Drafting a practice question with invented figures is one thing. Processing a student’s work for a grading decision needs much closer consideration. I’d use Oide’s AI in Schools Hub for professional learning and check the current assessment rules separately."
+      ]
+    }
+  ]
+}

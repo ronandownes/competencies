@@ -1,0 +1,25 @@
+{
+  "cue": "Resolving a Disagreement",
+  "cardTitle": "Resolving a Disagreement",
+  "question": "How would you handle a disagreement with a colleague?",
+  "domain": "Professional Responsibilities and Reflective Practice",
+  "created_at": "2026-12-14",
+  "answer": [
+    "I’d speak privately and listen first. If we disagreed about a mark, I’d bring the student’s work and the agreed criteria to the conversation.",
+    "We could compare how we applied the criteria and agree a consistent approach. If needed, I’d seek a further professional judgement through the department."
+  ],
+  "headings": [
+    {
+      "heading": "Listen privately",
+      "recall": "I’d speak privately and listen first. If we disagreed about a mark, I’d bring the…"
+    },
+    {
+      "heading": "Identify the issue",
+      "recall": "We could compare how we applied the criteria and agree a consistent approach. If needed,…"
+    },
+    {
+      "heading": "Agree and review",
+      "recall": "Agree and review"
+    }
+  ]
+}

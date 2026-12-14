@@ -6,8 +6,25 @@
   "practice_order": 11,
   "created_at": "2026-12-12",
   "headingPrompts": true,
-  "answer": [],
-  "headings": [],
+  "answer": [
+    "I ask the student and their parents what works at home and what they’d like to be able to do more independently. I listen to the SNA’s observations across the school day and agree a practical target with the teaching team.",
+    "As the teacher, I plan the learning and assess progress. I agree with the SNA how to support the student’s care needs and when to step back. Where relevant, I build specialist advice into the classroom routine.",
+    "We agree a review date and ask the student what difference the support has made. I share relevant observations through the school’s agreed channels."
+  ],
+  "headings": [
+    {
+      "heading": "Agree a goal",
+      "recall": "I ask the student and their parents what works at home and what they’d like to be able to…"
+    },
+    {
+      "heading": "Share observations",
+      "recall": "As the teacher, I plan the learning and assess progress. I agree with the SNA how to…"
+    },
+    {
+      "heading": "Review together",
+      "recall": "We agree a review date and ask the student what difference the support has made. I share…"
+    }
+  ],
   "sourceLabel": "Department of Education · Autism Good Practice Guidance for Schools",
-  "sourceHref": "https://ncseproductionsa.blob.core.windows.net/assets/2026/01/Autism_Good_Practice_Guidance_for_Schools.pdf#page=1"
+  "sourceHref": "https://ncseproductionsa.blob.core.windows.net/assets/2026/01/Autism_Good_Practice_Guidance_for_Schools.pdf#page=35"
 }

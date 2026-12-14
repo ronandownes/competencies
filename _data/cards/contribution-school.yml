@@ -1,0 +1,25 @@
+{
+  "cue": "School Contribution",
+  "cardTitle": "School Contribution",
+  "question": "What would you bring to our school?",
+  "domain": "Community and Wider School Contribution",
+  "created_at": "2026-12-14",
+  "answer": [
+    "I bring a high level of preparation to my lessons. I use a range of teaching strategies and resources, including digital learning technologies and group work.",
+    "I’d share an activity with colleagues, agree what we want students to learn and bring back examples of their reasoning for us to discuss."
+  ],
+  "headings": [
+    {
+      "heading": "Preparation",
+      "recall": "I bring a high level of preparation to my lessons. I use a range of teaching strategies…"
+    },
+    {
+      "heading": "Range of strategies",
+      "recall": "I’d share an activity with colleagues, agree what we want students to learn and bring…"
+    },
+    {
+      "heading": "Share practice",
+      "recall": "Share practice"
+    }
+  ]
+}

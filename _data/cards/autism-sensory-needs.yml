@@ -6,8 +6,25 @@
   "practice_order": 7,
   "created_at": "2026-12-12",
   "headingPrompts": true,
-  "answer": [],
-  "headings": [],
+  "answer": [
+    "I ask the student what feels comfortable and what makes it hard to concentrate. I look for patterns across the day, compare observations with the family and school team, and take account of any advice from the occupational therapist.",
+    "If chairs scraping on the floor are causing distress, I’d look at reducing the noise at source with suitable chair feet. I’d also agree how the student could access a quieter space when needed.",
+    "I’d check with the student whether the change helps and observe whether they can participate more comfortably."
+  ],
+  "headings": [
+    {
+      "heading": "Find the trigger",
+      "recall": "I ask the student what feels comfortable and what makes it hard to concentrate. I look…"
+    },
+    {
+      "heading": "Agree adjustments",
+      "recall": "If chairs scraping on the floor are causing distress, I’d look at reducing the noise at…"
+    },
+    {
+      "heading": "Review participation",
+      "recall": "I’d check with the student whether the change helps and observe whether they can…"
+    }
+  ],
   "sourceLabel": "Department of Education · Autism Good Practice Guidance for Schools",
-  "sourceHref": "https://ncseproductionsa.blob.core.windows.net/assets/2026/01/Autism_Good_Practice_Guidance_for_Schools.pdf#page=1"
+  "sourceHref": "https://ncseproductionsa.blob.core.windows.net/assets/2026/01/Autism_Good_Practice_Guidance_for_Schools.pdf#page=120"
 }

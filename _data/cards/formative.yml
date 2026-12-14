@@ -1,0 +1,25 @@
+{
+  "cue": "Formative Assessment",
+  "cardTitle": "Formative Assessment",
+  "question": "How do you assess learning during a lesson?",
+  "domain": "Assessment, Reporting and Feedback",
+  "created_at": "2026-12-14",
+  "answer": [
+    "I use ongoing formative assessment to inform and adapt my teaching. I observe, question and listen to students explain their thinking. Mini-whiteboards, exit tickets and digital quizzes give me feedback from the whole class.",
+    "If I spot a misconception, I address it and check again with a fresh independent question."
+  ],
+  "headings": [
+    {
+      "heading": "Gather evidence",
+      "recall": "I use ongoing formative assessment to inform and adapt my teaching. I observe, question…"
+    },
+    {
+      "heading": "Adapt teaching",
+      "recall": "If I spot a misconception, I address it and check again with a fresh independent…"
+    },
+    {
+      "heading": "Check again",
+      "recall": "Check again"
+    }
+  ]
+}

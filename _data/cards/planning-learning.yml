@@ -1,0 +1,29 @@
+{
+  "cue": "Lesson Planning",
+  "cardTitle": "Lesson Planning",
+  "question": "How do you plan a lesson from a learning outcome?",
+  "domain": "Curriculum and Planning",
+  "created_at": "2026-12-14",
+  "answer": [
+    "I start with what students should be able to do independently. If the aim is to interpret a graph, the final task has to include an explanation.",
+    "I work back from there, choose examples, anticipate misconceptions and decide what evidence would make me adjust the next lesson."
+  ],
+  "headings": [
+    {
+      "heading": "Outcome",
+      "recall": "I start with what students should be able to do independently. If the aim is to interpret…"
+    },
+    {
+      "heading": "Evidence",
+      "recall": "I work back from there, choose examples, anticipate misconceptions and decide what…"
+    },
+    {
+      "heading": "Sequence",
+      "recall": "Sequence"
+    },
+    {
+      "heading": "Review",
+      "recall": "Review"
+    }
+  ]
+}

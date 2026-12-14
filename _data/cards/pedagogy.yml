@@ -1,0 +1,25 @@
+{
+  "cue": "Teaching Strategies",
+  "cardTitle": "Teaching Strategies",
+  "question": "What would I see in your Maths classroom?",
+  "domain": "Teaching and Learning",
+  "created_at": "2026-12-14",
+  "answer": [
+    "I want to hear the students doing the thinking. I might put two different solutions on the board and ask which step they trust least.",
+    "After they’ve discussed it in pairs, I ask each student to solve a fresh problem and explain the key decision."
+  ],
+  "headings": [
+    {
+      "heading": "Start with a problem",
+      "recall": "I want to hear the students doing the thinking. I might put two different solutions on…"
+    },
+    {
+      "heading": "Listen to the reasoning",
+      "recall": "After they’ve discussed it in pairs, I ask each student to solve a fresh problem and…"
+    },
+    {
+      "heading": "Check independence",
+      "recall": "Check independence"
+    }
+  ]
+}

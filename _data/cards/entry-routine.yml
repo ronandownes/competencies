@@ -1,0 +1,29 @@
+{
+  "cue": "Entry Routine",
+  "cardTitle": "Entry Routine",
+  "question": "How do you establish a positive start to a lesson?",
+  "domain": "Classroom Management and Relationships",
+  "created_at": "2026-12-14",
+  "answer": [
+    "I explicitly teach the entry routine and practise it until students can settle and begin learning independently.",
+    "I greet them at the door, have the first task ready and make sure everyone knows what to take out. I acknowledge a good start and follow up quietly where needed."
+  ],
+  "headings": [
+    {
+      "heading": "Welcome",
+      "recall": "I explicitly teach the entry routine and practise it until students can settle and begin…"
+    },
+    {
+      "heading": "Teach the routine",
+      "recall": "I greet them at the door, have the first task ready and make sure everyone knows what to…"
+    },
+    {
+      "heading": "Practise",
+      "recall": "Practise"
+    },
+    {
+      "heading": "Independence",
+      "recall": "Independence"
+    }
+  ]
+}

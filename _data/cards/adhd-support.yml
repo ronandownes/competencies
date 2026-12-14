@@ -1,0 +1,30 @@
+{
+  "cue": "ADHD in Class",
+  "cardTitle": "ADHD in Class",
+  "question": "How do you help a student with ADHD?",
+  "domain": "Inclusion and Student Support",
+  "created_at": "2026-12-14",
+  "answer": [
+    "I ask the student what helps them concentrate and check the agreed support plan. I make the first step clear and check in discreetly.",
+    "A purposeful movement break might help. I’d look for whether the student starts more readily, returns to the task and finishes with fewer prompts."
+  ],
+  "headings": [
+    {
+      "heading": "Ask the student",
+      "recall": "I ask the student what helps them concentrate and check the agreed support plan. I make…"
+    },
+    {
+      "heading": "Make the start clear",
+      "recall": "A purposeful movement break might help. I’d look for whether the student starts more…"
+    },
+    {
+      "heading": "Build in movement",
+      "recall": "Build in movement"
+    },
+    {
+      "heading": "Review independence",
+      "recall": "Review independence"
+    }
+  ],
+  "kind": "Specific support"
+}

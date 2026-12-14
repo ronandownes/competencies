@@ -1,22 +1,55 @@
-cue: Reluctant
-question: "How would you help a reluctant pupil who says they hate maths and lacks the confidence to start?"
-domain: Teaching and Learning
-position: 3
-created_at: "2026-12-08"
-answer:
-  - "I would explore the reluctance privately and use a brief diagnostic question to establish prior knowledge."
-  - "I might model an auxiliary triangle. On the next graph, I would acknowledge independent application explicitly. “You drew the triangle yourself and used it to find the gradient.”"
-  - "I would use an exit task to assess transfer to a new problem."
-headings:
-  - heading: "Student perspective"
-    recall: "Explore the barrier privately."
-  - heading: "Prior knowledge"
-    recall: "Identify a secure starting point."
-  - heading: "Specific feedback"
-    recall: "Recognise an independent decision."
-  - heading: "Transfer"
-    recall: "Use a low-stakes exit task to assess progress."
-mediumAnswer:
-  - "I would establish whether the barrier is prior knowledge, unclear instructions or anxiety about making a public error. A private conversation and a brief diagnostic task inform that judgement."
-  - "I retain the learning intention and offer an accessible starting point through a familiar construction, an uncluttered worksheet or an interactive task. I model one step if necessary, then recognise the exact decision the student made independently."
-  - "I use a low-stakes exit task to assess transfer and adjust subsequent support. I discuss progress privately with the student."
+{
+  "cue": "Reluctant",
+  "question": "How would you help a reluctant pupil who says they hate maths and lacks the confidence to start?",
+  "domain": "Teaching and Learning",
+  "position": 3,
+  "created_at": "2026-12-08",
+  "answer": [
+    "I ask privately what makes it hard to start. I listen, get to know the student and find something that interests them.",
+    "I might use Lego to build a cuboid. They can count the cubes first, then work out the volume of a different cuboid without the blocks.",
+    "If the difficulty is getting into school, I’d follow up with the year head and the support team."
+  ],
+  "headings": [
+    {
+      "heading": "Find the barrier",
+      "recall": "I ask privately what makes it hard to start. I listen, get to know the student and find…"
+    },
+    {
+      "heading": "Build trust",
+      "recall": "I might use Lego to build a cuboid. They can count the cubes first, then work out the…"
+    },
+    {
+      "heading": "Early success",
+      "recall": "If the difficulty is getting into school, I’d follow up with the year head and the…"
+    },
+    {
+      "heading": "Independence",
+      "recall": "Independence"
+    }
+  ],
+  "mediumAnswer": [
+    "I would establish whether the barrier is prior knowledge, unclear instructions or anxiety about making a public error. A private conversation and a brief diagnostic task inform that judgement.",
+    "I retain the learning intention and offer an accessible starting point through a familiar construction, an uncluttered worksheet or an interactive task. I model one step if necessary, then recognise the exact decision the student made independently.",
+    "I use a low-stakes exit task to assess transfer and adjust subsequent support. I discuss progress privately with the student."
+  ],
+  "longAnswer": [
+    {
+      "heading": "Additional detail for follow-up questions",
+      "paragraphs": [
+        "I would explore the reluctance privately and use a brief diagnostic question to establish prior knowledge.",
+        "I might model an auxiliary triangle. On the next graph, I would acknowledge independent application explicitly. “You drew the triangle yourself and used it to find the gradient.”",
+        "I would use an exit task to assess transfer to a new problem."
+      ]
+    },
+    {
+      "heading": "Further prompts",
+      "points": [
+        "Student perspective — Explore the barrier privately.",
+        "Prior knowledge — Identify a secure starting point.",
+        "Specific feedback — Recognise an independent decision.",
+        "Transfer — Use a low-stakes exit task to assess progress."
+      ]
+    }
+  ],
+  "cardTitle": "Reluctant Learners"
+}

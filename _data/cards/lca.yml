@@ -1,0 +1,25 @@
+{
+  "cue": "Leaving Certificate Applied",
+  "cardTitle": "Leaving Certificate Applied",
+  "question": "How would you make Maths meaningful in LCA?",
+  "domain": "Curriculum and Planning",
+  "created_at": "2026-12-14",
+  "answer": [
+    "I might ask the class to cost a trip within a fixed budget. They’d compare quotations, allow for group size and explain their choice.",
+    "I would check the relevant module requirements and make sure each student could show their own calculations and justify a decision."
+  ],
+  "headings": [
+    {
+      "heading": "Real decision",
+      "recall": "I might ask the class to cost a trip within a fixed budget. They’d compare quotations,…"
+    },
+    {
+      "heading": "Practical task",
+      "recall": "I would check the relevant module requirements and make sure each student could show…"
+    },
+    {
+      "heading": "Individual evidence",
+      "recall": "Individual evidence"
+    }
+  ]
+}

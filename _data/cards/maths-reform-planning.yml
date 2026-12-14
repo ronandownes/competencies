@@ -1,28 +1,32 @@
 {
   "cue": "Maths reform · 6 Department planning",
-  "cardTitle": "Maths reform · 6 Department planning",
+  "cardTitle": "Department Planning",
   "question": "How would you prepare your department for curriculum change?",
   "domain": "Curriculum and Planning",
   "created_at": "2026-12-14T08:42:00Z",
   "practice_order": -25,
   "headingPrompts": true,
   "answer": [
-    "I would engage collaboratively with the Mathematics department, keep up to date with NCCA, Oide and SEC publications, and distinguish consultation drafts from approved requirements.",
-    "Once the final specification and assessment guidelines are available, I would map learning outcomes against our current subject plan, identify changes in content and progression, and agree sequencing, resources and common assessments. I would identify CPD needs and ensure provision is accessible at all levels.",
-    "I would maintain the current programme for existing cohorts and use student work, assessment data and collegial review to evaluate the new approach."
+    "I’d check the latest NCCA, Oide and SEC guidance with the Maths department. We’d keep teaching the current syllabus to the classes following it.",
+    "Once the specification is final, we’d compare the learning outcomes with our plan for Foundation, Ordinary and Higher Level. We’d agree what to teach when, what resources to share and where we need CPD.",
+    "I’d suggest a common task. If students can draw a graph but can’t explain its slope, we’d compare their answers, adjust how we teach it and check again with a different graph."
   ],
   "headings": [
     {
-      "heading": "Stay informed",
-      "recall": "Official NCCA, Oide and SEC documents; subject department."
+      "heading": "Check what’s agreed",
+      "recall": "I’d check the latest NCCA, Oide and SEC guidance with the Maths department. We’d keep…"
     },
     {
-      "heading": "Map and plan",
-      "recall": "Learning outcomes, content, depth, sequencing and resources."
+      "heading": "Map the changes",
+      "recall": "Once the specification is final, we’d compare the learning outcomes with our plan for…"
     },
     {
-      "heading": "Review",
-      "recall": "Cohort transition, assessment evidence, inclusion and CPD."
+      "heading": "Plan together",
+      "recall": "I’d suggest a common task. If students can draw a graph but can’t explain its slope, we’d…"
+    },
+    {
+      "heading": "Check student work",
+      "recall": "Check student work"
     }
   ],
   "longAnswer": [
@@ -46,6 +50,8 @@
   "searchAliases": [
     "Leaving Certificate Mathematics reform",
     "Maths reform",
-    "Maths reform · 6 Department planning"
+    "Maths reform · 6 Department planning",
+    "Department planning",
+    "Subject department"
   ]
 }

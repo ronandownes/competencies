@@ -6,8 +6,25 @@
   "practice_order": 3,
   "created_at": "2026-12-12",
   "headingPrompts": true,
-  "answer": [],
-  "headings": [],
+  "answer": [
+    "I try to make the room easy to navigate and the lesson predictable. I’d check whether the student knows where to go, what to do first, how to recognise when they’re finished and what happens next.",
+    "I might use a short visual schedule, a clear place for equipment and a quieter workspace. If a room change is coming, I’d show the student what will change and what will stay familiar.",
+    "I’d ask what helped and observe whether the student can start the next activity with fewer reminders."
+  ],
+  "headings": [
+    {
+      "heading": "Ask",
+      "recall": "I try to make the room easy to navigate and the lesson predictable. I’d check whether the…"
+    },
+    {
+      "heading": "Make it predictable",
+      "recall": "I might use a short visual schedule, a clear place for equipment and a quieter workspace.…"
+    },
+    {
+      "heading": "Review",
+      "recall": "I’d ask what helped and observe whether the student can start the next activity with…"
+    }
+  ],
   "sourceLabel": "Department of Education · Autism Good Practice Guidance for Schools",
-  "sourceHref": "https://ncseproductionsa.blob.core.windows.net/assets/2026/01/Autism_Good_Practice_Guidance_for_Schools.pdf#page=1"
+  "sourceHref": "https://ncseproductionsa.blob.core.windows.net/assets/2026/01/Autism_Good_Practice_Guidance_for_Schools.pdf#page=53"
 }

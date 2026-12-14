@@ -1,0 +1,25 @@
+{
+  "cue": "Digital Learning",
+  "cardTitle": "Digital Learning",
+  "question": "When does technology improve a lesson?",
+  "domain": "Digital Learning Technologies and AI",
+  "created_at": "2026-12-14",
+  "answer": [
+    "I use technology when it helps students see or test something. On a graph, I can change one coefficient and ask them to predict the effect before I move the slider.",
+    "Then I close the app and ask them to sketch and explain a new example."
+  ],
+  "headings": [
+    {
+      "heading": "Learning intention",
+      "recall": "I use technology when it helps students see or test something. On a graph, I can change…"
+    },
+    {
+      "heading": "Vary one feature",
+      "recall": "Then I close the app and ask them to sketch and explain a new…"
+    },
+    {
+      "heading": "Transfer",
+      "recall": "Transfer"
+    }
+  ]
+}

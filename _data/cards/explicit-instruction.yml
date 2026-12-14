@@ -1,0 +1,25 @@
+{
+  "cue": "Explicit Instruction",
+  "cardTitle": "Explicit Instruction",
+  "question": "When would you teach a procedure explicitly?",
+  "domain": "Teaching and Learning",
+  "created_at": "2026-12-14",
+  "answer": [
+    "When students first meet an unfamiliar procedure, I model one example and explain each decision aloud. We work through the next one together.",
+    "Then I remove the prompts and change the numbers. I listen for whether they can explain the step they’ve just taken."
+  ],
+  "headings": [
+    {
+      "heading": "Model",
+      "recall": "When students first meet an unfamiliar procedure, I model one example and explain each…"
+    },
+    {
+      "heading": "Guide",
+      "recall": "Then I remove the prompts and change the numbers. I listen for whether they can explain…"
+    },
+    {
+      "heading": "Withdraw support",
+      "recall": "Withdraw support"
+    }
+  ]
+}

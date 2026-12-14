@@ -1,0 +1,25 @@
+{
+  "cue": "Literacy and Numeracy",
+  "cardTitle": "Literacy and Numeracy",
+  "question": "How do you develop literacy and numeracy in your subject?",
+  "domain": "Teaching and Learning",
+  "created_at": "2026-12-14",
+  "answer": [
+    "I teach the vocabulary explicitly. I might ask students to show ‘at least twelve’ on a number line and explain why twelve belongs.",
+    "Then I’d give them a real decision, like comparing two offers, and ask them to justify their choice in their own words, with figures and units."
+  ],
+  "headings": [
+    {
+      "heading": "Teach the language",
+      "recall": "I teach the vocabulary explicitly. I might ask students to show ‘at least twelve’ on a…"
+    },
+    {
+      "heading": "Represent the idea",
+      "recall": "Then I’d give them a real decision, like comparing two offers, and ask them to justify…"
+    },
+    {
+      "heading": "Explain the decision",
+      "recall": "Explain the decision"
+    }
+  ]
+}

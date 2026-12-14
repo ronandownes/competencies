@@ -1,0 +1,25 @@
+{
+  "cue": "Group Work",
+  "cardTitle": "Group Work",
+  "question": "How do you know everyone is learning during group work?",
+  "domain": "Teaching and Learning",
+  "created_at": "2026-12-14",
+  "answer": [
+    "I give everyone time to make a start. In pairs, one student explains the method and the other questions a decision. Then they swap.",
+    "I check with either partner and finish with an individual question. That tells me who can use the idea independently."
+  ],
+  "headings": [
+    {
+      "heading": "Think alone",
+      "recall": "I give everyone time to make a start. In pairs, one student explains the method and the…"
+    },
+    {
+      "heading": "Compare in pairs",
+      "recall": "I check with either partner and finish with an individual question. That tells me who can…"
+    },
+    {
+      "heading": "Explain independently",
+      "recall": "Explain independently"
+    }
+  ]
+}

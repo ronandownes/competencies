@@ -6,31 +6,27 @@
   "created_at": "2026-12-13",
   "headingPrompts": true,
   "answer": [
-    "Intellectual challenge is a form of support. I use diagnostic assessment to establish prior knowledge and to identify exceptional mathematical reasoning. A mark of 98% tells me how well a student met the demands of that test. How much further could they go?",
-    "I give the whole class a problem with a high ceiling. I look for the student who spots a pattern, challenges a conjecture or proves a general result. Speed of completion is a poor proxy for mathematical ability.",
-    "I compare individual work with classroom observations and the perspectives of the student, parents and colleagues. I use that evidence to plan enrichment and extension, then review how independently the student can apply the idea in an unfamiliar context.",
-    "I pay particular attention to how students interpret their own mistakes. One student was distressed at having overlooked why we reject the negative root in a projectile problem. I acknowledged the disappointment and allowed processing time. Both roots satisfied the equation. Only one represented a time after launch."
+    "I look beyond high marks. Who spots a pattern, questions an assumption or offers a second proof?",
+    "I give the whole class a problem with room to go further. I might ask which pairs of integers add to seven and how we know there are infinitely many.",
+    "I pay attention to how a student reacts when the answer isn’t immediately obvious. I want them to take a risk and learn from a mistake.",
+    "I check what they can explain independently on a new problem and use that to plan the next challenge."
   ],
   "headings": [
     {
-      "heading": "Diagnostic assessment",
-      "recall": "What does this assessment leave unexplored?"
+      "heading": "Identify strengths",
+      "recall": "I look beyond high marks. Who spots a pattern, questions an assumption or offers a second…"
     },
     {
-      "heading": "Mathematical reasoning",
-      "recall": "Who conjectures, generalises or proves?"
+      "heading": "Challenge thinking",
+      "recall": "I give the whole class a problem with room to go further. I might ask which pairs of…"
     },
     {
-      "heading": "Individual evidence",
-      "recall": "What can each student explain independently?"
+      "heading": "Support confidence",
+      "recall": "I pay attention to how a student reacts when the answer isn’t immediately obvious. I want…"
     },
     {
-      "heading": "Plan and review",
-      "recall": "What challenge should follow, and how will I know it worked?"
-    },
-    {
-      "heading": "Self-perception",
-      "recall": "How does the student interpret a mistake? Think of the negative root in the projectile problem."
+      "heading": "Review independence",
+      "recall": "I check what they can explain independently on a new problem and use that to plan the…"
     }
   ],
   "star": [
@@ -99,6 +95,25 @@
         "Use a dated record of the task, the student’s actual reasoning and the next question. The Nebraska Starry Night sheet illustrates observation over time. For post-primary mathematics, focus on the subject-specific criteria on printed page 24.",
         "Ask privately which contribution changed a student’s thinking and why. A prediction about the highest mark is weak evidence of exceptional reasoning.",
         "Ask the student what they would like to explore. In a boarding school, invite families to draw on conversations, weekends and holidays. Discuss evidence with colleagues and the student support team, and agree when to review provision."
+      ]
+    },
+    {
+      "heading": "Additional detail for follow-up questions",
+      "paragraphs": [
+        "Intellectual challenge is a form of support. I use diagnostic assessment to establish prior knowledge and to identify exceptional mathematical reasoning. A mark of 98% tells me how well a student met the demands of that test. How much further could they go?",
+        "I give the whole class a problem with a high ceiling. I look for the student who spots a pattern, challenges a conjecture or proves a general result. Speed of completion is a poor proxy for mathematical ability.",
+        "I compare individual work with classroom observations and the perspectives of the student, parents and colleagues. I use that evidence to plan enrichment and extension, then review how independently the student can apply the idea in an unfamiliar context.",
+        "I pay particular attention to how students interpret their own mistakes. One student was distressed at having overlooked why we reject the negative root in a projectile problem. I acknowledged the disappointment and allowed processing time. Both roots satisfied the equation. Only one represented a time after launch."
+      ]
+    },
+    {
+      "heading": "Further prompts",
+      "points": [
+        "Diagnostic assessment — What does this assessment leave unexplored?",
+        "Mathematical reasoning — Who conjectures, generalises or proves?",
+        "Individual evidence — What can each student explain independently?",
+        "Plan and review — What challenge should follow, and how will I know it worked?",
+        "Self-perception — How does the student interpret a mistake? Think of the negative root in the projectile problem."
       ]
     }
   ],

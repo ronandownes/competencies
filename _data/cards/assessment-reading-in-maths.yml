@@ -1,0 +1,35 @@
+{
+  "cue": "Reading a Maths Problem",
+  "cardTitle": "Reading a Maths Problem",
+  "question": "How would you check whether reading is getting in the way of the mathematics?",
+  "domain": "Assessment, Reporting and Feedback",
+  "created_at": "2026-12-14",
+  "answer": [
+    "I’d compare how the student handles two equivalent problems, one written and one presented orally or with a diagram.",
+    "I’d listen to their reasoning.",
+    "If they can do the mathematics, I’d look more closely at the reading demands with the student and the support team."
+  ],
+  "headings": [
+    {
+      "heading": "Change the presentation",
+      "recall": "I’d compare how the student handles two equivalent problems, one written and one…"
+    },
+    {
+      "heading": "Listen",
+      "recall": "I’d listen to their…"
+    },
+    {
+      "heading": "Test the barrier",
+      "recall": "If they can do the mathematics, I’d look more closely at the reading demands with the…"
+    }
+  ],
+  "longAnswer": [
+    {
+      "heading": "If asked for more detail",
+      "paragraphs": [
+        "In Second Year the Drumcondra Post-Primary Reading Test can give us evidence about vocabulary and comprehension. For a closer look at reading accuracy, rate and comprehension, a suitably trained colleague might consider the York Assessment of Reading for Comprehension.",
+        "In class I might ask what “reduced by” means and contrast it with “reduced to”. I’d then give a fresh example and ask the student to explain the difference."
+      ]
+    }
+  ]
+}

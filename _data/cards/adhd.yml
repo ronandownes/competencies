@@ -1,61 +1,101 @@
-cue: ADHD and Dyslexia STAR
-cardTitle: ADHD and Dyslexia STAR
-question: "STAR: Describe a specific occasion when you successfully supported a student with additional educational needs. What interventions did you implement, and what was their impact on student learning?"
-domain: Inclusion and Student Support
-created_at: "2026-12-10"
-headingPrompts: true
-answer:
-  - heading: "Situation"
-    paragraphs:
-      - "The situation involved a student with co-occurring ADHD and dyslexia who required support with task initiation, sustained attention, literacy demands and self-regulation."
-  - heading: "Task"
-    paragraphs:
-      - "My objective was to remove barriers to learning, maintain academic challenge and promote independence."
-  - heading: "Action"
-    paragraphs:
-      - "My actions began with reviewing his Student Support File and consulting him. For each new topic, I provide all students with an accessible visual first-step starter, a worked example, a scaffolded example and independent practice. I accommodated his preference for a standing desk, which he also used at home. I pinned worked solutions to a corkboard across the classroom. After each question he walked over, checked his answer, marked correct work in red and returned to his desk."
-  - heading: "Result"
-    paragraphs:
-      - "As a result, the routine embedded purposeful movement, self-assessment and immediate formative feedback. He returned ready for the next question, supporting self-regulation and independence."
-  - heading: "Reflection"
-    paragraphs:
-      - "I document effective interventions and progress in the Student Support File and review provision with the student and SET team. Several complementary strategies address overlapping educational needs; many benefit all learners, while others are targeted at individual need."
-headings:
-  - heading: "Continuum of Support"
-    recall: "Identify priority needs, plan, implement, monitor and review."
-  - heading: "Universal Design for Learning"
-    recall: "Universal provision complemented by targeted individual interventions."
-  - heading: "First-step starter"
-    recall: "Visual starter, worked example, scaffolded example, independent practice for all learners."
-  - heading: "Standing desk"
-    recall: "Individual accommodation informed by student voice."
-  - heading: "Student Support File"
-    recall: "Document, monitor and review interventions with the student and SET team."
-  - heading: "Student voice"
-    recall: "Agree priorities and success criteria with the student."
-  - heading: "Self-regulation"
-    recall: "Consider strategic seating, discreet prompts, a suitable fidget aid or an agreed learning partner."
-  - heading: "Purposeful movement"
-    recall: "After each question, he walked to the worked solutions on the corkboard."
-  - heading: "Self-assessment"
-    recall: "He checked his own answer and marked each correct response with a red tick."
-  - heading: "Independent learning"
-    recall: "He returned to his standing desk ready for the next question."
-longAnswer:
-  - heading: "Reviewing individual supports"
-    points:
-      - "Agree an observable criterion, such as initiating the next question independently."
-      - "Review the student’s experience alongside evidence from classwork."
-      - "Adapt provision with the student and special education team, maintaining the mathematical challenge."
-      - "Protect confidentiality when agreeing peer support."
-phraseWall:
-  - "purposeful movement breaks"
-  - "self-assessment"
-  - "immediate feedback"
-  - "self-regulation"
-  - "independent learning"
-  - "first-step starter"
-  - "Universal Design for Learning"
-  - "complementary strategies"
-  - "overlapping educational needs"
-  - "targeted individual interventions"
+{
+  "cue": "ADHD and Dyslexia STAR",
+  "cardTitle": "ADHD and Dyslexia · Example",
+  "question": "STAR: Describe a specific occasion when you successfully supported a student with additional educational needs. What interventions did you implement, and what was their impact on student learning?",
+  "domain": "Inclusion and Student Support",
+  "created_at": "2026-12-10",
+  "headingPrompts": true,
+  "answer": [
+    {
+      "heading": "Situation",
+      "paragraphs": [
+        "The situation involved a student with co-occurring ADHD and dyslexia who required support with task initiation, sustained attention, literacy demands and self-regulation."
+      ]
+    },
+    {
+      "heading": "Task",
+      "paragraphs": [
+        "My objective was to remove barriers to learning, maintain academic challenge and promote independence."
+      ]
+    },
+    {
+      "heading": "Action",
+      "paragraphs": [
+        "My actions began with reviewing his Student Support File and consulting him. For each new topic, I provide all students with an accessible visual first-step starter, a worked example, a scaffolded example and independent practice. I accommodated his preference for a standing desk, which he also used at home. I pinned worked solutions to a corkboard across the classroom. After each question he walked over, checked his answer, marked correct work in red and returned to his desk."
+      ]
+    },
+    {
+      "heading": "Result",
+      "paragraphs": [
+        "As a result, the routine embedded purposeful movement, self-assessment and immediate formative feedback. He returned ready for the next question, supporting self-regulation and independence."
+      ]
+    },
+    {
+      "heading": "Reflection",
+      "paragraphs": [
+        "I document effective interventions and progress in the Student Support File and review provision with the student and SET team. Several complementary strategies address overlapping educational needs; many benefit all learners, while others are targeted at individual need."
+      ]
+    }
+  ],
+  "headings": [
+    {
+      "heading": "Situation",
+      "recall": "The situation involved a student with co-occurring ADHD and dyslexia who required support with task initiation, sustained attention, literacy demands and self-regulation."
+    },
+    {
+      "heading": "Task",
+      "recall": "My objective was to remove barriers to learning, maintain academic challenge and promote independence."
+    },
+    {
+      "heading": "Action",
+      "recall": "My actions began with reviewing his Student Support File and consulting him. For each new topic, I provide all students with an accessible visual first-step starter, a worked example, a scaffolded example and independent practice. I accommodated his preference for a standing desk, which he also used at home. I pinned worked solutions to a corkboard across the classroom. After each question he walked over, checked his answer, marked correct work in red and returned to his desk."
+    },
+    {
+      "heading": "Result",
+      "recall": "As a result, the routine embedded purposeful movement, self-assessment and immediate formative feedback. He returned ready for the next question, supporting self-regulation and independence."
+    },
+    {
+      "heading": "Reflection",
+      "recall": "I document effective interventions and progress in the Student Support File and review provision with the student and SET team. Several complementary strategies address overlapping educational needs; many benefit all learners, while others are targeted at individual need."
+    }
+  ],
+  "longAnswer": [
+    {
+      "heading": "Reviewing individual supports",
+      "points": [
+        "Agree an observable criterion, such as initiating the next question independently.",
+        "Review the student’s experience alongside evidence from classwork.",
+        "Adapt provision with the student and special education team, maintaining the mathematical challenge.",
+        "Protect confidentiality when agreeing peer support."
+      ]
+    },
+    {
+      "heading": "Further prompts",
+      "points": [
+        "Continuum of Support — Identify priority needs, plan, implement, monitor and review.",
+        "Universal Design for Learning — Universal provision complemented by targeted individual interventions.",
+        "First-step starter — Visual starter, worked example, scaffolded example, independent practice for all learners.",
+        "Standing desk — Individual accommodation informed by student voice.",
+        "Student Support File — Document, monitor and review interventions with the student and SET team.",
+        "Student voice — Agree priorities and success criteria with the student.",
+        "Self-regulation — Consider strategic seating, discreet prompts, a suitable fidget aid or an agreed learning partner.",
+        "Purposeful movement — After each question, he walked to the worked solutions on the corkboard.",
+        "Self-assessment — He checked his own answer and marked each correct response with a red tick.",
+        "Independent learning — He returned to his standing desk ready for the next question."
+      ]
+    }
+  ],
+  "phraseWall": [
+    "purposeful movement breaks",
+    "self-assessment",
+    "immediate feedback",
+    "self-regulation",
+    "independent learning",
+    "first-step starter",
+    "Universal Design for Learning",
+    "complementary strategies",
+    "overlapping educational needs",
+    "targeted individual interventions"
+  ],
+  "kind": "Classroom example · STAR"
+}

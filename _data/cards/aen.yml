@@ -1,37 +1,31 @@
 {
   "cue": "SEN – General Approach",
-  "cardTitle": "SEN – General Approach",
+  "cardTitle": "SEN · General Approach",
   "question": "What is your general approach to supporting students with special educational needs?",
   "domain": "Inclusion and Student Support",
   "created_at": "2026-12-10",
   "headingPrompts": true,
   "answer": [
-    "Every student has a right to an appropriate education and to reach their full potential. As a subject teacher, I take responsibility for every student’s learning.",
-    "My provision is student-centred, needs-based and evidence-informed, underpinned by the Continuum of Support.",
-    "I use the school’s student information system, review Student Support Files and current Student Support Plans, liaise with the SET team and SNAs, and consult the student to identify strengths, barriers and priority learning needs.",
-    "Universal Design for Learning underpins my classroom practice, complemented by targeted individual interventions. I differentiate provision, remove unnecessary barriers, maintain appropriate academic challenge and promote independence.",
-    "I implement agreed strategies, document progress in the Student Support File and review provision collaboratively, adapting it as needs evolve."
+    "As the subject teacher, I take responsibility for every student’s learning. I ask what helps them learn and what gets in the way.",
+    "I review their Student Support File and agree practical strategies with the student and support team, using the Continuum of Support.",
+    "I keep the learning challenging and check what the student can now do independently. We review the support together."
   ],
   "headings": [
     {
-      "heading": "Rights and full potential",
-      "recall": "Appropriate education; responsibility for every learner."
+      "heading": "Know the student",
+      "recall": "As the subject teacher, I take responsibility for every student’s learning. I ask what…"
     },
     {
-      "heading": "Principles",
-      "recall": "Student-centred, needs-based, evidence-informed; Continuum of Support."
+      "heading": "Identify the barrier",
+      "recall": "I review their Student Support File and agree practical strategies with the student and…"
     },
     {
-      "heading": "Identify needs",
-      "recall": "Student information system, support files, SET, SNAs and student voice."
+      "heading": "Agree support",
+      "recall": "I keep the learning challenging and check what the student can now do independently. We…"
     },
     {
-      "heading": "Provision",
-      "recall": "UDL complemented by targeted interventions; differentiate and maintain challenge."
-    },
-    {
-      "heading": "Review",
-      "recall": "Document, monitor, review and adapt."
+      "heading": "Review independence",
+      "recall": "Review independence"
     }
   ],
   "phraseWall": [
@@ -89,6 +83,27 @@
         "My contribution is a precise assessment of mathematical understanding. If a student can explain gradient but struggles to read a graph, I model an auxiliary triangle. I then assess independent application on an unfamiliar graph.",
         "We use that evidence to agree priority learning needs, plan team teaching and review the impact of any specialist support."
       ]
+    },
+    {
+      "heading": "Additional detail for follow-up questions",
+      "paragraphs": [
+        "Every student has a right to an appropriate education and to reach their full potential. As a subject teacher, I take responsibility for every student’s learning.",
+        "My provision is student-centred, needs-based and evidence-informed, underpinned by the Continuum of Support.",
+        "I use the school’s student information system, review Student Support Files and current Student Support Plans, liaise with the SET team and SNAs, and consult the student to identify strengths, barriers and priority learning needs.",
+        "Universal Design for Learning underpins my classroom practice, complemented by targeted individual interventions. I differentiate provision, remove unnecessary barriers, maintain appropriate academic challenge and promote independence.",
+        "I implement agreed strategies, document progress in the Student Support File and review provision collaboratively, adapting it as needs evolve."
+      ]
+    },
+    {
+      "heading": "Further prompts",
+      "points": [
+        "Rights and full potential — Appropriate education; responsibility for every learner.",
+        "Principles — Student-centred, needs-based, evidence-informed; Continuum of Support.",
+        "Identify needs — Student information system, support files, SET, SNAs and student voice.",
+        "Provision — UDL complemented by targeted interventions; differentiate and maintain challenge.",
+        "Review — Document, monitor, review and adapt."
+      ]
     }
-  ]
+  ],
+  "kind": "General approach"
 }

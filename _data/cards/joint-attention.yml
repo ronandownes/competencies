@@ -1,0 +1,25 @@
+{
+  "cue": "Joint Attention",
+  "cardTitle": "Joint Attention",
+  "question": "What might joint attention and turn-taking look like in a special class?",
+  "domain": "Autism",
+  "created_at": "2026-12-14",
+  "answer": [
+    "I might start by rolling a ball between us. I pause and watch for the student to anticipate or signal another turn. They can do that without speech or eye contact.",
+    "I gradually reduce my prompts and see whether the student initiates a turn with somebody else."
+  ],
+  "headings": [
+    {
+      "heading": "Shared activity",
+      "recall": "I might start by rolling a ball between us. I pause and watch for the student to…"
+    },
+    {
+      "heading": "Wait for a response",
+      "recall": "I gradually reduce my prompts and see whether the student initiates a turn with somebody…"
+    },
+    {
+      "heading": "Fade the prompt",
+      "recall": "Fade the prompt"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "cue": "Student Names",
+  "cardTitle": "Student Names",
+  "question": "How do you build relationships from the first lesson?",
+  "domain": "Classroom Management and Relationships",
+  "created_at": "2026-12-14",
+  "answer": [
+    "I deliberately create opportunities to address students meaningfully by name. I check the pronunciation and use their names when I greet them or refer back to a useful idea they offered.",
+    "I personalise resources where appropriate. I want each student to know that I’ve noticed their contribution."
+  ],
+  "headings": [
+    {
+      "heading": "Learn the name",
+      "recall": "I deliberately create opportunities to address students meaningfully by name. I check the…"
+    },
+    {
+      "heading": "Use it meaningfully",
+      "recall": "I personalise resources where appropriate. I want each student to know that I’ve noticed…"
+    },
+    {
+      "heading": "Notice progress",
+      "recall": "Notice progress"
+    }
+  ]
+}

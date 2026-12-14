@@ -1,0 +1,34 @@
+{
+  "cue": "Find the faulty step",
+  "cardTitle": "AI · Classroom Use",
+  "question": "How would you use generative AI in a Maths or Science lesson?",
+  "domain": "Digital Learning Technologies and AI",
+  "created_at": "2026-12-14",
+  "answer": [
+    "I’d ask the class to check a worked solution before I told them where it came from.",
+    "Can they find the first faulty step, explain why it’s wrong and put it right? That gives me a way to teach the subject and develop their AI literacy together."
+  ],
+  "headings": [
+    {
+      "heading": "Find the error",
+      "recall": "I’d ask the class to check a worked solution before I told them where it came…"
+    },
+    {
+      "heading": "Explain why",
+      "recall": "Can they find the first faulty step, explain why it’s wrong and put it right? That gives…"
+    },
+    {
+      "heading": "Correct it",
+      "recall": "Correct it"
+    }
+  ],
+  "longAnswer": [
+    {
+      "heading": "If asked for more detail",
+      "paragraphs": [
+        "For example, an AI answer might claim that doubling a circle’s radius doubles its area. I’d ask pairs to test that with radii of two and four centimetres. The areas are four pi and sixteen pi square centimetres.",
+        "I’d check the example myself beforehand. Students could work from a printed copy without needing accounts. I’d finish by asking each student what happens when the radius triples and why."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "cue": "Summative Assessment",
+  "cardTitle": "Summative Assessment",
+  "question": "How do you use the results of a class test?",
+  "domain": "Assessment, Reporting and Feedback",
+  "created_at": "2026-12-14",
+  "answer": [
+    "I look at which questions students attempted and where the marks were lost. Several students might calculate a gradient correctly but struggle to interpret it.",
+    "I’d use that evidence to plan a short follow-up lesson, then ask them to interpret a different graph."
+  ],
+  "headings": [
+    {
+      "heading": "Look beyond the total",
+      "recall": "I look at which questions students attempted and where the marks were lost. Several…"
+    },
+    {
+      "heading": "Find a pattern",
+      "recall": "I’d use that evidence to plan a short follow-up lesson, then ask them to interpret a…"
+    },
+    {
+      "heading": "Plan a response",
+      "recall": "Plan a response"
+    }
+  ]
+}

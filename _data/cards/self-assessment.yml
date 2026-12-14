@@ -1,0 +1,25 @@
+{
+  "cue": "Peer and Self-Assessment",
+  "cardTitle": "Peer and Self-Assessment",
+  "question": "How do you help students assess their own work?",
+  "domain": "Assessment, Reporting and Feedback",
+  "created_at": "2026-12-14",
+  "answer": [
+    "I make the success criteria clear. In pairs, students compare their working and identify the first point where their methods differ.",
+    "Each student then corrects their own solution and explains the change. I check they can carry the idea into the next question."
+  ],
+  "headings": [
+    {
+      "heading": "Agree criteria",
+      "recall": "I make the success criteria clear. In pairs, students compare their working and identify…"
+    },
+    {
+      "heading": "Compare",
+      "recall": "Each student then corrects their own solution and explains the change. I check they can…"
+    },
+    {
+      "heading": "Correct independently",
+      "recall": "Correct independently"
+    }
+  ]
+}

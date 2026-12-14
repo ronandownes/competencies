@@ -1,0 +1,35 @@
+{
+  "cue": "Spot Exceptional Ability",
+  "cardTitle": "Spot Exceptional Ability",
+  "question": "What might alert you to exceptional mathematical ability in a student with ordinary marks?",
+  "domain": "Assessment, Reporting and Feedback",
+  "created_at": "2026-12-14",
+  "answer": [
+    "I listen for the student who spots a pattern, challenges an assumption or finds a second solution.",
+    "I’d offer a problem that allows different approaches and ask them to justify a general rule.",
+    "I’d compare that evidence with their work over time and what others have observed."
+  ],
+  "headings": [
+    {
+      "heading": "Listen for reasoning",
+      "recall": "I listen for the student who spots a pattern, challenges an assumption or finds a second…"
+    },
+    {
+      "heading": "Offer a challenge",
+      "recall": "I’d offer a problem that allows different approaches and ask them to justify a general…"
+    },
+    {
+      "heading": "Check over time",
+      "recall": "I’d compare that evidence with their work over time and what others have…"
+    }
+  ],
+  "longAnswer": [
+    {
+      "heading": "If asked for more detail",
+      "paragraphs": [
+        "For example, the sum of two consecutive odd numbers is always divisible by four. I’d ask, “Can you show me why that must happen? What changes if we take any two odd numbers?”",
+        "A student might use a diagram, a counterexample or algebra. I’d value the reasoning even if written work is slow, then plan an extension alongside any literacy support the student needs."
+      ]
+    }
+  ]
+}

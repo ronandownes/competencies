@@ -1,0 +1,36 @@
+{
+  "cue": "Choose the Right Test",
+  "cardTitle": "Choose the Right Test",
+  "question": "How would you distinguish ability, attainment and diagnostic assessment?",
+  "domain": "Assessment, Reporting and Feedback",
+  "created_at": "2026-12-14",
+  "answer": [
+    "I start by asking what I need to find out.",
+    "An ability test explores reasoning.",
+    "An attainment test shows what a student has learned.",
+    "A diagnostic assessment helps me pinpoint a particular strength or difficulty so I can decide what to teach next."
+  ],
+  "headings": [
+    {
+      "heading": "Purpose",
+      "recall": "I start by asking what I need to find…"
+    },
+    {
+      "heading": "Choose the measure",
+      "recall": "An ability test explores…"
+    },
+    {
+      "heading": "Act on it",
+      "recall": "An attainment test shows what a student has…"
+    }
+  ],
+  "longAnswer": [
+    {
+      "heading": "If asked for more detail",
+      "paragraphs": [
+        "If a student struggles with percentages, I might ask them to find half of €60, then 50% of €60. I’d ask them to talk me through each answer.",
+        "If they can halve the amount but cannot connect half with 50%, I’d teach that connection visually and then check it with a different amount."
+      ]
+    }
+  ]
+}

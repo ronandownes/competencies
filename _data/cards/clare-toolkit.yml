@@ -1,0 +1,29 @@
+{
+  "cue": "Clare School Avoidance Toolkit",
+  "cardTitle": "Clare School Avoidance Toolkit",
+  "question": "How would you use the Clare toolkit to support a return to school?",
+  "domain": "Safeguarding and Child Protection",
+  "created_at": "2026-12-14",
+  "answer": [
+    "I’d act early and help the student identify one adult they trust. We’d ask what feels hardest and agree a manageable next step with the family and school team.",
+    "We’d monitor attendance and participation, follow up missed contact quickly and ask the student what’s helping."
+  ],
+  "headings": [
+    {
+      "heading": "Respond early",
+      "recall": "I’d act early and help the student identify one adult they trust. We’d ask what feels…"
+    },
+    {
+      "heading": "One trusted adult",
+      "recall": "We’d monitor attendance and participation, follow up missed contact quickly and ask the…"
+    },
+    {
+      "heading": "Monitor",
+      "recall": "Monitor"
+    },
+    {
+      "heading": "Reconnect",
+      "recall": "Reconnect"
+    }
+  ]
+}

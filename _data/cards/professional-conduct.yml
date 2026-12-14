@@ -1,0 +1,25 @@
+{
+  "cue": "Professional Judgement",
+  "cardTitle": "Professional Judgement",
+  "question": "What guides your professional judgement as a teacher?",
+  "domain": "Professional Responsibilities and Reflective Practice",
+  "created_at": "2026-12-14",
+  "answer": [
+    "Student learning and welfare are central to my decisions. I use the Teaching Council’s Code of Professional Conduct and the school’s procedures to guide my response.",
+    "If I’m unsure, I seek advice from the appropriate colleague, protect confidentiality and follow through on the action agreed."
+  ],
+  "headings": [
+    {
+      "heading": "Student welfare",
+      "recall": "Student learning and welfare are central to my decisions. I use the Teaching Council’s…"
+    },
+    {
+      "heading": "Professional duties",
+      "recall": "If I’m unsure, I seek advice from the appropriate colleague, protect confidentiality and…"
+    },
+    {
+      "heading": "Follow through",
+      "recall": "Follow through"
+    }
+  ]
+}

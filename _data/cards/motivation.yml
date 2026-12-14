@@ -1,0 +1,25 @@
+{
+  "cue": "Engagement and Motivation",
+  "cardTitle": "Engagement and Motivation",
+  "question": "How do you get students interested in a difficult topic?",
+  "domain": "Teaching and Learning",
+  "created_at": "2026-12-14",
+  "answer": [
+    "I start with a question they can have an opinion about. Which phone plan would you choose?",
+    "I change the monthly usage so the cheaper option changes. Now they have a reason to draw the two graphs and explain what the point of intersection means."
+  ],
+  "headings": [
+    {
+      "heading": "A familiar context",
+      "recall": "I start with a question they can have an opinion about. Which phone plan would you…"
+    },
+    {
+      "heading": "A prediction",
+      "recall": "I change the monthly usage so the cheaper option changes. Now they have a reason to draw…"
+    },
+    {
+      "heading": "An explanation",
+      "recall": "An explanation"
+    }
+  ]
+}

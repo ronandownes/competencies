@@ -6,8 +6,25 @@
   "practice_order": 4,
   "created_at": "2026-12-12",
   "headingPrompts": true,
-  "answer": [],
-  "headings": [],
+  "answer": [
+    "I find out how the student understands information and how they express themselves. I use clear language, allow processing time and respond to speech, gestures, signs or the student’s own system of augmentative and alternative communication, or AAC.",
+    "If a student uses a communication board, I’d keep it within reach and model how to ask for help, express a preference or say ‘stop’. Then I’d pause and give the student time to respond.",
+    "I’d check whether the student can initiate communication with different people during an ordinary school day."
+  ],
+  "headings": [
+    {
+      "heading": "Listen and observe",
+      "recall": "I find out how the student understands information and how they express themselves. I use…"
+    },
+    {
+      "heading": "Model AAC",
+      "recall": "If a student uses a communication board, I’d keep it within reach and model how to ask…"
+    },
+    {
+      "heading": "Allow time",
+      "recall": "I’d check whether the student can initiate communication with different people during an…"
+    }
+  ],
   "sourceLabel": "Department of Education · Autism Good Practice Guidance for Schools",
-  "sourceHref": "https://ncseproductionsa.blob.core.windows.net/assets/2026/01/Autism_Good_Practice_Guidance_for_Schools.pdf#page=1"
+  "sourceHref": "https://ncseproductionsa.blob.core.windows.net/assets/2026/01/Autism_Good_Practice_Guidance_for_Schools.pdf#page=71"
 }

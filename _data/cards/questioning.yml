@@ -1,0 +1,25 @@
+{
+  "cue": "Questioning",
+  "cardTitle": "Questioning",
+  "question": "How does questioning help you decide what to teach next?",
+  "domain": "Teaching and Learning",
+  "created_at": "2026-12-14",
+  "answer": [
+    "I ask everyone to decide whether squaring a number always makes it bigger. I give them time and take responses on mini-whiteboards.",
+    "If everyone has tried whole numbers, I ask what happens with a half. Their explanations tell me whether we need another example."
+  ],
+  "headings": [
+    {
+      "heading": "Ask everyone",
+      "recall": "I ask everyone to decide whether squaring a number always makes it bigger. I give them…"
+    },
+    {
+      "heading": "Probe the reason",
+      "recall": "If everyone has tried whole numbers, I ask what happens with a half. Their explanations…"
+    },
+    {
+      "heading": "Adapt",
+      "recall": "Adapt"
+    }
+  ]
+}

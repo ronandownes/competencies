@@ -1,0 +1,35 @@
+{
+  "cue": "Follow Up an Unusual Score",
+  "cardTitle": "Follow Up an Unusual Score",
+  "question": "Does an unusually low test score automatically mean a student needs additional teaching?",
+  "domain": "Assessment, Reporting and Feedback",
+  "created_at": "2026-12-14",
+  "answer": [
+    "One score prompts me to investigate.",
+    "I’d speak with the student, review classwork and relevant records, and consult parents and the support team.",
+    "We’d agree a specific target and review date, then check what the student can do independently."
+  ],
+  "headings": [
+    {
+      "heading": "Check the evidence",
+      "recall": "One score prompts me to…"
+    },
+    {
+      "heading": "Agree a target",
+      "recall": "I’d speak with the student, review classwork and relevant records, and consult parents…"
+    },
+    {
+      "heading": "Review",
+      "recall": "We’d agree a specific target and review date, then check what the student can do…"
+    }
+  ],
+  "longAnswer": [
+    {
+      "heading": "If asked for more detail",
+      "paragraphs": [
+        "I’d consider the language of the test, the conditions on the day and whether the student attempted all the questions. A score alone cannot determine provision or predict future attainment.",
+        "If a standardised test is appropriate, I’d follow the school’s assessment policy, confirm consent and check who has the qualifications to administer it, interpret it and give feedback."
+      ]
+    }
+  ]
+}

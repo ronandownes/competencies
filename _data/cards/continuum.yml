@@ -1,0 +1,25 @@
+{
+  "cue": "Continuum of Support",
+  "cardTitle": "Continuum of Support",
+  "question": "How do you decide how much support a student needs?",
+  "domain": "Inclusion and Student Support",
+  "created_at": "2026-12-14",
+  "answer": [
+    "I start with the student and what I see in class. I check the support already in place and agree a manageable target with the student and support team.",
+    "We try a specific change and review the evidence together. The response determines whether we maintain, increase or gradually reduce support."
+  ],
+  "headings": [
+    {
+      "heading": "Identify the barrier",
+      "recall": "I start with the student and what I see in class. I check the support already in place…"
+    },
+    {
+      "heading": "Agree a target",
+      "recall": "We try a specific change and review the evidence together. The response determines…"
+    },
+    {
+      "heading": "Review progress",
+      "recall": "Review progress"
+    }
+  ]
+}

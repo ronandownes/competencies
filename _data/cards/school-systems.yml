@@ -1,0 +1,25 @@
+{
+  "cue": "School Systems",
+  "cardTitle": "School Systems",
+  "question": "How would you use the digital systems at St Caimin’s?",
+  "domain": "Digital Learning Technologies and AI",
+  "created_at": "2026-12-14",
+  "answer": [
+    "Your assessment policy mentions Teams, VSware and Athena Tracker. I’d use Teams for learning materials, VSware for school records and Athena Tracker to look at progress over time, in line with my role.",
+    "A change in results would prompt me to look at the student’s work and speak with them."
+  ],
+  "headings": [
+    {
+      "heading": "Share learning",
+      "recall": "Your assessment policy mentions Teams, VSware and Athena Tracker. I’d use Teams for…"
+    },
+    {
+      "heading": "Record progress",
+      "recall": "A change in results would prompt me to look at the student’s work and speak with…"
+    },
+    {
+      "heading": "Act on patterns",
+      "recall": "Act on patterns"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "cue": "CAT4 and IQ",
+  "cardTitle": "CAT4 and IQ",
+  "question": "Can CAT4 identify a student with a high IQ?",
+  "domain": "Assessment, Reporting and Feedback",
+  "created_at": "2026-12-14",
+  "answer": [
+    "CAT4 can flag unusually strong verbal, quantitative, non-verbal or spatial reasoning.",
+    "I’d look at the four scores individually because an average can hide a real strength.",
+    "CAT4 alone cannot give me a comprehensive individual IQ assessment."
+  ],
+  "headings": [
+    {
+      "heading": "Four reasoning scores",
+      "recall": "CAT4 can flag unusually strong verbal, quantitative, non-verbal or spatial…"
+    },
+    {
+      "heading": "Uneven profiles",
+      "recall": "I’d look at the four scores individually because an average can hide a real…"
+    },
+    {
+      "heading": "Limits of CAT4",
+      "recall": "CAT4 alone cannot give me a comprehensive individual IQ…"
+    }
+  ],
+  "longAnswer": [
+    {
+      "heading": "If asked for more detail",
+      "paragraphs": [
+        "If a formal assessment were warranted, a psychologist might use an age-appropriate instrument such as the WISC-V UK. It can provide a Full Scale IQ and a profile of cognitive abilities.",
+        "In class, I can act immediately. A student with strong spatial reasoning could tackle an unfamiliar geometry problem and explain their thinking with a diagram."
+      ]
+    }
+  ]
+}

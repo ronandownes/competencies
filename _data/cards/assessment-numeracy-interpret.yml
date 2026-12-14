@@ -1,0 +1,35 @@
+{
+  "cue": "Numeracy in Second Year",
+  "cardTitle": "Numeracy in Second Year",
+  "question": "How would you follow up a low score in a standardised maths test?",
+  "domain": "Assessment, Reporting and Feedback",
+  "created_at": "2026-12-14",
+  "answer": [
+    "The Drumcondra Post-Primary Maths Test measures curriculum attainment towards the end of Second Year.",
+    "I’d compare performance across the four content areas, check what we’ve taught and look at the questions attempted.",
+    "Then I’d ask the student to explain a similar problem."
+  ],
+  "headings": [
+    {
+      "heading": "Maths attainment",
+      "recall": "The Drumcondra Post-Primary Maths Test measures curriculum attainment towards the end of…"
+    },
+    {
+      "heading": "Content areas",
+      "recall": "I’d compare performance across the four content areas, check what we’ve taught and look…"
+    },
+    {
+      "heading": "Ask for reasoning",
+      "recall": "Then I’d ask the student to explain a similar…"
+    }
+  ],
+  "longAnswer": [
+    {
+      "heading": "If asked for more detail",
+      "paragraphs": [
+        "The online report separates Number and Measure, Algebra and Functions, Geometry, and Statistics and Probability. A small gap between scores may mean very little.",
+        "If Number and Measure stands out, I’d check whether the student can estimate, choose a unit and convert it. I’d teach the missing step and revisit it in a different context. A single score cannot establish dyscalculia."
+      ]
+    }
+  ]
+}

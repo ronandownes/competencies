@@ -1,0 +1,25 @@
+{
+  "cue": "Pastoral Care",
+  "cardTitle": "Pastoral Care",
+  "question": "What does pastoral care look like in your classroom?",
+  "domain": "Safeguarding and Child Protection",
+  "created_at": "2026-12-14",
+  "answer": [
+    "I get to know each student’s interests, strengths and usual way of participating. If someone who normally contributes goes quiet, I notice.",
+    "I’d check in privately, listen and follow the school’s support or safeguarding procedures as appropriate. I make a point of checking back."
+  ],
+  "headings": [
+    {
+      "heading": "Know the student",
+      "recall": "I get to know each student’s interests, strengths and usual way of participating. If…"
+    },
+    {
+      "heading": "Notice change",
+      "recall": "I’d check in privately, listen and follow the school’s support or safeguarding procedures…"
+    },
+    {
+      "heading": "Follow up",
+      "recall": "Follow up"
+    }
+  ]
+}

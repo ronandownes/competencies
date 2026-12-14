@@ -1,88 +1,129 @@
-cue: Differentiation
-question: "How do you differentiate your teaching to meet the needs of all learners?"
-domain: Teaching and Learning
-created_at: "2026-12-10"
-headingPrompts: true
-answer:
-  - "I use formative assessment to identify who needs support and who is ready for greater challenge."
-  - "I differentiate by task when setting homework. I select questions from each block of my worksheet to set an achievable challenge for each student. The later questions demand greater reasoning. Once exceptionally able students demonstrate mastery, I compact routine practice so they can move directly to problem-solving."
-  - "I differentiate by method. The distributive law underpins factorisation. Some students work backwards from an area model. Others split the middle term and factorise by grouping. I teach students to recognise four structures I call unit firsts, unit factor, unit diagonal and unit lasts."
-  - "I differentiate by outcome through a common investigation. Some students identify the sum and product pattern. Others construct examples and formulate and justify the algebraic generalisation, (x + a)(x + b) = x² + (a + b)x + ab."
-  - "For example, which integer pairs give a middle term of +7x? I use a number line to move from 3 + 4 through the boundary case 0 + 7 to 10 − 3. Can students prove there are infinitely many such pairs?"
-  - "In Science, we investigate how pendulum length affects the period. I might provide a labelled diagram and a partially completed results table, or ask students to design a fair test and assess whether doubling the length doubles the period."
-  - "I check what each student can do independently."
-headings:
-  - heading: "Support and challenge"
-    recall: "Use formative assessment to adjust scaffolding and pace."
-  - heading: "Differentiation by task"
-    recall: "Select homework from graded blocks. Compact practice once students demonstrate mastery."
-  - heading: "Differentiation by method"
-    recall: "Use an area model or grouping. Compare 3x² + 8x + 5 (unit factor) with 3x² + 16x + 5 (unit diagonal). What changes in the cross products?"
-  - heading: "Differentiation by outcome"
-    recall: "Identify the pattern, construct examples, generalise algebraically and justify."
-  - heading: "Mathematics"
-    recall: "Fix +7x. Model 3 + 4 and explore the boundary case 0 + 7."
-  - heading: "Higher-order learning skills"
-    recall: "Why are there infinitely many pairs? Explain what stays constant."
-  - heading: "Science"
-    recall: "Scaffold the measurements or ask students to design and defend a fair test."
-  - heading: "Independent learning"
-    recall: "Check what each student can do independently."
-mediumAnswer:
-  - "I start with a common learning intention. A brief diagnostic task helps me decide where to model a procedure, when to withdraw a prompt and when to compact familiar work. I maintain high expectations for every student."
-  - "In Mathematics, I use the identity (x + a)(x + b) = x² + (a + b)x + ab. I fix the middle term at +7x and ask which constant terms are possible if a and b are integers. Some students use a number line and a table of sums and products. Others investigate whether the list ever ends."
-  - "The boundary case is 0 + 7. Beyond it, 10 + (−3) and 11 + (−4) still give seven. For every step above seven, we take a corresponding step below zero. I ask students to express that relationship algebraically and prove that it generates infinitely many distinct constant terms."
-  - "In Science, I ask whether doubling a pendulum’s length doubles its period. I might model how to time ten complete oscillations and calculate the period of one. Students ready for further challenge design the investigation, justify their choice of controls and evaluate the evidence for the prediction."
-  - "I differentiate homework discreetly through the school’s digital platform. I want every student to experience success and enjoy the satisfaction of solving a problem that stretches them. I review their independent work to decide what support or further challenge they need."
-longAnswer:
-  - heading: "Mathematics — keeping the middle term at +7x"
-    points:
-      - "I start with (x + a)(x + b) = x² + (a + b)x + ab. For integer values of a and b, which constant terms can we obtain while retaining +7x?"
-      - "I model one row of a table showing a, b, their sum and their product. Students complete 3 + 4, 2 + 5, 1 + 6 and the boundary case 0 + 7. What changes as we cross zero?"
-      - "The sum remains seven. The product changes from positive to zero to negative. For example, (x + 10)(x − 3) gives x² + 7x − 30 and (x + 11)(x − 4) gives x² + 7x − 44."
-      - "With opposite signs, the magnitudes differ by seven. The signed integers still add to seven. On the number line, −3 and 10 are thirteen units apart."
-      - "For any positive integer n, choose 7 + n and −n. Their sum is seven and their product is −n(7 + n). As n increases, the product becomes strictly more negative, giving infinitely many distinct constant terms."
-      - "Can students prove that 12 is the greatest possible constant? The only positive pairs, ignoring order, are 1 and 6, 2 and 5, and 3 and 4. All remaining products are zero or negative."
-      - "To check transfer, I change the middle term to +8x. What is the greatest possible constant now? Why is the pair of equal integers significant?"
-
-  - heading: "Science — testing a prediction about a pendulum"
-    points:
-      - "I ask students to predict what will happen to the period if we double the pendulum’s length. Everyone must support a conclusion with evidence."
-      - "I use a labelled diagram to show the length from the pivot to the centre of the bob. I model one complete oscillation. Students time ten oscillations, divide by ten and complete the next row of the results table independently."
-      - "For greater challenge, students select pairs of lengths, justify keeping the bob and small release angle constant, and repeat their measurements. How could they reduce the effect of reaction time?"
-      - "I ask students to compare the ratio of the measured periods with the predicted ratio of two. How consistent are the repeats? How confident are they in their conclusion?"
-
-  - heading: "Planning for differentiation"
-    points:
-      - "Teachers use a variety of forms of differentiation in their teaching."
-      - "Teachers plan for the use of higher order learning skills in their teaching."
-      - "Teachers consider and plan for different learning styles."
-      - "Teachers set high expectations for the exceptionally able students."
-      - "Teachers set homework which is challenging for the exceptionally able student."
-
-  - heading: "How do you differentiate homework?"
-    points:
-      - "I use a brief end-of-lesson task to decide who needs a prompt and who is ready for an unfamiliar problem. I assign the work discreetly and review those decisions as students progress."
-      - "The common learning intention is to explain gradient as a constant rate of change. Everyone works from the same graph of a sloping straight line."
-      - "For students who need support, I draw the first gradient triangle and label the rise and run. They calculate the gradient, then draw a second triangle independently and compare their results."
-      - "For students ready for greater challenge, I ask them to try to find two pairs of points that give different gradients. Can they convince a sceptical classmate that the search is impossible? They choose how to present their proof."
-      - "The next day, I ask everyone to explain why a larger triangle gives the same gradient. Their explanations tell me which prompts I can withdraw and where further challenge is appropriate."
-
-  - heading: "Follow-up: differentiation in mathematics"
-    points:
-      - "Translate a curriculum learning outcome into a specific, accessible learning intention."
-      - "Communicate learning expectations through written, verbal and visual or modelled explanations as appropriate; revisit them during the lesson."
-      - "Use verbal communication to build trust, encourage and reassure students."
-      - "Use worked examples, partially worked examples and independent questions to vary the level of support."
-      - "Make the first move clear through familiar constructions; support spatial organisation and procedural sequencing, then fade prompts and check independent transfer."
-      - "Provide extension or additional challenge as appropriate."
-      - "Differentiate homework discreetly using approved school technology and individual communication."
-      - "Use evidence of learning to adjust support and promote independence."
-
-  - heading: "Visual prompts for classroom expectations"
-    points:
-      - "Teach and model routines explicitly: punctuality, greeting, seating, starter, good order and tidiness."
-      - "Offer icons only, icons and words, or words only. Use consistent symbols; check that each student understands their meaning."
-      - "Maintain the same high expectations while varying the way students access them. Keep visual support when it remains helpful."
-sourceHref: "https://ronandownes.github.io/competencies/expectations.html"
-sourceLabel: "Classroom expectations — three visual access modes"
+{
+  "cue": "Differentiation",
+  "question": "How do you differentiate your teaching to meet the needs of all learners?",
+  "domain": "Teaching and Learning",
+  "created_at": "2026-12-10",
+  "headingPrompts": true,
+  "answer": [
+    "I use formative assessment to identify who needs support and who is ready for greater challenge.",
+    "In Science, we might investigate how pendulum length affects the period. Some students start with a labelled diagram and a results table. Others design the fair test and decide how to check the claim that doubling the length doubles the period.",
+    "I ask everyone to explain what the results show independently. That tells me what support to withdraw and what to teach next."
+  ],
+  "headings": [
+    {
+      "heading": "Assess first",
+      "recall": "I use formative assessment to identify who needs support and who is ready for greater…"
+    },
+    {
+      "heading": "Vary support",
+      "recall": "In Science, we might investigate how pendulum length affects the period. Some students…"
+    },
+    {
+      "heading": "Extend the challenge",
+      "recall": "I ask everyone to explain what the results show independently. That tells me what support…"
+    },
+    {
+      "heading": "Check independence",
+      "recall": "Check independence"
+    }
+  ],
+  "mediumAnswer": [
+    "I start with a common learning intention. A brief diagnostic task helps me decide where to model a procedure, when to withdraw a prompt and when to compact familiar work. I maintain high expectations for every student.",
+    "In Mathematics, I use the identity (x + a)(x + b) = x² + (a + b)x + ab. I fix the middle term at +7x and ask which constant terms are possible if a and b are integers. Some students use a number line and a table of sums and products. Others investigate whether the list ever ends.",
+    "The boundary case is 0 + 7. Beyond it, 10 + (−3) and 11 + (−4) still give seven. For every step above seven, we take a corresponding step below zero. I ask students to express that relationship algebraically and prove that it generates infinitely many distinct constant terms.",
+    "In Science, I ask whether doubling a pendulum’s length doubles its period. I might model how to time ten complete oscillations and calculate the period of one. Students ready for further challenge design the investigation, justify their choice of controls and evaluate the evidence for the prediction.",
+    "I differentiate homework discreetly through the school’s digital platform. I want every student to experience success and enjoy the satisfaction of solving a problem that stretches them. I review their independent work to decide what support or further challenge they need."
+  ],
+  "longAnswer": [
+    {
+      "heading": "Mathematics — keeping the middle term at +7x",
+      "points": [
+        "I start with (x + a)(x + b) = x² + (a + b)x + ab. For integer values of a and b, which constant terms can we obtain while retaining +7x?",
+        "I model one row of a table showing a, b, their sum and their product. Students complete 3 + 4, 2 + 5, 1 + 6 and the boundary case 0 + 7. What changes as we cross zero?",
+        "The sum remains seven. The product changes from positive to zero to negative. For example, (x + 10)(x − 3) gives x² + 7x − 30 and (x + 11)(x − 4) gives x² + 7x − 44.",
+        "With opposite signs, the magnitudes differ by seven. The signed integers still add to seven. On the number line, −3 and 10 are thirteen units apart.",
+        "For any positive integer n, choose 7 + n and −n. Their sum is seven and their product is −n(7 + n). As n increases, the product becomes strictly more negative, giving infinitely many distinct constant terms.",
+        "Can students prove that 12 is the greatest possible constant? The only positive pairs, ignoring order, are 1 and 6, 2 and 5, and 3 and 4. All remaining products are zero or negative.",
+        "To check transfer, I change the middle term to +8x. What is the greatest possible constant now? Why is the pair of equal integers significant?"
+      ]
+    },
+    {
+      "heading": "Science — testing a prediction about a pendulum",
+      "points": [
+        "I ask students to predict what will happen to the period if we double the pendulum’s length. Everyone must support a conclusion with evidence.",
+        "I use a labelled diagram to show the length from the pivot to the centre of the bob. I model one complete oscillation. Students time ten oscillations, divide by ten and complete the next row of the results table independently.",
+        "For greater challenge, students select pairs of lengths, justify keeping the bob and small release angle constant, and repeat their measurements. How could they reduce the effect of reaction time?",
+        "I ask students to compare the ratio of the measured periods with the predicted ratio of two. How consistent are the repeats? How confident are they in their conclusion?"
+      ]
+    },
+    {
+      "heading": "Planning for differentiation",
+      "points": [
+        "Teachers use a variety of forms of differentiation in their teaching.",
+        "Teachers plan for the use of higher order learning skills in their teaching.",
+        "Teachers consider and plan for different learning styles.",
+        "Teachers set high expectations for the exceptionally able students.",
+        "Teachers set homework which is challenging for the exceptionally able student."
+      ]
+    },
+    {
+      "heading": "How do you differentiate homework?",
+      "points": [
+        "I use a brief end-of-lesson task to decide who needs a prompt and who is ready for an unfamiliar problem. I assign the work discreetly and review those decisions as students progress.",
+        "The common learning intention is to explain gradient as a constant rate of change. Everyone works from the same graph of a sloping straight line.",
+        "For students who need support, I draw the first gradient triangle and label the rise and run. They calculate the gradient, then draw a second triangle independently and compare their results.",
+        "For students ready for greater challenge, I ask them to try to find two pairs of points that give different gradients. Can they convince a sceptical classmate that the search is impossible? They choose how to present their proof.",
+        "The next day, I ask everyone to explain why a larger triangle gives the same gradient. Their explanations tell me which prompts I can withdraw and where further challenge is appropriate."
+      ]
+    },
+    {
+      "heading": "Follow-up: differentiation in mathematics",
+      "points": [
+        "Translate a curriculum learning outcome into a specific, accessible learning intention.",
+        "Communicate learning expectations through written, verbal and visual or modelled explanations as appropriate; revisit them during the lesson.",
+        "Use verbal communication to build trust, encourage and reassure students.",
+        "Use worked examples, partially worked examples and independent questions to vary the level of support.",
+        "Make the first move clear through familiar constructions; support spatial organisation and procedural sequencing, then fade prompts and check independent transfer.",
+        "Provide extension or additional challenge as appropriate.",
+        "Differentiate homework discreetly using approved school technology and individual communication.",
+        "Use evidence of learning to adjust support and promote independence."
+      ]
+    },
+    {
+      "heading": "Visual prompts for classroom expectations",
+      "points": [
+        "Teach and model routines explicitly: punctuality, greeting, seating, starter, good order and tidiness.",
+        "Offer icons only, icons and words, or words only. Use consistent symbols; check that each student understands their meaning.",
+        "Maintain the same high expectations while varying the way students access them. Keep visual support when it remains helpful."
+      ]
+    },
+    {
+      "heading": "Additional detail for follow-up questions",
+      "paragraphs": [
+        "I use formative assessment to identify who needs support and who is ready for greater challenge.",
+        "I differentiate by task when setting homework. I select questions from each block of my worksheet to set an achievable challenge for each student. The later questions demand greater reasoning. Once exceptionally able students demonstrate mastery, I compact routine practice so they can move directly to problem-solving.",
+        "I differentiate by method. The distributive law underpins factorisation. Some students work backwards from an area model. Others split the middle term and factorise by grouping. I teach students to recognise four structures I call unit firsts, unit factor, unit diagonal and unit lasts.",
+        "I differentiate by outcome through a common investigation. Some students identify the sum and product pattern. Others construct examples and formulate and justify the algebraic generalisation, (x + a)(x + b) = x² + (a + b)x + ab.",
+        "For example, which integer pairs give a middle term of +7x? I use a number line to move from 3 + 4 through the boundary case 0 + 7 to 10 − 3. Can students prove there are infinitely many such pairs?",
+        "In Science, we investigate how pendulum length affects the period. I might provide a labelled diagram and a partially completed results table, or ask students to design a fair test and assess whether doubling the length doubles the period.",
+        "I check what each student can do independently."
+      ]
+    },
+    {
+      "heading": "Further prompts",
+      "points": [
+        "Support and challenge — Use formative assessment to adjust scaffolding and pace.",
+        "Differentiation by task — Select homework from graded blocks. Compact practice once students demonstrate mastery.",
+        "Differentiation by method — Use an area model or grouping. Compare 3x² + 8x + 5 (unit factor) with 3x² + 16x + 5 (unit diagonal). What changes in the cross products?",
+        "Differentiation by outcome — Identify the pattern, construct examples, generalise algebraically and justify.",
+        "Mathematics — Fix +7x. Model 3 + 4 and explore the boundary case 0 + 7.",
+        "Higher-order learning skills — Why are there infinitely many pairs? Explain what stays constant.",
+        "Science — Scaffold the measurements or ask students to design and defend a fair test.",
+        "Independent learning — Check what each student can do independently."
+      ]
+    }
+  ],
+  "sourceHref": "https://ronandownes.github.io/competencies/expectations.html",
+  "sourceLabel": "Classroom expectations — three visual access modes",
+  "cardTitle": "Differentiation"
+}

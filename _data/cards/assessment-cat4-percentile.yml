@@ -1,0 +1,35 @@
+{
+  "cue": "Explain a Percentile",
+  "cardTitle": "Explain a Percentile",
+  "question": "How would you explain a CAT4 score at the 95th percentile to a parent?",
+  "domain": "Assessment, Reporting and Feedback",
+  "created_at": "2026-12-14",
+  "answer": [
+    "It means your child scored in roughly the highest 5% of the same-age comparison group on that measure.",
+    "It doesn’t mean they got 95% of the questions right.",
+    "I’d explain the strength we’ve seen and how we’ll build on it."
+  ],
+  "headings": [
+    {
+      "heading": "Comparison group",
+      "recall": "It means your child scored in roughly the highest 5% of the same-age comparison group on…"
+    },
+    {
+      "heading": "Percentile versus marks",
+      "recall": "It doesn’t mean they got 95% of the questions…"
+    },
+    {
+      "heading": "Next steps",
+      "recall": "I’d explain the strength we’ve seen and how we’ll build on…"
+    }
+  ],
+  "longAnswer": [
+    {
+      "heading": "If asked for more detail",
+      "paragraphs": [
+        "In the Irish sample report, the Standard Age Score averages 100. I’d check which reference group the report uses, the confidence band around the score and how many questions the student attempted.",
+        "I’d then invite the parent to tell me where they see that strength at home. That may suggest an interest I can use to extend the student’s learning."
+      ]
+    }
+  ]
+}

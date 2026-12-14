@@ -1,0 +1,25 @@
+{
+  "cue": "Problem-Solving",
+  "cardTitle": "Problem-Solving",
+  "question": "How do you teach students to choose a method for themselves?",
+  "domain": "Teaching and Learning",
+  "created_at": "2026-12-14",
+  "answer": [
+    "I take away the heading that tells them to use the cosine rule. They sketch the triangle, mark what they know and decide what would help.",
+    "I ask which piece of information led them to that choice. Then I change the information and ask again."
+  ],
+  "headings": [
+    {
+      "heading": "Remove the clue",
+      "recall": "I take away the heading that tells them to use the cosine rule. They sketch the triangle,…"
+    },
+    {
+      "heading": "Choose",
+      "recall": "I ask which piece of information led them to that choice. Then I change the information…"
+    },
+    {
+      "heading": "Justify",
+      "recall": "Justify"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "cue": "Numeracy in Science",
+  "cardTitle": "Numeracy in Science",
+  "question": "How would you develop numeracy during a Science practical?",
+  "domain": "Teaching and Learning",
+  "created_at": "2026-12-14",
+  "answer": [
+    "Before measuring, I ask for a sensible estimate and a unit. If we time ten swings of a pendulum, why might that help?",
+    "Students work out the time for one swing, compare results and decide whether a difference is big enough to support their claim."
+  ],
+  "headings": [
+    {
+      "heading": "Estimate",
+      "recall": "Before measuring, I ask for a sensible estimate and a unit. If we time ten swings of a…"
+    },
+    {
+      "heading": "Measure",
+      "recall": "Students work out the time for one swing, compare results and decide whether a difference…"
+    },
+    {
+      "heading": "Interpret",
+      "recall": "Interpret"
+    }
+  ]
+}

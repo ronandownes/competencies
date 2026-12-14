@@ -1,0 +1,25 @@
+{
+  "cue": "Learning to Learn",
+  "cardTitle": "Learning to Learn",
+  "question": "How do students learn to evaluate their own thinking?",
+  "domain": "Teaching and Learning",
+  "created_at": "2026-12-14",
+  "answer": [
+    "I ask three questions. What’s your plan? How will you know if it’s working? What would you do differently next time?",
+    "After a mistake, I want the student to explain where their thinking changed and try a fresh example without looking at the solution."
+  ],
+  "headings": [
+    {
+      "heading": "Plan",
+      "recall": "I ask three questions. What’s your plan? How will you know if it’s working? What would…"
+    },
+    {
+      "heading": "Monitor",
+      "recall": "After a mistake, I want the student to explain where their thinking changed and try a…"
+    },
+    {
+      "heading": "Review",
+      "recall": "Review"
+    }
+  ]
+}
