@@ -1,7 +1,7 @@
 [
   {
     "slug": "ethos",
-    "label": "Ethos and Icebreaker",
+    "label": "Ethos and Interview Openers",
     "key": "Ethos and School Community",
     "topics": [
       {
@@ -22,6 +22,14 @@
         "title": "School Community",
         "cards": [
           "school-community"
+        ]
+      },
+      {
+        "title": "Safeguarding and Data Protection",
+        "cards": [
+          "safeguarding",
+          "disclosure",
+          "gdpr"
         ]
       }
     ]
@@ -256,13 +264,6 @@
         "title": "Pastoral Care",
         "cards": [
           "pastoral"
-        ]
-      },
-      {
-        "title": "Safeguarding and Child Protection",
-        "cards": [
-          "safeguarding",
-          "disclosure"
         ]
       },
       {
@@ -634,7 +635,6 @@
       {
         "title": "GDPR and Confidentiality",
         "cards": [
-          "gdpr",
           "secure"
         ]
       },
