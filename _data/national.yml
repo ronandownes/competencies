@@ -15,8 +15,8 @@ publishers:
       - literacy-strategy
       - dey-testing
       - dey-instruments
-      - {id: autism-guide, title: Autism Good Practice Guidance for Schools, reading: Autism}
-      - {id: support-review, title: Strengthening Student Support Files, reading: Support-File-Review}
+      - {id: autism-guide, title: Autism Good Practice Guidance for Schools, reading: Autism, originalCard: working-in-a-special-class}
+      - {id: support-review, title: Strengthening Student Support Files, reading: Support-File-Review, originalCard: autism-review, field: studyHref}
       - {id: ai-original, title: Guidance on Artificial Intelligence in Schools (2025) · V1, reading: AI-in-Schools-V1}
       - {id: inspection-guide, title: A Guide to Inspection in Post-Primary Schools, card: inspection-whole-school, field: studyHref}
       - id: set-2017
@@ -79,7 +79,7 @@ publishers:
     focus: The Continuum of Support, student support files and interventions
     works:
       - {id: continuum, title: A Continuum of Support for Post-Primary Schools · Guidelines for Teachers, reading: Continuum-of-Support}
-      - {id: pack, title: A Continuum of Support · Resource Pack, reading: Continuum-Resource-Pack}
+      - {id: pack, title: A Continuum of Support · Resource Pack, reading: Continuum-Resource-Pack, originalCard: dyspraxia-star}
       - {id: file, title: Student Support File · Guidelines, reading: Student-Support-File}
       - {id: readers, title: Effective Interventions for Struggling Readers, reading: Struggling-Readers}
       - {id: numeracy, title: Numeracy · Good Practice Guide, reading: Numeracy}
@@ -90,7 +90,7 @@ publishers:
     url: https://www.ncse.ie/teachers/resources-for-teachers/
     focus: Inclusion, special classes, behaviour and classroom supports
     works:
-      - {id: special-classes, title: Guidelines for Setting Up and Organising Special Classes (2024), reading: Special-Classes}
+      - {id: special-classes, title: Guidelines for Setting Up and Organising Special Classes (2024), reading: Special-Classes, originalCard: dyspraxia-star, field: resourceHref}
       - id: inclusion-review
         title: Inclusive education · Winter and O’Raw (2010), NCSE research review
         url: https://ncseproductionsa.blob.core.windows.net/assets/2026/02/Literature-Review-of-the-Principles-and-Practices-relating-to-Inclusive-Education-for-Children-with-Special-Educational-Needs.pdf
@@ -160,8 +160,8 @@ other:
 # Use related when a document is useful but the school did not name that edition.
 policies:
   caimins-sen:
-    - {id: inclusion-review, schoolPage: 5, at: 45, label: NCSE · Inclusion (2010)}
-    - {id: ncca-exceptional, schoolPage: 5, at: 9, label: NCCA · Exceptionally able}
+    - {id: inclusion-review, schoolPage: 5, at: 45, label: NCSE · Inclusion (2010), printed: 39}
+    - {id: ncca-exceptional, schoolPage: 5, at: 9, label: NCCA · Exceptionally able, printed: 7}
     - {id: continuum, schoolPage: 14, at: 9, label: NEPS · Continuum of Support}
     - {id: sen-2017, schoolPage: 9, label: Department · SEN (2017)}
     - {id: set-2017, schoolPage: 9, label: Circular 0014/2017}
@@ -194,7 +194,7 @@ policies:
     - {id: data-act, schoolPage: 7, label: Data Protection Act 2018}
     - {id: toolkit, related: true, label: DPC · Toolkit for schools}
   caimins-homework:
-    - {id: newb-code, related: true, label: NEWB · School codes}
+    - {schoolPage: 3, note: The school mentions Department guidelines on after-school study without naming a document.}
     - {id: feedback, related: true, label: NCCA · Formative feedback}
   caimins-induction:
     - {id: droichead, schoolPage: 3, label: Droichead (2017)}

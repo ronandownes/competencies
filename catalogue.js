@@ -225,16 +225,19 @@ const studyUrl = (i,page) => "./reading/"+studyFiles[i]+(schoolBooks.has(+i)?"?v
 // Keep the original publisher when a PDF is hosted by another organisation.
 // Resolve each publication once, including copies already used by the cards.
 const publications = new Map(Object.entries(nationalReading.other));
+const publicationTitles=new Map();
 const publisherList = Object.entries(nationalReading.publishers).map(([key, group])=>{
   const works=[];
   for(const entry of group.works){
     const fromRegistry=typeof entry==="string";
     const doc=fromRegistry ? sourceRegistry.documents[entry] : entry;
-    if(!doc)continue;
+    if(!doc || (doc.reading && !studyIndex.has(doc.reading)))continue;
     const url=doc.card ? cardData[doc.card]?.[doc.field || "sourceHref"]?.split("#")[0]
       : doc.reading ? studyUrl(studyIndex.get(doc.reading)) : doc.url;
     if(!url)continue;
     const item={title:doc.title,url,issuer:key};
+    const original=doc.originalCard ? cardData[doc.originalCard]?.[doc.field || "sourceHref"] : url;
+    if(original)publicationTitles.set(original.split("#")[0],key+" · "+doc.title);
     publications.set(fromRegistry ? entry : doc.id,item);
     works.push(item);
   }
@@ -271,7 +274,7 @@ function sourceDirectory(){
     }
     const groupList=document.createElement("details");
     const summary=document.createElement("summary");
-    summary.textContent=(key===name ? name : key+" · "+name)+" ("+works.length+")";
+    summary.textContent=(name.startsWith(key) ? name : key+" · "+name)+" ("+works.length+")";
     groupList.append(summary);
     if(focus){
       const description=document.createElement("p");
@@ -329,7 +332,7 @@ function policyLinks(key,doc){
   block.append(referenceLink(doc.url,"School original ↗",doc.title+" · "+doc.issuer));
   for(const [index,ref] of refs.entries()){
     const source=publications.get(ref.id);
-    if(!source)continue;
+    if(!source && !ref.note)continue;
     let parent=block;
     if(index>=3){
       if(!block.querySelector("details")){
@@ -345,15 +348,22 @@ function policyLinks(key,doc){
     if(ref.schoolPage){
       const page=referenceLink(doc.localPath+"#page="+ref.schoolPage,"p. "+ref.schoolPage);
       page.title=doc.shelfLabel+" · PDF p. "+ref.schoolPage;
-      page.setAttribute("aria-label",page.title+" · "+ref.label);
+      page.setAttribute("aria-label",page.title+" · "+(ref.label || ref.note));
       row.append(page);
     }else{
       const tag=document.createElement("em");
       tag.textContent="Related";
       row.append(tag);
     }
+    if(ref.note){
+      const note=document.createElement("small");
+      note.textContent=ref.note;
+      row.append(note);
+      parent.append(row);
+      continue;
+    }
     const url=ref.at ? source.url.split("#")[0]+"#page="+ref.at : source.url;
-    const title=source.title+(ref.at ? " · PDF p. "+ref.at : "");
+    const title=source.title+(ref.at ? " · PDF p. "+ref.at : "")+(ref.printed ? " · printed p. "+ref.printed : "");
     const link=referenceLink(url,ref.label,title);
     link.setAttribute("aria-label",ref.label+" · "+title);
     row.append(link);
@@ -380,7 +390,7 @@ function domainBooks(topic,domain,q) {
   for(const item of members)for(const [href,label] of [[item.sourceHref,item.sourceLabel],[item.studyHref],[item.resourceHref,item.resourceLabel]]){
     const url=href?.split("#")[0];
     if(!url?.startsWith("https://") || !/\.pdf$/i.test(url) || url.includes("/competencies/reading/") || covered.has(url) || links.has(url))continue;
-    links.set(url,label||decodeURIComponent(url.split("/").pop()).replace(/[-_]/g," ").replace(/\.pdf$/i,""));
+    links.set(url,publicationTitles.get(url)||label||decodeURIComponent(url.split("/").pop()).replace(/[-_]/g," ").replace(/\.pdf$/i,""));
   }
   const sse=["assessment","contribution"].includes(topic) ? sourceRegistry.sse.map(id=>bookIndex.get(id)) : [];
   const selected=Object.keys(sourceRegistry.references[q?.id]||{}).map(id=>bookIndex.get(id)).filter(i=>i!=null);
