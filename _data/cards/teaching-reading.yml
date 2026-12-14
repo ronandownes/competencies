@@ -1,0 +1,119 @@
+{
+  "cue": "Helping Students to Read",
+  "kind": "General knowledge and approach",
+  "question": "How do you help a student who struggles to read in Maths or Science?",
+  "domain": "Inclusion and Student Support",
+  "created_at": "2026-12-14",
+  "answer": [
+    "I teach students how to read a Maths problem or a Science explanation. I ask privately, “Where did you get stuck?” I check whether the difficulty is recognising the words, reading fluently or understanding the sentence.",
+    "For fluency, I model a short passage and offer the student a chance to reread it privately with feedback.",
+    "For comprehension, I think aloud. “The temperature fell by five degrees. I know how much it changed. Do I know the final temperature?” I change one word. “The temperature fell to five degrees. What do I know now?”",
+    "We try one together. Then I give the student a fresh question and ask which words helped them decide.",
+    "For persistent difficulties, I agree a specific target with the student and the special education teacher. We review progress using a new sample of the student’s reading."
+  ],
+  "headingPrompts": true,
+  "headings": [
+    {
+      "heading": "Identify the difficulty",
+      "recall": "What changes if the student hears the same sentence?"
+    },
+    {
+      "heading": "Model the reading",
+      "recall": "Which word tells me whether five is the change or the final temperature?"
+    },
+    {
+      "heading": "Guided practice",
+      "recall": "Try a second example together, then let the student justify a fresh one."
+    },
+    {
+      "heading": "Review",
+      "recall": "Which reading skill has improved, and what help does the student still need?"
+    }
+  ],
+  "phraseWall": [
+    "Shared reading belongs in my Maths and Science lessons.",
+    "Which words helped you decide?",
+    "Can the student read the phrase accurately and explain what it means?",
+    "I keep the reading support available while I check the scientific reasoning."
+  ],
+  "glossary": {
+    "Word reading": "Recognising familiar printed words and working out unfamiliar ones using the links between letters and sounds.",
+    "Fluency": "Reading accurately, at a suitable pace and with phrasing and expression that convey meaning.",
+    "Think aloud": "I let the class hear how I interpret a phrase, check a possible meaning and revise it if necessary.",
+    "Reciprocal teaching": "After teacher modelling, students take turns leading discussion by summarising, questioning, clarifying and predicting."
+  },
+  "highlightedReading": [
+    {
+      "document": "Struggling-Readers",
+      "page": 38,
+      "source": "NEPS · Effective Interventions for Struggling Readers (2019)",
+      "heading": "What belongs in a subject lesson?",
+      "shortLabel": "NEPS · p. 38",
+      "focus": "The yellow box at the foot of the page places shared reading, vocabulary and subject-specific comprehension in the mainstream classroom."
+    },
+    {
+      "document": "Struggling-Readers",
+      "page": 11,
+      "source": "NEPS · Effective Interventions for Struggling Readers (2019)",
+      "heading": "Teach vocabulary explicitly",
+      "shortLabel": "NEPS · p. 11",
+      "focus": "Model your thinking and let the student rehearse an explanation orally."
+    },
+    {
+      "document": "Struggling-Readers",
+      "page": 14,
+      "source": "NEPS · Effective Interventions for Struggling Readers (2019)",
+      "heading": "Teach a comprehension strategy",
+      "shortLabel": "NEPS · p. 14",
+      "focus": "Demonstrate the strategy, practise together and gradually hand responsibility to the reader."
+    },
+    {
+      "document": "Struggling-Readers",
+      "page": 16,
+      "source": "NEPS · Effective Interventions for Struggling Readers (2019)",
+      "heading": "Reciprocal teaching",
+      "shortLabel": "NEPS · p. 16",
+      "focus": "Model how to summarise, question, clarify and predict before students lead the discussion."
+    },
+    {
+      "document": "Struggling-Readers",
+      "page": 18,
+      "source": "NEPS · Effective Interventions for Struggling Readers (2019)",
+      "heading": "Fluency",
+      "shortLabel": "NEPS · p. 18",
+      "focus": "Read a short passage with expression. Give feedback as the student rereads familiar text. See also page 19 on wellbeing."
+    },
+    {
+      "document": "Struggling-Readers",
+      "page": 21,
+      "source": "NEPS · Effective Interventions for Struggling Readers (2019)",
+      "heading": "Choose a suitable text",
+      "shortLabel": "NEPS · p. 21",
+      "focus": "Find a passage the student can read with confidence on a topic that interests a teenager."
+    },
+    {
+      "document": "Struggling-Readers",
+      "page": 46,
+      "source": "NEPS · Effective Interventions for Struggling Readers (2019)",
+      "heading": "Review progress",
+      "shortLabel": "NEPS · p. 46",
+      "focus": "Compare samples before and after the teaching and seek student and parent feedback."
+    }
+  ],
+  "searchAliases": [
+    "help students to read",
+    "helping students read",
+    "struggling readers",
+    "NEPS reading",
+    "teaching reading",
+    "reading fluency",
+    "decoding",
+    "guided oral reading",
+    "reading comprehension",
+    "reciprocal teaching",
+    "shared reading",
+    "reading support",
+    "literacy in science",
+    "literacy in maths"
+  ]
+}

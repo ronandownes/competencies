@@ -1,0 +1,41 @@
+{
+  "cue": "Reading in Science STAR",
+  "kind": "STAR · Illustrative scenario",
+  "question": "A student reads the Science instructions accurately but takes only one reading. How would you help?",
+  "domain": "Inclusion and Student Support",
+  "created_at": "2026-12-14",
+  "answer": [
+    {
+      "heading": "Situation",
+      "paragraphs": [
+        "Suppose the instruction says, “Record the temperature at the start and every two minutes for ten minutes.” The student records the temperature at ten minutes only."
+      ]
+    },
+    {
+      "heading": "Task",
+      "paragraphs": [
+        "I’d want the student to distinguish the interval between readings from the total duration and use both to plan the investigation."
+      ]
+    },
+    {
+      "heading": "Action",
+      "paragraphs": [
+        "I’d ask, “Which words told you when to stop?” Then I’d underline “every two minutes” and model the first two marks on a timeline, zero and two. “When is the next reading due? Which words tell you?” I’d let the student finish the timeline and use it to set up the results table."
+      ]
+    },
+    {
+      "heading": "Result I would look for",
+      "paragraphs": [
+        "I’d change the task to recording distance every three seconds from zero to twelve seconds inclusive. I’d look for five readings at zero, three, six, nine and twelve seconds, with the student explaining why four intervals give five readings."
+      ]
+    }
+  ],
+  "exampleFor": "teaching-reading",
+  "headingPrompts": true,
+  "searchAliases": [
+    "struggling readers STAR",
+    "reading instructions",
+    "reading in science",
+    "reading a method"
+  ]
+}

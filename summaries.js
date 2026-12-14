@@ -442,13 +442,13 @@ const readingSummaries = {
     example: "For a fixed fee plus €6 per hour, build a table, sketch a graph and ask what the starting value and each extra hour mean."
   },
   "readers": {
-    lead: "Effective reading intervention depends on identifying the specific difficulty, choosing a matching approach and checking progress.",
+    lead: "As a subject teacher, I share the reading with my class, teach the vocabulary and model how to make sense of the text. The special education teacher and I use evidence from the student’s reading to plan any additional teaching.",
     points: [
-      [5, "Evidence", "Look separately at decoding, fluency, vocabulary and comprehension.", "Listen to a short reading and ask about its meaning. Compare what the student understands when the same material is read aloud."],
-      [16, "Understanding", "Reciprocal teaching develops prediction, questioning, clarification and summarising.", "Model the process using a short paragraph, then let learners take responsibility for one part. Make technical language explicit."],
-      [56, "Practice", "Structured peer reading is one possible way to increase supported practice.", "Choose material carefully, teach partners how to help and monitor the outcome. Coordinate targeted intervention with the relevant teacher."]
+      [38, "Pinpoint the difficulty", "Can the student read the words and explain what they mean?", "Ask where the student got stuck. Read the same sentence aloud, then ask for an explanation. Check the pattern across several samples."],
+      [18, "Build fluency", "Model how a short, familiar passage sounds when read in meaningful phrases.", "Practise together, invite a rereading and give feedback on phrasing and accuracy. Keep unfamiliar public reading voluntary, as advised on page 19."],
+      [46, "Check progress", "Agree one reading target and a review date with the student and the special education teacher.", "Compare a starting sample with a fresh passage of similar difficulty. Record the help used and ask what the student now finds easier."]
     ],
-    example: "Before solving a Science question, unpack “rate of change”. Ask the learner to say what changes, over what interval and in what units."
+    example: "A price starts at €40. Compare “fell by €10” with “fell to €10”. Ask the student to mark €30 and €10 on a number line and explain which final price belongs to each sentence."
   },
   "CAT4": {
     lead: "CAT4 profiles reasoning across four areas. Use differences between the areas to plan questions about learning and access.",
