@@ -28,10 +28,12 @@ const schoolSet = [
   "differentiation","aen","sen-policy","continuum","support-for-all","school-support-for-some","school-support-plus","complex-needs","adhd-support","adhd","working-in-a-special-class","formative","formative-star","feedback","reassessment","parent-teacher-meeting",
   "assessment-recognise-maths-potential","sse-numeracy","sse-reading","digital-tools","digital-tools-star","digital-responsibilities",
   "relate","relate-star","names-star","entry-routine","challenging","code-values","code-expectations","code-homework","code-recognition","code-disruption",
-  "safeguarding","disclosure","bi-cinealta","sip-evolution","ai-plan","digital-ai-classroom","digital-ai-current","contribution-school","whole-school-guidance","effectiveness",
+  "safeguarding","disclosure","gdpr","secure","bi-cinealta","sip-evolution","ai-plan","digital-ai-classroom","digital-ai-current","contribution-school","whole-school-guidance","effectiveness",
   "development","cpd-current","cpd-selection"
 ];
 const relatedQuestions = {
+  "gdpr":["secure","ai-privacy","safeguarding"],
+  "secure":["gdpr","ai-privacy","digital-responsibilities"],
   "know-our-school":["why-st-caimins","living-school-ethos","autism-asiam","ai-plan"],
   "tell-us-about-yourself":["why-teach-maths","why-teach-science","good-teacher"],
   "why-teach-maths":["why-teach-science","abstract-maths","maths-difficulties","teaching-philosophy"],
@@ -448,7 +450,7 @@ function addInterviewTools(panel,q) {
   }
   const go=document.createElement("button");
   go.type="button"; go.className="primary-action";
-  go.textContent=q.summarySizes ? "Rehearse Small" : "Rehearse this answer";
+  go.textContent="Rehearse this answer";
   go.onclick=()=>startRehearsal({id:q.id});
   if(q.answer.length && !q.guideFor)box.append(go);
   if(q.domain==="Curriculum and Planning" && ["Science and Physics","Mathematics Redevelopment"].includes(q.topic)){

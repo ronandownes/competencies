@@ -143,7 +143,7 @@ function practiceStatus(id) {
 }
 const defaultModeSelect=document.getElementById("default-answer-mode");
 const recallModes = new Map([["paragraphs","Answer"],["headings","Signposts"],["blank","Blank"],["star","STAR/R"],["sentences","Sentences"],["medium","Further detail"],["long","Long notes"],["summary","Summary"]]);
-const summaryLabels = {paragraphs:"Small",medium:"Medium",long:"Large"};
+const summaryLabels = {paragraphs:"Answer",medium:"Key points",long:"Full notes"};
 const mainModes = new Set(["paragraphs","headings"]);
 const stepUnits = {headings: "heading", sentences: "sentence", medium: "paragraph", star: "step"};
 let defaultRecallMode = "paragraphs";

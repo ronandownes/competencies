@@ -192,7 +192,7 @@ for(const slug of ["Student-Voice","Reluctant-Learner"]){
 // Cards refer to the shared PDF by name. The first valid highlight is the main reading.
 const aiV2=studyFiles.length, aiV1=aiV2+1;
 studyFiles.push("AI-in-Schools-V2-Highlighted.pdf","AI-in-Schools-V1-Highlighted.pdf");
-markedPages.push([29,6,16,17],[21,5,15,16]);
+markedPages.push([29,6,16,17,21],[21,5,15,16]);
 for(const topic of ["assessment","teaching","planning","safeguarding","experience","inclusion","contribution"]){
   documentsByTopic[topic].unshift(aiV2);
 }
@@ -403,7 +403,9 @@ function domainBooks(topic,domain,q) {
   const featured=topic==="autism"
     ? [studyIndex.get("Autism"),bookIndex.get("autism-indicators"),bookIndex.get("autism-note")]
     : guide.map(id=>bookIndex.get(id));
-  const other=[...new Set([...featured.filter(i=>i!=null),...selected,...questionReadings(q).map(r=>r.index),...school,
+  const priority=["gdpr","secure"].includes(q?.id)
+    ? [bookIndex.get("caimins-data"), bookIndex.get("toolkit"), bookIndex.get("gov-privacy"), aiV2, studyIndex.get("Continuum-of-Support"), studyIndex.get("Inclusive-Education")] : [];
+  const other=[...new Set([...priority.filter(i=>i!=null),...featured.filter(i=>i!=null),...selected,...questionReadings(q).map(r=>r.index),...school,
     ...(documentsByTopic[topic]||[]),...members.flatMap(m=>questionReadings(m).map(r=>r.index))])].filter(i=>!sse.includes(i));
   return {sse,other,links};
 }
@@ -593,6 +595,7 @@ function showStudyMaterial(domain, entry){
       if(p && markedPages[i].includes(p) && !chosen(i))return p;
     }
     if(Number(i)===senPolicy && !chosen(i)) return 20;
+    if(Number(i)===aiV2 && ["gdpr","secure"].includes(selected?.id))return 21;
     if(Number(i)===aiV2 && !chosen(i)) return ({planning:6,teaching:16,inclusion:17})[topic] || 29;
     const reading=chosen(i);
     if (reading) return reading.page;
@@ -642,6 +645,10 @@ function showStudyMaterial(domain, entry){
     }else{
       const institution=document.createElement("small");
       institution.textContent=coverIssuers.get(i) || "";
+      if(i===aiV2 && ["gdpr","secure"].includes(selected?.id)){
+        label.textContent="Data protection and AI";
+        institution.textContent="Department of Education and Youth · AI guidance V2 · PDF p. 21";
+      }
       if(institution.textContent)label.after(institution);
       grid.append(tile);
     }

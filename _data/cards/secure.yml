@@ -1,22 +1,47 @@
-cue: Secure
-question: "How do you make sure that all of the information that you have on students is kept safe and secure?"
+cue: Data Security
+cardTitle: Data security and breach response
+question: "How do you safeguard student records, and how would you respond to a personal data breach?"
 domain: Safeguarding and Child Protection
 created_at: "2026-12-09"
 headingPrompts: true
-headings:
-  - heading: "Physical security"
-    recall: "Lock screens and secure paper records."
-  - heading: "Projection"
-    recall: "Close confidential files before screen sharing."
-  - heading: "Access control"
-    recall: "Verify recipients, permissions and attachments."
-  - heading: "Retention"
-    recall: "Follow the retention schedule and dispose of records securely."
-  - heading: "Breach reporting"
-    recall: "Report suspected breaches immediately under school procedures."
 answer:
-  - "I secure devices and paper records, close confidential files before projection and verify recipients and attachments before sharing through approved systems."
-  - "A script remains personal data if the student is identifiable from handwriting or context. I use a fresh example for whole-class feedback."
-  - "I follow the school’s retention schedule, dispose of records securely and report suspected breaches immediately."
-sourceLabel: "DPC Toolkit for Schools · pp. 32–34"
-sourceHref: "https://www.dataprotection.ie/sites/default/files/uploads/2024-12/DataProtection-ToolkitforSchools_EN_0.pdf#page=32"
+  - "I’m responsible for the confidentiality, integrity and availability of the records I use. In practice, that means controlling access, keeping an accurate record and ensuring that colleagues with a legitimate need can retrieve it when it matters."
+  - "When I marked a set of sixth-year examination scripts, I scanned them, returned the originals and shared the feedback individually through the school’s approved system. For whole-class feedback, I recreate the mathematical error. Even with the name removed, students can recognise one another’s handwriting."
+  - "At St Caimin’s, I’d use the school’s Microsoft 365 environment. Before releasing results, I’d check the student, the attachment and the sharing permissions. I keep paper records under lock and key and follow the school’s retention and secure disposal arrangements."
+  - "If I sent a report to the wrong parent, I’d report it immediately to the Principal under the school’s breach procedure and restrict access wherever possible. I’d record the time, the information disclosed, who received it and the steps taken to contain it. The controller assesses the risk to those affected and decides what notifications are required."
+headings:
+  - heading: Security of processing
+    recall: Confidentiality, integrity and availability.
+  - heading: Assessment practice
+    recall: Private feedback on sixth-year scripts. Reconstruct the error for discussion.
+  - heading: Proportionate safeguards
+    recall: Verify access, protect hard copies and apply the retention schedule.
+  - heading: Incident response
+    recall: Report immediately, contain the disclosure, preserve the facts and assist the controller.
+recallPrompt: A parent receives another student’s report. What is your immediate responsibility, and what decision rests with the controller?
+longAnswer:
+  - heading: What can you contain?
+    paragraphs:
+      - "I can revoke a shared link. An attachment may already have been downloaded. I would follow the school’s instructions to seek secure deletion and confirmation from the unintended recipient. I would preserve the incident record and report immediately, without waiting for a reply."
+  - heading: Who has 72 hours?
+    paragraphs:
+      - "Under Article 33, the controller must notify the Data Protection Commission without undue delay and, where feasible, within 72 hours of becoming aware of the breach, unless a risk to people’s rights and freedoms is unlikely. The controller documents every breach, including the reasons for any decision against notification."
+      - "Under Article 34, where a high risk is likely, the controller must also communicate with affected individuals without undue delay, subject to the statutory exceptions. My responsibility is to report internally immediately."
+  - heading: What would prevent recurrence?
+    paragraphs:
+      - "I would review how the error occurred. For example, returning work through individual assignments may remove the need to select an email address and attach a file manually. I would check the revised process before the next release."
+documentSummary:
+  - heading: St Caimin’s · sections 6.1 and 6.3
+    points:
+      - "Loss, unauthorised alteration and destruction can constitute a breach as well as disclosure."
+  - heading: DPC toolkit · pp. 38–40
+    points:
+      - "The example of a misdirected school report separates containment from the controller’s risk assessment."
+  - heading: Department guidance on AI · PDF pp. 21 and 29
+    points:
+      - "Check authorisation for the specific use. An approved account alone gives no authority to upload student records."
+sourceLabel: "DPC · Personal data breach notifications"
+sourceHref: "https://www.dataprotection.ie/en/organisations/know-your-obligations/breach-notification"
+resourceLabel: "GDPR · Articles 32–34"
+resourceHref: "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"
+searchAliases: [data security, personal data breach, confidentiality, encryption, Microsoft 365, 72 hours]

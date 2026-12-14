@@ -1583,11 +1583,26 @@
           "page": 10,
           "label": "Where are the key terms explained?",
           "phrase": ""
+        },
+        {
+          "page": 12,
+          "label": "Privacy by design and breach records",
+          "phrase": ""
+        },
+        {
+          "page": 15,
+          "label": "Staff access, retention and confidentiality",
+          "phrase": ""
+        },
+        {
+          "page": 19,
+          "label": "Responding to rights requests",
+          "phrase": ""
         }
       ],
       "localPath": "./reading/Community-Data-Protection.pdf",
       "shelfLabel": "Data Protection Policy",
-      "focus": "Responsibilities when handling personal data"
+      "focus": "St Caimin’s · Responsibility, access and breach response"
     },
     "caimins-homework": {
       "issuer": "St Caimin’s Community School",
@@ -1897,6 +1912,106 @@
           "label": "Planning for professional learning · 7.1",
           "phrase": "Planning for learning",
           "note": "Use evidence from teaching to identify a professional learning priority within the context of school planning and wider educational developments."
+        }
+      ]
+    },
+    "toolkit": {
+      "issuer": "Data Protection Commission",
+      "title": "Data Protection Toolkit for Schools",
+      "shelfLabel": "GDPR · Toolkit for Schools",
+      "url": "https://www.dataprotection.ie/sites/default/files/uploads/2024-12/DataProtection-ToolkitforSchools_EN_0.pdf",
+      "cover": "./reading/DPC-Toolkit.png",
+      "focus": "DPC · Lawful processing, access requests and breaches",
+      "localPath": null,
+      "passages": [
+        {
+          "page": 14,
+          "label": "Principles and lawful basis",
+          "phrase": ""
+        },
+        {
+          "page": 22,
+          "label": "Special category data",
+          "phrase": ""
+        },
+        {
+          "page": 26,
+          "label": "Children exercising their rights",
+          "phrase": ""
+        },
+        {
+          "page": 32,
+          "label": "Retention",
+          "phrase": ""
+        },
+        {
+          "page": 34,
+          "label": "Technology in schools",
+          "phrase": ""
+        },
+        {
+          "page": 39,
+          "label": "Misdirected report and risk assessment",
+          "phrase": ""
+        },
+        {
+          "page": 50,
+          "label": "Subject access requests",
+          "phrase": ""
+        },
+        {
+          "page": 58,
+          "label": "Data Protection Impact Assessments",
+          "phrase": ""
+        }
+      ]
+    },
+    "caimins-rights": {
+      "title": "Data Subject Rights Procedure",
+      "issuer": "St Caimin’s Community School",
+      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_a70e1338de2e4b70868d4db39683cbee.pdf",
+      "localPath": null,
+      "passages": [
+        {
+          "page": 1,
+          "label": "When to refer a request",
+          "phrase": ""
+        },
+        {
+          "page": 2,
+          "label": "Identity, authority and response",
+          "phrase": ""
+        }
+      ]
+    },
+    "gov-privacy": {
+      "title": "Data Protection Policy · January 2026",
+      "shelfLabel": "Government · Data Protection Policy",
+      "issuer": "Department of Children, Disability and Equality",
+      "url": "https://assets.gov.ie/static/documents/09fe3ad4/20260122_DCDE_Data_Protection_Policy_English.pdf",
+      "cover": "./reading/Government-Privacy.png",
+      "focus": "Irish Government · Department policy, January 2026",
+      "localPath": null,
+      "passages": [
+        {
+          "page": 6,
+          "label": "Lawful basis and data minimisation",
+          "phrase": ""
+        },
+        {
+          "page": 7,
+          "label": "Accuracy, retention and security",
+          "phrase": ""
+        },
+        {
+          "page": 8,
+          "label": "Accountability and access",
+          "phrase": ""
+        },
+        {
+          "page": 12,
+          "label": "Personal data breaches",
+          "phrase": ""
         }
       ]
     }
@@ -2928,15 +3043,44 @@
     "gdpr": {
       "caimins-data": [
         0,
-        3
+        1,
+        6
+      ],
+      "toolkit": [
+        0,
+        1,
+        2,
+        6
       ],
       "teaching-council-code": [
         1
+      ],
+      "caimins-rights": [
+        0,
+        1
+      ],
+      "gov-privacy": [
+        0,
+        2
       ]
     },
     "secure": {
       "caimins-data": [
-        0,
+        3,
+        5,
+        6
+      ],
+      "toolkit": [
+        5,
+        3,
+        4
+      ],
+      "caimins-aup": [
+        1,
+        2
+      ],
+      "gov-privacy": [
+        1,
         3
       ]
     },
@@ -3203,7 +3347,8 @@
       "caimins-guidance",
       "caimins-safeguarding",
       "caimins-code",
-      "caimins-data"
+      "caimins-data",
+      "toolkit"
     ],
     "teaching": [
       "caimins-assessment",

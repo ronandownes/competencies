@@ -1,6 +1,6 @@
 cue: GDPR
-cardTitle: "GDPR and students’ data protection rights"
-question: What does GDPR mean to you, and how do you protect students’ personal information?
+cardTitle: "GDPR and professional responsibility"
+question: How does the GDPR inform your professional judgement as a teacher?
 domain: Safeguarding and Child Protection
 position: 9
 created_at: "2026-12-09"
@@ -16,27 +16,30 @@ glossary:
   ICT: Information and Communication Technology
   SAR: Subject Access Request
 answer:
-  - "My duty of care extends to protecting each student’s personal data. The student is the data subject. The school, as data controller, must be able to demonstrate compliance with the GDPR."
-  - "Two Article 5 principles guide my practice. Purpose limitation means using assessment data for its intended purpose, such as planning the next lesson. Data minimisation means sharing only what a colleague needs to support a student."
-  - "In Mathematics, I return scripts privately and give feedback through school-approved systems. To address a common misconception, I construct a fresh example so nobody’s work is identifiable."
-  - "I report any suspected breach immediately to the school’s designated contact, document the facts and help contain it. The school assesses the risk to students’ rights and freedoms and decides who must be notified."
+  - "My duty of care extends to the information students and families entrust to me. The student is the data subject. At St Caimin’s, the Board of Management is the data controller and must be able to demonstrate compliance. The Principal co-ordinates implementation."
+  - "Two principles in Article 5 shape my practice. The first is purpose limitation. I use an assessment to identify misconceptions when I’m planning my next lesson. If I wanted to use identifiable work in a presentation outside the school, I’d need to establish whether that further use was lawful."
+  - "In Science, a colleague planning a practical may need to know the agreed supports and any precautions necessary for a student to participate safely. I share those recommendations securely. Circulating the entire psychological report would rarely be justified. That’s the second principle, data minimisation."
+  - "If a parent asks for a copy of my notes, I recognise a potential subject access request. I refer it immediately under the school’s procedure and preserve the relevant records. The school considers the student’s capacity, the parent’s authority and the privacy of others identified in the record."
 headings:
-  - heading: "Students’ rights and accountability"
-    recall: "The student is the data subject. The school is the data controller and must demonstrate compliance."
-  - heading: "Article 5 in practice"
-    recall: "What is the purpose? What information is necessary? Who needs access?"
-  - heading: "Confidential feedback"
-    recall: "Return scripts privately and teach from a fresh example."
-  - heading: "Responding to a breach"
-    recall: "Report immediately, record the facts and help contain the breach. The school assesses risk and decides on notification."
+  - heading: Students’ rights and accountability
+    recall: The student is the data subject. The Board is the controller. The Principal co-ordinates implementation.
+  - heading: Purpose limitation
+    recall: Use assessment evidence to decide what to revisit in the next lesson.
+  - heading: Data minimisation
+    recall: Share the information needed for safe participation in the practical.
+  - heading: Rights of the student
+    recall: Recognise an access request and refer it promptly.
 recallPrompt: How do purpose limitation and data minimisation inform your decisions about student information?
 longAnswer:
-  - heading: "Children’s rights and accountability · pp. 11 and 14"
+  - heading: What constitutes a lawful basis?
     paragraphs:
-      - "Children have the same data protection rights as adults. As data controller, the school determines why and how it processes personal data. I work within school policy, keep accurate records, restrict access and follow the retention schedule."
-  - heading: "Health information in learning support · pp. 22–23"
+      - "Under the GDPR and the Data Protection Act 2018, the school identifies the Article 6 basis for each purpose. Taking an attendance register may fulfil a legal obligation. Necessary processing for a public task can have a different basis. Consent is appropriate only where there is a genuine choice and it can be withdrawn."
+  - heading: What requires additional protection?
     paragraphs:
-      - "Health information is special category personal data. The school needs a lawful basis under Article 6 and an applicable condition under Article 9(2). If a colleague needs to know which classroom supports to put in place, I share the relevant recommendations without circulating an entire clinical report."
+      - "A mark is personal data when it identifies a student. A report that discloses a health condition contains special category data. The school also needs a condition under Article 9 to process that information."
+  - heading: How do you reconcile confidentiality with safeguarding?
+    paragraphs:
+      - "I follow the child protection procedures and discharge my own statutory reporting obligations without delay. I share the relevant facts with the people responsible for acting on them and keep the record secure."
   - heading: "Digital resources"
     paragraphs:
       - "I use fictional data where possible. Before processing identifiable work, I verify school approval and access permissions."
@@ -59,19 +62,19 @@ star:
   - heading: "Reflection"
     recall: "I use a fresh example to address common errors while preserving confidentiality."
 documentSummary:
-  - heading: Principles and lawful use · p. 14
+  - heading: St Caimin’s · section 1.6 and Appendix 2
     points:
-      - Identify the purpose and the lawful basis. Keep records relevant, accurate and secure, and follow the school’s retention schedule.
-  - heading: Retention and technology · pp. 32–35
+      - "The Board has formal responsibility as controller. Access depends on the work a member of staff is authorised to undertake."
+  - heading: DPC toolkit · pp. 14 and 22
     points:
-      - Use these pages when considering how long to keep a record or whether a new learning platform should handle pupil information.
-  - heading: Breaches · pp. 38–40
+      - "Identify the lawful basis for the purpose. Health data also require an Article 9 condition."
+  - heading: DPC toolkit · pp. 26 and 50
     points:
-      - On page 39 the toolkit works through a school report sent to the wrong parent. Read it with two questions in mind. What can I do immediately? What must the school decide?
-  - heading: Requests for records · p. 50 onwards
-    points:
-      - The school checklist sets out how to recognise an access request and handle it through the right channel.
-sourceLabel: "Policy reading · Data Protection Toolkit for Schools (PDF) · Data Protection Commission"
-sourceHref: "https://www.dataprotection.ie/sites/default/files/uploads/2024-12/DataProtection-ToolkitforSchools_EN_0.pdf"
+      - "The rights belong to the student. The school assesses the circumstances of a request made on the student’s behalf."
+sourceLabel: "St Caimin’s · GDPR documents"
+sourceHref: "https://www.saintcaimins.ie/gdpr-material"
+resourceLabel: "GDPR · Articles 5, 6, 9 and 15"
+resourceHref: "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"
 studyHref: "https://ronandownes.github.io/policy/references.html#gdpr"
 showSourcesInPractice: true
+searchAliases: [data protection, confidentiality, GDPR, lawful basis, subject access request, special category data]

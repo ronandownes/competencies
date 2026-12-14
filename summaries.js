@@ -1,5 +1,14 @@
-// Each point gives the PDF page (0 if unpaged), heading, Medium text and Large expansion.
+// Each point gives the PDF page (0 if unpaged), heading, key point and explanation.
 const readingSummaries = {
+  "gov-privacy": {
+    lead: "This January 2026 policy explains how the Department of Children, Disability and Equality meets its own data protection obligations. It is a useful public-sector example. At St Caimin’s, staff follow the school’s own procedures.",
+    points: [
+      [6, "Purpose and lawful basis", "The Department identifies a lawful basis for each use of personal data and limits collection to what the service requires.", "Its two main grounds are a legal obligation and performance of a public task. Using information for a new purpose requires separate consideration."],
+      [7, "Accuracy, retention and security", "Records must be accurate, retained for a justified period and protected against unauthorised access or loss.", "The Department considers who needs access, how it would restore records after an incident and how it can test its safeguards."],
+      [8, "Accountability and individual rights", "The Department documents its processing activities and assesses proposals that may create a high risk for individuals.", "Privacy notices explain the use of personal information. A person may seek access or correction. Whether a record can be erased depends on the circumstances."]
+    ],
+    example: "If I design an assessment form, I can justify each field by the decision it informs. If I can check understanding anonymously, I have no reason to collect a student’s name."
+  },
   "caimins-asiam-student": {
     "lead": "St Caimin’s invited students in every year to help make the school more autism-friendly. Their job was to suggest changes alongside parents and staff.",
     "points": [
@@ -120,14 +129,53 @@ const readingSummaries = {
     ],
     example: "To model a graph, I’d post an anonymous worked example in Teams and return individual feedback through a private assignment."
   },
-  "caimins-data": {
-    lead: "Only use personal information for an appropriate school purpose. Protect it throughout its life and report any possible breach immediately through the school’s procedure.",
-    points: [
-      [3, "Responsibility", "The school manages personal data as controller. Staff handle it within their authorised role.", "Before collecting or sharing a record, identify its purpose, who needs it and where it belongs. Refer rights requests promptly through the school’s process."],
-      [4, "Daily handling", "Keep records relevant, accurate, secure and only as long as required.", "Check recipients, restrict access to student support information and collect printing immediately. Write factual notes that distinguish observation from interpretation."],
-      [7, "A breach", "Contain what you can, report promptly and record the facts so the school can assess the risk.", "Page 6 defines a breach. The controller assesses notification duties. Where DPC notification is required, the 72-hour timeframe is no reason for a teacher to wait."]
+  "caimins-rights": {
+    "lead": "St Caimin’s procedure sets out how the school handles requests for access to personal data under Article 15.",
+    "points": [
+      [
+        1,
+        "Recognise the request",
+        "A person may ask whether the school holds their data and seek a copy.",
+        "Record when the request arrived and notify the person responsible for data protection immediately."
+      ],
+      [
+        2,
+        "Verify authority",
+        "The school checks identity and the authority of anyone acting for the data subject.",
+        "Preserve relevant records and assist the search. A request involving a student also requires consideration of that student’s rights."
+      ],
+      [
+        2,
+        "Respond securely",
+        "The normal response period is one month from receipt.",
+        "Use an accessible format. The person responsible for handling the request decides what can lawfully be disclosed."
+      ]
     ],
-    example: "If I send a report to the wrong recipient, I’d restrict access where possible, report it immediately and record what was shared and what I did."
+    "example": "If asked for the notes from a meeting about several students, I would refer the request and preserve the original notes so the school can assess third-party information."
+  },
+  "caimins-data": {
+    "lead": "St Caimin’s assigns responsibility as data controller to the Board of Management. The Principal co-ordinates implementation. I am accountable for the records I create, consult and share in my role.",
+    "points": [
+      [
+        4,
+        "Lawful processing",
+        "The school identifies a lawful basis for each purpose. Processing health data also requires an Article 9 condition.",
+        "A student’s result is personal data. A diagnosis disclosed in a report attracts additional protection. Consent is one possible lawful basis and must allow genuine choice."
+      ],
+      [
+        15,
+        "Access and retention",
+        "Share the information each colleague needs to perform their role. Keep records accurate, secure and subject to the retention schedule.",
+        "Refer access requests promptly to the person responsible for data protection. Preserve the records. The school checks authority and considers other people’s rights."
+      ],
+      [
+        7,
+        "Response to a breach",
+        "Report immediately through school procedures, contain any further exposure and record the facts, impact and remedial action.",
+        "The controller assesses risk. Article 33 generally requires notification to the DPC without undue delay and, where feasible, within 72 hours of awareness unless risk is unlikely. Likely high risk also engages Article 34 on informing those affected, subject to exceptions."
+      ]
+    ],
+    "example": "For a laboratory practical I would share the agreed adjustments and critical safety information with the relevant teacher. I would need a separate reason to forward an entire assessment report."
   },
   "caimins-homework": {
     lead: "Homework should consolidate learning and develop independence. The policy shares responsibility between the teacher, the student, the family and the school.",
@@ -283,22 +331,52 @@ const readingSummaries = {
     example: "A student pushes away a long worksheet. I’d check what made it hard to start, uncover one manageable item and agree a discreet way to ask for a pause."
   },
   "inclusion-advice": {
-    lead: "The NCSE’s 2024 paper proposes how a more inclusive system could develop over time. It is policy advice, so distinguish its proposals from current school procedures.",
-    points: [
-      [9, "Ambition", "Consider where students belong, what they learn and how fully they participate.", "The paper considers the role of special schools and classes alongside mainstream provision. Physical placement alone tells us little about the learning experience."],
-      [16, "Evidence", "The review combines consultation, research and examples of provision in different settings.", "Look for the conditions that make inclusion meaningful, including staff expertise, appropriate resources and student and family involvement."],
-      [24, "Implementation", "The proposals envisage phased change with substantial support in schools.", "The paper envisages no compulsory return to mainstream classes for students already in special provision. A proposal does not determine an individual placement today."]
+    "lead": "The NCSE’s 2024 paper advises the Minister on the future of special schools and classes. It recommends a gradual move towards education in local schools, supported by changes in staffing, training and specialist provision.",
+    "points": [
+      [
+        20,
+        "Participation in decisions",
+        "Students and families need information about placement options and a meaningful voice in decisions and reviews.",
+        "I would contribute evidence of learning, participation, relationships and independence in my own subject."
+      ],
+      [
+        24,
+        "Continuity of provision",
+        "The proposed plan envisages no compulsory transfer of students already enrolled in special schools or classes.",
+        "This is policy advice. It does not determine an individual placement. Current school arrangements and the student’s agreed supports guide my practice."
+      ],
+      [
+        25,
+        "Conditions for inclusion",
+        "The paper calls for professional learning, Universal Design for Learning, collaboration and better access to specialist expertise.",
+        "Build on the Continuum of Support. Review the impact of agreed adjustments with the student, family, special education team and relevant professionals."
+      ]
     ],
-    example: "In an interview, explain how you would plan one shared learning experience, agree the support needed and check with the student whether it worked."
+    "example": "For a shared Science practical I would agree a meaningful role with the student, preview the sequence and offer a choice of how to communicate findings. I would check participation and the science learned, then ask what helped."
   },
   "continuum": {
-    lead: "Match support to the scale and persistence of the difficulty. Start with what is happening, try a response and use evidence to decide what happens next.",
-    points: [
-      [9, "Support for All", "Whole-school structures and effective classroom teaching address needs early.", "Model the task, pre-teach vocabulary and check who can begin independently. Record specific concerns if a difficulty persists."],
-      [9, "School Support for Some", "Coordinate additional targeted help for an individual or group.", "Agree one manageable goal, who is providing the support and when progress will be reviewed. Use evidence from different classes."],
-      [10, "School Support Plus for a Few", "More complex or enduring needs can require intensive, individualised planning.", "Work with the family, support team and relevant professionals. Support can change over time. A special-class placement alone does not determine the level."]
+    "lead": "NEPS describes a graduated approach to assessment and intervention. The intensity of support depends on the student’s strengths, the impact and persistence of the difficulty and their response to teaching.",
+    "points": [
+      [
+        9,
+        "Support for All",
+        "Effective mainstream teaching, prevention and early identification are the starting point.",
+        "Consider the learning environment and the demands of the task. Listen to the student, review transfer information and compare what happens in different classes."
+      ],
+      [
+        39,
+        "School Support for Some",
+        "Plan targeted individual or group intervention with the student and parents.",
+        "Agree a specific target, a baseline, who will co-ordinate the work and when to review progress. The subject teacher contributes evidence from the classroom."
+      ],
+      [
+        57,
+        "School Support Plus for a Few",
+        "Complex or enduring needs may require intensive individualised planning, with external professional advice where appropriate.",
+        "Keep the plan under review. Use progress and the student’s experience to decide whether to maintain, adjust, intensify or reduce provision."
+      ]
     ],
-    example: "For a learner struggling with graphs, move from a shared demonstration to targeted scale practice and, if needed, an individual plan reviewed against independent plotting."
+    "example": "A student can plot points on a unit scale but misreads intervals of five. I would model the interval, agree targeted practice if needed and check transfer to a Science graph without prompting."
   },
   "pack": {
     lead: "The NEPS resource pack turns the Continuum of Support into practical ways of gathering evidence, planning help and reviewing progress.",
@@ -404,7 +482,7 @@ const readingSummaries = {
     points: [
       [6, "Assessment", "Check the current subject instructions and examination rules before allowing AI in assessed work.", "The guidance distinguishes teaching support from generating coursework. A school’s general permission to use a tool cannot override the conditions of an assessment."],
       [12, "Four Ps", "Consider Purpose, Policies, Planning and Practice together.", "Start with a learning need, check the school’s procedures and plan how to evaluate the effect. Page 19 emphasises human responsibility for decisions."],
-      [29, "Safeguards", "Check age conditions, school authorisation, privacy and the material shared.", "Choose an approach that protects students and gives them a fair way to participate. Page 8 explains why independent performance remains important."]
+      [21, "Data protection", "Use personal or confidential information only where the school has authorised that specific use and established adequate safeguards.", "Check what the provider can access, retain and share. Consider whether a DPIA is required. PDF p. 29 covers account conditions, sensitive information and intellectual property."]
     ],
     example: "I’d prepare two explanations of the same error, verify both and ask students to critique them. Later I’d check the idea on an unfamiliar question without AI."
   },
@@ -532,13 +610,28 @@ const readingSummaries = {
     example: "A returning student might need a quiet welcome, one essential catch-up task and a named person to check in with that week."
   },
   "toolkit": {
-    lead: "The DPC toolkit helps schools decide what personal data they need, how to protect it and how to respond when someone exercises their rights.",
-    points: [
-      [0, "Purpose", "Know why a record is needed, the lawful basis and who should have access.", "Collect the minimum necessary information, use approved systems and explain processing clearly to students and families."],
-      [0, "Requests", "Recognise a request for access to personal information and route it promptly.", "The student has rights in their own data. The school must consider the circumstances, the requester’s authority and other people’s information."],
-      [0, "New tools", "Assess privacy risks before introducing technology that handles student data.", "Check providers, access, retention and sharing. A data protection impact assessment is required where processing is likely to result in high risk."]
+    "lead": "The Data Protection Commission’s toolkit applies the GDPR and the Data Protection Act 2018 to schools. The student is the data subject. Decisions about their information must take account of their best interests and evolving capacity.",
+    "points": [
+      [
+        14,
+        "Purpose and accountability",
+        "Establish the lawful basis, define the purpose and limit the data collected. Explain the use clearly and keep the record accurate, secure and only as long as required.",
+        "Health information needs an additional Article 9 condition. Before a new digital service processes student data, the school assesses risk and checks its arrangements with the provider. A likely high risk requires a prior Data Protection Impact Assessment."
+      ],
+      [
+        50,
+        "Subject access requests",
+        "An oral request can be valid. Record receipt and refer immediately. The usual response period is one month.",
+        "The school verifies identity and authority, locates relevant information and considers the child’s own rights, third-party information and necessary redactions."
+      ],
+      [
+        39,
+        "A report sent to the wrong parent",
+        "Contain the disclosure and notify the responsible person immediately. The controller records the incident and assesses the likelihood and severity of harm.",
+        "The controller considers DPC notification under Article 33 and communication to individuals under Article 34. The toolkit’s school example is on PDF pp. 38–40. The deck also draws on the DPC’s companion guidance and the GDPR."
+      ]
     ],
-    example: "Before using a digital quiz, check whether named accounts are necessary. If an anonymous response tells me what to reteach, I can avoid collecting unnecessary information."
+    "example": "A quiz designed to reveal a common misconception may work with anonymous responses. To track individual progress I need a justified purpose, an approved system and restricted access."
   },
   "admissions-act": {
     lead: "The Education (Admission to Schools) Act 2018 sets the statutory framework for how schools publish and apply admission arrangements.",

@@ -1750,17 +1750,25 @@ questions:
   - heading: What if you are unsure?
   - Seek advice from the colleague with the appropriate responsibility. Use the agreed secure route and follow through. Confidentiality allows necessary reporting to those responsible for acting. If the matter is a child protection concern, use the safeguarding procedures without delay.
   gdpr:
-  - heading: Begin with the person behind the data
-  - You use assessment information to decide what to teach. Students and families should be able to trust how you handle it. Think through why you need the information, who needs access, how long it should be kept and how you will protect it.
-  - example: privacy
-  - heading: What if a mistake happens?
-  - If you suspect information went to the wrong person, act promptly to limit further exposure and report it immediately through school procedures. Record what happened accurately. The school’s responsible data controller assesses the risk and notification requirements. Assist with the response and review what would prevent a repeat.
+  - heading: Professional judgement and accountability
+  - "Section 1.6 of St Caimin’s policy assigns controller responsibility to the Board and co-ordination to the Principal. The school determines the purpose and lawful basis. As a teacher, I work within that authority and keep a record that I can justify to the student, the family and the school."
+  - heading: How much of a report should travel?
+  - "Suppose a Science teacher needs to plan a laboratory session. A student may need a visual sequence, an agreed role and a quieter position. I share the agreed provision and any essential medical or safety information with the appropriate staff. A wider circulation of clinical history would require a separate justification."
+  - heading: A parent asks for all my notes
+  - "I recognise that as a possible subject access request, even if it is made orally. I record when I received it, refer it immediately under the school’s Data Subject Rights Procedure and preserve records in every relevant format. The response is normally due within one month."
+  - "A parent may be entitled to act for the student. The school considers the student’s evolving capacity, wishes and best interests, the authority of the requester and any third-party information. I assist the search and leave decisions about access and redaction to the controller."
+  - heading: Introducing a digital resource
+  - "If I can test an assessment tool with invented responses, I do. Before processing identifiable work, the school needs to consider the purpose, provider, access, retention and security. A Data Protection Impact Assessment is required before processing likely to pose a high risk to people’s rights and freedoms."
   secure:
-  - heading: Walk through the school day
-  - Before class, collect printed material promptly and store scripts securely. During class, use a locked device when you step away. Keep confidential records separate from materials you intend to display. Use the school’s approved systems and access arrangements.
-  - example: privacy
-  - heading: What happens to the working copies?
-  - Follow the school’s retention and secure disposal arrangements for both paper and electronic records. If a copy is lost or access has been given in error, report the concern immediately under school procedures. Bring the answer back to the ordinary habits that prevent avoidable exposure.
+  - heading: Security throughout the life of a record
+  - "I record the observation, its date and the agreed action on the approved system. I distinguish observation from professional interpretation. I check the intended audience before sharing and correct inaccuracies through the agreed process."
+  - "I lock my screen, use multi-factor authentication where available, collect confidential printing immediately and keep scripts secure. I share only the teaching window when projecting. I avoid parallel records in personal email, consumer cloud storage or unapproved AI services."
+  - heading: A report reaches the wrong parent
+  - "I report immediately under the school’s procedure. I revoke access to a shared file where I can. With an attachment, I seek confirmation of secure deletion through the agreed channel. I preserve evidence of the disclosure, including timing, content, recipients and the response. A recall notification alone cannot establish that the disclosure was contained."
+  - heading: Risk to the student
+  - "The sensitivity of the information, the recipient, the likelihood of further disclosure and the possible consequences for the student all matter. The controller documents the breach and assesses risk. Article 33 concerns notification to the Commission. Article 34 concerns communication to the affected individuals where high risk is likely, subject to exceptions."
+  - heading: Preventing recurrence
+  - "For the next assessment I would review the release procedure with the relevant colleague. An individual assignment with restricted permissions can reduce the risk associated with matching multiple files to multiple email addresses."
   conflict:
   - heading: Where is the disagreement?
   - Suppose you and a colleague award different marks for a solution. Speak privately. Ask the colleague to show how they interpreted the criterion. A student may have used a method neither of you expected. Start with the mathematics on the page.

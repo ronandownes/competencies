@@ -29,7 +29,8 @@ See [ICT in use](_data/cards/digital-tools.yml), [its STAR example](_data/cards/
 
 For a five-row comparison inside a General answer, add a `supports` block between paragraphs as in [Inclusive Practice](_data/cards/aen.yml). Give each row a `barrier`, a short `support` and an `example`. Read it aloud as “If [barrier], I use [support]. [example]” and check that each phrase sounds natural. Keep the table, speech, rehearsal and print versions together in that one block.
 
-For a single document summary such as [ETBI Ethos](_data/cards/etbi-ethos.yml), set `summarySizes` to true. Use `answer`, `mediumAnswer` and `longAnswer` for Small, Medium and Large respectively. The three lengths share one question number, one set of notes and one reading record. Play and Print use the selected size. Rehearsal and Signposts use Small.
+A numbered reading such as [ETBI Ethos](_data/cards/etbi-ethos.yml) uses `summarySizes` to keep its answer, key points and full notes under one question. Rehearsal and Signposts use the answer.
+
 
 ## Adding a card
 
@@ -45,19 +46,15 @@ For each school document, add its ID under `policies` in the same index. Link th
 
 Keep the chronological list of improvement reports in `sse` and use `domainPdfs` to add relevant reading across a domain. A question’s references also feed its domain automatically. Assessment and Whole School share the same nine reports.
 
-### Small, Medium and Large document summaries
+### Executive summaries and slide decks
 
-Add a quick read with every new reading document. Reuse its ID from the source register or the national list in `summaries.js`. For a standalone PDF use the lowercase filename. For a TY item use its catalogue ID prefixed with `ty.` in `ty-summaries.js`. Use a single entry for repeated links to the same edition.
+Every reading entry has two actions. Use the same ID across the catalogue, `summaries.js` and `reading-slides.js`. For a standalone PDF use the lowercase filename. TY entries use `ty.` and their catalogue ID in `ty-summaries.js`. Reuse one entry for repeated links to the same edition.
 
-* **Small** is the main point in one or two sentences.
-* **Medium** adds three labelled takeaways. Each point starts with the physical PDF page, or zero when there is no verified page.
-* **Large** expands each takeaway and ends with an original classroom or interview example. Keep examples distinct from official requirements. Identify historical editions and proposals.
+* **Executive summary** uses a lead, three concise takeaways with page numbers and an example. Distinguish proposals and historical guidance from current procedures. For a numbered reading such as `etbi-ethos`, the summary uses the card’s answer and key points.
+* **Slide deck** uses rows of the form `[page, quotation, heading, studyNote, sourceLabel, sourceURL]`. Only the first two fields are required for an extract. Use the physical PDF page or zero for an unpaged source. Aim for 15–20 useful selections where available. Leave the quotation empty for a paraphrase and provide a heading and study note. Use a separate label and URL if a passage comes from a related source.
+* **Inspection reports** use the selected finding in `inspection.js`, the corresponding classroom question and teaching idea in `inspection-ideas.js`, and the lowercase report filename for slide selections.
 
-When a numbered document already has three sizes, reuse it as in `etbi-ethos`. Set `card` in the summary register to the question ID. Supply one page and heading pair in `sections` for each Medium paragraph and one page in `pages` for each Large section. A zero omits an unverified page link. The quick reader uses the same text as the interview card.
-
-For a school inspection, keep the selected finding and page in `inspection.js`. Add the related teaching question, classroom idea and way to check impact under the lowercase report filename in `inspection-ideas.js`.
-
-Keep the cover and original links intact. Check the three sizes, the page links and next-document navigation after any change. Run `python3 _checks/summaries.py` with PyYAML and Node available to check recorded sources, completeness and local page ranges.
+Direct links such as `?slides=caimins-data#/ethos/gdpr` and `?summary=toolkit#/ethos/secure` open the reader. Test source links, document selection and keyboard navigation. Run `python3 _checks/summaries.py` with PyYAML, Node and pdfinfo to check coverage and local page ranges.
 
 ## Adding a teaching post
 
