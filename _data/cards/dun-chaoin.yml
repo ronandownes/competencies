@@ -1,0 +1,99 @@
+{
+  "cue": "Dún Chaoin",
+  "cardTitle": "Dún Chaoin",
+  "question": "Have you worked in a special school or special class? What did you do there?",
+  "kind": "Personal experience",
+  "domain": "Autism",
+  "created_at": "2026-12-15",
+  "answer": [
+    "I’ve taught Learning Support and worked regularly with students in **Dún Chaoin**, the special class in Presentation Secondary School, Thurles.",
+    "I liaised with students about what was getting in the way of their learning. I’d sit beside a student and say, “Show me where you’d start.” Then I’d wait. It’s very easy to ask a second question while a student is still thinking about the first.",
+    "I used a short digital quiz to give students practice in reading a question, recalling an answer and using the technology themselves. They got immediate feedback and could try again. I wanted to see whether they could still answer when the question came up later.",
+    "The important judgement for me was when to step back. Sometimes a student needed help to get started and could take it from there. I’d give them a similar question and see what they could do independently."
+  ],
+  "headingPrompts": true,
+  "headings": [
+    {
+      "heading": "Setting",
+      "recall": "Learning Support and a special class within a post-primary school."
+    },
+    {
+      "heading": "Student voice",
+      "recall": "What helps you get started?"
+    },
+    {
+      "heading": "Teaching",
+      "recall": "Reading, retrieval and immediate feedback."
+    },
+    {
+      "heading": "Independence",
+      "recall": "What happens when I step back?"
+    }
+  ],
+  "searchAliases": [
+    "Dun Chaoin",
+    "Dún Chaoin",
+    "learning support",
+    "have you worked in a special school",
+    "special unit",
+    "special class experience",
+    "retrieval practice",
+    "wait time",
+    "special school experience"
+  ],
+  "lessonPlan": [
+    {
+      "heading": "What would you bring to our team?",
+      "jump": "Joining the team"
+    },
+    "I’d sit down with the student and their subject teachers and look at an actual task coming up next week. Where is the difficulty likely to arise? I can prepare the same material in a format the student can read or listen to, pre-teach key vocabulary and agree how we’ll use it in the subject lesson. Then we’d check together what the student could do with the material in class.",
+    {
+      "heading": "Why teach the word in advance?",
+      "jump": "Vocabulary",
+      "links": [
+        [
+          "EEF · Reading fluency",
+          "https://educationendowmentfoundation.org.uk/reading-house/fluency"
+        ],
+        [
+          "EEF · Literacy across subjects",
+          "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/literacy-ks3-Ks4"
+        ],
+        [
+          "Working memory and long-term memory",
+          "https://education.nsw.gov.au/teaching-and-learning/curriculum/explicit-teaching/how-learning-happens"
+        ]
+      ]
+    },
+    "Recognition, understanding and application are separate checks. Can the student read “gradient”? Can they show which line is steeper? Can they explain what a gradient means on this particular graph? A student may answer the second question by pointing before they can give a formal definition.",
+    "If recognising a word takes less effort, the student can give more attention to the relationship it describes. A recent encounter may help briefly. I want the word and its meaning to be available from long-term memory. I revisit it after a delay and in more than one subject. Text-to-speech can give access to the question while we continue to teach reading.",
+    {
+      "heading": "How would you pair students?",
+      "jump": "Peer work"
+    },
+    "Before a Science practical, I’d find out what each student can contribute. One might notice a change in a graph quickly and the other might be good at explaining it. One identifies the interval of greatest change and the other checks the readings. They agree a conclusion, swap roles with a second graph and each shows how they decided. I build that opportunity into ordinary lessons so that both students get regular practice.",
+    {
+      "heading": "How would you support communication?",
+      "jump": "Communication"
+    },
+    "I’d ask the student how they prefer to communicate in different situations. I’d record that in the Student Support Plan with the team, agree specific language and literacy targets and make the student’s chosen means of communication available across the day. After a question I’d leave time for an independent response. I’d want to hear their ideas and disagreements as well as requests for help.",
+    {
+      "heading": "How would you use this with a Senior Cycle student?",
+      "jump": "Senior Cycle",
+      "links": [
+        [
+          "NCCA · Senior Cycle Levels 1 and 2",
+          "https://curriculumonline.ie/senior-cycle/level-1-and-level-2-learning-programmes/"
+        ]
+      ]
+    },
+    "I’d start with the student’s own priorities for life after school and the programme they’re following. A student preparing for work experience might want to read a rota, ask about a changed shift and plan a journey. Another might want to interpret graphs independently in Leaving Certificate Maths. I’d agree a baseline and a review date, then look for the skill in the setting where it matters.",
+    "Before a move, I’d record which arrangements have actually helped, such as a visit at a quiet time, a named contact or a written first-day plan. I’d agree with the student what needs to travel with them and follow the school’s arrangements for sharing it.",
+    {
+      "heading": "What can you take from the inspection reports?",
+      "jump": "Inspection evidence"
+    },
+    "Special schools serve different age groups and programmes. A finding about communication can help me plan a post-primary lesson. I would cite it as Senior Cycle evidence only if the report identifies the programme or students concerned. For example, the School of the Holy Spirit describes how Junior and Senior Cycle students showed progress through paper and digital portfolios. Its advice about waiting for an answer applies more widely.",
+    "I’d check that a student receives direct, age-appropriate teaching in the subjects on their timetable, including SPHE. A visit to a café may give valuable practice in communication. The plan should still identify which specific learning the student is working towards and how we will know it has improved."
+  ]
+}

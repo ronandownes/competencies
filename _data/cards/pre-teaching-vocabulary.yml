@@ -1,0 +1,60 @@
+{
+  "cue": "Pre-teaching Vocabulary",
+  "cardTitle": "Pre-teaching Vocabulary",
+  "question": "If you joined our learning support team or special class, how would you work with subject teachers on literacy?",
+  "kind": "Proposed classroom example",
+  "domain": "Autism",
+  "created_at": "2026-12-15",
+  "answer": [
+    "I’d start with the student and their subject teachers. I’d ask, “What’s coming up next week, and which words might get in the way?” We’d agree which specialist vocabulary to pre-teach and how to revisit it in class.",
+    "Take **gradient**. I’d put two ramps on the screen. “Which is steeper? Show me.” Then I’d show the word, say it and link it to the rise for each metre across.",
+    "I can make a short digital resource that the student can read or listen to. If text-to-speech helps, I’d show them how to use it on the actual worksheet. I’d share an editable version with both teachers.",
+    "The less effort it takes to recognise the word, the more attention the student can give to the problem. In Maths they might compare two gradients. In Science I’d ask, “On this distance–time graph, when was the cyclist travelling fastest? How do you know?”",
+    "I’d come back to it with a different graph a week later. Can the student use the idea independently, with their usual supports?"
+  ],
+  "headingPrompts": true,
+  "headings": [
+    {
+      "heading": "Situation",
+      "recall": "Identify an upcoming language demand across subjects."
+    },
+    {
+      "heading": "Task",
+      "recall": "Connect gradient to steepness, then to rate of change."
+    },
+    {
+      "heading": "Action",
+      "recall": "Teach the word, share accessible materials and let the student use the tool."
+    },
+    {
+      "heading": "Evidence",
+      "recall": "Can the student interpret a different graph later?"
+    }
+  ],
+  "searchAliases": [
+    "preteach",
+    "pre-teaching specialist vocabulary",
+    "specialist language",
+    "disciplinary literacy",
+    "assistive technology",
+    "literacy across subjects",
+    "working memory",
+    "cognitive load",
+    "vocabulary instruction",
+    "Scoil Bernadette",
+    "subject-specific language",
+    "special unit",
+    "special education team"
+  ],
+  "exampleFor": "dun-chaoin",
+  "sourceLabel": "EEF · Improving Literacy in Secondary Schools",
+  "sourceHref": "https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/literacy-ks3-Ks4",
+  "lessonPlan": [
+    {
+      "heading": "What exactly would I share?",
+      "jump": "Example"
+    },
+    "One accessible page with the word as selectable text, a labelled diagram, a short description of the graph and two questions. “Ramp A rises 1 m over 4 m horizontally. Ramp B rises 1 m over 8 m. Which has the greater gradient?” I ask the student to compare the rise for one metre across.",
+    "Then I change the axes. “The cyclist covers 60 m in 10 s and the next 60 m in 20 s. Which section of the graph is steeper? What does that mean for the cyclist?” Here the gradient measures speed in metres per second. I check the student is reading the scales and units, since the appearance of a slope also depends on the scales chosen."
+  ]
+}

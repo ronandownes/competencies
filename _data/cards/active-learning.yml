@@ -5,30 +5,67 @@
   "domain": "Teaching and Learning",
   "created_at": "2026-12-14",
   "answer": [
-    "In a practical Science lesson, I want every student to make a prediction and then decide whether the evidence supports it.",
-    "Introduction and hypothesis. I’d show the class a pendulum and ask, “If I lengthen the string, what will happen to the time for one complete swing?” Everyone makes a prediction and explains why.",
-    "Methodology and investigation. I’d check the set-up for safety and ask pairs how they’d make it a fair test. They vary the length, keep the bob and release angle the same, time ten swings and repeat each measurement.",
-    "Results and analysis. They calculate the mean time per swing, tabulate their results and plot a graph. If a point looks unusual, I ask, “What would you check before deciding what to do with that reading?”",
-    "Conclusion and evaluation. Each student identifies the evidence that supports or challenges their prediction and suggests one way to improve the investigation.",
+    "I give students progressively more control over how they design and carry out an investigation. If I choose all the equipment and give them the method, how will I know whether they can **design** a fair test?",
+    "Take a pendulum. “If I lengthen the string, what will happen to the time for one complete swing?” Each student makes a prediction and gives a reason.",
+    "I model any unfamiliar technique. Pairs then choose the equipment, plan the method and explain what they’ll keep constant. I check the set-up for safety before they start.",
+    "I give feedback at the bench. “You both counted a complete swing, but your times differ. How could you reduce the effect of reaction time?” I give them time to test their improvement.",
+    "In the written report I ask, “Which readings support your conclusion?” I finish by asking each student what they’d change next time and why. That’s how I build independence for **CBA 1**, the Extended Experimental Investigation.",
     "A good example of that independence was the STEM project my students entered in the BT competition. They chose a topic that interested them, planned the investigation and carried out the work themselves. I facilitated the project and guided them along the way. They won.",
     "Their parents were invited to share in the celebration. For me, that’s where St Caimin’s values of respect and community come together. The students got the credit for their own ideas and hard work, and their families were included in that recognition."
   ],
   "headings": [
     {
       "heading": "Introduction and hypothesis",
-      "recall": "I’d show the class a pendulum and ask, “If I lengthen the string, what will happen to the time for one complete swing?” Everyone makes a prediction and explains why."
+      "recall": "What does each student predict and why?"
     },
     {
       "heading": "Methodology and investigation",
-      "recall": "I’d check the set-up for safety and ask pairs how they’d make it a fair test. They vary the length, keep the bob and release angle the same, time ten swings and repeat each measurement."
+      "recall": "Which decisions belong to the students?"
     },
     {
       "heading": "Results and analysis",
-      "recall": "They calculate the mean time per swing, tabulate their results and plot a graph. If a point looks unusual, I ask, “What would you check before deciding what to do with that reading?”"
+      "recall": "What do I notice at the bench? How do they improve the measurement?"
     },
     {
       "heading": "Conclusion and evaluation",
-      "recall": "Each student identifies the evidence that supports or challenges their prediction and suggests one way to improve the investigation."
+      "recall": "How well does the written claim match the readings?"
+    },
+    {
+      "heading": "Independence",
+      "recall": "How does this prepare them for the investigation?"
     }
+  ],
+  "searchAliases": [
+    "choosing apparatus",
+    "practical skills",
+    "student-designed investigation",
+    "scientific inquiry",
+    "methodology",
+    "feedback on practical work",
+    "action verbs",
+    "CBA 1",
+    "NS3",
+    "Extended Experimental Investigation"
+  ],
+  "lessonPlan": [
+    {
+      "heading": "What evidence matches the action verb?",
+      "jump": "Action verbs",
+      "links": [
+        [
+          "Junior Cycle Science · Nature of Science 3 and 4",
+          "https://www.curriculumonline.ie/junior-cycle/junior-cycle-subjects/science/expectations-for-students-learning-outcomes/"
+        ],
+        [
+          "NCCA · Extended Experimental Investigation",
+          "https://www.curriculumonline.ie/junior-cycle/junior-cycle-subjects/science/assessment-and-reporting/"
+        ]
+      ]
+    },
+    "Design and plan. I give the class a question and ask each pair to sketch a proposed set-up. Why use that measuring instrument? Which lengths would allow you to see a pattern? With experience, students also frame the question and decide how to test it.",
+    "Conduct. I watch both partners measure from the pivot to the centre of the bob, release without pushing and time complete oscillations. They swap roles. I give each student feedback on one observed skill and watch the next attempt.",
+    "Explain. One group times a single swing. Another times ten and divides by ten. I ask each student why the second approach reduces the effect of starting and stopping the watch on the estimate of the period.",
+    "Analyse and justify. Students tabulate repeated measurements, plot period against length and check any unusual reading. In the report I might write, “You say it took longer. Quote two lengths and their corresponding periods, with units. How large was the difference compared with the spread of your repeats?” They revise their conclusion.",
+    "In routine practical work I record evidence of how the student planned and carried out the investigation as well as what they wrote. For the formal CBA I follow the applicable assessment guidelines and Features of Quality, keeping the decisions and work the student’s own."
   ]
 }

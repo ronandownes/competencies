@@ -5,23 +5,27 @@
   "domain": "Curriculum and Planning",
   "created_at": "2026-12-14",
   "answer": [
-    "I start with the Junior Cycle learning outcome and work back. I identify the key idea and decide what students should be able to explain and do independently.",
-    "Oide’s Making Connections and the progression continua in the Primary Mathematics Toolkit give me an idea of what they may have met before. Then I check. “How would you work out three times fourteen in your head?”",
-    "If a student says, “Three tens and three fours,” they’re already using the distributive law. I draw their method as a split rectangle, cover the ten, call it x and ask, “Where can you still see the twelve?”",
-    "If someone writes 3x + 4, I ask them to point to the four they counted. Where are the other two fours? I finish with a fresh example without prompts. What they can explain determines where I start tomorrow."
+    "I start with the learning outcome and work back. I highlight the **action verbs** and decide what evidence I’ll look for. If I ask students to explain an expansion, I want to hear where each term came from.",
+    "Oide’s Making Connections and the primary progression continua help me anticipate what students may have met. Then I check. “How would you work out three times fourteen in your head?”",
+    "If a student says, “Three tens and three fours,” they’re already using the distributive law. I draw a split rectangle, cover the ten, call it x and ask, “Where can you still see the twelve?”",
+    "I plan time at the end for **consolidation**. I take away the model and ask everyone to expand 5(y + 2). “Where did the ten come from?” If someone writes 5y + 2, I ask them to sketch the five groups and revise their answer. That tells me where to start tomorrow."
   ],
   "headings": [
     {
-      "heading": "Key idea",
-      "recall": "What mathematics underpins the outcome?"
+      "heading": "Action verbs",
+      "recall": "What will each student have to do or explain?"
     },
     {
-      "heading": "Lesson intention",
-      "recall": "What should students be able to explain and do today?"
+      "heading": "Prior learning",
+      "recall": "How does mental multiplication lead into algebra?"
     },
     {
-      "heading": "Evidence",
-      "recall": "Can they spot the error and justify a fresh example?"
+      "heading": "Model",
+      "recall": "Where can you see the twelve?"
+    },
+    {
+      "heading": "Consolidation",
+      "recall": "Can the student account for the ten without the model?"
     }
   ],
   "headingPrompts": true,
@@ -48,9 +52,9 @@
     "Equivalent expressions"
   ],
   "highlightPhrases": [
-    "mathematical concepts or key ideas",
-    "explain and do independently",
-    "distributive law"
+    "action verbs",
+    "distributive law",
+    "consolidation"
   ],
   "glossary": {
     "Equivalent expressions": "Two expressions are equivalent when they have the same value for every permitted value of the variables. One counterexample can disprove equivalence. Agreement at one value cannot establish it.",
@@ -74,7 +78,13 @@
     "Universal Design for Learning",
     "maths lesson planning",
     "primary progression",
-    "Making Connections"
+    "Making Connections",
+    "recap",
+    "consolidation",
+    "plenary",
+    "exit question",
+    "action verbs",
+    "end of lesson"
   ],
   "deepDiveTitle": "Lesson plan",
   "lessonPlan": [
@@ -85,6 +95,11 @@
     "5–12 min. Draw three rows of fourteen dots. Split each row into ten and four. Ask students to point to each part of 3(10 + 4) = 30 + 12.",
     "12–20 min. Cover the ten dots in each row. Each hidden group has the same unknown number. Name it x. Link the picture to 3(x + 4) = 3x + 12.",
     "20–28 min. Let pairs decide between 3x + 4 and 3x + 12. One partner sketches, the other explains. Swap with a new example.",
-    "28–35 min. Ask each student to expand 5(y + 2) and explain the ten. Collect the responses. Return to equal groups with anyone who multiplied only the first term. Ask others to work backwards from 5y + 10."
+    "28–35 min. Consolidation. Ask each student to expand 5(y + 2) and explain the ten independently. Allow time to revise. If the grouping is unclear, sketch it. Ask those who are ready to recover the bracket from 5y + 10.",
+    {
+      "heading": "Is a recap enough?",
+      "jump": "Consolidation"
+    },
+    "A recap brings the key idea back to mind. I use it to consolidate learning by asking students to do something with the idea. “What did we multiply by five?” is a recap. “A classmate wrote 5y + 2. What have they counted only once? Show them how to fix it.” That gives every student a reason to revisit the grouping. I check again next lesson with a different example."
   ]
 }

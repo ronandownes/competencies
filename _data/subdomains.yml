@@ -370,6 +370,12 @@
           "maths-anxiety-star",
           "maths-anxiety-study"
         ]
+      },
+      {
+        "title": "How the SEN Department Works",
+        "cards": [
+          "sen-department"
+        ]
       }
     ]
   },
@@ -510,6 +516,14 @@
         "cards": [
           "autism-training",
           "autism-asiam"
+        ]
+      },
+      {
+        "title": "Working in a Special Class",
+        "cards": [
+          "dun-chaoin",
+          "pre-teaching-vocabulary",
+          "special-class-study"
         ]
       }
     ]

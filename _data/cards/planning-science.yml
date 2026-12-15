@@ -6,10 +6,10 @@
   "created_at": "2026-12-14",
   "headingPrompts": true,
   "answer": [
-    "I start with the Junior Cycle learning outcome and work back. In CW2 the important words for me are “develop and use models”. By the end, I want students to use their own drawing to explain where every atom went.",
+    "I highlight the **action verbs** in the learning outcome and match each assessment task to the verb. In Chemical World 2 I’m looking at **develop** and **use**. Students have to build a model of their own and use it to explain where every atom went.",
     "I’d ask everyone to make a prediction. “Will the reading on the balance change when this sealed bag of ice melts?” We weigh it and students sketch the water molecules before and after.",
     "Then I give pairs four hydrogen counters and two oxygen counters. Can they turn two hydrogen molecules and one oxygen molecule into two water molecules using the same six counters? Melting keeps each water molecule intact. The reaction rearranges the atoms.",
-    "I’d show the model in Inside the atom, then hide it. “If three molecules became two, did we lose any mass?” I’d ask each student to convince me with a drawing. If they’re counting molecules, I ask them to count the hydrogen and oxygen atoms separately, revise their drawing and try a fresh example."
+    "I reserve the last few minutes for **consolidation**. I hide the model. “Three molecules became two. Have we lost any mass?” Each student draws and explains what happened. If they count molecules, I ask them to count each kind of atom and revise their drawing."
   ],
   "headings": [
     {
@@ -21,8 +21,8 @@
       "recall": "Which particles stay together? Which atoms change partners?"
     },
     {
-      "heading": "Check",
-      "recall": "Can each student explain a change in the reading?"
+      "heading": "Consolidate",
+      "recall": "Can they use their own model to account for every atom?"
     }
   ],
   "phraseWall": [
@@ -45,7 +45,11 @@
     "Inside the atom",
     "balloon",
     "upthrust",
-    "lesson planning science"
+    "lesson planning science",
+    "action verbs",
+    "consolidation",
+    "recap",
+    "matching assessment to learning outcomes"
   ],
   "deepDiveTitle": "Lesson plan",
   "lessonPlan": [
@@ -71,7 +75,7 @@
     "5–12 min. Weigh the bag and let the ice melt. Keep the outside dry. Draw water molecules in ice and liquid water. Let students point, draw or explain aloud. Ask what the balance can tell us and what we infer from the model.",
     "12–22 min. Use counters for the reaction. Compare H₂ + H₂ + O₂ with H₂O + H₂O. Ask everyone to sketch the product. In the app, choose Matter, Reaction and Arrange the six atoms. Pause after one water molecule. “What’s left? What can you still make?” Hide the model and let partners reconstruct it. Count the atoms of each element before writing 2H₂ + O₂ → 2H₂O.",
     "22–28 min. Reweigh the bag when the ice has melted. Compare the readings within the resolution of the balance. Contrast this with carbon dioxide leaving an open drink. Gas escaping from the drink can be a physical change. Bubbles alone do not establish that a reaction took place.",
-    "28–35 min. Return to the predictions. Ask each student to explain why the mass of an iron sample can increase as it rusts. Look for oxygen entering from the air and a boundary that includes the oxygen. If they say new mass appeared, have them add the oxygen to their first drawing and try the explanation again.",
+    "28–35 min. Consolidation. Hide the model and ask students to account for all six atoms in their own drawings. Return to the predictions. If time permits, try a fresh example. Ask each student to explain why the mass of an iron sample can increase as it rusts. Look for oxygen entering from the air and a boundary that includes the oxygen. If they say new mass appeared, have them add the oxygen to their first drawing and try the explanation again.",
     {
       "heading": "What if a sealed balloon seems lighter?"
     },

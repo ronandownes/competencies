@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inspection findings · Senior Cycle and SEN · Competencies</title>
+<link rel="icon" href="./well-connected-mark.svg" type="image/svg+xml">
+<style>
+:root{--ink:#193849;--quiet:#4c6169;--line:#d3dfe1;--accent:#07695e;font:16px/1.53 system-ui,sans-serif;color:var(--ink)}
+*{box-sizing:border-box}
+body{width:min(1080px,93%);margin:auto}
+header,nav,.tools,.modes,footer,.links,.row{display:flex;align-items:center;gap:8px 18px;flex-wrap:wrap}
+header,.tools,footer,.row{justify-content:space-between}
+header,footer{padding:16px 0;font-size:.92rem;border-bottom:1px solid var(--line)}
+.brand{display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;font-size:1.04rem}
+a{color:var(--accent);text-underline-offset:.2em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid #1972a1;outline-offset:3px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(1.7rem,4vw,2.25rem);line-height:1.18;letter-spacing:-.04em;margin:22px 0 7px}
+#intro{max-width:85ch;color:var(--quiet);font-size:.96rem}
+.links{margin:12px 0 6px;font-size:.91rem}
+#controls{position:sticky;top:0;background:#fff;border-bottom:1px solid var(--line);padding-top:10px}
+#sets{gap:4px}
+#sets a{border-radius:6px;color:var(--ink);font-weight:620;padding:7px 10px;text-decoration:none}
+#sets a[aria-current]{background:var(--ink);color:white}
+#sets a:not([aria-current]):hover{background:#edf4f6}
+input{border:1px solid #9aafba;border-radius:6px;color:inherit;padding:9px 11px;font-size:1rem;width:min(100%,255px)}
+.modes{margin-top:7px;gap:18px}
+.modes a{padding:6px 0;color:var(--quiet);font-size:.96rem;border-bottom:3px solid transparent;text-decoration:none}
+.modes a[aria-current]{border-color:var(--accent);color:var(--accent);font-weight:680}
+.row{font-size:.87rem;color:var(--quiet);padding:10px 0}
+h2{font-size:1.15rem;margin:14px 0 9px;letter-spacing:-.02em}
+article{display:grid;grid-template-columns:30% 1fr;gap:3.5%;padding:16px 0;border-top:1px solid var(--line);break-inside:avoid}
+h3{font-size:1.02rem;line-height:1.34;font-weight:670}
+.special{--accent:#754473}
+.meta{display:block;color:var(--quiet);margin-top:4px;font-size:.85rem}
+.detail{margin-top:6px;font-size:.9rem;color:var(--quiet)}
+article a{font-size:.86rem;font-weight:600;white-space:nowrap}
+footer{border-top:1px solid var(--line);margin:18px 0}
+[hidden]{display:none!important}
+@media(max-width:900px){#controls{position:static}input{width:100%}header nav,.links{gap:8px 13px}#sets a{padding:7px;font-size:.93rem}}
+@media(max-width:670px){article{display:block}.meta{margin:5px 0 7px}.links{font-size:.88rem}header{font-size:.85rem}h1{margin-top:15px}}
+@media print{header,#controls,.links,footer,#clear{display:none}body{width:100%;font-size:10pt}article{padding:8pt 0}}
+</style>
+</head>
+<body id="top">
+<header>
+<a class="brand" href="./"><img src="./well-connected-mark.svg" alt="" width="24" height="24">Competencies</a>
+<nav aria-label="Study"><a href="./#/autism">Autism</a><a href="./#/inclusion">Support</a><a href="./inspection-findings.html#special">Special schools · all ages</a><a href="./#/inspection/reports/inclusion">Report archive</a></nav>
+</header>
+<main>
+<h1>Inspection findings</h1>
+<p id="intro"></p>
+<nav class="links" aria-label="Interview answers">
+<a href="./#/autism/dun-chaoin">Dún Chaoin</a><a href="./#/autism/pre-teaching-vocabulary">Pre-teaching vocabulary</a><a href="./#/inclusion/student-support-file">Student Support Plan</a><a href="./#/inclusion/sen-department">How the SEN department works</a>
+</nav>
+<div id="controls">
+<div class="tools">
+<nav id="sets" aria-label="Report selection">
+<a href="#senior">Senior Cycle</a><a href="#special">Senior Cycle · special schools</a><a href="#sen">Post-primary SEN · all years</a>
+</nav>
+<input id="search" type="search" aria-label="Search the selected reports" placeholder="Search schools or topics">
+</div>
+<nav class="modes" aria-label="Reading view"><a id="findings" href="#senior">Findings</a><a id="recommendations" href="#senior/recommendations">Recommendations</a></nav>
+</div>
+<div class="row"><span id="count" role="status"></span><a id="clear" href="#" hidden>Clear search</a></div>
+<div id="results"></div>
+<noscript>Enable JavaScript to filter the inspection reports.</noscript>
+</main>
+<footer><span>Selected Irish inspections · December 2026</span><a href="#top" id="back">Back to top ↑</a></footer>
+<script>
+'use strict';
+// A separate Senior Cycle passage and page are required for inclusion in the Senior Cycle view.
+const reports=[
+  {
+    "school": "Scoil Bernadette, Montenotte, Cork",
+    "year": 2026,
+    "url": "https://assets.gov.ie/static/documents/adcdad80/18458A_CEM_46502_20260331.pdf",
+    "special": true,
+    "senior": "Students’ assessment portfolios included LCA key assignments and tasks.",
+    "seniorPage": 4,
+    "context": "The school offered TY, Senior Cycle Level 2 and Leaving Certificate Applied (LCA).",
+    "contextPage": 3,
+    "report": 31
+  },
+  {
+    "school": "St Joseph’s Special School, Waterford",
+    "year": 2025,
+    "url": "https://www.stjosephsspecialschool.ie/media/download_gallery/Curriculum%20Evaluation%20report.pdf",
+    "special": true,
+    "senior": "Senior students preparing to leave school benefited from structured vocational work experience.",
+    "seniorPage": 5,
+    "context": "The school ran its own Senior Cycle programme and was planning for Senior Cycle Levels 1 and 2.",
+    "contextPage": 5,
+    "report": 32
+  },
+  {
+    "school": "School of the Holy Spirit, Kilkenny",
+    "year": 2026,
+    "url": "https://assets.gov.ie/static/documents/acc2eedb/19523N_CEM_47705_20260922.pdf",
+    "special": true,
+    "senior": "Junior and Senior Cycle students recorded their progress in individual digital and paper portfolios.",
+    "seniorPage": 5,
+    "context": "Senior Cycle Levels 1 and 2 and LCA were available.",
+    "contextPage": 3,
+    "report": 34
+  },
+  {
+    "school": "St Patrick’s Special School, Enniscorthy",
+    "year": 2026,
+    "url": "https://assets.gov.ie/static/documents/c1b4264e/19240B_Follow_Through_48382_20261011.pdf",
+    "special": true,
+    "senior": "Staff used common planning templates and detailed monthly records across Junior and Senior Cycle. Leaders monitored the agreed assessment arrangements.",
+    "seniorPage": 3,
+    "report": 36
+  },
+  {
+    "school": "Our Lady of Fatima School, Wexford",
+    "year": 2024,
+    "url": "https://ladyoffatimaschool.ie/wp-content/uploads/2024/11/19266T_CEM_41593_20241004-PUBLISHED.pdf",
+    "special": true,
+    "senior": "The school’s language and communication plan linked provision across programmes, including Senior Cycle and LCA.",
+    "seniorPage": 5,
+    "context": "Teachers and SNAs had time to share expertise.",
+    "contextPage": 5
+  },
+  {
+    "school": "Coláiste Muire, Ennis",
+    "year": 2026,
+    "type": "Focused SEN evaluation",
+    "page": 4,
+    "finding": "The coordinator and teaching team arranged small-group and individual support in response to emerging needs across both cycles.",
+    "recommendation": "Use support plans to guide teaching, activities and review. Rethink the blanket Business timetable for students with language exemptions.",
+    "seniorPage": 4,
+    "senior": "All Senior Cycle students exempt from Irish or a modern foreign language were timetabled together for Business from the school’s main allocation.",
+    "extraPage": 5,
+    "extra": "Share planning responsibilities across the core team. Give teachers providing substantial support time to prepare the plans of students they teach.",
+    "url": "https://assets.gov.ie/static/documents/ff3fd1aa/61930Q_FocusedSENPP_46416_20260528.pdf",
+    "seniorRec": "Change the arrangement so provision matches individual needs."
+  },
+  {
+    "school": "Presentation Secondary School, Ballyphehane",
+    "year": 2026,
+    "type": "Whole-school evaluation",
+    "page": 6,
+    "finding": "Every lesson displayed key words at the outset. In only a few did students get to use them. Some teachers invited answers in each learner’s preferred mode of expression.",
+    "recommendation": "Review the whole-school approach so learners have opportunities to use and acquire subject vocabulary.",
+    "seniorPage": 7,
+    "senior": "TY, LCVP and LCA formed part of a flexible curriculum designed around student strengths and preparation for life after school.",
+    "url": "https://static1.squarespace.com/static/5db2af0e359014227a49ddaf/t/6a8817b4dd6223756f01f4cb/1787303860255/Pres%2BBallyphehane%2B2026%2BWhole%2BSchool%2BEvaluation%3A%2BManagement%2C%2BLeadership%2Band%2BLearning.pdf"
+  },
+  {
+    "school": "Scoil Mhuire Secondary School, Buncrana",
+    "year": 2026,
+    "type": "Whole-school evaluation",
+    "page": 5,
+    "finding": "Students with complex needs explored sensory materials. Staff used calming activities effectively in special classes. Differentiation varied in mainstream lessons.",
+    "recommendation": "Appoint a dedicated special-class coordinator, consolidate the mainstream support team and develop a team-teaching model.",
+    "seniorPage": 7,
+    "senior": "LCA students could take Leaving Certificate Mathematics. Inspectors praised the range of learning experiences and review processes in TY and LCA.",
+    "url": "https://storage.googleapis.com/iclasscrm_files/104/Images/Content/2026/154/pd51-62770C_WSEMLLPP_46724_20260330_1.pdf"
+  },
+  {
+    "school": "Coláiste an Chroí Naofa, Carraig na bhFear",
+    "year": 2026,
+    "type": "Promotion of wellbeing",
+    "page": 6,
+    "finding": "The SEN team used online support files to give teachers appropriate access and help departments set and monitor individual subject targets.",
+    "recommendation": "Progress discussions on introducing LCA to widen the pathways available to students.",
+    "seniorPage": 6,
+    "senior": "The school was considering adding Leaving Certificate Applied (LCA).",
+    "url": "https://static1.squarespace.com/static/5d5d3b224a04b700018d09a1/t/69f48ad655b8ec6d8e65594d/1777634006943/62130M_PromotionOfWellbeing_46086_20260319.pdf",
+    "seniorRec": "Progress discussions on introducing LCA to broaden access."
+  },
+  {
+    "school": "Coláiste Lorcáin, Castledermot",
+    "year": 2026,
+    "type": "Follow-through",
+    "page": 4,
+    "finding": "Staff collected attendance, attainment and support-file data. They needed to use it more precisely in planning.",
+    "recommendation": "Develop a core SEN team. Use the evidence to set measurable targets and match interventions to the priority learning need.",
+    "url": "https://storage.googleapis.com/iclasscrm_files/3053/Images/Content/2026/135/uq76-WSE_MLL_Follow_Through_Report_April_2026.pdf"
+  },
+  {
+    "school": "Ballymakenny College, Drogheda",
+    "year": 2025,
+    "type": "Whole-school evaluation",
+    "page": 8,
+    "finding": "The team communicated learning needs clearly and reviewed support levels collaboratively. In-class support was the main approach.",
+    "recommendation": "Plan co-teaching around identified targets, record individual progress and review how well in-class support works.",
+    "seniorPage": 7,
+    "senior": "Only students with an Irish exemption could take the Leaving Certificate Vocational Programme (LCVP).",
+    "extraPage": 7,
+    "extra": "Three teachers coordinated the autism classes, supported by a deputy principal. They used visual schedules, recorded progress and led training for mainstream colleagues.",
+    "url": "https://www.ballymakennycollege.ie/Content/2025/8/pl54-91573N_WSEMLLPP_42828_20250204.pdf",
+    "seniorRec": "Widen access to LCVP and develop LCA provision."
+  },
+  {
+    "school": "Ard Scoil na nDéise, Dungarvan",
+    "year": 2025,
+    "type": "Whole-school evaluation",
+    "page": 7,
+    "finding": "Teachers identified needs early, consulted parents and adjusted support so students could move on when ready. The staff providing it changed annually.",
+    "recommendation": "Form a smaller core team and consider extending team teaching.",
+    "seniorPage": 6,
+    "senior": "Inspectors found systematic support through Junior and Senior Cycle for students facing personal, social or learning difficulties.",
+    "url": "https://storage.googleapis.com/iclasscrm_files/40/Images/Content/2026/26/qw68-xq8664900W_WSEMLLPP_Final_Report_1.pdf"
+  },
+  {
+    "school": "Presentation Secondary School, Listowel",
+    "year": 2025,
+    "type": "Whole-school evaluation",
+    "page": 7,
+    "finding": "Leadership and the SEN team analysed individual needs and strengthened a smaller core team to give students greater continuity.",
+    "recommendation": "Check that subject choices preserve access to RSE for all Senior Cycle students.",
+    "seniorPage": 7,
+    "senior": "Students were unclear about arrangements for Relationships and Sexuality Education (RSE) in Sixth Year.",
+    "url": "https://presentationsecondarylistowel.ie/wp-content/uploads/2026/02/pssl-Inspection-reports.pdf",
+    "seniorRec": "Check that subject choices preserve access to RSE for all Senior Cycle students."
+  },
+  {
+    "school": "St Joseph’s CBS, Fairview",
+    "year": 2025,
+    "type": "Mathematics inspection",
+    "page": 6,
+    "finding": "SETs and mainstream teachers communicated closely, helping students receive consistent in-class support.",
+    "recommendation": "Compare certificate results with initial and ongoing assessment to judge how much progress students made.",
+    "seniorPage": 4,
+    "senior": "In an LCA Mathematical Applications lesson a real-life problem was addressed in theory.",
+    "extraPage": 5,
+    "extra": "Most learners in the four autism classes studied Maths at Level 3 or above. Level 2 learners worked alongside Level 3 peers.",
+    "url": "https://stjosephsfairview.ie/wp-content/uploads/2026/01/Subject-inspection-Maths-Jan-2025.pdf",
+    "seniorRec": "Give LCA students opportunities to apply the mathematics in practical tasks."
+  },
+  {
+    "school": "North Wicklow Educate Together Secondary School, Bray",
+    "year": 2025,
+    "type": "Whole-school evaluation",
+    "page": 7,
+    "finding": "A core SET team set targets and planned support with a wider teaching team. Students from the three autism classes generally participated well in mainstream classes. Peers also joined them.",
+    "recommendation": "Expand the specialist team as the school grows. Write measurable targets that students can reach and subject teachers can apply.",
+    "seniorPage": 7,
+    "senior": "Individual guidance meetings helped Senior Cycle students choose subjects, courses and careers.",
+    "url": "https://static1.squarespace.com/static/5d8cb41be2339206f78609c9/t/68d26a987ee0725bc3d175b0/1758620312311/NWETSS%2BWhole%2BSchool%2BInspection%2BReport%2BFINAL%2B2025.pdf"
+  },
+  {
+    "school": "Loreto College, Swords",
+    "year": 2025,
+    "type": "Whole-school evaluation",
+    "page": 8,
+    "finding": "Detailed support files recorded actions and communication. Many teachers had only one learning-support period each week.",
+    "recommendation": "Involve students in setting and reviewing targets. Make relevant guidance easy for subject teachers to locate and improve continuity of staffing.",
+    "url": "https://www.loretoswords.ie/wp-content/uploads/2026/03/WSE-MLL-report-March-2026.pdf"
+  },
+  {
+    "school": "Patrician Academy, Mallow",
+    "year": 2024,
+    "type": "Inclusive practice",
+    "page": 7,
+    "finding": "Staff matched work placements to students’ plans for life after school. Inspectors recognised the support of SNAs.",
+    "recommendation": "Individualise access to mainstream subjects for students in the mild general learning disability class and provide autism-specific interventions where needed.",
+    "seniorPage": 7,
+    "senior": "TY, LCA and LCVP provided work experience. Students with complex needs had individual arrangements matched to their identified progression routes.",
+    "url": "https://patricianacademy.com/wp-content/uploads/2024/06/62330U-SEN-Inspection-Report-June-2024.pdf"
+  },
+  {
+    "school": "Ashbourne Community School",
+    "year": 2024,
+    "type": "Inclusive practice",
+    "page": 6,
+    "finding": "Teachers received an at-a-glance guide to students’ strengths and strategies. Some parents needed greater clarity about the individual plan.",
+    "recommendation": "Explain the support-file process, arrangements for meetings and how targets are reviewed in the school policy.",
+    "extraPage": 7,
+    "extra": "At Junior Cycle, most L2LP provision took place in withdrawal groups. Inspectors recommended more opportunities to learn alongside peers.",
+    "url": "https://www.ashcom.ie/_files/ugd/794840_4a1965d48a55480f816be1fa1c43e8e2.pdf"
+  },
+  {
+    "school": "Coláiste Mhuire, Johnstown",
+    "year": 2024,
+    "type": "Inclusive practice",
+    "page": 4,
+    "finding": "Teachers in the strongest lessons deliberately returned to key words and phrases.",
+    "recommendation": "Have the SEN department coordinate how subject teachers explain and revisit specialist vocabulary across the continuum of support.",
+    "seniorPage": 6,
+    "senior": "Senior Cycle students had a mentoring programme. Students and parents helped decide on pathways such as LCA.",
+    "extraPage": 7,
+    "extra": "Inspectors commended individual exit plans, increasing independence and regular review of placement in the autism class.",
+    "url": "https://colaistemhuirekk.ie/wp-content/uploads/2024/09/70600T_SENPP_39410_20240318.pdf"
+  },
+  {
+    "school": "Portmarnock Community School",
+    "year": 2024,
+    "type": "Whole-school evaluation",
+    "page": 7,
+    "finding": "A core team met regularly. The coordinator shared classroom strategies and targets with teachers. Students exempt from Irish had varied needs.",
+    "recommendation": "Review the support provided during Irish so that it targets each student’s identified needs.",
+    "url": "https://www.portmarnockcommunityschool.ie/wp-content/uploads/2024/10/305465_91324P_WSEMLLPP_38058_20240527-2.pdf"
+  },
+  {
+    "school": "Educate Together Secondary School, Wicklow",
+    "year": 2024,
+    "type": "Whole-school evaluation",
+    "page": 8,
+    "finding": "Twenty-eight teachers provided most support in mainstream classes. More complex needs could require additional targeted teaching.",
+    "recommendation": "Build a smaller core team to improve continuity. Broaden entry assessments and use progress tracking to identify unmet needs.",
+    "url": "https://site-812187.mozfiles.com/files/812187/292367_68345R_WSEMLLPP_37647_20240209.pdf"
+  },
+  {
+    "school": "Presentation Secondary School, Mitchelstown",
+    "year": 2024,
+    "type": "Whole-school evaluation",
+    "page": 7,
+    "finding": "Five SEN team leaders met regularly and used the school platform to update staff. An SEN teacher observed incoming students in their primary classrooms to plan support.",
+    "recommendation": "Consider a wider range of team-teaching approaches. Keep the consistency and impact of supplementary staffing arrangements under review.",
+    "seniorPage": 7,
+    "senior": "Cooperation with a neighbouring school gave Senior Cycle students access to additional subjects.",
+    "url": "https://static1.squarespace.com/static/5de3dbbf24b1dd71d894d280/t/68c95b01edd7773b1c5664fb/1758026497374/WSE%2BMLL%2BFinal%2BReport.pdf"
+  },
+  {
+    "school": "St Brigid’s Secondary School, Killarney",
+    "year": 2024,
+    "type": "Whole-school evaluation",
+    "page": 7,
+    "finding": "Each year group had a coordinator with planning time and responsibility for support files and targets. The core SEN team met weekly. Withdrawal was the main form of support.",
+    "recommendation": "Explore greater use of team teaching to support inclusion.",
+    "seniorPage": 7,
+    "senior": "TY combined modular learning with portfolio assessment. Inspectors praised the coordination and promotion of LCA and LCVP.",
+    "url": "https://stbrigidskillarney.ie/wp-content/uploads/2025/06/WSE-MLL-October-2024-Final-Report.pdf"
+  },
+  {
+    "school": "Errigal College, Letterkenny",
+    "year": 2023,
+    "type": "Inclusive practice",
+    "page": 5,
+    "finding": "Most additional hours supported students. Some SET time funded Senior Cycle subjects and study or homework periods.",
+    "recommendation": "End the inappropriate use of these hours and direct them to identified learning needs.",
+    "seniorPage": 5,
+    "senior": "The school used some special education teaching hours for Senior Cycle subjects and for study or homework periods.",
+    "extraPage": 7,
+    "extra": "Parents and guidance staff contributed to decisions on programmes and routes beyond school.",
+    "url": "https://errigalcollege.ie/wp-content/uploads/2024/01/71200I_SENPP_35532_20231009.pdf",
+    "seniorRec": "Use these hours to teach students with identified needs."
+  },
+  {
+    "school": "Blackwater Community School, Lismore",
+    "year": 2023,
+    "type": "Whole-school evaluation",
+    "page": 7,
+    "finding": "Pre-entry summer provision helped students get to know their new school. Staff worked with parents and increased access to mainstream lessons.",
+    "recommendation": "Provide training in evidence-based, autism-specific interventions for teachers working in the special classes.",
+    "url": "https://www.blackwatercs.com/wp-content/uploads/2024/06/Blackwater-Community-School-WSE-Report-March-2024.pdf"
+  },
+  {
+    "school": "Midleton College",
+    "year": 2023,
+    "type": "Whole-school evaluation",
+    "page": 7,
+    "finding": "New SEN teachers received induction. Mainstream teachers received practical advice. Three quarters of teachers delivered additional support.",
+    "recommendation": "Establish a smaller core team. Group students for withdrawal by shared learning need and protect access to SPHE.",
+    "seniorPage": 7,
+    "senior": "Relationships and Sexuality Education was provided in each Senior Cycle year.",
+    "url": "https://www.midletoncollege.ie/wp-content/uploads/2024/05/291167_62370J_WSEMLLPP_36080_20231215-2.pdf"
+  },
+  {
+    "school": "Ratoath College",
+    "year": 2023,
+    "type": "Whole-school evaluation",
+    "page": 8,
+    "finding": "Support files recorded needs and useful teaching strategies. The core SEN team had no weekly timetabled meeting.",
+    "recommendation": "Timetable joint planning, review targets for progression and organise intervention groups around priority needs.",
+    "seniorPage": 7,
+    "senior": "A timetable clash meant that Applied Maths students missed guidance.",
+    "url": "https://www.ratoathcollege.ie/wp-content/uploads/2024/02/290223-WSEMLL-Report.pdf",
+    "seniorRec": "Change the option block to protect access to guidance."
+  },
+  {
+    "school": "McEgan College, Macroom",
+    "year": 2023,
+    "type": "Whole-school evaluation",
+    "page": 5,
+    "finding": "Inspectors recognised an inclusive ethos and identified a need for more focused deployment of special education resources.",
+    "recommendation": "Review the organisation of support. Reduce fragmentation across teachers and group students for withdrawal according to similar needs.",
+    "url": "https://www.mcegan.ie/images/Reports/WholeSchoolEvaluation2024.pdf"
+  },
+  {
+    "school": "Lusk Community College",
+    "year": 2023,
+    "type": "Whole-school evaluation",
+    "page": 7,
+    "finding": "The SEN coordinator shared targets and strategies with teachers. The core team met when needed. Co-teaching worked best when the two teachers agreed roles and planned for the learners identified.",
+    "recommendation": "Timetable core team meetings so staff can attend and plan support together.",
+    "seniorPage": 7,
+    "senior": "Inspectors commended the mentoring provided by teachers to Sixth Year students.",
+    "url": "https://www.luskcommunitycollege.ie/uploads/1/3/8/9/138919081/76213t_wsemllpp_33851_20230217.pdf",
+    "seniorRec": "Make tracking more systematic and involve students, year heads and subject teams."
+  },
+  {
+    "school": "St Caimin’s Community School, Shannon",
+    "year": 2010,
+    "type": "Special educational needs · Historical",
+    "page": 3,
+    "finding": "Regular contact between subject teachers and the support team helped staff plan for inclusion.",
+    "recommendation": "Consider extending team teaching and make time to share inclusive classroom practice.",
+    "recPage": 8,
+    "seniorPage": 3,
+    "senior": "Inspectors found team teaching effective in Leaving Certificate Applied, particularly in Maths, Gaeilge and Vocational Preparation. This describes the school in 2010.",
+    "url": "https://assets.gov.ie/static/documents/09fe3ad4/st-caimins-secondary-school-shannon-clare.pdf"
+  }
+];
+const byId=id=>document.getElementById(id);
+const input=byId('search');
+const sets=[...document.querySelectorAll('#sets a')];
+const clean=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f'’]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
+function el(tag,txt,cls){
+ const node=document.createElement(tag);node.textContent=txt;
+ if(cls)node.className=cls;return node;
+}
+function passage(item,txt,page,cls){
+ const p=el('p',txt,cls);
+ const a=el('a','PDF p. '+page+' ↗');a.href=item.url+'#page='+page;
+ a.target='_blank';a.rel='noopener';a.setAttribute('aria-label',item.school+' · PDF page '+page);
+ p.append(' ',a);return p;
+}
+function render(){
+ const [scope,view]=location.hash.slice(1).split('/');
+ const current=sets.find(a=>a.hash==='#'+scope)||sets[0];
+ const senior=current.hash!=='#sen',special=current.hash==='#special';
+ const rec=view==='recommendations'&&!special;
+ for(const a of [...sets,byId('findings'),byId('recommendations')]){
+  if(a===current||a.id===(rec?'recommendations':'findings'))a.setAttribute('aria-current','page');
+  else a.removeAttribute('aria-current');
+ }
+ byId('recommendations').hidden=special;
+ byId('findings').href=current.hash;
+ byId('recommendations').href=current.hash+'/recommendations';
+ byId('intro').textContent=special?
+ 'These inspections identify Senior Cycle programmes or planning. The separate recommendations cover the whole school or, in one case, primary provision.':
+ senior?(rec?'Only recommendations that specifically concern Senior Cycle provision are shown. Wider recommendations are available under Post-primary SEN or Special schools · all ages.':
+ 'Each entry identifies Senior Cycle provision, planning or access. In mainstream schools some findings concern all students in a programme. Select Post-primary SEN for the wider work of the support team.'):
+ 'Special education in mainstream post-primary schools across all year groups. The reports cover teaching, special classes, deployment of staff and reviews of individual support.';
+ document.title=current.textContent+' · '+(rec?'Recommendations':'Findings')+' · Competencies';
+ const words=clean(input.value).split(/\s+/).filter(Boolean);
+ const result=byId('results');result.replaceChildren();
+ let total=0,count=0;
+ for(const isSpecial of [true,false]){
+  const section=el('section','',isSpecial?'special':'');
+  if(senior)section.append(el('h2',isSpecial?'Special schools':'Mainstream post-primary schools'));
+  for(const item of reports){
+   if(!!item.special!==isSpecial||special&&!isSpecial||!senior&&isSpecial)continue;
+   const txt=senior?(rec?item.seniorRec:item.senior):(rec?item.recommendation:item.finding);
+   if(!txt)continue;
+   total++;
+   const article=el('article',''),left=el('div',''),right=el('div','');
+   left.append(el('h3',item.school),el('span',item.year+' · '+(item.type||'Special school'),'meta'));
+   const page=senior?item.seniorPage:(rec&&item.recPage||item.page);
+   right.append(passage(item,txt,page));
+   if(item.context){
+    if(item.contextPage===page)right.append(el('p',item.context,'detail'));
+    else right.append(passage(item,item.context,item.contextPage,'detail'));
+   }
+   if(!senior&&!rec&&item.extra)right.append(passage(item,item.extra,item.extraPage,'detail'));
+   if(item.report){
+    const a=el('a',item.report===36?'Primary recommendation →':'Whole-school recommendation →');
+    a.href='./inspection-findings.html#special/recommendations/'+item.report;
+    left.append(a);
+   }
+   article.append(left,right);
+   const search=clean([item.year,item.school,item.type||'',...Array.from(right.children,p=>p.textContent)].join(' '));
+   if(!words.every(word=>search.includes(word)))continue;
+   section.append(article);count++;
+  }
+  if(section.querySelector('article'))result.append(section);
+ }
+ byId('count').textContent=(words.length?count+' of '+total:total)+' reports';
+ byId('clear').hidden=!input.value;
+ if(!count)result.append(el('p','No matching reports. Try a school name or a shorter search.'));
+}
+input.addEventListener('input',render);
+byId('clear').onclick=e=>{e.preventDefault();input.value='';render();input.focus()};
+byId('back').onclick=e=>{e.preventDefault();scrollTo(0,0)};
+window.addEventListener('hashchange',()=>{input.value='';render();scrollTo(0,0)});
+render();
+</script>
+</body>
+</html>

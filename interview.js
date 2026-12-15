@@ -25,7 +25,7 @@ function questionIndex(q) {
 }
 const schoolSet = [
   "tell-us-about-yourself","know-our-school","why-teach-maths","why-teach-science","good-teacher","teaching-evolution","why-st-caimins","living-school-ethos","teaching-philosophy","school-community","recent-science-maths","pedagogy","group-work","abstract-maths","maths-difficulties","science-difficulties","maths-numeracy","planning-learning","planning-science","atom-model-star","scientific-literacy","scientific-literacy-star","physics-investigation","ty-maths-plan","physics-assessment","physics-aac-preparation","physics-aac-brief","physics-aac-authentication","physics-aac-ai","physics-aac-professional","active-learning","lab-safety",
-  "differentiation","aen","sen-policy","continuum","support-for-all","school-support-for-some","school-support-plus","complex-needs","adhd-support","adhd","working-in-a-special-class","formative","formative-star","feedback","reassessment","parent-teacher-meeting",
+  "differentiation","aen","sen-policy","continuum","support-for-all","school-support-for-some","school-support-plus","complex-needs","adhd-support","adhd","working-in-a-special-class","dun-chaoin","pre-teaching-vocabulary","sen-department","formative","formative-star","feedback","reassessment","parent-teacher-meeting",
   "assessment-recognise-maths-potential","sse-numeracy","sse-reading","sse-2026","sse-monitoring","digital-tools","digital-tools-star","digital-responsibilities",
   "relate","relate-star","names-star","entry-routine","challenging","code-values","code-expectations","code-homework","code-recognition","code-disruption",
   "safeguarding","disclosure","gdpr","secure","bi-cinealta","sip-evolution","ai-plan","digital-ai-classroom","digital-ai-current","contribution-school","whole-school-guidance","effectiveness",
@@ -52,10 +52,10 @@ const relatedQuestions = {
   "maths-difficulties":["reading-attainment","abstract-maths","maths-anxiety","science-difficulties","planning-learning"],
   "science-difficulties":["reading-attainment","maths-difficulties","scientific-literacy","planning-science"],
   "abstract-maths":["planning-learning","planning-science","scaffolding","visualiser-teaching"],
-  "planning-learning":["abstract-maths","primary-to-post-primary-maths","venn-diagrams","planning-science"],
+  "planning-learning":["entry-routine","abstract-maths","primary-to-post-primary-maths","venn-diagrams","planning-science"],
   "primary-to-post-primary-maths":["venn-diagrams","planning-learning"],
   "venn-diagrams":["primary-to-post-primary-maths","planning-learning","abstract-maths"],
-  "planning-science":["scientific-literacy-star","atom-model-star","atom-model-study","scientific-literacy","planning-learning","abstract-maths"],
+  "planning-science":["active-learning","scientific-literacy-star","atom-model-star","atom-model-study","scientific-literacy","planning-learning","abstract-maths"],
   "atom-model-star":["atom-model-study","formative","scientific-literacy-star"],
   "atom-model-study":["planning-science","atom-model-star","scientific-literacy-star"],
   "scientific-literacy":["reading-attainment-star","scientific-literacy-star","planning-science"],
@@ -116,7 +116,7 @@ const relatedQuestions = {
   "autism-training":["autism-strengths-and-needs","development","autism-review","autism-asiam"],
   "autism-asiam":["autism-star","why-st-caimins","autism-training","working-in-a-special-class","autism-learning-environment"],
   "autism-learning-environment":["autism-learning-environment-star","autism-learning-environment-study","autism-asiam","entry-routine"],
-  "entry-routine":["relate","positive","autism-learning-environment"],
+  "entry-routine":["explicit-instruction","planning-learning","relate","positive","autism-learning-environment"],
   "autism-star":["autism-asiam","autism-emotional-regulation","autism-sensory-needs","autism-study","autism-review"],
   "dyslexia-star":["dyslexia"],
   "dyspraxia":["dyspraxia-star","handwriting","visualiser-inclusion"],
@@ -124,7 +124,13 @@ const relatedQuestions = {
   "handwriting":["dyspraxia","dyspraxia-star"],
   "visualiser-inclusion":["dyspraxia","scaffolding","visualiser-teaching"],
   "adhd-support":["aen","adhd"], "adhd":["adhd-support","aen"],
-  "working-in-a-special-class":["autism-general","school-support-plus","general-learning-disability","autism-strengths-and-needs","aen","joint-attention","collaboration"],
+  "dun-chaoin":["pre-teaching-vocabulary","special-class-study","sen-department","autism-communication","student-support-file"],
+  "pre-teaching-vocabulary":["reinforce-key-terms","teaching-reading","student-support-file","sen-department"],
+  "sen-department":["sen-policy","student-support-file","collaboration","working-in-a-special-class","dun-chaoin","pre-teaching-vocabulary"],
+  "student-support-file":["autism-communication","autism-review","sen-department","pre-teaching-vocabulary"],
+  "autism-communication":["student-support-file","dun-chaoin","autism-collaboration"],
+  "active-learning":["scientific-literacy-star","planning-science","feedback","explicit-instruction"],
+  "working-in-a-special-class":["dun-chaoin","pre-teaching-vocabulary","autism-general","school-support-plus","general-learning-disability","autism-strengths-and-needs","aen","joint-attention","collaboration"],
   "autism-strengths-and-needs":["autism-communication","autism-sensory-needs","autism-emotional-regulation"],
   "exceptionally-able":["differentiating-upwards","assessment-cat4-iq"],
   "differentiating-upwards":["exceptionally-able","assessment-recognise-maths-potential"],
@@ -151,7 +157,7 @@ const relatedQuestions = {
   "clare-toolkit":["school-avoidance","prevention"],
   "safeguarding":["disclosure","gdpr","secure"],
   "formative":["formative-star","formative-study","feedback","reassessment","school-systems","self-assessment"],
-  "feedback":["reassessment","feedback-study","parent-teacher-meeting","self-assessment"],
+  "feedback":["active-learning","reassessment","feedback-study","parent-teacher-meeting","self-assessment"],
   "reassessment":["feedback-study","parent-teacher-meeting","summative"],
   "parent-teacher-meeting":["feedback","reassessment","self-assessment"],
   "formative-star":["formative","questioning","effectiveness"],
@@ -173,6 +179,14 @@ const supportLinks = {
 };
 const signpostLinks = {
   pedagogy:{"group work":"group-work","visualiser":"visualiser-teaching","digital learning technologies":"digital-tools","Formative assessment":"formative"},
+  "autism-communication":{"Student Support Plan":"student-support-file"},
+  "dun-chaoin":{"Learning Support":"sen-department","Then I’d wait":"autism-communication"},
+  "sen-department":{"Student Support File":"student-support-file","pre-teach":"pre-teaching-vocabulary"},
+  "student-support-file":{"preferred way of communicating":"autism-communication"},
+  "pre-teaching-vocabulary":{"specialist vocabulary":"reinforce-key-terms"},
+  "entry-routine":{"plan that transition":"explicit-instruction"},
+  "planning-science":{"assessment task":"active-learning"},
+  "active-learning":{"feedback at the bench":"feedback","choose the equipment":"scientific-literacy-star"},
   aen:supportLinks, continuum:supportLinks,
   "autism-general":{
     ...supportLinks,
@@ -351,6 +365,32 @@ function renderQuestionMenu(domain, cards) {
     link.textContent="Autism Phrase Wall";
     select.after(link);
   }
+  if(domain?.slug==="autism" || domain?.slug==="inclusion"){
+    const autism=domain.slug==="autism";
+    const shortcuts=document.createElement("div");
+    shortcuts.className="sen-shortcuts";
+    const main=autism ? "./sen-inspections.html#special" : "./sen-inspections.html#sen";
+    const items=autism ? [
+      ["Inspection findings",main],
+      ["Senior Cycle","./sen-inspections.html#senior"],
+      ["Post-primary SEN","./sen-inspections.html#sen"],
+      ["All ages","./inspection-findings.html#special"],
+      ["Recommendations","./inspection-findings.html#special/recommendations"],
+      ["Dún Chaoin","#/autism/dun-chaoin"],
+      ["SEN department","#/inclusion/sen-department"]
+    ] : [
+      ["Post-primary SEN inspections",main],
+      ["Senior Cycle","./sen-inspections.html#senior"],
+      ["SEN department","#/inclusion/sen-department"]
+    ];
+    for(const [text,href] of items){
+      const a=document.createElement("a");
+      a.href=href;a.textContent=text;
+      if(autism && href===main)a.title="Special schools · Senior Cycle";
+      shortcuts.append(a);
+    }
+    select.after(shortcuts);
+  }
   if(domain?.slug==="ethos"){
     const link=document.createElement("a");
     link.className="ethos-reading";
@@ -449,6 +489,19 @@ function vennExample(){
   return figure;
 }
 
+// Link to the exact reading view and report, keeping summaries in the collection.
+const inspectionExamples={
+  "pre-teaching-vocabulary":[["Scoil Bernadette · Vocabulary and technology","special/recommendations/31"]],
+  "dun-chaoin":[["Peer learning · Waterford","special/recommendations/32"],["Time to respond · Kilkenny","special/recommendations/34"]],
+  "student-support-file":[["St Nicholas · Communication targets","special/recommendations/33"]],
+  "autism-communication":[["St Nicholas · Communication targets","special/recommendations/33"],["Communication across the day","special/recommendations/40"]],
+  "autism-review":[["Reviewing progress · Offaly","special/recommendations/37"]],
+  "group-work":[["Pairing complementary strengths","special/findings/31"]],
+  "planning-learning":[["Consolidation · Drogheda","science/recommendations/02"]],
+  "planning-science":[["Matching assessment to the verb","science/recommendations/06"]],
+  "scientific-literacy-star":[["Student choice of apparatus","science/recommendations/03"]],
+  "active-learning":[["Designing investigations","science/recommendations/04"],["St Caimin’s · Practical skills, 2007","science/recommendations/05"]]
+};
 function addInterviewTools(panel,q) {
   const box=document.createElement("div");
   box.className="answer-map";
@@ -493,6 +546,21 @@ function addInterviewTools(panel,q) {
     if(seen.has(link.href)){link.remove();return;}
     seen.add(link.href);
     direct.append(link);
+  }
+  for(const [label,hash] of inspectionExamples[q.id] || []){
+    const link=document.createElement("a");
+    link.textContent=label;
+    link.href="./inspection-findings.html#"+hash;
+    addFile(link);
+  }
+  if(["dun-chaoin","sen-department","special-class-study","sen-inspection-findings","sen-inspection-recommendations"].includes(q.id)){
+    const senior=document.createElement("a");
+    senior.href="./sen-inspections.html#senior";
+    senior.textContent="Senior Cycle inspections";
+    const sen=document.createElement("a");
+    sen.href="./sen-inspections.html#sen";
+    sen.textContent="Post-primary SEN inspections";
+    addFile(senior);addFile(sen);
   }
   for(const key of q.activities || []){
     const activity=document.querySelector('#subjects-panel a[data-activity="'+key+'"]');

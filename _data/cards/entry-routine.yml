@@ -5,28 +5,27 @@
   "domain": "Relationships and Behaviour",
   "created_at": "2026-12-14",
   "answer": [
-    "I explicitly teach the entry routine and practise it until students can settle and begin learning independently.",
-    "I greet them at the door, have the first task ready and make sure everyone knows what to take out. I acknowledge a good start and follow up quietly where needed.",
-    "I **plan every transition**. Before students move into pairs I say, “Finish the line you’re on. One of you measures, the other records. Then swap.” I show what a finished result looks like and give warning before we change again.",
-    "I plan the **final transition** just as carefully. I put the **homework up early**, talk through the first question and let them make a start. That gives me time to spot a misunderstanding while I can still help.",
-    "We review what we learned, return the equipment and **leave the room tidy**. Everyone knows where they’re going next. Nobody is trying to copy the homework as the bell goes."
+    "I teach the entry routine explicitly. I greet the students at the door and have the first task ready. I’m quite particular about one thing in Maths. I want a **clear desk** with room to work.",
+    "I expect students to bring a **pencil, ruler and compass** to Maths. They keep them to hand and put the big folder away. When we’re doing a construction, I want everyone ready to draw as soon as I finish modelling the first step.",
+    "I **plan that transition**. Under the visualiser I show them how to set the compass. Then I stop. “Your turn. Draw the first arc. What must stay the same when you move to the other end of the line?” I can see straight away who changes the opening.",
+    "I put the **homework up early** and give them time to start it. Before we put the equipment away, I ask each student to show me one step and explain why it works. We leave the room tidy and everyone knows where they’re going next."
   ],
   "headings": [
     {
       "heading": "Entry",
-      "recall": "Greet them, show the first task and practise the routine."
+      "recall": "What is on the desk?"
     },
     {
-      "heading": "Change of task",
-      "recall": "Finish, move, take a role and swap."
+      "heading": "Equipment",
+      "recall": "What should be to hand?"
     },
     {
-      "heading": "Homework",
-      "recall": "Set it early and watch them make a start."
+      "heading": "Transition",
+      "recall": "How do I move from modelling to everyone drawing?"
     },
     {
-      "heading": "Exit",
-      "recall": "Review, tidy and move on calmly."
+      "heading": "Consolidation",
+      "recall": "Which decision can each student explain?"
     }
   ],
   "searchAliases": [
@@ -35,6 +34,21 @@
     "final transition",
     "rushed homework",
     "end of lesson",
-    "horizontal transitions"
+    "horizontal transitions",
+    "pencil ruler compass",
+    "drawing equipment",
+    "clear desks",
+    "geometry set",
+    "high expectations",
+    "explicit instruction",
+    "plan every transition"
+  ],
+  "lessonPlan": [
+    {
+      "heading": "Moving from watching to drawing",
+      "jump": "Geometry"
+    },
+    "For the perpendicular bisector of AB, I open the compass to more than half the length of AB. I draw arcs above and below the segment from A. Before drawing from B, I ask what must stay the same and why. Students draw the second pair of arcs and join the intersections. Each intersection is the same distance from A and B.",
+    "I make the equipment routine predictable. A student who needs a spare instrument or an adapted grip can get started with the class. I can follow up a recurring difficulty privately."
   ]
 }

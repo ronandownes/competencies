@@ -42,6 +42,13 @@ input[type=search]{border:1px solid #9aafba;border-radius:6px;color:inherit;padd
 article{display:grid;grid-template-columns:29% 1fr;gap:3.5%;padding:17px 0;border-top:1px solid var(--line)}
 article[data-area="maths"]{--accent:#285795}
 article[data-area="special"]{--accent:#754473}
+article{scroll-margin-top:135px}
+article.focus-report{background:#f3f8f7;box-shadow:inset 3px 0 var(--accent);padding-inline:10px}
+.practice{display:none;font-size:.86rem;font-weight:600;margin-top:8px}
+body[data-mode="findings"] .finding-link,body[data-mode="recommendations"] .rec-link{display:inline-block}
+#sen-reading{font-size:.91rem;margin:10px 0 0;gap:7px 16px}
+@media(max-width:930px){article{scroll-margin-top:8px}}
+@media print{.practice,#sen-reading{display:none!important}}
 h2{font-size:1.06rem;line-height:1.34;font-weight:690;letter-spacing:-.015em;color:var(--ink)}
 h2 span{font-size:.81em;color:var(--accent);font-variant-numeric:tabular-nums;margin-right:.55em}
 .meta{color:var(--muted);line-height:1.47;font-size:.86rem;margin-top:6px}
@@ -83,11 +90,14 @@ h2{font-size:1.06rem;margin-bottom:3px}
 <body data-mode="findings" id="start">
 <header>
 <a class="brand" href="./"><img src="./well-connected-mark.svg" alt="" width="24" height="24">Competencies</a>
-<nav aria-label="Resources"><a href="./#/inspection/reports/science">Report archive</a><a href="./Inspectorate-Findings-40-Reports-V1.pdf">PDF · 8 pages</a></nav>
+<nav aria-label="Resources"><a id="archive" href="./#/inspection/reports/science">Report archive</a><a href="./Inspectorate-Findings-40-Reports-V1.pdf">PDF · 8 pages</a></nav>
 </header>
 <main>
 <div class="topline"><h1>Inspection findings</h1><span>40 Irish reports · 2007–2026</span></div>
 <p class="intro" id="intro">The findings are summarised. Each quotation gives the inspector’s own words and links to the original report.</p>
+<nav id="sen-reading" aria-label="Special education" hidden>
+<a href="./#/autism">Autism</a><a href="./sen-inspections.html#special">Special schools · Senior Cycle only</a><a href="./sen-inspections.html#sen">Post-primary SEN</a><a href="./#/autism/dun-chaoin">Dún Chaoin</a><a href="./#/inclusion/sen-department">SEN department</a>
+</nav>
 <div id="tools">
 <div class="filters">
 <nav id="areas" aria-label="Collection">
@@ -108,7 +118,7 @@ h2{font-size:1.06rem;margin-bottom:3px}
 <noscript>All 40 reports are listed below. Enable JavaScript to filter them or read the separate recommendations.</noscript>
 <p id="empty" hidden>No reports matched. <a id="reset" href="#all">Clear search</a></p>
 <div id="reports">
-<article data-area="science" data-physics="no" data-tags="group work roles collaboration">
+<article data-report="01" data-recommendation="Assigning responsibilities" data-area="science" data-physics="no" data-tags="group work roles collaboration">
  <div>
   <h2><span>01</span>Working alone in a group</h2>
   <p class="meta">St Aidan’s Community School, Tallaght · Dublin <small> · 2025 · Science &amp; Biology</small></p>
@@ -122,9 +132,10 @@ h2{font-size:1.06rem;margin-bottom:3px}
   </ul>
   <a class="phrase" href="https://assets.gov.ie/static/documents/8c50e39d/91338D_Subject_Inspection_42682_20250509.pdf#page=4" rel="noopener" target="_blank">“the members of the groups worked alone”</a>
   <p class="rec">Give the group a clear objective and assign each member a specific responsibility.</p>
+  <a class="practice rec-link" href="./#/teaching/group-work">Interview answer · Teaching group work →</a>
  </div>
 </article>
-<article data-area="science" data-physics="no" data-tags="group work discussion collaboration">
+<article data-report="02" data-recommendation="Consolidating learning" data-area="science" data-physics="no" data-tags="group work discussion collaboration">
  <div>
   <h2><span>02</span>Justifying an answer</h2>
   <p class="meta">St Oliver’s Community College, Drogheda · Louth <small> · 2025 · Science &amp; Biology</small></p>
@@ -138,9 +149,10 @@ h2{font-size:1.06rem;margin-bottom:3px}
   </ul>
   <a class="phrase" href="https://socc.ie/wp-content/uploads/2025/09/71761C_Subject_Inspection_Science-Biology.pdf#page=4" rel="noopener" target="_blank">“consider, justify and share their learning”</a>
   <p class="rec">Give students time at the end of the lesson to consolidate what they have learned.</p>
+  <a class="practice rec-link" href="./#/planning/planning-learning">Interview answer · Consolidating learning →</a>
  </div>
 </article>
-<article data-area="science" data-physics="no" data-tags="practical work inquiry investigation numeracy">
+<article data-report="03" data-recommendation="Choosing equipment and methods" data-area="science" data-physics="no" data-tags="practical work inquiry investigation numeracy">
  <div>
   <h2><span>03</span>Who designed the method?</h2>
   <p class="meta">Rath Dara Community College · Dublin <small> · 2023 · Science</small></p>
@@ -154,9 +166,10 @@ h2{font-size:1.06rem;margin-bottom:3px}
   </ul>
   <a class="phrase" href="https://assets.gov.ie/static/documents/09fe3ad4/082e53b6-rath-dara-community-college-rath-dara-community-college-blanchardsto.pdf#page=4" rel="noopener" target="_blank">“analyse and interpret scientific data”</a>
   <p class="rec">Give students opportunities to choose equipment and design their own methods.</p>
+  <a class="practice rec-link" href="./#/planning/scientific-literacy-star">Interview answer · Planning a fair test →</a>
  </div>
 </article>
-<article data-area="science" data-physics="no" data-tags="inquiry practical work investigation numeracy">
+<article data-report="04" data-recommendation="Designing investigations independently" data-area="science" data-physics="no" data-tags="inquiry practical work investigation numeracy">
  <div>
   <h2><span>04</span>Students shaping the investigation</h2>
   <p class="meta">Cnoc Mhuire, Granard · Longford <small> · 2023 · Science</small></p>
@@ -169,9 +182,10 @@ h2{font-size:1.06rem;margin-bottom:3px}
   </ul>
   <a class="phrase" href="https://cnocmhuiregranard.ie/wp-content/uploads/2024/12/63730S_Subject-Inspection_Science.pdf#page=3" rel="noopener" target="_blank">“autonomy to design some aspects of the investigation method”</a>
   <p class="rec">Give students progressively more control over how they design and carry out investigations.</p>
+  <a class="practice rec-link" href="./#/teaching/active-learning">Interview answer · Practical Science →</a>
  </div>
 </article>
-<article data-area="science" data-physics="no" data-tags="practical work assessment experiment">
+<article data-report="05" data-recommendation="Assessing practical skills" data-area="science" data-physics="no" data-tags="practical work assessment experiment">
  <div>
   <h2><span>05</span>Assessing practical skills</h2>
   <p class="meta">St Caimin’s Community School, Shannon · Clare <small> · 2007 · Science</small></p>
@@ -184,9 +198,10 @@ h2{font-size:1.06rem;margin-bottom:3px}
   </ul>
   <a class="phrase" href="https://assets.gov.ie/static/documents/09fe3ad4/st-caimins-community-school-tullyvarraga-shannon-clare.htm#_Toc184549279" rel="noopener" target="_blank">“reinforce the key learning intentions”</a>
   <p class="rec">Give credit for the skills students demonstrate while carrying out the experiment as well as for the written account.</p>
+  <a class="practice rec-link" href="./#/teaching/active-learning">Interview answer · Feedback at the bench →</a>
  </div>
 </article>
-<article data-area="science" data-physics="no" data-tags="modelling inquiry">
+<article data-report="06" data-recommendation="Matching the task to the action verb" data-area="science" data-physics="no" data-tags="modelling inquiry">
  <div>
   <h2><span>06</span>Testing a model’s limits</h2>
   <p class="meta">Coláiste Treasa, Kanturk · Cork <small> · 2024 · Science</small></p>
@@ -199,9 +214,10 @@ h2{font-size:1.06rem;margin-bottom:3px}
   </ul>
   <a class="phrase" href="https://colaistetreasa.com/wp-content/uploads/2024/07/Subject-Inspection-Science-Report-2024pdf.pdf#page=11" rel="noopener" target="_blank">“student inquiry was central to learning”</a>
   <p class="rec">Match each assessment task to the action verb in its learning outcome.</p>
+  <a class="practice rec-link" href="./#/planning/planning-science">Interview answer · Planning Science →</a>
  </div>
 </article>
-<article data-area="science" data-physics="no" data-tags="assessment investigation fair test">
+<article data-report="07" data-recommendation="Acting on feedback" data-area="science" data-physics="no" data-tags="assessment investigation fair test">
  <div>
   <h2><span>07</span>What counts as a fair test?</h2>
   <p class="meta">Our Lady’s Secondary School, Castleblayney · Monaghan <small> · 2023 · Science</small></p>
@@ -216,7 +232,7 @@ h2{font-size:1.06rem;margin-bottom:3px}
   <p class="rec">Help students act on feedback by using it to set targets for their own work.</p>
  </div>
 </article>
-<article data-area="science" data-physics="no" data-tags="numeracy inquiry graphs">
+<article data-report="08" data-recommendation="Making time for consolidation" data-area="science" data-physics="no" data-tags="numeracy inquiry graphs">
  <div>
   <h2><span>08</span>Interpreting growth curves</h2>
   <p class="meta">Coláiste na Mí · Meath <small> · 2024 · Science &amp; Biology</small></p>
@@ -230,9 +246,10 @@ h2{font-size:1.06rem;margin-bottom:3px}
   </ul>
   <a class="phrase" href="https://assets.gov.ie/static/documents/09fe3ad4/colaiste-na-mi-johnstown-educational-campus-johnstown-meath.pdf#page=4" rel="noopener" target="_blank">“higher-order thinking with good wait time”</a>
   <p class="rec">Plan time at the end for students to demonstrate and consolidate their learning.</p>
+  <a class="practice rec-link" href="./#/planning/planning-science">Interview answer · Consolidating learning →</a>
  </div>
 </article>
-<article data-area="science" data-physics="no" data-tags="inclusion differentiation support practical work">
+<article data-report="09" data-recommendation="Checking every student’s learning" data-area="science" data-physics="no" data-tags="inclusion differentiation support practical work">
  <div>
   <h2><span>09</span>Transferring microscope skills</h2>
   <p class="meta">Firhouse Community College · Dublin <small> · 2024 · Science &amp; Biology</small></p>
@@ -248,7 +265,7 @@ h2{font-size:1.06rem;margin-bottom:3px}
   <p class="rec">Gather evidence from every student during the lesson and use success criteria to guide feedback.</p>
  </div>
 </article>
-<article data-area="science" data-physics="no" data-tags="questioning assessment literacy vocabulary">
+<article data-report="10" data-recommendation="Teaching scientific vocabulary" data-area="science" data-physics="no" data-tags="questioning assessment literacy vocabulary">
  <div>
   <h2><span>10</span>Making abstract ideas concrete</h2>
   <p class="meta">Our Lady’s School, Terenure · Dublin <small> · 2024 · Science &amp; Agricultural Science</small></p>
@@ -264,7 +281,7 @@ h2{font-size:1.06rem;margin-bottom:3px}
   <p class="rec">Begin with a concrete example where possible and explicitly teach technical terms such as “endothermic”.</p>
  </div>
 </article>
-<article data-area="science" data-physics="no" data-tags="questioning group work">
+<article data-report="11" data-recommendation="Allowing thinking time" data-area="science" data-physics="no" data-tags="questioning group work">
  <div>
   <h2><span>11</span>Who answers the questions?</h2>
   <p class="meta">Christian Brothers College, Monkstown · Dublin <small> · 2022 · Science &amp; Agricultural Science</small></p>
@@ -280,7 +297,7 @@ h2{font-size:1.06rem;margin-bottom:3px}
   <p class="rec">Plan questions that give everyone time to think and formulate an answer.</p>
  </div>
 </article>
-<article data-area="science" data-physics="no" data-tags="literacy words">
+<article data-report="12" data-recommendation="Planning inquiry across Junior Cycle" data-area="science" data-physics="no" data-tags="literacy words">
  <div>
   <h2><span>12</span>Using scientific vocabulary</h2>
   <p class="meta">St Ailbe’s School, Tipperary Town <small> · 2023 · Science</small></p>
@@ -295,7 +312,7 @@ h2{font-size:1.06rem;margin-bottom:3px}
   <p class="rec">Identify the investigation and research skills each unit develops across the three years of Junior Cycle.</p>
  </div>
 </article>
-<article data-area="science" data-physics="no" data-tags="self assessment inquiry">
+<article data-report="13" data-recommendation="Clarifying the purpose of an investigation" data-area="science" data-physics="no" data-tags="self assessment inquiry">
  <div>
   <h2><span>13</span>What did the investigation show?</h2>
   <p class="meta">Tarbert Comprehensive School · Kerry <small> · 2022 · Science</small></p>
@@ -310,7 +327,7 @@ h2{font-size:1.06rem;margin-bottom:3px}
   <p class="rec">Discuss the purpose of each investigation so students can judge what they have learned.</p>
  </div>
 </article>
-<article data-area="science" data-physics="no" data-tags="assessment student voice">
+<article data-report="14" data-recommendation="Writing in your own words" data-area="science" data-physics="no" data-tags="assessment student voice">
  <div>
   <h2><span>14</span>Students setting success criteria</h2>
   <p class="meta">Sandymount Park Educate Together Secondary School · Dublin <small> · 2019 · Science</small></p>
@@ -326,7 +343,7 @@ h2{font-size:1.06rem;margin-bottom:3px}
   <p class="rec">Build prompts into digital notes so students record their learning in their own words.</p>
  </div>
 </article>
-<article data-area="science" data-physics="no" data-tags="EAL differentiation inclusion">
+<article data-report="15" data-recommendation="Investigating students’ own ideas" data-area="science" data-physics="no" data-tags="EAL differentiation inclusion">
  <div>
   <h2><span>15</span>Access to the same task</h2>
   <p class="meta">St Kevin’s Community College · Dublin <small> · 2025 · Science &amp; Chemistry</small></p>
@@ -342,7 +359,7 @@ h2{font-size:1.06rem;margin-bottom:3px}
   <p class="rec">Build regular opportunities for students to investigate their own ideas, increasing independence over time.</p>
  </div>
 </article>
-<article data-area="science" data-physics="yes" data-tags="questioning inquiry">
+<article data-report="16" data-recommendation="Making time for investigations" data-area="science" data-physics="yes" data-tags="questioning inquiry">
  <div>
   <h2><span>16</span>Thinking time and note-taking</h2>
   <p class="meta">Ballinrobe Community School · Mayo <small> · 2026 · Science &amp; Physics</small></p>
@@ -357,7 +374,7 @@ h2{font-size:1.06rem;margin-bottom:3px}
   <p class="rec">Share notes online to free up time for investigations, testing hypotheses and discussing conclusions with peers.</p>
  </div>
 </article>
-<article data-area="science" data-physics="yes" data-tags="questioning assessment">
+<article data-report="17" data-recommendation="Checking individual progress" data-area="science" data-physics="yes" data-tags="questioning assessment">
  <div>
   <h2><span>17</span>Checking individual understanding</h2>
   <p class="meta">Saint Patrick’s Comprehensive School, Shannon · Clare <small> · 2017 · Science &amp; Physics</small></p>
@@ -372,7 +389,7 @@ h2{font-size:1.06rem;margin-bottom:3px}
   <p class="rec">Structure questioning so that teachers can tell how individual students are progressing.</p>
  </div>
 </article>
-<article data-area="science" data-physics="yes" data-tags="refraction optics practical work digital video">
+<article data-report="18" data-recommendation="Using digital tools" data-area="science" data-physics="yes" data-tags="refraction optics practical work digital video">
  <div>
   <h2><span>18</span>Finding errors in a practical</h2>
   <p class="meta">Our Lady’s School, Terenure · Dublin <small> · 2009 · Science &amp; Physics</small></p>
@@ -387,7 +404,7 @@ h2{font-size:1.06rem;margin-bottom:3px}
   <p class="rec">Plan further opportunities to integrate digital tools into Science lessons.</p>
  </div>
 </article>
-<article data-area="science" data-physics="yes" data-tags="reflection optics acoustics digital practical work">
+<article data-report="19" data-recommendation="Starting with a research question" data-area="science" data-physics="yes" data-tags="reflection optics acoustics digital practical work">
  <div>
   <h2><span>19</span>Connecting the model to the mirror</h2>
   <p class="meta">Stratford College, Rathgar · Dublin <small> · 2009 · Science &amp; Physics</small></p>
@@ -402,7 +419,7 @@ h2{font-size:1.06rem;margin-bottom:3px}
   <p class="rec">Give students a research question before practical work and use a focused worksheet to increase participation.</p>
  </div>
 </article>
-<article data-area="science" data-physics="no" data-tags="fair test inquiry feedback">
+<article data-report="20" data-recommendation="Following up on corrections" data-area="science" data-physics="no" data-tags="fair test inquiry feedback">
  <div>
   <h2><span>20</span>Why use a control?</h2>
   <p class="meta">Lusk Community College · Dublin <small> · 2015 · Science &amp; Biology</small></p>
@@ -418,7 +435,7 @@ h2{font-size:1.06rem;margin-bottom:3px}
   <p class="rec">Have students maintain a record of their work and follow up on corrections.</p>
  </div>
 </article>
-<article data-area="maths" data-physics="no" data-tags="group work collaboration peer assessment">
+<article data-report="21" data-recommendation="Student-led TY investigations" data-area="maths" data-physics="no" data-tags="group work collaboration peer assessment">
  <div>
   <h2><span>21</span>Writing and reviewing problems</h2>
   <p class="meta">Loreto Secondary School, Wexford <small> · 2025 · Mathematics</small></p>
@@ -434,7 +451,7 @@ h2{font-size:1.06rem;margin-bottom:3px}
   <p class="rec">Build TY around student-led investigations of real problems that allow for discovery.</p>
  </div>
 </article>
-<article data-area="maths" data-physics="no" data-tags="questioning reasoning assessment">
+<article data-report="22" data-recommendation="Explaining mathematical reasoning" data-area="maths" data-physics="no" data-tags="questioning reasoning assessment">
  <div>
   <h2><span>22</span>Explaining mathematical thinking</h2>
   <p class="meta">St Tiernan’s Community School, Balally · Dublin <small> · 2025 · Mathematics</small></p>
@@ -449,7 +466,7 @@ h2{font-size:1.06rem;margin-bottom:3px}
   <p class="rec">Direct a mix of recall and higher-order questions to individual students and ask them to explain their thinking.</p>
  </div>
 </article>
-<article data-area="maths" data-physics="no" data-tags="algebra graph linear feedback">
+<article data-report="23" data-recommendation="Written feedback in copybooks" data-area="maths" data-physics="no" data-tags="algebra graph linear feedback">
  <div>
   <h2><span>23</span>Linking a sequence to a line</h2>
   <p class="meta">Holy Child Killiney · Dublin <small> · 2025 · Mathematics</small></p>
@@ -464,7 +481,7 @@ h2{font-size:1.06rem;margin-bottom:3px}
   <p class="rec">Review copybooks regularly to identify gaps and give specific written feedback on the mathematics.</p>
  </div>
 </article>
-<article data-area="maths" data-physics="no" data-tags="reasoning assessment feedback">
+<article data-report="24" data-recommendation="Discussing mathematical methods" data-area="maths" data-physics="no" data-tags="reasoning assessment feedback">
  <div>
   <h2><span>24</span>Defending a choice of method</h2>
   <p class="meta">De La Salle College, Macroom · Cork <small> · 2018 · Mathematics</small></p>
@@ -480,7 +497,7 @@ h2{font-size:1.06rem;margin-bottom:3px}
   <p class="rec">Give students time in every lesson to discuss and explain the mathematical reasoning behind their methods.</p>
  </div>
 </article>
-<article data-area="maths" data-physics="no" data-tags="group work literacy collaboration">
+<article data-report="25" data-recommendation="Structured peer assessment" data-area="maths" data-physics="no" data-tags="group work literacy collaboration">
  <div>
   <h2><span>25</span>A purpose for working together</h2>
   <p class="meta">Coláiste Iósaef, Kilmallock · Limerick <small> · 2017 · Mathematics</small></p>
@@ -496,7 +513,7 @@ h2{font-size:1.06rem;margin-bottom:3px}
   <p class="rec">Use homework correction to teach structured peer assessment and give students greater responsibility for their learning.</p>
  </div>
 </article>
-<article data-area="maths" data-physics="no" data-tags="pair work algebra">
+<article data-report="26" data-recommendation="Giving group work a purpose" data-area="maths" data-physics="no" data-tags="pair work algebra">
  <div>
   <h2><span>26</span>Building the concept of a function</h2>
   <p class="meta">Presentation College, Bray · Wicklow <small> · 2024 · Mathematics</small></p>
@@ -512,7 +529,7 @@ h2{font-size:1.06rem;margin-bottom:3px}
   <p class="rec">Structure pair and group tasks around a clear mathematical purpose so students discuss ideas and learn from each other.</p>
  </div>
 </article>
-<article data-area="maths" data-physics="no" data-tags="literacy group work">
+<article data-report="27" data-recommendation="Reinforcing mathematical vocabulary" data-area="maths" data-physics="no" data-tags="literacy group work">
  <div>
   <h2><span>27</span>Explaining new terms</h2>
   <p class="meta">Scoil Chonglais, Baltinglass · Wicklow <small> · 2024 · Mathematics</small></p>
@@ -526,9 +543,10 @@ h2{font-size:1.06rem;margin-bottom:3px}
   </ul>
   <a class="phrase" href="https://assets.gov.ie/static/documents/09fe3ad4/scoil-chonglais-baltinglass-co-wicklow-wicklow-7b3e2c72-4ffc-4e60-8585-20a1cf.pdf#page=4" rel="noopener" target="_blank">“actionable feedback on student understanding”</a>
   <p class="rec">Agree how to reinforce key terms and prompt students to use them when explaining their mathematics.</p>
+  <a class="practice rec-link" href="./#/teaching/reinforce-key-terms">Interview answer · Reinforcing key terms →</a>
  </div>
 </article>
-<article data-area="maths" data-physics="no" data-tags="collaboration differentiation team teaching">
+<article data-report="28" data-recommendation="Practical LCA tasks" data-area="maths" data-physics="no" data-tags="collaboration differentiation team teaching">
  <div>
   <h2><span>28</span>Planning for two teachers</h2>
   <p class="meta">St Joseph’s CBS, Fairview · Dublin <small> · 2025 · Mathematics</small></p>
@@ -544,7 +562,7 @@ h2{font-size:1.06rem;margin-bottom:3px}
   <p class="rec">Give LCA students practical, hands-on tasks in which they apply mathematics to everyday situations.</p>
  </div>
 </article>
-<article data-area="maths" data-physics="no" data-tags="collaboration feedback">
+<article data-report="29" data-recommendation="Giving feedback students can use" data-area="maths" data-physics="no" data-tags="collaboration feedback">
  <div>
   <h2><span>29</span>Comparing approaches</h2>
   <p class="meta">Portumna Community School · Galway <small> · 2022 · Mathematics</small></p>
@@ -559,7 +577,7 @@ h2{font-size:1.06rem;margin-bottom:3px}
   <p class="rec">Give regular written feedback identifying what students did well, what to improve and how to do it.</p>
  </div>
 </article>
-<article data-area="maths" data-physics="no" data-tags="differentiation challenge">
+<article data-report="30" data-recommendation="Planning for different levels of challenge" data-area="maths" data-physics="no" data-tags="differentiation challenge">
  <div>
   <h2><span>30</span>Sustaining the challenge</h2>
   <p class="meta">Saint Patrick’s Comprehensive School, Shannon · Clare <small> · 2013 · Mathematics and Applied Mathematics</small></p>
@@ -575,7 +593,7 @@ h2{font-size:1.06rem;margin-bottom:3px}
   <p class="rec">Plan different levels of challenge in every lesson to keep all students thinking.</p>
  </div>
 </article>
-<article data-area="special" data-physics="no" data-tags="group work collaboration">
+<article data-report="31" data-recommendation="Specialist vocabulary and assistive technology" data-rec-page="5" data-area="special" data-physics="no" data-tags="group work collaboration">
  <div>
   <h2><span>31</span>Pairing complementary strengths</h2>
   <p class="meta">Scoil Bernadette, Montenotte · Cork <small> · 2026 · Language and communication</small></p>
@@ -588,9 +606,11 @@ h2{font-size:1.06rem;margin-bottom:3px}
   </ul>
   <a class="phrase" href="https://assets.gov.ie/static/documents/adcdad80/18458A_CEM_46502_20260331.pdf#page=4" rel="noopener" target="_blank">“Careful and intentional pairing of students”</a>
   <p class="rec">Agree how teachers across subjects will teach specialist vocabulary and use assistive technology to support literacy.</p>
+  <a class="practice finding-link" href="./#/teaching/group-work">Interview answer · Group work →</a>
+  <a class="practice rec-link" href="./#/autism/pre-teaching-vocabulary">Interview answer · Pre-teaching vocabulary →</a>
  </div>
 </article>
-<article data-area="special" data-physics="no" data-tags="questioning communication wait time">
+<article data-report="32" data-recommendation="Regular opportunities to work with peers" data-area="special" data-physics="no" data-tags="questioning communication wait time">
  <div>
   <h2><span>32</span>Giving time to respond</h2>
   <p class="meta">St Joseph’s Special School · Waterford <small> · 2025 · Language and communication</small></p>
@@ -603,9 +623,11 @@ h2{font-size:1.06rem;margin-bottom:3px}
   </ul>
   <a class="phrase" href="https://www.stjosephsspecialschool.ie/media/download_gallery/Curriculum%20Evaluation%20report.pdf#page=5" rel="noopener" target="_blank">“elicited extended contributions from learners”</a>
   <p class="rec">Build in regular opportunities for learners to work with peers on tasks suited to their abilities.</p>
+  <a class="practice finding-link" href="./#/autism/dun-chaoin">Interview answer · Wait time →</a>
+  <a class="practice rec-link" href="./#/autism/special-class-study">Interview answer · Working with peers →</a>
  </div>
 </article>
-<article data-area="special" data-physics="no" data-tags="communication literacy AAC">
+<article data-report="33" data-recommendation="Communication preferences and targets" data-rec-page="5" data-area="special" data-physics="no" data-tags="communication literacy AAC">
  <div>
   <h2><span>33</span>Making everyday choices</h2>
   <p class="meta">St Nicholas Special School, Ballina · Mayo <small> · 2026 · Language and communication</small></p>
@@ -617,10 +639,12 @@ h2{font-size:1.06rem;margin-bottom:3px}
    <li>Teachers knew learners well, but made insufficient use of diagnostic assessment to establish starting points.</li>
   </ul>
   <a class="phrase" href="https://assets.gov.ie/static/documents/10f5d133/19773N_CEM_44631_20260515.pdf#page=4" rel="noopener" target="_blank">“made choices, indicated preferences and set self-targets”</a>
-  <p class="rec">Record each learner’s preferred way of communicating and specific language and literacy targets in their support plan.</p>
+  <p class="rec">Record each learner’s preferred way of communicating in the Student Support Plan. Use baseline evidence to set specific language, literacy and communication targets and check whether skills transfer to other settings.</p>
+  <a class="practice finding-link" href="./#/autism/autism-communication">Interview answer · AAC and preferences →</a>
+  <a class="practice rec-link" href="./#/inclusion/student-support-file">Interview answer · Student Support Plan →</a>
  </div>
 </article>
-<article data-area="special" data-physics="no" data-tags="questioning communication wait time">
+<article data-report="34" data-recommendation="Giving time to respond" data-area="special" data-physics="no" data-tags="questioning communication wait time">
  <div>
   <h2><span>34</span>Recording progress</h2>
   <p class="meta">School of the Holy Spirit · Kilkenny <small> · 2026 · Language and communication</small></p>
@@ -633,9 +657,11 @@ h2{font-size:1.06rem;margin-bottom:3px}
   </ul>
   <a class="phrase" href="https://assets.gov.ie/static/documents/acc2eedb/19523N_CEM_47705_20260922.pdf#page=5" rel="noopener" target="_blank">“share and discuss their learning”</a>
   <p class="rec">Pause after asking a question so that learners can process it and answer independently.</p>
+  <a class="practice finding-link" href="./#/autism/autism-review">Interview answer · Individual progress →</a>
+  <a class="practice rec-link" href="./#/autism/dun-chaoin">Interview answer · Wait time in Dún Chaoin →</a>
  </div>
 </article>
-<article data-area="special" data-physics="no" data-tags="communication independence">
+<article data-report="35" data-recommendation="Timetabling direct SPHE teaching" data-area="special" data-physics="no" data-tags="communication independence">
  <div>
   <h2><span>35</span>Using skills beyond school</h2>
   <p class="meta">St Raphael’s Special School, Celbridge · Kildare <small> · 2026 · SPHE</small></p>
@@ -648,9 +674,11 @@ h2{font-size:1.06rem;margin-bottom:3px}
   </ul>
   <a class="phrase" href="https://www.straphaelsschool.ie/wp-content/uploads/2026/11/18988G_CEM_46452_20260424-1.pdf#page=4" rel="noopener" target="_blank">“generalisation of social and communication skills”</a>
   <p class="rec">Review timetables so every learner receives direct SPHE teaching at an appropriate level.</p>
+  <a class="practice finding-link" href="./#/autism/autism-daily-living">Interview answer · Independent living →</a>
+  <a class="practice rec-link" href="./#/autism/autism-curriculum">Interview answer · Individual curriculum →</a>
  </div>
 </article>
-<article data-area="special" data-physics="no" data-tags="targets support plans">
+<article data-report="36" data-recommendation="Planning for the primary curriculum" data-rec-page="4" data-area="special" data-physics="no" data-tags="targets support plans">
  <div>
   <h2><span>36</span>Knowing your own targets</h2>
   <p class="meta">St Patrick’s Special School, Enniscorthy · Wexford <small> · 2026 · Follow-through inspection</small></p>
@@ -663,9 +691,10 @@ h2{font-size:1.06rem;margin-bottom:3px}
   </ul>
   <a class="phrase" href="https://assets.gov.ie/static/documents/c1b4264e/19240B_Follow_Through_48382_20261011.pdf#page=3" rel="noopener" target="_blank">“regular review and consultation with staff, parents and learners”</a>
   <p class="rec">Agree a plan with staff for introducing the redeveloped primary curriculum.</p>
+  <a class="practice finding-link" href="./#/inclusion/student-support-file">Interview answer · Student voice and targets →</a>
  </div>
 </article>
-<article data-area="special" data-physics="no" data-tags="support file AAC assessment communication">
+<article data-report="37" data-recommendation="Measuring individual progress" data-area="special" data-physics="no" data-tags="support file AAC assessment communication">
  <div>
   <h2><span>37</span>Measuring progress</h2>
   <p class="meta">Offaly School of Special Education, Tullamore <small> · 2026 · Follow-through inspection</small></p>
@@ -678,9 +707,11 @@ h2{font-size:1.06rem;margin-bottom:3px}
   </ul>
   <a class="phrase" href="https://assets.gov.ie/static/documents/ca40727f/20099K_Follow_Through_48165_20260910.pdf#page=4" rel="noopener" target="_blank">“targets were generally too broad”</a>
   <p class="rec">Set measurable targets for priority needs. At each review, record progress and use it to decide what to teach next.</p>
+  <a class="practice finding-link" href="./#/autism/autism-review">Interview answer · Reviewing progress →</a>
+  <a class="practice rec-link" href="./#/inclusion/student-support-file">Interview answer · Individual targets →</a>
  </div>
 </article>
-<article data-area="special" data-physics="no" data-tags="sensory movement vocabulary">
+<article data-report="38" data-recommendation="Recording effective transitions" data-area="special" data-physics="no" data-tags="sensory movement vocabulary">
  <div>
   <h2><span>38</span>Readiness to learn</h2>
   <p class="meta">St Declan’s Special School, Ballsbridge · Dublin <small> · 2026 · Whole-school evaluation</small></p>
@@ -693,9 +724,11 @@ h2{font-size:1.06rem;margin-bottom:3px}
   </ul>
   <a class="phrase" href="https://assets.gov.ie/static/documents/99a45ea9/18569J_WSEMLLP_47530_20261005.pdf#page=5" rel="noopener" target="_blank">“well regulated and ready to learn”</a>
   <p class="rec">Record the transition practices that work so the next school can maintain effective support.</p>
+  <a class="practice finding-link" href="./#/autism/autism-sensory-needs">Interview answer · Sensory needs →</a>
+  <a class="practice rec-link" href="./#/autism/autism-learning-environment">Interview answer · Planning transitions →</a>
  </div>
 </article>
-<article data-area="special" data-physics="no" data-tags="assessment support planning">
+<article data-report="39" data-recommendation="Matching activities to individual needs" data-rec-page="5" data-area="special" data-physics="no" data-tags="assessment support planning">
  <div>
   <h2><span>39</span>Linking activities to individual needs</h2>
   <p class="meta">St Gabriel’s Special School, Bishopstown · Cork <small> · 2026 · Whole-school evaluation</small></p>
@@ -708,9 +741,11 @@ h2{font-size:1.06rem;margin-bottom:3px}
   </ul>
   <a class="phrase" href="https://assets.gov.ie/static/documents/0ee49bb0/20074R_WSEMLLP_47093_20260609.pdf#page=4" rel="noopener" target="_blank">“purposeful multi-sensory strategies”</a>
   <p class="rec">Use each learner’s identified needs to choose activities throughout the day and check for progress.</p>
+  <a class="practice finding-link" href="./#/autism/autism-curriculum">Interview answer · Individual pathways →</a>
+  <a class="practice rec-link" href="./#/autism/autism-curriculum">Interview answer · Choosing learning outcomes →</a>
  </div>
 </article>
-<article data-area="special" data-physics="no" data-tags="group work communication">
+<article data-report="40" data-recommendation="Communication across the school day" data-area="special" data-physics="no" data-tags="group work communication">
  <div>
   <h2><span>40</span>Opportunities to express ideas</h2>
   <p class="meta">St Francis Special School, Portlaoise · Laois <small> · 2023 · Whole-school evaluation</small></p>
@@ -723,6 +758,8 @@ h2{font-size:1.06rem;margin-bottom:3px}
   </ul>
   <a class="phrase" href="https://stfrancisschoolportlaoise.ie/wp-content/uploads/2023/10/Whole-School-Inspection-Report-2023.pdf#page=5" rel="noopener" target="_blank">“promoted creativity, problem-solving and critical thinking”</a>
   <p class="rec">Agree how staff will help each learner develop a practical way to communicate throughout the school day.</p>
+  <a class="practice finding-link" href="./#/autism/autism-communication">Interview answer · Communication →</a>
+  <a class="practice rec-link" href="./#/autism/autism-communication">Interview answer · Communication and AAC →</a>
  </div>
 </article>
 </div></main>
@@ -733,11 +770,15 @@ const byId=id=>document.getElementById(id);
 const areas=[...document.querySelectorAll('#areas a')], views=[...document.querySelectorAll('#views a')];
 const reports=[...document.querySelectorAll('#reports article')], input=byId('search'), quick=byId('quick');
 const clean=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f'’]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
-const index=reports.map(el=>clean(el.textContent+' '+el.dataset.area+' '+el.dataset.tags));
+const index=reports.map(el=>clean([...el.querySelectorAll('h2,.meta,li,.phrase,.rec')].map(node=>node.textContent).join(' ')+' '+el.dataset.area+' '+el.dataset.tags+' '+el.dataset.recommendation));
+for(const item of reports){
+ const title=item.querySelector('h2');
+ item.dataset.finding=title.lastChild.textContent;
+}
 const explain={
  findings:'Findings are summarised. The words in quotation marks come directly from the linked inspection.',
  words:'These short quotations come from the inspection reports. Select a quotation to read it in context.',
- recommendations:'One recommendation per report, summarised separately from the inspectors’ observations. Links open the same report as the findings.'
+ recommendations:'One recommendation per report, summarised separately from the inspectors’ observations. The source links open the inspection. Interview answers show how I would apply the advice.'
 };
 let area='science', mode='findings';
 function refresh(){
@@ -757,11 +798,26 @@ function refresh(){
 }
 const route=(a,v)=>'#'+a+(v==='findings'?'':'/'+v);
 function readRoute(){
- const [a,v]=location.hash.slice(1).split('/');
+ const [a,v,number]=location.hash.slice(1).split('/');
  area=areas.some(l=>l.dataset.key===a)?a:'science';
  mode=views.some(l=>l.dataset.key===v)?v:'findings';
  document.body.dataset.mode=mode;
- byId('intro').textContent=explain[mode];
+ byId('sen-reading').hidden=area!=='special';
+ byId('archive').href='./#/inspection/reports/'+(area==='physics'?'science':area);
+ byId('intro').textContent=(area==='special'?'This selection spans primary, Junior Cycle and Senior Cycle. ':'')+explain[mode];
+ for(const item of reports){
+  const rec=mode==='recommendations';
+  item.querySelector('h2').lastChild.textContent=rec?item.dataset.recommendation:item.dataset.finding;
+  if(item.dataset.recPage){
+   const source=item.querySelector('.source');
+   const original=item.querySelector('.phrase').hash.slice(6);
+   const page=rec?item.dataset.recPage:original;
+   source.hash='page='+page;
+   source.textContent='PDF p. '+page+' ↗';
+   source.setAttribute('aria-label',source.getAttribute('aria-label').replace(/p\. [0-9]+$/,'p. '+page));
+  }
+  item.classList.toggle('focus-report',item.dataset.report===number);
+ }
  for(const link of [...areas,...views]){
   const group=areas.includes(link), key=link.dataset.key;
   link.href=group?route(key,mode):route(area,key);
@@ -772,12 +828,14 @@ function readRoute(){
  byId('top').href=route(area,mode);
  document.title=areas.find(x=>x.dataset.key===area).firstChild.textContent.trim()+' · '+views.find(x=>x.dataset.key===mode).textContent+' · Competencies';
  refresh();
+ const target=reports.find(item=>!item.hidden&&item.dataset.report===number);
+ if(target)target.scrollIntoView({block:'start'});else scrollTo(0,0);
 }
 input.addEventListener('input',refresh);
 quick.addEventListener('change',refresh);
 byId('reset').addEventListener('click',event=>{event.preventDefault(); input.value=''; refresh(); input.focus()});
 byId('top').addEventListener('click',event=>{event.preventDefault();scrollTo(0,0)});
-window.addEventListener('hashchange',()=>{readRoute();scrollTo(0,0)});
+window.addEventListener('hashchange',readRoute);
 readRoute();
 </script>
 </body>

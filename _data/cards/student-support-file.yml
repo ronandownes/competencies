@@ -7,21 +7,26 @@
   "headingPrompts": true,
   "answer": [
     "The Student Support File gives me the history of the supports tried and the progress made. I start with the current Student Support Plan and ask the student what’s helping and what’s still getting in the way.",
-    "I work with the student, parents and the SEN team to agree a priority need, a specific target and the strategies we’ll use. I value the SNA’s observations about what the student can do independently.",
-    "In Maths, I’d record how much prompting the student needs and bring examples of their work to the review. We can then decide together whether to keep, change or gradually withdraw a support."
+    "I agree priorities with the student, their family and the SEN team. We record the student’s **preferred way of communicating** and, where these are priorities, **specific language and literacy targets**. I ask the SNA what they’ve noticed in other settings.",
+    "For example, a student might read the times on a work rota but need a prompt to ask about a change. We’d agree how they want to ask, practise it and see whether they can do it independently with a different rota.",
+    "At the review I bring examples of their work, record how much prompting they needed and ask the student what helped. We decide together what to teach next."
   ],
   "headings": [
     {
       "heading": "File and plan",
-      "recall": "Distinguish the cumulative record from the current targets."
+      "recall": "What has already helped?"
     },
     {
-      "heading": "Implementation",
-      "recall": "Consult the student and apply agreed strategies."
+      "heading": "Communication",
+      "recall": "How does the student prefer to respond?"
+    },
+    {
+      "heading": "Targets",
+      "recall": "Which reading and communication skills are priorities?"
     },
     {
       "heading": "Review",
-      "recall": "Record evidence of participation and independence securely."
+      "recall": "What can the student do in another setting?"
     }
   ],
   "longAnswer": [
@@ -73,5 +78,25 @@
       "focus": "Students help to set and review their targets. Notice how the school gives priority to the greatest level of need.",
       "printed": 13
     }
+  ],
+  "searchAliases": [
+    "preferred communication mode",
+    "language and literacy targets",
+    "communication preferences",
+    "Student Support Plan",
+    "work experience",
+    "measurable targets",
+    "baseline",
+    "St Nicholas"
+  ],
+  "lessonPlan": [
+    {
+      "heading": "Sample Student Support Plan entry · Senior Cycle",
+      "jump": "Example"
+    },
+    "Starting point. The student locates their name and reads a start time on a familiar rota. They need a prompt to notice a changed time and ask for confirmation. They prefer to type a message in a busy workplace and to speak in a quiet room. We agree to allow time for either response.",
+    "Literacy target. Within four weeks, given the original and revised rota, the student will identify the correct day and new start time independently in four of five comparisons, using their usual reading supports.",
+    "Language and communication target. In four of five simulated changes over the same period, the student will ask the supervisor to confirm the new time, including the day and time in their message, using speech, typing or their chosen communication system without an adult prompt.",
+    "Teaching and review. I model one comparison and the student rehearses with a peer. The subject teacher and I record accuracy, how the student communicated and any prompts needed. After four weeks we review with the student and family. If the student can read the change but still waits for a prompt, we practise starting the conversation with a less familiar partner. The communication aid stays available."
   ]
 }

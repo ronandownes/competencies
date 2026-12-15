@@ -7,43 +7,57 @@
   "created_at": "2026-12-12",
   "headingPrompts": true,
   "answer": [
-    "I start by gathering information about the student’s functional language and communication style. I ask myself two questions. How does the student respond to verbal direction or instruction? How does the student express their needs and wants?",
-    "In terms of receptive language, I keep instructional language clear and concrete. Can the student follow an instruction when aided by a visual prompt such as a written list or picture?",
-    "In terms of expressive language, I look at how the student seeks clarification, expresses preferences and views and makes requests. Do they use gestures? Do they use an exchange system, for example, the Picture Exchange Communication System (PECS)?",
-    "AAC stands for Augmentative and Alternative Communication. If a student uses a communication board, for example, they can express their knowledge by pointing to words, photos or symbols. I want that student to be able to communicate as effectively as possible, in as many situations as possible."
+    "I ask the student how they prefer to communicate and what helps them understand other people. That can change with the setting. Someone who speaks comfortably one to one may prefer to type in a busy classroom.",
+    "For **receptive language**, I give one clear instruction and allow processing time. A picture, demonstration or written sequence may help. I check by asking the student to show me the first step.",
+    "For **expressive language**, I want the student to be able to contribute an idea, challenge a conclusion or ask for clarification. I pause after a question and give them time to respond independently.",
+    "AAC means **Augmentative and Alternative Communication**. If a student uses a communication board or device, we make sure it’s available throughout the day and that partners know how to use it with them.",
+    "With the student, family and team, I record their preferred way of communicating and specific language and literacy targets in the Student Support Plan. We check how well these work in different lessons."
   ],
   "headings": [
     {
-      "heading": "functional language and communication style",
-      "recall": "How does the student respond to verbal direction or instruction? How does the student express their needs and wants?"
+      "heading": "Preference",
+      "recall": "What changes between a quiet room and a busy class?"
     },
     {
-      "heading": "receptive language",
-      "recall": "In terms of receptive language, I keep instructional language clear and concrete. Can the student follow an instruction when aided by a visual prompt such as a written list or picture?"
+      "heading": "Receptive language",
+      "recall": "Can they show the first step?"
     },
     {
-      "heading": "expressive language",
-      "recall": "In terms of expressive language, I look at how the student seeks clarification, expresses preferences and views and makes requests. Do they use gestures? Do they use an exchange system, for example, the Picture Exchange Communication System (PECS)?"
+      "heading": "Expressive language",
+      "recall": "How can they disagree or request clarification?"
     },
     {
-      "heading": "Augmentative and Alternative Communication",
-      "recall": "Augmentative and Alternative Communication includes a range of strategies and tools to help people who struggle with speech. These may be letter or picture boards or computer-based systems. AAC helps someone to communicate as effectively as possible, in as many situations as possible."
+      "heading": "AAC",
+      "recall": "How will communication be available throughout the day?"
     },
     {
-      "heading": "as effectively as possible, in as many situations as possible",
-      "recall": "AAC stands for Augmentative and Alternative Communication. If a student uses a communication board, for example, they can express their knowledge by pointing to words, photos or symbols."
+      "heading": "Plan and review",
+      "recall": "Which specific targets matter to the student?"
     }
   ],
   "sourceLabel": "Autism Good Practice Guidance for Schools · Glossary p. 11 and Language and Communication Development pp. 65–66, 68–69, 71–73",
   "sourceHref": "https://ncseproductionsa.blob.core.windows.net/assets/2026/01/Autism_Good_Practice_Guidance_for_Schools.pdf#page=65",
   "searchAliases": [
     "Augmentative and Alternative Communication",
-    "What does AAC stand for?"
+    "What does AAC stand for?",
+    "functional language and communication style",
+    "preferred communication mode",
+    "PECS",
+    "wait time",
+    "processing time",
+    "language and literacy targets"
   ],
   "glossary": {
     "AAC": "Augmentative and Alternative Communication includes a range of strategies and tools to help people who struggle with speech. These may be letter or picture boards or computer-based systems. AAC helps someone to communicate as effectively as possible, in as many situations as possible."
   },
   "activities": [
     "together"
+  ],
+  "lessonPlan": [
+    {
+      "heading": "Agree a way to respond across settings",
+      "jump": "Example"
+    },
+    "If the student already uses a picture exchange system such as PECS, I follow their agreed approach with the team. In a practical I make sure they can express “I disagree”, “again” or “I need more time”, as well as choosing an object. I wait for their own response and follow through on what they communicate."
   ]
 }

@@ -1,0 +1,186 @@
+{
+  "cue": "SEN Department",
+  "cardTitle": "SEN Department",
+  "question": "How does the SEN department work in a post-primary school, and where would you fit in?",
+  "kind": "General approach",
+  "domain": "Inclusion and Student Support",
+  "created_at": "2026-12-15",
+  "answer": [
+    "As a subject teacher, I’m responsible for the teaching, learning and assessment of every student in my class. If I have a concern, I talk to the student, check the Student Support File and bring a sample of work to the special education team.",
+    "We agree a priority with the student and their family. Suppose a Fifth Year student can interpret a graph when I read the question aloud but struggles to start it independently. I’d work with the special education teacher to identify the language causing the difficulty.",
+    "We might pre-teach that language, plan a team-taught lesson and make the question available with text-to-speech. If a student needs more intensive teaching, we agree the purpose and duration of that support and consider what they’d miss in class.",
+    "We agree who will do what and when we’ll review it. I’d bring a fresh graph from an ordinary lesson and ask the student to show us what they can now do independently. That evidence informs the next decision."
+  ],
+  "headingPrompts": true,
+  "headings": [
+    {
+      "heading": "Responsibility",
+      "recall": "What stays with the subject teacher?"
+    },
+    {
+      "heading": "Priority",
+      "recall": "What does the student say? What does the work show?"
+    },
+    {
+      "heading": "Provision",
+      "recall": "What will we teach? Where, with whom and for how long?"
+    },
+    {
+      "heading": "Review",
+      "recall": "Has it transferred to an ordinary lesson?"
+    }
+  ],
+  "searchAliases": [
+    "SEN team",
+    "SET team",
+    "special education department",
+    "how does learning support work",
+    "SENCO",
+    "AEN coordinator",
+    "special educational needs coordinator",
+    "special education teacher",
+    "co-teaching",
+    "team teaching",
+    "withdrawal",
+    "Senior Cycle SEN",
+    "Student Support Team",
+    "School Provision Plan",
+    "Schedule of Deployment",
+    "special needs assistant",
+    "SNA",
+    "St Caimin’s"
+  ],
+  "sourceHref": "https://oide.ie/wp-content/uploads/2025/09/Guidelines-for-Post_Primary-Schools-Supporting-Young-People-with-Special-Educational-Needs-in-Mainstream-Classes.pdf#page=25",
+  "sourceLabel": "Department · Post-primary SET guidelines · Roles, pp. 23–30",
+  "resourceLabel": "NCSE · Post-primary SET resources",
+  "resourceHref": "https://www.ncse.ie/teachers/resources-for-teachers/special-education-teachers/special-education-teacher-set-model-post-primary-schools/",
+  "lessonPlan": [
+    {
+      "heading": "Who organises support?",
+      "jump": "People",
+      "links": [
+        [
+          "Department · Roles and responsibilities",
+          "https://oide.ie/wp-content/uploads/2025/09/Guidelines-for-Post_Primary-Schools-Supporting-Young-People-with-Special-Educational-Needs-in-Mainstream-Classes.pdf#page=23"
+        ],
+        [
+          "Coordination hours · Circular 0013/2026",
+          "https://assets.gov.ie/static/documents/af137414/Post_primary_Co-ordination_Hours_Final_April_2026.pdf#page=2"
+        ]
+      ]
+    },
+    "The principal oversees provision and establishes a core team of special education teachers (SETs). The principal may delegate coordination. The coordinator brings evidence and staff together, helps organise timetables and reviews and makes sure the people teaching a student know which strategies to use. The precise division of duties varies by school.",
+    "The core SET team works on teaching and learning needs. The wider Student Support Team coordinates support across areas such as wellbeing, attendance, guidance and learning. The teams liaise, and information is shared through the school’s agreed channels with colleagues who need it.",
+    "The SET and subject teacher agree what is being taught and who will assess it. A SET providing direct support leads the work on the relevant plan with the student, family and colleagues. Where appropriate the school draws on the National Educational Psychological Service (NEPS), the National Council for Special Education (NCSE) and other professionals.",
+    {
+      "heading": "From an emerging concern to a review",
+      "jump": "Process",
+      "links": [
+        [
+          "Department · Choosing provision",
+          "https://oide.ie/wp-content/uploads/2025/09/Guidelines-for-Post_Primary-Schools-Supporting-Young-People-with-Special-Educational-Needs-in-Mainstream-Classes.pdf#page=16"
+        ],
+        [
+          "Inspectorate · Setting and reviewing targets",
+          "https://assets.gov.ie/static/documents/56226e31/20260513_Strengthenin_Student_Support_Files.pdf#page=6"
+        ]
+      ]
+    },
+    "Support for All. Ask the student about the difficulty. Check work, attendance, prior learning and relevant assessment evidence. Adapt the lesson and record what happens. If the difficulty persists, follow the school’s referral process and bring evidence of what you have already tried.",
+    "School Support for Some. Identify a priority need, establish a starting point and agree a specific target with the student and family. Agree the teaching strategy, who will provide it, how often and when the team will review progress.",
+    "School Support Plus for a Few. More complex or enduring needs may require intensive individualised planning and greater collaboration with specialist services. Support can be delivered in mainstream lessons. Review its intensity as needs change.",
+    "In a review I compare similar tasks, prompts needed and the student’s own judgement. If progress is limited, I check whether the intervention was delivered as planned, then reconsider the target, method or frequency. Record the decision and the next review.",
+    {
+      "heading": "Which record answers which question?",
+      "jump": "Records",
+      "links": [
+        [
+          "Department · Planning and deployment",
+          "https://oide.ie/wp-content/uploads/2025/09/Guidelines-for-Post_Primary-Schools-Supporting-Young-People-with-Special-Educational-Needs-in-Mainstream-Classes.pdf#page=24"
+        ]
+      ]
+    },
+    "The School Provision Plan identifies students receiving additional teaching at School Support and School Support Plus and the support organised for them. The Schedule of Deployment shows how the school uses its SET hours. The Student Support File holds the individual history. The current Student Support Plan records priorities, targets, teaching strategies and review arrangements.",
+    "For a team meeting I’d bring a brief, factual account of the starting point, what we tried, how often, what changed and the student’s view. I’d record the agreed action on the school’s secure system. I’d share an editable classroom resource freely with colleagues and keep the student’s individual record separate.",
+    {
+      "heading": "How should the timetable work?",
+      "jump": "Timetable",
+      "links": [
+        [
+          "Department · In-class support and withdrawal",
+          "https://oide.ie/wp-content/uploads/2025/09/Guidelines-for-Post_Primary-Schools-Supporting-Young-People-with-Special-Educational-Needs-in-Mainstream-Classes.pdf#page=17"
+        ],
+        [
+          "Coláiste Muire, Ennis · 2026 inspection, p. 4",
+          "https://assets.gov.ie/static/documents/ff3fd1aa/61930Q_FocusedSENPP_46416_20260528.pdf#page=4"
+        ]
+      ]
+    },
+    "The greatest support goes to the greatest identified need. In a team-taught Maths lesson we might both assess how students interpret a graph, teach parallel groups and then compare independent responses. For targeted withdrawal, group students by a shared learning need, identify what they will miss and plan when to review or end the intervention.",
+    "An Irish exemption is not a prerequisite for support. In Ennis, a 2026 inspection found that all Senior Cycle students exempt from Irish or a modern foreign language were scheduled for one Business class from the school’s main allocation. Inspectors wanted the arrangement changed to reflect students’ needs. A free period tells me when a student is available. The evidence tells me what to teach.",
+    {
+      "heading": "Special class, SNA and mainstream participation",
+      "jump": "Special class",
+      "links": [
+        [
+          "NCSE · Special classes",
+          "https://www.ncse.ie/school-leaders/special-classes/"
+        ],
+        [
+          "NCSE · SNA role",
+          "https://www.ncse.ie/special-needs-assistant-sna/"
+        ]
+      ]
+    },
+    "A special class provides intensive teaching within a mainstream school. A special school is a separate setting. For a student in a special class, I plan meaningful participation with the student, family, special-class teacher and subject teachers. We choose the lesson, prepare for the transition, agree the support and ask the student how it went.",
+    "Teachers plan, teach and assess. The special needs assistant supports agreed care needs, participation and independence under teacher direction. I value the SNA’s observations. We agree when to give a cue, how long to wait and when to step back. The communication system stays available.",
+    {
+      "heading": "What changes at Senior Cycle?",
+      "jump": "Senior Cycle",
+      "links": [
+        [
+          "NCCA · Senior Cycle Levels 1 and 2",
+          "https://curriculumonline.ie/senior-cycle/level-1-and-level-2-learning-programmes/"
+        ]
+      ]
+    },
+    "I ask the student what they want to do after school and check their current programme, support needs and attainment. I plan with subject teachers and Guidance around subject access, further study, work experience or independent living. Autism alone tells me nothing about which qualification a student should pursue.",
+    "For a student following Leaving Certificate Maths I might teach the language of rates of change while retaining the mathematical demand. For a student on a Senior Cycle Level 1 or Level 2 Learning Programme I’d select an outcome from their individual programme and agree how to gather evidence, perhaps on a journey to a work placement. I check the actual Senior Cycle programme before choosing the task.",
+    {
+      "heading": "What would I contribute at St Caimin’s?",
+      "jump": "School",
+      "links": [
+        [
+          "St Caimin’s · Shared resources, p. 13",
+          "https://www.saintcaimins.ie/_files/ugd/7faa15_2f2a09356df5431ca06fb3369440bc4a.pdf#page=13"
+        ],
+        [
+          "Student Support Plans, p. 15",
+          "https://www.saintcaimins.ie/_files/ugd/7faa15_2f2a09356df5431ca06fb3369440bc4a.pdf#page=15"
+        ],
+        [
+          "SEN meetings, p. 18",
+          "https://www.saintcaimins.ie/_files/ugd/7faa15_2f2a09356df5431ca06fb3369440bc4a.pdf#page=18"
+        ]
+      ]
+    },
+    "St Caimin’s published SEN policy, effective 12 May 2026, describes a weekly meeting of the SEN coordinator and SEN teachers. It asks subject teachers to build and share differentiated resources. I’d use the agreed channels to bring the team one example of a student’s work and a question about the next lesson.",
+    "I’d ask the team which upcoming lessons present a literacy barrier. I can make the teachers’ own material available as accessible text, diagrams and short retrieval tasks. We’d agree the vocabulary to pre-teach, share the editable resource with colleagues and check how the student uses it in an ordinary lesson.",
+    {
+      "heading": "What would I show an inspector?",
+      "jump": "Inspection",
+      "links": [
+        [
+          "Ennis · Focused SEN inspection, p. 2",
+          "https://assets.gov.ie/static/documents/ff3fd1aa/61930Q_FocusedSENPP_46416_20260528.pdf#page=2"
+        ],
+        [
+          "Coláiste Mhuire, Johnstown · Subject language, p. 4",
+          "https://colaistemhuirekk.ie/wp-content/uploads/2024/09/70600T_SENPP_39410_20240318.pdf#page=4"
+        ]
+      ]
+    },
+    "I check the inspection model and the particular question inspectors were examining. A curriculum evaluation in a special school can cover more than one age group. A focused post-primary SEN evaluation examines students’ learning and a particular aspect of provision. In Ennis, that aspect was assessment. Inspectors looked at classroom practice, support files and how the team used assessment information to organise teaching.",
+    "Take one priority from the student’s plan. Show the starting point, the lesson in which it was taught, an accessible work sample and a later independent attempt. Explain what the student said and what the team changed. For the department, check that the timetable and records match the support actually delivered."
+  ]
+}
