@@ -1,0 +1,41 @@
+{
+  "cue": "Application strengths",
+  "question": "Could you outline the strengths of your application and what you would particularly like to highlight?",
+  "domain": "Ethos and School Community",
+  "created_at": "2026-12-15",
+  "headingPrompts": true,
+  "answer": [
+    "I believe my strengths lie in my subject expertise, my experience as an inclusive teacher and what I can contribute to the wider school community.",
+    "I am a registered Mathematics and Physics teacher with postgraduate qualifications in Mathematical Modelling and Data Analytics. I also bring experience from industry, which helps me make learning relevant to students’ lives.",
+    "I have taught students across a wide range of abilities, including those in mainstream education, special classes and Leaving Certificate Applied. I place particular emphasis on developing students’ understanding, confidence and capacity to learn independently.",
+    "For example, in my recent position at Glenstal Abbey School, I used assessment evidence to identify individual learning gaps and designed personalised revision and reassessment opportunities for my students.",
+    "Beyond the classroom, I can contribute to collaborative subject planning, numeracy, digital learning and the responsible integration of AI into teaching and learning.",
+    "Above all, I believe that every student has a right to an appropriate education, and my aim is to enable every student to achieve their full potential."
+  ],
+  "headings": [
+    {
+      "heading": "My strengths",
+      "recall": "I believe my strengths lie in my subject expertise, my experience as an inclusive teacher and what I can contribute to the wider school community."
+    },
+    {
+      "heading": "Subject expertise and industry",
+      "recall": "I am a registered Mathematics and Physics teacher with postgraduate qualifications in Mathematical Modelling and Data Analytics. I also bring experience from industry, which helps me make learning relevant to students’ lives."
+    },
+    {
+      "heading": "Inclusive teaching",
+      "recall": "I have taught students across a wide range of abilities, including those in mainstream education, special classes and Leaving Certificate Applied. I place particular emphasis on developing students’ understanding, confidence and capacity to learn independently."
+    },
+    {
+      "heading": "Assessment and reassessment",
+      "recall": "For example, in my recent position at Glenstal Abbey School, I used assessment evidence to identify individual learning gaps and designed personalised revision and reassessment opportunities for my students."
+    },
+    {
+      "heading": "Wider contribution",
+      "recall": "Beyond the classroom, I can contribute to collaborative subject planning, numeracy, digital learning and the responsible integration of AI into teaching and learning."
+    },
+    {
+      "heading": "My guiding principle",
+      "recall": "Above all, I believe that every student has a right to an appropriate education, and my aim is to enable every student to achieve their full potential."
+    }
+  ]
+}

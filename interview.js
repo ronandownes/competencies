@@ -24,7 +24,7 @@ function questionIndex(q) {
   return num;
 }
 const schoolSet = [
-  "tell-us-about-yourself","know-our-school","why-teach-maths","why-teach-science","good-teacher","teaching-evolution","why-st-caimins","living-school-ethos","teaching-philosophy","school-community","recent-science-maths","pedagogy","group-work","abstract-maths","maths-difficulties","science-difficulties","maths-numeracy","planning-learning","planning-science","atom-model-star","scientific-literacy","scientific-literacy-star","physics-investigation","ty-maths-plan","physics-assessment","physics-aac-preparation","physics-aac-brief","physics-aac-authentication","physics-aac-ai","physics-aac-professional","active-learning","lab-safety",
+  "tell-us-about-yourself","application-strengths","know-our-school","why-teach-maths","why-teach-science","good-teacher","teaching-evolution","why-st-caimins","living-school-ethos","teaching-philosophy","school-community","recent-science-maths","pedagogy","group-work","abstract-maths","maths-difficulties","science-difficulties","maths-numeracy","planning-learning","planning-science","atom-model-star","scientific-literacy","scientific-literacy-star","physics-investigation","ty-maths-plan","physics-assessment","physics-aac-preparation","physics-aac-brief","physics-aac-authentication","physics-aac-ai","physics-aac-professional","active-learning","lab-safety",
   "differentiation","aen","sen-policy","continuum","support-for-all","school-support-for-some","school-support-plus","complex-needs","adhd-support","adhd","working-in-a-special-class","dun-chaoin","pre-teaching-vocabulary","sen-department","formative","formative-star","feedback","reassessment","parent-teacher-meeting",
   "assessment-recognise-maths-potential","sse-numeracy","sse-reading","sse-2026","sse-monitoring","digital-tools","digital-tools-star","digital-responsibilities",
   "relate","relate-star","names-star","entry-routine","challenging","code-values","code-expectations","code-homework","code-recognition","code-disruption",
@@ -39,7 +39,8 @@ const relatedQuestions = {
   "gdpr":["secure","ai-privacy","safeguarding"],
   "secure":["gdpr","ai-privacy","digital-responsibilities"],
   "know-our-school":["why-st-caimins","living-school-ethos","autism-asiam","ai-plan"],
-  "tell-us-about-yourself":["why-teach-maths","why-teach-science","good-teacher"],
+  "tell-us-about-yourself":["application-strengths","why-teach-maths","why-teach-science","good-teacher"],
+  "application-strengths":["tell-us-about-yourself","reassessment","teaching-philosophy"],
   "why-teach-maths":["why-teach-science","abstract-maths","maths-difficulties","teaching-philosophy"],
   "why-teach-science":["why-teach-maths","scientific-literacy","scientific-literacy-star","recent-science-maths"],
   "good-teacher":["reassessment","professional-conduct","relate","effectiveness"],
