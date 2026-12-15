@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Career · Teaching applications · Well Connected</title>
+  <meta name="description" content="Four independent study notes on preparing a teaching application, from shortlisting to pre-employment checks.">
+  <link rel="icon" type="image/svg+xml" href="./well-connected-mark.svg">
+  <style>
+    * {box-sizing:border-box}
+    body {margin:0; background:#f6f7f8; color:#1b2126; font:1.0625rem/1.6 system-ui,sans-serif}
+    main {max-width:69rem; margin:auto; padding:1.5rem clamp(1rem,4vw,2.25rem) 4rem}
+    a {color:#194c69; text-underline-offset:.2em}
+    a:focus-visible, button:focus-visible {outline:3px solid #176a9b; outline-offset:4px}
+    .bar, .tools, .folio, .brand {display:flex; align-items:center; flex-wrap:wrap; gap:.65rem 1rem}
+    .bar, .tools {justify-content:space-between}
+    .brand {gap:.6rem; font-size:1rem; font-weight:650}
+    .bar {padding-bottom:1.1rem; border-bottom:1px solid #c8cfd4}
+    button {padding:.6rem .95rem; border:1px solid #294756; background:white; border-radius:.35rem; color:#193a4c; cursor:pointer; font:600 .94rem/1.4 system-ui,sans-serif}
+    button:hover {background:#e8f0f4}
+    .eyebrow, .folio {font-size:.8rem; letter-spacing:.11em; font-weight:700; text-transform:uppercase; color:#465561}
+    .eyebrow {margin:2.1rem 0 .45rem}
+    h1, h2, .cover strong {font-family:Georgia,serif; text-wrap:balance; letter-spacing:-.03em; line-height:1.1; margin:0}
+    h1 {font-size:clamp(2.4rem,5vw,3.8rem)}
+    .intro {max-width:67ch; margin:.9rem 0 1.5rem}
+    .covers {display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1rem; margin-bottom:2.4rem}
+    .cover {display:flex; position:relative; flex-direction:column; gap:1rem; background:white; color:#1b2126; padding:1.3rem 1.15rem; min-height:17rem; border:1px solid #c7cfd5; border-top:4px solid currentColor; text-decoration:none; box-shadow:0 3px 4px #20252b0b}
+    .cover:hover, .cover:focus-visible {border-color:#194c69; color:#194c69}
+    .cover:hover strong, .cover:focus-visible strong {text-decoration:underline; text-decoration-thickness:1px}
+    .cover strong {font-size:clamp(1.3rem,2.2vw,1.58rem); line-height:1.16; overflow-wrap:anywhere}
+    .number {font:italic 2.85rem/1 Georgia,serif; color:#536371}
+    .read {margin-top:auto; padding-top:.7rem; border-top:1px solid #c7cfd5; font-weight:600; color:#194c69; font-size:.95rem}
+    .read span {float:right}
+    article {max-width:50rem; margin:1.6rem auto 0; padding:clamp(1.1rem,4vw,2.65rem); background:white; border:1px solid #d6dce0; scroll-margin-top:1rem}
+    .folio {gap:.55rem; margin-bottom:.85rem}
+    h2 {font-size:clamp(1.95rem,4vw,2.65rem)}
+    h3 {font-size:1.13rem; margin:1.2rem 0 .3rem; line-height:1.35}
+    p, ul, ol {margin:.4rem 0 .8rem}
+    ul,ol {padding-left:1.38em}
+    li+li {margin-top:.45rem}
+    .lead {margin:.85rem 0 1.25rem; font-size:1.12em; color:#304954}
+    .check {border-left:3px solid #58717f; margin-top:1.35rem; padding:.15rem 0 .15rem 1rem}
+    .tools {border-top:1px solid #d6dce0; margin-top:1.65rem; padding-top:1rem; font-size:.96rem}
+    .print-note {display:none}
+    @media (max-width:55rem) {
+      .covers {grid-template-columns:repeat(2,minmax(0,1fr))}
+      .cover {min-height:14rem}
+    }
+    @media (max-width:31rem) {
+      .covers {grid-template-columns:1fr; gap:.7rem}
+      .cover {display:grid; grid-template-columns:auto 1fr; gap:.5rem 1rem; padding:1rem; min-height:0}
+      .number {font-size:2rem; grid-row:1/3}
+      .read {padding-top:.4rem}
+    }
+    @page {size:A4; margin:19mm}
+    @media print {
+      body {font:12pt/1.45 Arial,sans-serif; background:white; color:black}
+      main, article {display:block; padding:0; margin:0; border:0; max-width:none}
+      main > header, .tools {display:none}
+      article + article {break-before:page}
+      body.single article:not(.selected) {display:none}
+      body.single article.selected {break-before:auto}
+      .folio {font-size:10pt; padding-bottom:10pt; border-bottom:1pt solid #222}
+      h2 {font-size:26pt}
+      h3 {font-size:14pt; margin-top:13pt}
+      h2, h3 {break-after:avoid}
+      li, p {break-inside:avoid}
+      .lead {font-size:13pt}
+      .print-note {display:block; font-size:10pt; margin-top:22pt; padding-top:10pt; border-top:1pt solid #777}
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header id="covers">
+    <nav class="bar" aria-label="Career navigation">
+      <a class="brand" href="./#/applications"><img src="./well-connected-mark.svg" width="25" height="25" alt="">Applications and Interviews</a>
+      <button type="button" hidden>Print all four notes</button>
+    </nav>
+    <p class="eyebrow">Career · Independent study notes</p>
+    <h1>Teaching applications</h1>
+    <p class="intro">Use these four notes to prepare and check an application. The employer’s current recruitment pack and online form take priority.</p>
+    <nav class="covers" aria-label="Choose a study note">
+      <a class="cover" href="#shortlisting"><span class="number">01</span><strong>How shortlisting works</strong><span class="read">Read note <span aria-hidden="true">↓</span></span></a>
+      <a class="cover" href="#role"><span class="number">02</span><strong>Person specification and teaching role</strong><span class="read">Read note <span aria-hidden="true">↓</span></span></a>
+      <a class="cover" href="#competencies"><span class="number">03</span><strong>Competency-based application</strong><span class="read">Read note <span aria-hidden="true">↓</span></span></a>
+      <a class="cover" href="#terms"><span class="number">04</span><strong>Terms and pre-employment checks</strong><span class="read">Read note <span aria-hidden="true">↓</span></span></a>
+    </nav>
+  </header>
+
+  <article id="shortlisting" aria-labelledby="shortlisting-title" tabindex="-1">
+    <div class="folio"><img src="./well-connected-mark.svg" width="22" height="22" alt="">Career · Study note 01</div>
+    <h2 id="shortlisting-title">How shortlisting works</h2>
+    <p class="lead">Shortlisting helps a panel decide whom to invite to interview. Make it easy to find evidence for each requirement in the completed form.</p>
+    <h3>Match the evidence to the post</h3>
+    <ol>
+      <li><strong>Read the requirements.</strong> List the essential and desirable criteria separately, using the wording of the advertisement. Check the subject and registration requirements first.</li>
+      <li><strong>Verify qualifications.</strong> Copy the award title, awarding institution and year from the certificate. Check registered subjects against the current registration record.</li>
+      <li><strong>Show relevant experience.</strong> Give dates, role, subjects and levels taught. State which responsibilities you held and how they relate to this post.</li>
+      <li><strong>Answer the actual question.</strong> Underline each part of the prompt in a working copy. Match it to a sentence in the response. Add missing evidence in the field where it is requested.</li>
+    </ol>
+    <h3>Read the form as a panel member</h3>
+    <p>Cover the CV and supporting documents. Can you identify the evidence for each requirement from the form alone? Check dates, gaps in employment and any sections marked compulsory before submitting.</p>
+    <p class="check"><strong>Final check</strong> · For every claim, identify a record, a piece of work or a professional referee who could substantiate it.</p>
+    <p class="print-note">Independent study notes · The employer’s current recruitment pack and online form take priority.</p>
+    <nav class="tools" aria-label="Shortlisting note"><a href="#covers">Back to covers</a><button type="button" hidden>Print this note</button></nav>
+  </article>
+
+  <article id="role" aria-labelledby="role-title" tabindex="-1">
+    <div class="folio"><img src="./well-connected-mark.svg" width="22" height="22" alt="">Career · Study note 02</div>
+    <h2 id="role-title">Person specification and teaching role</h2>
+    <p class="lead">Read the duties alongside the qualities sought. For each area, identify a decision you made, the reason for it and what you observed afterwards.</p>
+    <h3>Subject knowledge and pedagogy</h3>
+    <p>Choose a concept pupils found difficult. Describe the misconception, the explanation or representation you selected and how you checked understanding.</p>
+    <h3>Planning and assessment</h3>
+    <p>Link the intended learning to the task. Show how pupils’ work informed your next lesson, including an adjustment to support or challenge and a later check on independent learning.</p>
+    <h3>Professional development</h3>
+    <p>Identify a need in your practice. Describe what you learnt through professional learning or collaboration, the change you made and the evidence you used to review it.</p>
+    <h3>Professional relationships</h3>
+    <p>Choose an occasion when listening to a pupil, parent or colleague changed your understanding. Explain what you agreed, how you followed up and how you protected confidentiality.</p>
+    <h3>Contribution to the school community</h3>
+    <p>Describe a shared priority. Distinguish your contribution from the work of the team and explain who benefited. Include how you know.</p>
+    <p class="check"><strong>Final check</strong> · Can you explain how your experience would inform your work in the advertised role?</p>
+    <p class="print-note">Independent study notes · The employer’s current recruitment pack and online form take priority.</p>
+    <nav class="tools" aria-label="Teaching role note"><a href="#covers">Back to covers</a><button type="button" hidden>Print this note</button></nav>
+  </article>
+
+  <article id="competencies" aria-labelledby="competencies-title" tabindex="-1">
+    <div class="folio"><img src="./well-connected-mark.svg" width="22" height="22" alt="">Career · Study note 03</div>
+    <h2 id="competencies-title">Competency-based application</h2>
+    <p class="lead">The form considered here calls for <strong>five examples</strong>, each with a maximum of <strong>200 words</strong>. Check the limits on the form you are completing.</p>
+    <h3>Choose one real example for each response</h3>
+    <p>Write in the first person. Keep the account focused on one occasion. Give colleagues credit for shared work and identify the decisions you made yourself.</p>
+    <h3>Build a short account</h3>
+    <ol>
+      <li><strong>Situation.</strong> What did you notice? Include the evidence that first alerted you to the need.</li>
+      <li><strong>Task.</strong> What were you responsible for, and what did you want to achieve?</li>
+      <li><strong>Action.</strong> Explain what you did and why. Give this part most space. Describe how you responded when you saw the effect of your first decision.</li>
+      <li><strong>Result.</strong> Say what changed and how you know. Where possible, compare the starting point with later evidence. Explain what you would retain or adjust.</li>
+    </ol>
+    <h3>Read it aloud</h3>
+    <p>Can a reader follow the sequence from the initial need to your decision and its effect? Replace general claims with an observation. Remove identifying details and check every word count in the portal.</p>
+    <p class="check"><strong>Interview check</strong> · What could the learner do independently afterwards, and how did you check?</p>
+    <p class="print-note">Independent study notes · The employer’s current recruitment pack and online form take priority.</p>
+    <nav class="tools" aria-label="Competency note"><a href="#covers">Back to covers</a><button type="button" hidden>Print this note</button></nav>
+  </article>
+
+  <article id="terms" aria-labelledby="terms-title" tabindex="-1">
+    <div class="folio"><img src="./well-connected-mark.svg" width="22" height="22" alt="">Career · Study note 04</div>
+    <h2 id="terms-title">Terms and pre-employment checks</h2>
+    <p class="lead">Separate what you need to supply with the application from the checks that may follow an offer. Confirm the timing of each requirement in the current pack.</p>
+    <h3>Check the terms</h3>
+    <ul>
+      <li><strong>Contract and hours.</strong> Confirm the type of contract, weekly hours and whether the hours are guaranteed or provisional.</li>
+      <li><strong>Dates.</strong> Record the closing date and time separately from the proposed start date and any end date or condition.</li>
+      <li><strong>Pay.</strong> Check the basis of payment, including whether the post attracts an hourly rate or a salary scale. Ask about any terms left unspecified.</li>
+    </ul>
+    <h3>Prepare the records</h3>
+    <ul>
+      <li>Current Teaching Council registration certificate and proof of the qualifications listed on the form.</li>
+      <li>Details of Garda vetting and the evidence or further steps requested by the employer.</li>
+      <li>Two professional referees, including the most recent employer. Confirm their roles and contact details, and let them know they may be contacted.</li>
+    </ul>
+    <h3>Review the declaration</h3>
+    <p>Read the accuracy declaration in full. Resolve discrepancies in dates, awards or employment history before confirming it. Keep supporting documents and referee details private.</p>
+    <p class="check"><strong>After submission</strong> · Save the final application and its acknowledgement securely. Check that the portal shows a submitted application.</p>
+    <p class="print-note">Independent study notes · The employer’s current recruitment pack and online form take priority.</p>
+    <nav class="tools" aria-label="Terms note"><a href="#covers">Back to covers</a><button type="button" hidden>Print this note</button></nav>
+  </article>
+</main>
+<script>
+  function resetPrintSelection() {
+    document.body.classList.remove("single");
+    document.querySelectorAll("article.selected").forEach(note => note.classList.remove("selected"));
+  }
+  window.addEventListener("afterprint", resetPrintSelection);
+  for (const button of document.querySelectorAll("button")) {
+    button.hidden = false;
+    button.addEventListener("click", () => {
+      resetPrintSelection();
+      const note = button.closest("article");
+      if (note) {
+        note.classList.add("selected");
+        document.body.classList.add("single");
+      }
+      window.print();
+    });
+  }
+</script>
+</body>
+</html>

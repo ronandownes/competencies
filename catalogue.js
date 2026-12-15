@@ -11,7 +11,9 @@ applicationsPanel.id = "applications-panel";
 applicationsPanel.setAttribute("aria-label", "Applications and Interviews");
 applicationsPanel.className = "application-documents";
 applicationsPanel.hidden = true;
-applicationsPanel.innerHTML = `<h2 class="domain-heading">Applications and Interviews</h2><div id="school-prep"></div><h3>Public, anonymised documents</h3><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:.8rem">
+applicationsPanel.innerHTML = `<h2 class="domain-heading">Applications and Interviews</h2>
+  <p><a href="./career.html"><strong>Career</strong> · Four printable notes on teaching applications</a></p>
+  <div id="school-prep"></div><h3>Public, anonymised documents</h3><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:.8rem">
   <article class="card"><div class="answer" style="padding:1rem"><h2><a href="./science-maths-cv.html">Science and Maths CV</a></h2><p>Teaching experience, subjects and qualifications.</p></div></article>
   <article class="card"><div class="answer" style="padding:1rem"><h2><a href="./science-maths-cover-letter.html">Science and Maths Cover Letter</a></h2><p>A letter tailored to a Science and Maths teaching post.</p></div></article>
   <article class="card"><div class="answer" style="padding:1rem"><h2><a href="./science-maths-cv.html#qualifications">Qualifications and Registration</a></h2><p>What each qualification brings to teaching and what Teaching Council registration confirms.</p></div></article>
