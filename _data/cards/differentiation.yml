@@ -1,10 +1,11 @@
 {
-  "cue": "Differentiation",
+  "cue": "Lesson Differentiation",
   "question": "How do you differentiate your teaching to meet the needs of all learners?",
   "domain": "Teaching and Learning",
   "created_at": "2026-12-10",
   "headingPrompts": true,
   "answer": [
+    "Plan different levels of challenge in every lesson to keep all students thinking.",
     "I use formative assessment to identify who needs support and who is ready for greater challenge.",
     "In Science, we might investigate how pendulum length affects the period. I make a labelled diagram available to everyone. One student may need it to get started. Another might use it to spot that we’ve measured the length from the wrong place.",
     "I might provide a results table for some students and ask others to design the fair test. Does doubling the length double the period?",
@@ -12,20 +13,24 @@
   ],
   "headings": [
     {
+      "heading": "Plan the challenge",
+      "recall": "Plan different levels of challenge in every lesson to keep all students thinking."
+    },
+    {
       "heading": "Assess first",
       "recall": "I use formative assessment to identify who needs support and who is ready for greater…"
     },
     {
       "heading": "Vary support",
-      "recall": "In Science, we might investigate how pendulum length affects the period. Some students…"
+      "recall": "I make a labelled diagram available to everyone."
     },
     {
       "heading": "Extend the challenge",
-      "recall": "I ask everyone to explain what the results show independently. That tells me what support…"
+      "recall": "I might provide a results table for some students and ask others to design the fair test."
     },
     {
       "heading": "Check independence",
-      "recall": "Check independence"
+      "recall": "I ask everyone to explain what the results show independently. That tells me what support to withdraw and what to teach next."
     }
   ],
   "mediumAnswer": [
@@ -126,7 +131,7 @@
   ],
   "sourceHref": "https://ronandownes.github.io/competencies/expectations.html",
   "sourceLabel": "Classroom expectations — three visual access modes",
-  "cardTitle": "Differentiation",
+  "cardTitle": "Lesson Differentiation",
   "searchAliases": [
     "UDL",
     "Universal Design for Learning"
