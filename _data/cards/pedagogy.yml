@@ -1,14 +1,15 @@
 {
-  "cue": "Teaching Strategies",
-  "cardTitle": "Teaching Strategies",
-  "question": "What would I see in your Maths classroom?",
+  "cue": "Choosing Strategies",
+  "cardTitle": "Choosing Teaching Strategies and Resources",
+  "question": "What teaching strategies and resources would I see in your Maths classroom, and why would you choose them?",
   "domain": "Teaching and Learning",
   "created_at": "2026-12-14",
   "answer": [
-    "I want to hear the students doing the thinking. I might put two different solutions on the board and ask which step they trust least.",
-    "Suppose a shop cuts the price of a jacket by 20% and later raises it by 20%. One student says we’re back to the original price. Another starts at €100 and finishes at €96. I ask everyone to commit to an answer before they discuss it in pairs.",
-    "As I circulate, I ask, “Twenty per cent of what?” If students are treating both percentages as amounts of money that cancel out, I draw two bars, one for €100 and one for €80. I ask them to mark a fifth of each.",
-    "Then I give each student a fresh problem. I ask which price represents 100% at each stage and why. That tells me whether to move on or revisit the idea."
+    "I choose my teaching strategies and resources according to what the students already know and where I expect difficulty. I want to hear the students doing the thinking.",
+    "I use group work when students have a reason to compare ideas. Suppose a shop reduces a €100 jacket by 20% and later raises the price by 20%. I might put two different solutions under the visualiser, one giving €100 and the other €96. I ask everyone to commit to an answer before they discuss in pairs where the two solutions differ.",
+    "I use digital learning technologies to let students test their ideas. They can vary the starting price in a spreadsheet. Does the jacket always end up 4% cheaper? How could they prove it?",
+    "Formative assessment runs through the lesson. As I circulate, I ask, “Twenty per cent of what?” If students think the changes cancel, I draw two bars, one for €100 and one for €80. I ask them to mark a fifth of each and revise their explanation.",
+    "I give each student a fresh problem. Which price represents 100% at each stage, and why? Their answers tell me whether to move on or revisit the idea."
   ],
   "headings": [
     {
@@ -18,6 +19,10 @@
     {
       "heading": "Individual thinking",
       "recall": "Why ask everyone to decide before they speak to a partner?"
+    },
+    {
+      "heading": "Digital learning",
+      "recall": "Vary the starting price in a spreadsheet. Can the students justify the pattern?"
     },
     {
       "heading": "Listen and adapt",
@@ -30,13 +35,17 @@
   ],
   "headingPrompts": true,
   "searchAliases": [
-    "pedagogy",
+    "Pedagogy",
     "teaching and learning",
     "teaching methods",
     "tutoring",
     "classroom practice",
     "pedagogical reasoning",
-    "teaching strategies"
+    "Teaching Strategies",
+    "Teaching Strategies and Resources",
+    "What would I see in your Maths classroom?",
+    "choosing resources",
+    "teaching methodologies"
   ],
   "lessonPlan": [
     {

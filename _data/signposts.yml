@@ -11,7 +11,7 @@ etbi-ethos: ["excellence in education", "care", "equality", "community", "respec
 school-community: ["breadth of the job specification", "curricular versatility", "inclusive education", "community", "care, respect and inclusion", "equality, fairness and justice", "School Self-Evaluation", "hit the ground running"]
 
 # Teaching
-pedagogy: ["students doing the thinking", "two different solutions", "commit to an answer", "Twenty per cent of what?", "two bars", "a fresh problem", "move on or revisit"]
+pedagogy: ["students doing the thinking", "group work", "visualiser", "commit to an answer", "digital learning technologies", "Formative assessment", "Twenty per cent of what?", "two bars", "a fresh problem", "move on or revisit"]
 visualiser-teaching: ["slides", "same page", "extraneous cognitive load", "first intersection", "independently"]
 differentiation: ["formative assessment", "a labelled diagram", "available to everyone", "design the fair test", "what support to withdraw"]
 needs: ["prior knowledge", "spatial organisation", "compare methods", "independent application"]
@@ -31,7 +31,7 @@ maths-numeracy-study: ["set a numeracy target", "evidence of learning", "four ou
 numeracy: ["make sense of measurements", "one complete oscillation", "time ten oscillations", "reaction time", "design a results table", "one oscillation or ten", "Could one take two seconds?", "1.6 seconds", "spread"]
 scientific-literacy: ["What evidence would convince me?","Longer than what?","fair test","cooling curves","a figure and a unit","limits of their evidence"]
 active-learning: ["Introduction and hypothesis","Methodology and investigation","Results and analysis","Conclusion and evaluation"]
-group-work: ["learn from one another", "how to collaborate", "an initial view", "a decision they can justify", "attempts independently"]
+group-work: ["a clear objective", "a specific responsibility", "form a view", "test it against the evidence", "challenge an idea respectfully", "What did somebody else notice", "attempts independently"]
 questioning: ["develop their reasoning", "prior knowledge", "Under what conditions", "the whole class", "pause after a student answers", "change my explanation"]
 explicit-instruction: ["a new concept or procedure", "what they already know", "model the reasoning", "guided practice", "withdraw the support", "a later lesson"]
 scaffolding: ["visual scaffolding", "four arcs", "an auxiliary triangle", "withdraw prompts"]

@@ -165,6 +165,8 @@ questions:
   - heading: Give them a disagreement worth having
   - Take a reduction of twenty per cent followed by an increase of twenty per cent. One solution says you’re back where you started. Another starts at a hundred euro, drops to eighty and ends at ninety-six. Before you explain anything, ask everyone to decide which result they expect and write a reason.
   - Give partners different jobs. One traces the amounts. The other points to the quantity that each percentage acts on. Invite someone who changed their mind to identify the exact line that changed it. “Twenty per cent of what?” is a very short question that gets to the heart of this lesson.
+  - heading: What does the spreadsheet add?
+  - "I ask pairs to predict what happens if the starting price doubles. A spreadsheet lets them check several prices quickly. The loss in euro doubles, but the percentage loss stays at four per cent. What would convince someone that this holds for every positive starting price, before rounding? Multiplying by zero point eight and then by one point two gives zero point nine six times the original price."
   - heading: What would change your teaching?
   - If most can calculate sixteen euro but still think the changes cancel, draw two bars of different lengths and ask them to mark a fifth of each. If they can explain the two bases, try reversing the order of the changes. Ask for a prediction first. Both orders give ninety-six euro for the same starting hundred.
   - Close on the individual piece of work. Someone who can explain why the second percentage acts on a new amount has given you much better evidence than a page of identical calculations.
@@ -339,6 +341,10 @@ questions:
     jump: Purpose
   - "Group work describes how I organise the class. Collaborative learning describes what the students do with one another’s ideas. A useful test when planning is to imagine removing the discussion. Would the quality of the students’ reasoning suffer?"
   - "Two features matter to me. Positive interdependence means that students need one another’s contributions to reach a shared goal. Individual accountability means that I can establish what each student understands. A group mark on its own tells me very little about the second."
+  - heading: "How do I assign responsibility without dividing up the thinking?"
+    jump: Roles
+  - "I tell the group, “Each of you should be able to explain the decision and point to the evidence that supports it.” I give them a minute to think individually. Then I give each student a question to pursue."
+  - "What explanation fits the evidence? Which observation gives us the strongest reason to believe it? What else might account for that observation? I ask them to bring their answers together. Before they settle on a conclusion, I invite one student to explain another’s contribution and check that they have understood it fairly."
   - heading: "The same Maths task, two very different lessons"
     jump: Maths
   - "Suppose a price rises by twenty per cent and then falls by twenty per cent. One student calculates, another writes and a third reads the answer aloud. Everyone has carried out a role. Two may still believe that equal percentage changes cancel."
@@ -350,8 +356,10 @@ questions:
   - "For a student who needs time to formulate a response, I allow a sketch, a marked calculation or a brief rehearsal with a partner. “I agreed with you until …” gives a student a way of questioning an argument respectfully. I look for the group to take the contribution seriously."
   - heading: "A Science example where students need one another’s evidence"
     jump: Science
-  - "Give each pair a different set of cooling results for an insulated cup. One set shows the smallest temperature drop, but that cup also started closest to room temperature. Ask the group which conclusion the combined evidence supports."
-  - "The important exchange begins when someone asks, “Can we compare the drops fairly if the starting temperatures were different?” Each student then proposes one change to the investigation and explains why it would make the comparison more reliable."
+  - "Can we recommend cup B as the best insulator? Three cups contain the same volume of water in the same room. In ten minutes, the temperature in A falls from 80 to 72 degrees Celsius, in B from 60 to 54 and in C from 80 to 70."
+  - "One student compares the temperature drops. A second checks the starting conditions. A third has to challenge the recommendation using both sets of observations. I ask them to agree on the strongest claim they can defend."
+  - "B has the smallest drop, six degrees, but it started much closer to room temperature. A and C started at the same temperature. Under otherwise identical conditions, A kept the water warmer than C in this trial. We need a fair comparison before recommending B."
+  - "I then ask each student independently, “How would you repeat the investigation to find out whether B really is the best insulator? Explain one change you would make and why.”"
   - heading: "What do the guidance and the research add?"
     jump: Evidence
   - "The NCCA’s Working with Others toolkit gives practical ways to teach collaboration, including a student checklist and a paired Maths task. Looking at Our School asks whether students can explain the purpose of their learning activities. I would ask, “What did somebody else notice that you had missed?”"

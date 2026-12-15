@@ -24,7 +24,7 @@ function questionIndex(q) {
   return num;
 }
 const schoolSet = [
-  "tell-us-about-yourself","know-our-school","why-teach-maths","why-teach-science","good-teacher","teaching-evolution","why-st-caimins","living-school-ethos","teaching-philosophy","school-community","recent-science-maths","abstract-maths","maths-difficulties","science-difficulties","maths-numeracy","planning-learning","planning-science","atom-model-star","scientific-literacy","scientific-literacy-star","physics-investigation","ty-maths-plan","physics-assessment","physics-aac-preparation","physics-aac-brief","physics-aac-authentication","physics-aac-ai","physics-aac-professional","active-learning","lab-safety",
+  "tell-us-about-yourself","know-our-school","why-teach-maths","why-teach-science","good-teacher","teaching-evolution","why-st-caimins","living-school-ethos","teaching-philosophy","school-community","recent-science-maths","pedagogy","group-work","abstract-maths","maths-difficulties","science-difficulties","maths-numeracy","planning-learning","planning-science","atom-model-star","scientific-literacy","scientific-literacy-star","physics-investigation","ty-maths-plan","physics-assessment","physics-aac-preparation","physics-aac-brief","physics-aac-authentication","physics-aac-ai","physics-aac-professional","active-learning","lab-safety",
   "differentiation","aen","sen-policy","continuum","support-for-all","school-support-for-some","school-support-plus","complex-needs","adhd-support","adhd","working-in-a-special-class","formative","formative-star","feedback","reassessment","parent-teacher-meeting",
   "assessment-recognise-maths-potential","sse-numeracy","sse-reading","sse-2026","sse-monitoring","digital-tools","digital-tools-star","digital-responsibilities",
   "relate","relate-star","names-star","entry-routine","challenging","code-values","code-expectations","code-homework","code-recognition","code-disruption",
@@ -47,7 +47,8 @@ const relatedQuestions = {
   "reading-attainment-star":["reading-attainment-study","science-difficulties","scientific-literacy"],
   "reading-attainment-study":["reading-attainment","reading-attainment-star","assessment-ppad-e-study","assessment-reading-in-maths","sse-reading"],
   "differentiation":["reading-attainment","teaching-reading","scaffolding"],
-  "pedagogy":["reading-attainment","abstract-maths","visualiser-teaching"],
+  "pedagogy":["group-work","digital-tools","formative","reading-attainment","abstract-maths","visualiser-teaching"],
+  "group-work":["pedagogy","questioning","active-learning","formative"],
   "maths-difficulties":["reading-attainment","abstract-maths","maths-anxiety","science-difficulties","planning-learning"],
   "science-difficulties":["reading-attainment","maths-difficulties","scientific-literacy","planning-science"],
   "abstract-maths":["planning-learning","planning-science","scaffolding","visualiser-teaching"],
@@ -171,6 +172,7 @@ const supportLinks = {
   "School Support Plus for a Few":"school-support-plus"
 };
 const signpostLinks = {
+  pedagogy:{"group work":"group-work","visualiser":"visualiser-teaching","digital learning technologies":"digital-tools","Formative assessment":"formative"},
   aen:supportLinks, continuum:supportLinks,
   "autism-general":{
     ...supportLinks,

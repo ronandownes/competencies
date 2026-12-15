@@ -1,35 +1,36 @@
 {
-  "cue": "Group Work",
-  "cardTitle": "Group Work",
-  "question": "How do you use group work effectively, and how do you know that each student is learning?",
+  "cue": "Group Work and Collaborative Learning",
+  "cardTitle": "Group Work and Collaborative Learning",
+  "question": "How do you structure group work so that students learn from one another, and how do you check what each student has learnt?",
   "domain": "Teaching and Learning",
   "created_at": "2026-12-14",
   "answer": [
-    "I use group work when students have something to learn from one another. In planning it, I ask myself what they’ll gain from working together that they might miss working individually.",
-    "I want them to learn how to collaborate as well as to develop their understanding of the subject. That takes teaching. I model how to ask for a reason, challenge an idea respectfully and build on somebody else’s contribution.",
-    "I give everyone time to form an initial view. Then I ask the group to reach a decision they can justify. As I circulate, I listen for whose ideas are being taken up. If one student is doing all the explaining, I might ask another, “Which part of that convinced you?”",
-    "I finish with a related task that each student attempts independently. A group can produce an excellent answer and still leave one member completely unconvinced. I want to find that out while I can still do something about it."
+    "I give the group a clear objective and assign each member a specific responsibility. I expect every student to be able to explain how the group reached its conclusion.",
+    "Everyone has time to form a view first. In a group of three, I might ask one student to propose an explanation, another to test it against the evidence and a third to suggest an alternative. Together they decide which explanation stands up best and why. I rotate those responsibilities.",
+    "I teach the skills of collaborative learning explicitly. To model how to challenge an idea respectfully, I might say, “I follow you up to that point. What convinced you to take the next step?”",
+    "As I circulate, I listen for students building on one another’s ideas. I’ll ask, “What did somebody else notice that you’d missed?”",
+    "I finish with a related task that each student attempts independently. That tells me who can apply the idea and what I need to revisit."
   ],
   "headings": [
     {
-      "heading": "Purpose",
-      "recall": "What does collaboration add to the learning?"
+      "heading": "Shared objective",
+      "recall": "What conclusion must the group justify?"
     },
     {
-      "heading": "Teach the skill",
-      "recall": "Model how to challenge an idea respectfully."
+      "heading": "Individual responsibility",
+      "recall": "Give everyone thinking time, then ask students to propose, test and offer an alternative."
     },
     {
-      "heading": "Individual thinking",
-      "recall": "Give each student time to think before the discussion."
+      "heading": "Teach collaboration",
+      "recall": "Model a respectful challenge to a particular step in the reasoning."
     },
     {
-      "heading": "Shared task",
-      "recall": "Listen for students making use of one another’s ideas."
+      "heading": "Listen",
+      "recall": "Whose contribution changed the group’s thinking?"
     },
     {
       "heading": "Individual evidence",
-      "recall": "Check who can now apply the idea and who needs further teaching."
+      "recall": "Check what each student can now do independently and decide what to revisit."
     }
   ],
   "searchAliases": [
@@ -39,7 +40,13 @@
     "positive interdependence",
     "individual accountability",
     "group roles",
-    "pair work"
+    "pair work",
+    "group work",
+    "shared objective",
+    "individual responsibility",
+    "roles and responsibilities",
+    "Give the group a clear objective and assign each member a specific responsibility",
+    "How do you use group work effectively, and how do you know that each student is learning?"
   ],
   "study": {
     "title": "Collaborative learning and group work",
@@ -51,7 +58,7 @@
       ],
       [
         "Effective group work",
-        "Each predicts the result. One student argues that the changes cancel. Another tests €100 and gets €96. The group has to explain why the two amounts differ."
+        "Everyone predicts. One student calculates the two changes on €100. A second draws bars to show what counts as 100% each time. A third uses both to challenge the claim that the changes cancel. All three must be able to explain why the €20 rise is followed by a €24 fall."
       ]
     ],
     "pdfs": [
