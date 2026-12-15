@@ -1,7 +1,7 @@
 {
   "cue": "School Systems · STAR",
-  "kind": "STAR · Proposed response",
-  "question": "How would you use the school’s digital systems to follow up a dip in a student’s results?",
+  "kind": "STAR · Rehearsal example",
+  "question": "Tell us about a student whose Science results fell sharply. How did you use the school’s digital records to decide what to do?",
   "domain": "Digital Learning Technologies and AI",
   "created_at": "2026-12-14",
   "exampleFor": "school-systems",
@@ -10,30 +10,35 @@
     {
       "heading": "Situation",
       "paragraphs": [
-        "Suppose I noticed a drop in a student’s Science results on the tracker."
+        "In my Second Year Science class, one student went from one standard deviation above the class mean to one below it. What puzzled me was that they were still first to volunteer for practical work."
       ]
     },
     {
       "heading": "Task",
       "paragraphs": [
-        "I’d want to know what had changed before deciding on support."
+        "I wanted to find out where I’d lost them and what would get them involved again."
       ]
     },
     {
       "heading": "Action",
       "paragraphs": [
-        "I’d look at the paper and speak privately with the student. If they could explain the trend aloud but lost marks labelling axes, I’d return a short task in Teams asking them to add the quantities and units to a graph."
+        "I compared the two scripts and checked the work submitted on Teams. The results tables were complete. The conclusions were blank.",
+        "When we sat down privately, I asked, ‘What did you enjoy investigating?’ They loved testing insulation but saw no point in writing out the same figures twice. That’s what they thought a conclusion was.",
+        "I asked, ‘Which cup would you choose to keep your tea hot? Convince me using two readings.’ They did it straight away. We agreed they’d use that same approach in the next two reports. I shared the target with the Year Head."
       ]
     },
     {
       "heading": "Result",
       "paragraphs": [
-        "I’d check the next graph they produced independently, record the follow-up through the agreed system and ask the student what helped."
+        "In both reports, they drew their own conclusion and backed it up with data, without a prompt. I could see that change in their work before the next house exam."
       ]
     }
   ],
   "searchAliases": [
     "School Systems STAR",
-    "School Systems example"
+    "School Systems example",
+    "Second Year Science",
+    "Athena Tracker",
+    "CAT4"
   ]
 }

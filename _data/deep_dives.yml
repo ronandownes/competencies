@@ -1542,12 +1542,16 @@ questions:
   - heading: "Where is the professional responsibility?"
   - "Use invented examples for the departmental discussion. Check the current assessment rules and approved systems. You retain the final judgement and should be able to explain each mark to a student. A successful demonstration with invented work does not establish permission to upload student scripts."
   school-systems:
-  - heading: "Which system serves which purpose?"
-  - "The school’s Acceptable Usage Policy specifies Microsoft 365. Its assessment policy mentions Teams and VSware on page 4 and discusses the Athena Tracker on page 9. Check the local procedures and access attached to your role before recording information."
-  - heading: "What would you do with a dip in results?"
-  - "Suppose a student usually explains graphs well but struggled on a recent paper. Look at what was assessed, the work attempted and the student’s explanation. A missed topic, greater reading demand or a changed marking scheme could alter the result."
-  - heading: "What would the student see?"
-  - "Return one precise instruction privately in Teams. Ask the student to annotate where the slope changes and explain what that means. Review the next independent attempt and record the agreed follow-up securely. A tracking system can flag the question. The work helps answer it."
+  - heading: "How does St Caimin’s track attainment?"
+  - "The Assessment Policy (pp. 4 and 9) names Teams, VSware and the teacher journal. Teachers enter house exam results in VSware. Athena Tracker uses CAT4 and previous results to establish a baseline for each student in each subject. Year Heads review results after summative exams, meet students whose progress causes concern and agree SMART goals."
+  - heading: "Which test feeds Athena?"
+  - "The policy names CAT4, the pre-entry reasoning assessment. It also mentions primary passport scores in English and Maths. It does not list CAT5, WISC-V or PPAD-E as baseline inputs. WISC-V assesses cognitive functioning individually. PPAD-E assesses literacy. Neither is needed to compare two Science marks with their class means."
+  - heading: "Where did the two standard deviations come from?"
+  - "For each paper, subtract the class mean from the student’s mark and divide by that paper’s class standard deviation. For example, 75% against a mean of 65% with a standard deviation of 10 percentage points gives z = +1. A later 55% with the same mean and standard deviation gives z = −1. These figures illustrate a change in relative standing. Athena’s individual baseline is a separate comparison."
+  - heading: "What did the student say?"
+  - "The Second Year decline is the starting point. The cooling experiment, conversation and two reports are rehearsal details. Use your own recollection of the student’s explanation, your actions and the evidence you saw. Check which group the scores refer to before naming the class or year."
+  - heading: "What if the change extended beyond Science?"
+  - "Ask privately how things are going and give the student time to answer. Check attendance and liaise with the Year Head about any wider pattern. Agree who will follow up and when. Keep personal circumstances out of routine assignment feedback."
   relate:
   - {"heading": "What does regulation first change in the moment?"}
   - "It changes the timing of the conversation. Stop an interruption promptly. If the student is distressed, reduce the audience, slow your voice and leave time for a response. Save the longer conversation for when they can take part. If anyone is at risk, act immediately and get assistance."
