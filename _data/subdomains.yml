@@ -77,10 +77,15 @@
         ]
       },
       {
-        "title": "Literacy and Numeracy",
+        "title": "Literacy",
+        "cards": [
+          "literacy-numeracy"
+        ]
+      },
+      {
+        "title": "Numeracy",
         "cards": [
           "numeracy-across-subjects",
-          "literacy-numeracy",
           "maths-numeracy",
           "maths-numeracy-star",
           "maths-numeracy-study",

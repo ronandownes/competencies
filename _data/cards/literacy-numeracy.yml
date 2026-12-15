@@ -1,52 +1,57 @@
 {
-  "cue": "Literacy and Numeracy",
-  "cardTitle": "Literacy and Numeracy",
-  "question": "How do you develop literacy and numeracy in your subject?",
+  "cue": "Literacy",
+  "cardTitle": "Literacy",
+  "question": "How do you develop students’ literacy in Maths and Science?",
   "domain": "Teaching and Learning",
   "created_at": "2026-12-14",
   "headingPrompts": true,
   "answer": [
-    "I teach students to read a mathematical problem closely and to use numbers to justify a decision. I use the school’s reading assessments and the students’ own explanations to decide where to simplify the wording and which phrases to teach explicitly.",
-    "Take the phrase ‘at least’. I put it on our word wall and ask the class to express it in their own words. “A club needs at least twelve players. Would eleven do? Would twelve? Would thirteen?” I mark their answers on a number line.",
-    "Nine have signed up. If someone suggests finding four more, I ask, “That would get us to thirteen. Could we manage with fewer?” I want them to explain why three is enough and two would leave us short.",
-    "Then I change just the wording to ‘more than twelve’. I ask each student to write a message to the organiser explaining why we now need at least four more players."
+    "I teach subject-specific vocabulary explicitly and give students regular opportunities to explain their thinking orally and in writing.",
+    "I use the school’s reading assessments alongside what I hear in class. Before students start a calculation, I ask them to tell me what the question is asking them to do.",
+    "Take the sentence, “A club needs at least twelve players.” I ask pairs to put ‘at least’ in their own words. “Would twelve be enough? Which words tell you that?” We add ‘twelve or more’ to the word wall beside a number line.",
+    "Then I change the rule to ‘more than twelve’. “Can the game still go ahead with twelve players?” Each student writes a message to the organiser. I look for a clear explanation of why the minimum has changed from twelve to thirteen."
   ],
   "headings": [
     {
-      "heading": "Language",
-      "recall": "Which words can I simplify and which carry the mathematics?"
+      "heading": "Subject language",
+      "recall": "Plan opportunities to use the vocabulary in discussion and in writing."
     },
     {
-      "heading": "Boundary",
-      "recall": "Ask whether twelve counts. Mark the possible totals on a number line."
+      "heading": "Reading comprehension",
+      "recall": "Which words can I simplify and which need explicit teaching?"
     },
     {
-      "heading": "Minimum",
-      "recall": "Use nine sign-ups to distinguish a possible answer from the least number needed."
+      "heading": "Pair discussion",
+      "recall": "Can students express ‘at least’ in their own words and show where twelve belongs?"
     },
     {
-      "heading": "Communication",
-      "recall": "Change the rule. Ask for the new minimum and the reason in a message to the organiser."
+      "heading": "Independent writing",
+      "recall": "Does the message make clear why the change in wording matters?"
     }
   ],
   "highlightPhrases": [
-    "justify a decision",
+    "subject-specific vocabulary",
+    "reading assessments",
+    "in their own words",
     "word wall",
-    "number line",
-    "Could we manage with fewer?",
-    "more than twelve"
+    "more than twelve",
+    "a message to the organiser"
   ],
   "searchAliases": [
-    "at least",
-    "word wall",
-    "vocabulary",
-    "reading",
-    "minimum",
-    "numeracy in maths",
+    "literacy in maths",
+    "literacy in science",
+    "disciplinary literacy",
+    "subject language",
+    "reading comprehension",
     "reading attainment",
     "readability",
-    "subject language"
+    "at least",
+    "word wall",
+    "minimum",
+    "oral language",
+    "written explanation"
   ],
   "sourceHref": "https://curriculumonline.ie/junior-cycle/junior-cycle-subjects/mathematics/expectations-for-students/",
-  "sourceLabel": "NCCA · Junior Cycle Maths · U.4, U.7, U.9 and U.13"
+  "sourceLabel": "NCCA · Junior Cycle Maths · U.4, U.7, U.9 and U.13",
+  "kind": "General approach"
 }

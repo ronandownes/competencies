@@ -145,20 +145,17 @@ examples:
   - Now imagine designing an assessment for that work. Would it recognise the student who spotted the importance of the word “positive”? How would it distinguish checking a few examples from giving a general proof? Consider where students learned to reason that way and which later topics depend on it. That is a concrete starting point for discussing depth and progression.
 questions:
   literacy-numeracy:
-  - heading: Where the two meet
-  - You already have a good way of teaching this. Think of the moment you stop a lesson to put a new expression on the word wall. You make an occasion of it. The class helps decide what belongs there, everyone can read it and later, in the middle of a question, you point back to it. The interesting part for the panel is what the students do with the words afterwards.
-  - heading: What does “at least” mean?
-  - “At least” is a phrase. In this problem it sets a minimum. The club needs at least twelve players. Offer four possible wordings of the rule. Twelve or more. Exactly twelve. More than twelve. No more than twelve. Which says the same thing?
-  - Give partners a moment to disagree. “No more than twelve” would allow eleven, so that one is out. Thirteen would rule out “exactly twelve”. Twelve itself settles the argument about “more than twelve”. Now the students have a reason to choose their words carefully.
-  - If a number line helps, use whole numbers for people. Put a solid dot on twelve and mark thirteen, fourteen and the higher whole numbers. Ask someone to explain the solid dot to a partner. The phrase has to make sense in the situation.
-  - heading: What would you say to the club?
-  - Nine have signed up. Ask for the smallest number of extra players. Suppose someone says four. Try saying, “That would get us to thirteen. Would the game go ahead if we found only three?” You’ve acknowledged a sensible suggestion and put the decision back with the student.
-  - A student might tell the organiser, “We need three more because nine and three make twelve, and twelve is enough. Two more would leave us one short.” That last sentence is worth listening for. It proves three is the minimum. The calculation is only part of the numeracy.
-  - heading: How do you know it’s working?
-  - Understanding the club’s rule is receptive language. Explaining it convincingly to the organiser is productive language. Your sentence starter, “We need at least ___ more because …”, gives someone a way to begin. Your paired work gives them time to try the language out loud.
-  - Now change the rule to “more than twelve”. Give everyone thinking time and take individual answers. Three again? Ask what total three gives and whether it now qualifies. Four with a clear explanation? Try a new situation later. A lift holds at most eight people. Six are inside. Can three more get in together?
-  - heading: What would you take into the interview?
-  - Keep the club example. If the panel asks about reading support, describe how a student can listen or choose plainer wording while keeping the decision just as demanding. If they ask about evidence, describe the independent explanation you’d look for. The moment to remember is when a student can tell you why three was enough a minute ago and now it isn’t.
+  - {"heading":"How do you decide which words to teach?"}
+  - "Ask a student to restate the instruction before beginning. If ‘the minimum number of participants required’ gets in the way, try ‘the fewest players we need’. Keep ‘at least’ in the question when interpreting that phrase is the learning intention."
+  - {"heading":"What does ‘at least’ mean?"}
+  - "Give pairs four versions of the club rule. Twelve or more. Exactly twelve. More than twelve. No more than twelve. Ask which version has the same meaning as ‘at least twelve’ and ask them to disprove the others."
+  - "Eleven rules out ‘no more than twelve’. Thirteen rules out ‘exactly twelve’. Twelve itself settles the disagreement about ‘more than twelve’. Mark the possible whole numbers on a number line. Ask a student to explain the filled dot at twelve."
+  - {"heading":"What would you say to the organiser?"}
+  - "Nine players have signed up. If a student suggests finding four more, ask, “That would get us to thirteen. Could we manage with fewer?” Let partners rehearse a message using the sentence starter “We need at least ___ more because …”."
+  - "A student might write, “Three more will do. That brings us to twelve and two more would leave us one short.” Change the rule to ‘more than twelve’. Ask students to revise their messages independently. A clear revision explains why the club now needs at least four more players."
+  - {"heading":"How would you check understanding in Science?"}
+  - "Give the instruction “Take at least three readings.” One group takes four. Ask each student to explain in writing whether the group followed the instruction and to rewrite it so that only three readings would be acceptable."
+  - "Look for an explanation that three is the minimum and for the revised wording ‘take exactly three readings’. If a student can explain the distinction orally but struggles to write it, model one sentence, then ask for a fresh explanation without the sentence starter."
   pedagogy:
   - heading: What the visitor hears
   - Imagine the panel walking in while two different answers are on the board. The interesting sound is a student saying, “I agreed with you up to that line.” Your pair work, questioning and visualiser all serve that conversation. A visitor should be able to tell what the class is trying to understand from what students are saying.

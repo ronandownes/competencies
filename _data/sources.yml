@@ -2432,11 +2432,26 @@
     },
     "literacy-numeracy": {
       "literacy-strategy": [
+        0
+      ],
+      "jc-maths": [
         0,
+        1,
+        4
+      ],
+      "sse-cycle": [
+        4,
+        1
+      ]
+    },
+    "numeracy-across-subjects": {
+      "literacy-strategy": [
+        4,
         1
       ],
       "jc-maths": [
-        1,
+        5,
+        4,
         2
       ],
       "sse-cycle": [

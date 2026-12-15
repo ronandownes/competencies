@@ -1193,6 +1193,12 @@ function openLinkedQuestion() {
   const route = aliases[section] || section;
   const entry = id === "topic" || section === "rehearsal" ? null : entries.find(item => item.question.id === id);
   const domain = entry?.question.domain || [...domainNames.keys()].find(name => domainSlug(name) === route);
+  // Former combined topic bookmarks start with Literacy. The card ID stays stable.
+  if (hash === "#/teaching/topic/literacy-and-numeracy" || hash === "#/rehearsal/teaching/literacy-and-numeracy") {
+    const target = section === "rehearsal" ? "rehearsal" : "teaching";
+    history.replaceState(history.state, "", location.pathname + location.search + "#/" + target + "/literacy-numeracy");
+    return openLinkedQuestion();
+  }
   if (section==="teaching" && id==="topic" && path[2]==="reluctant-learners") {
     history.replaceState(history.state,"","#/inclusion/topic/reluctant-learners");
     return openLinkedQuestion();
