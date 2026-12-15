@@ -6,7 +6,7 @@
   "created_at": "2026-12-14",
   "headingPrompts": true,
   "answer": [
-    "I teach students to read a mathematical problem closely and to use numbers to justify a decision. A small change in the wording can change the answer.",
+    "I teach students to read a mathematical problem closely and to use numbers to justify a decision. I use the school’s reading assessments and the students’ own explanations to decide where to simplify the wording and which phrases to teach explicitly.",
     "Take the phrase ‘at least’. I put it on our word wall and ask the class to express it in their own words. “A club needs at least twelve players. Would eleven do? Would twelve? Would thirteen?” I mark their answers on a number line.",
     "Nine have signed up. If someone suggests finding four more, I ask, “That would get us to thirteen. Could we manage with fewer?” I want them to explain why three is enough and two would leave us short.",
     "Then I change just the wording to ‘more than twelve’. I ask each student to write a message to the organiser explaining why we now need at least four more players."
@@ -14,7 +14,7 @@
   "headings": [
     {
       "heading": "Language",
-      "recall": "Show how changing a phrase changes a decision."
+      "recall": "Which words can I simplify and which carry the mathematics?"
     },
     {
       "heading": "Boundary",
@@ -42,7 +42,10 @@
     "vocabulary",
     "reading",
     "minimum",
-    "numeracy in maths"
+    "numeracy in maths",
+    "reading attainment",
+    "readability",
+    "subject language"
   ],
   "sourceHref": "https://curriculumonline.ie/junior-cycle/junior-cycle-subjects/mathematics/expectations-for-students/",
   "sourceLabel": "NCCA · Junior Cycle Maths · U.4, U.7, U.9 and U.13"

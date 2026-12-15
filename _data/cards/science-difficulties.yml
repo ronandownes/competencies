@@ -41,7 +41,10 @@
     "kinetic theory",
     "particle model",
     "current",
-    "energy transfer"
+    "energy transfer",
+    "reading difficulties",
+    "subject vocabulary",
+    "language register"
   ],
   "deepDiveTitle": "Electricity and kinetic theory",
   "lessonPlan": [
@@ -56,6 +59,10 @@
     "I’d ask students to sketch the same sample of air in a sealed syringe before and after compression. Their drawings tell me immediately whether they think the molecules have shrunk, some have disappeared or the spacing has changed.",
     "We measure pressure and volume once the gas has returned to its original temperature. At the smaller volume, the same number of molecules occupy less space. At the same temperature their mean translational kinetic energy is unchanged. More collisions per unit area per second mean a greater rate of momentum transfer per unit area, which accounts for the higher pressure.",
     "I’d then ask why heating a gas in a rigid sealed container also raises its pressure. This time the spacing has not decreased. The molecules move faster on average and transfer more momentum to the walls per collision on average. The contrast tells me whether students can use the model to reason through a different mechanism.",
+    {
+      "heading": "Does the student understand the word in this context?"
+    },
+    "A student says the lamp “uses electricity”. I’d ask them to predict the two ammeter readings and draw what they mean. If they predict equal readings and explain that energy is transferred, I’d help them express that precisely. If they predict a smaller current after the lamp, I’d investigate their model of the circuit. The same everyday phrase can conceal two very different ideas.",
     {
       "heading": "Further reading",
       "links": [

@@ -1,0 +1,159 @@
+{
+  "cue": "Reading Attainment",
+  "kind": "General knowledge and approach",
+  "question": "How do you use information about reading attainment when planning a Maths or Science lesson?",
+  "domain": "Teaching and Learning",
+  "created_at": "2026-12-15",
+  "answer": [
+    "I use the school’s reading assessments alongside what I see when students tackle a question independently. If the report puts their reading age six months or a year below their chronological age, I look more closely. I want to know where they lose the meaning.",
+    "A student might read slowly and understand every word. I’d give them time. If they read fluently but misinterpret a sentence, I’d ask them to show me what they think it means.",
+    "Suppose a question says, “Tank A holds 40 litres. That’s 10 litres less than Tank B. How much does Tank B hold?” Before anyone calculates, I ask, “Which tank holds more? What does ‘that’ refer to?”",
+    "If a student says 30 litres, I draw two bars and ask them to label the 40 litres and the difference of 10. I want them to explain why the longer bar represents Tank B and why it holds 50 litres.",
+    "Then I give them a new comparison and let them decide how to represent it. That tells me whether they can interpret the wording for themselves."
+  ],
+  "headingPrompts": true,
+  "headings": [
+    {
+      "heading": "Reading evidence",
+      "recall": "Compare the school’s assessment with independent work."
+    },
+    {
+      "heading": "Locate the difficulty",
+      "recall": "Would the student benefit from time, or do I need to teach the language?"
+    },
+    {
+      "heading": "Interpret the sentence",
+      "recall": "Which tank holds more? What does ‘that’ refer to?"
+    },
+    {
+      "heading": "Represent the relationship",
+      "recall": "Which bar is longer? Where does the extra ten go?"
+    },
+    {
+      "heading": "Check transfer",
+      "recall": "Can they represent a fresh comparison without my prompt?"
+    }
+  ],
+  "phraseWall": [
+    "I use the school’s reading assessments alongside what I see when students tackle a question independently.",
+    "I adapt the language of the task and teach the vocabulary the student needs to tackle it.",
+    "Which tank holds more? What does ‘that’ refer to?"
+  ],
+  "searchAliases": [
+    "reading age",
+    "reading level",
+    "reading difficulty",
+    "reading difficulties",
+    "reading attainment",
+    "reading in maths",
+    "reading in science",
+    "literacy and numeracy",
+    "readability",
+    "reading scores",
+    "language register",
+    "English register",
+    "disciplinary literacy",
+    "six months behind",
+    "a year behind",
+    "PPAD-E",
+    "NGRT",
+    "standard score",
+    "percentile rank"
+  ],
+  "glossary": {
+    "Reading attainment": "What the student has demonstrated on a particular reading task or assessment.",
+    "Reading age": "The age at which a score like this is typical in the test’s comparison sample.",
+    "Readability": "How easy the text is to follow, given the vocabulary, sentence structure and knowledge it assumes.",
+    "Register": "The language suited to an audience and purpose, such as a discussion with a partner or a written scientific report."
+  },
+  "highlightedReading": [
+    {
+      "document": "Struggling-Readers",
+      "page": 21,
+      "source": "NEPS · Effective Interventions for Struggling Readers (2019)",
+      "heading": "Choose a suitable text",
+      "shortLabel": "NEPS · p. 21",
+      "focus": "Find a passage the student can read with confidence on a topic that interests a teenager."
+    },
+    {
+      "document": "Struggling-Readers",
+      "page": 38,
+      "source": "NEPS · Effective Interventions for Struggling Readers (2019)",
+      "heading": "What belongs in a subject lesson?",
+      "shortLabel": "NEPS · p. 38",
+      "focus": "The yellow box at the foot of the page places shared reading, vocabulary and subject-specific comprehension in the mainstream classroom."
+    }
+  ],
+  "deepDiveTitle": "Reading scores, readability and register",
+  "lessonPlan": [
+    {
+      "heading": "What would I say about a gap of six months or a year?",
+      "jump": "Reading age",
+      "links": [
+        [
+          "GL Assessment · Reading ages and standard age scores",
+          "https://www.gl-assessment.co.uk/reports/reluctant-readers/why-the-best-data-comes-with-a-dash-of-sas/"
+        ]
+      ]
+    },
+    "“A reading age gives me a reason to look more closely. I check the individual reading skills behind the score and see how the student handles the language of my subject. I adapt the wording where it helps and teach the terms they need to understand.”",
+    "Suppose a student aged 13 years 6 months has a reading age of 12 years 6 months. On this test the student obtained a score typical of the younger group. The significance of that gap varies with age and with the test. It gives me no fixed rule for choosing a textbook or reducing the level of the work.",
+    "The New Group Reading Test (NGRT) reports a reading age and a Standard Age Score. The latter compares performance with students of the same age in the test’s reference sample. Check which norms the report uses and any confidence band it provides.",
+    {
+      "heading": "How does a raw mark become a standard score?",
+      "jump": "Scale",
+      "graph": "standard-score",
+      "links": [
+        [
+          "ERC · PPAD-E and year groups",
+          "https://www.erc.ie/erc-drumcondra-tests/information-for-schools/post-primary/ppad-e-mdli-g/"
+        ],
+        [
+          "NEPS and ERC · Scoring manual, pp. 20–21",
+          "https://www.erc.ie/wp-content/uploads/2021/04/Manual-3_Scoring_Reporting_Interpretation_and_Intervention_Revised.pdf#page=26"
+        ]
+      ]
+    },
+    "In Ireland, PPAD-E compares performance with the relevant autumn year group, First Year or Third Year. The scoring tool uses the test norms to convert the raw mark on each reading task into a standard score and a percentile rank. I look separately at word reading, reading speed and comprehension.",
+    "The mean is 100 and the standard deviation is 15. Move the score from 85 to 100 to 115. Those correspond approximately to the 16th, 50th and 84th percentiles. At the 16th percentile, about 16 in 100 of the comparison group scored at or below that level. The percentage of questions answered correctly is a different figure.",
+    "The shaded area shows relative standing. The adjustable band illustrates uncertainty in score points. Use the actual report for an individual student. There is no fixed conversion from standard score points to months.",
+    {
+      "heading": "Two students have a score of 85. What would I do differently?",
+      "jump": "Profiles"
+    },
+    "Suppose one student scores 85 for speed and 100 for comprehension. I’d allow time to read before inviting a response and see whether the student can then explain the task accurately.",
+    "Reverse the scores. If a student reads at an average pace but misses the meaning, I’d ask them to paraphrase a sentence and point to the evidence for their interpretation. I’d check vocabulary, prior knowledge and how they connect the ideas. I’d discuss recurring difficulties with the student and the special education teacher.",
+    {
+      "heading": "How do I judge the readability of my worksheet?",
+      "jump": "Readability",
+      "links": [
+        [
+          "NEPS · Choosing an appropriate text, p. 21",
+          "https://assets.gov.ie/40346/6a3b58f7e4d14c47906c0edecf95abca.pdf#page=21"
+        ]
+      ]
+    },
+    "For a longer passage, Flesch–Kincaid or SMOG can give a rough indication of difficulty from features such as sentence length and syllables. Neither can tell me whether a student understands the difference between “fell by 5 °C” and “fell to 5 °C”.",
+    "Take “Following a reduction of 20% in its original selling price, a jacket now retails at €64. Determine its original price.” I could write “A shop cuts the price of a jacket by 20%. It now costs €64. What was the original price?”",
+    "I keep the word “original” and ask the student to explain it. The student still has to recognise that €64 represents 80% of the original price and work back to €80. I’d then ask them to locate the same information in the longer version.",
+    {
+      "heading": "How do I assess register in an English-medium classroom?",
+      "jump": "Register",
+      "links": [
+        [
+          "NCCA · Junior Cycle English, OL 12",
+          "https://www.curriculumonline.ie/junior-cycle/junior-cycle-subjects/english/expectations-for-students-learning-outcomes/"
+        ]
+      ]
+    },
+    "Register is a choice of language for an audience and a purpose. “It cooled faster” may be perfectly clear when two partners are pointing at a graph. A reader of their report needs to know which sample, over what interval and on what evidence.",
+    "I’d ask for the same observation twice. First, tell your partner what you noticed. Now write it for a reader who cannot see the graph. “In the first two minutes, the temperature of sample B fell from 50 °C to 38 °C, an average decrease of 6 °C per minute.”",
+    "I assess the report against explicit criteria. Can the reader identify the quantity, follow the comparison and check it against the measurements? I record which parts the student manages independently, which need a prompt and which I need to teach next.",
+    {
+      "heading": "Can the student make sense of the next problem?",
+      "jump": "Transfer"
+    },
+    "Try “Route A is 18 km long. It is 4 km shorter than Route B. How long is Route B?” Look for 22 km and an explanation of which route is longer. Then reverse the relationship. “Route A is 18 km long. Route B is 4 km shorter than Route A.” Now the answer is 14 km.",
+    "The same word, “shorter”, appears in both questions. A student who can explain why the operation changes has shown what they understand. Keep agreed reading supports available while checking their reasoning."
+  ]
+}

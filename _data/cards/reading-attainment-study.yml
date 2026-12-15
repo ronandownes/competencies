@@ -1,0 +1,25 @@
+{
+  "cue": "Reading Attainment in Depth",
+  "kind": "Independent study",
+  "question": "A student’s reading age is a year below their chronological age. How do you interpret the score and decide what to change?",
+  "domain": "Teaching and Learning",
+  "created_at": "2026-12-15",
+  "answer": [
+    "I’d check which reading skills the test measured and how the student manages a real task in my subject. A gap of six months or a year on its own wouldn’t tell me which words to teach or which supports to offer."
+  ],
+  "guideFor": "reading-attainment",
+  "searchAliases": [
+    "reading scale",
+    "reading age gap",
+    "standard scores",
+    "six months",
+    "percentile rank",
+    "assessing register",
+    "English register",
+    "Flesch Kincaid",
+    "SMOG",
+    "readability",
+    "PPAD-E",
+    "NGRT"
+  ]
+}

@@ -41,7 +41,10 @@
     "strategic competence",
     "modelling",
     "transfer",
-    "geometric sequences"
+    "geometric sequences",
+    "reading difficulties",
+    "subject vocabulary",
+    "language register"
   ],
   "deepDiveTitle": "Diagnosing difficulties",
   "lessonPlan": [
@@ -56,6 +59,10 @@
     },
     "Later, in a mixed set, give them a machine valued at €20,000, €18,000 and €16,200 at successive year ends. Ask for a forecast and a reason. The successive losses differ but the ratio is 0.9 each time. If that continues, the next value is €14,580. Three observations support a model without guaranteeing the forecast.",
     "For extension, ask whether the first two population counts determine a unique model. Even if a third observation favours one of our two models, what else might affect the population? Ask how migration or a change in local employment could affect a longer-term forecast.",
+    {
+      "heading": "Is it the wording or the mathematics?"
+    },
+    "Try “The population increased by 100 each year” alongside “The population increased by 10% each year”. Ask the student to say what stays constant in each case and to predict the second increase from a starting population of 1,000. If the student can continue both tables but cannot match each table to a sentence, I’d work on interpreting the words “by” and “each year” and identifying what the percentage acts on.",
     {
       "heading": "Further reading",
       "links": [

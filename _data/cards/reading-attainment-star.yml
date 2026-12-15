@@ -1,0 +1,44 @@
+{
+  "cue": "Scientific Register STAR",
+  "kind": "STAR · Illustrative scenario",
+  "question": "A student says, “That one cooled faster.” How would you help them turn that observation into a scientific comparison?",
+  "domain": "Teaching and Learning",
+  "created_at": "2026-12-15",
+  "answer": [
+    {
+      "heading": "Situation",
+      "paragraphs": [
+        "Suppose a student points to the larger fall in temperature and says, “That one cooled faster.” Sample A cooled from 80 °C to 60 °C in five minutes. Sample B cooled from 50 °C to 38 °C in two minutes."
+      ]
+    },
+    {
+      "heading": "Task",
+      "paragraphs": [
+        "I’d want to find out what the student means by “faster”. Are they comparing the total fall in temperature or the average fall per minute?"
+      ]
+    },
+    {
+      "heading": "Action",
+      "paragraphs": [
+        "I’d ask them to show me the two temperature changes on the graph. Then I’d ask, “How could we compare them fairly when we watched one for longer?” We’d work out the average fall per minute and rehearse a sentence a reader could check against the data.",
+        "A good explanation would be, “A cooled by more overall, but B cooled faster on average. Its temperature fell by 6 °C per minute compared with 4 °C per minute for A.”"
+      ]
+    },
+    {
+      "heading": "Result I would look for",
+      "paragraphs": [
+        "I’d give them a fresh pair of graphs and ask for a short conclusion without a sentence starter. Can they identify the faster cooling sample and justify their comparison with both rates and the correct units?"
+      ]
+    }
+  ],
+  "exampleFor": "reading-attainment",
+  "headingPrompts": true,
+  "searchAliases": [
+    "disciplinary literacy",
+    "science reading",
+    "scientific language",
+    "language register",
+    "literacy and numeracy in science",
+    "cooling rates"
+  ]
+}

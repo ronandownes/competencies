@@ -6,20 +6,51 @@
   "created_at": "2026-12-14",
   "answer": [
     "I want to hear the students doing the thinking. I might put two different solutions on the board and ask which step they trust least.",
-    "After they’ve discussed it in pairs, I ask each student to solve a fresh problem and explain the key decision."
+    "Suppose a shop cuts the price of a jacket by 20% and later raises it by 20%. One student says we’re back to the original price. Another starts at €100 and finishes at €96. I ask everyone to commit to an answer before they discuss it in pairs.",
+    "As I circulate, I ask, “Twenty per cent of what?” If students are treating both percentages as amounts of money that cancel out, I draw two bars, one for €100 and one for €80. I ask them to mark a fifth of each.",
+    "Then I give each student a fresh problem. I ask which price represents 100% at each stage and why. That tells me whether to move on or revisit the idea."
   ],
   "headings": [
     {
-      "heading": "Start with a problem",
-      "recall": "I want to hear the students doing the thinking. I might put two different solutions on…"
+      "heading": "Compare solutions",
+      "recall": "Which step would you challenge?"
     },
     {
-      "heading": "Listen to the reasoning",
-      "recall": "After they’ve discussed it in pairs, I ask each student to solve a fresh problem and…"
+      "heading": "Individual thinking",
+      "recall": "Why ask everyone to decide before they speak to a partner?"
+    },
+    {
+      "heading": "Listen and adapt",
+      "recall": "Twenty per cent of what? Would a bar model help?"
     },
     {
       "heading": "Check independence",
-      "recall": "Check independence"
+      "recall": "Can they identify the new base in an unfamiliar question?"
     }
+  ],
+  "headingPrompts": true,
+  "searchAliases": [
+    "pedagogy",
+    "teaching and learning",
+    "teaching methods",
+    "tutoring",
+    "classroom practice",
+    "pedagogical reasoning",
+    "teaching strategies"
+  ],
+  "lessonPlan": [
+    {
+      "heading": "How do teaching, pedagogy and tutoring differ?",
+      "jump": "Pedagogy",
+      "links": [
+        [
+          "NCCA · Knowledge of pedagogy, p. 23",
+          "https://www.curriculumonline.ie/getmedia/84747851-0581-431b-b4d7-dc6ee850883e/2023-Primary-Framework-ENG-screen.pdf#page=25"
+        ]
+      ]
+    },
+    "Teaching is the work I do to help students learn. Pedagogy includes the principles and professional judgements that shape that work. A teaching strategy is a particular action I choose, such as comparing two solutions. I’d use tutoring for focused work with an individual or a small group.",
+    "Here, asking everyone to make a prediction is a strategy. My reason for doing it before the pair discussion is that I want evidence of each student’s starting point. Otherwise I may hear the reasoning of the more confident partner twice.",
+    "The same judgement applies to reading. If a student can explain a problem after hearing the original wording, I’d look more closely at the demands of reading it. If they still struggle, I’d check what the key phrase means to them before deciding to reteach the mathematics."
   ]
 }

@@ -11,7 +11,7 @@ etbi-ethos: ["excellence in education", "care", "equality", "community", "respec
 school-community: ["breadth of the job specification", "curricular versatility", "inclusive education", "community", "care, respect and inclusion", "equality, fairness and justice", "School Self-Evaluation", "hit the ground running"]
 
 # Teaching
-pedagogy: ["students doing the thinking", "two different solutions", "a fresh problem"]
+pedagogy: ["students doing the thinking", "two different solutions", "commit to an answer", "Twenty per cent of what?", "two bars", "a fresh problem", "move on or revisit"]
 visualiser-teaching: ["slides", "same page", "extraneous cognitive load", "first intersection", "independently"]
 differentiation: ["formative assessment", "a labelled diagram", "available to everyone", "design the fair test", "what support to withdraw"]
 needs: ["prior knowledge", "spatial organisation", "compare methods", "independent application"]
@@ -21,7 +21,10 @@ maths-difficulties: ["recognising when","the heading","first decision","defend b
 science-difficulties: ["mechanism we can’t observe directly","uses up some of the current","make a prediction","justify their prediction","flow of charge","transfer of energy"]
 reluctant: ["ask privately", "I can’t do it", "I can’t see the point", "match the support to the barrier", "real decisions", "concrete materials", "paired rehearsal", "worked examples", "specific feedback", "fresh problem", "follow up"]
 reluctant-star: ["I’m going farming", "more control", "took his ambition seriously", "rainfall", "fertiliser", "his uncle", "get the figures himself", "a question of his own", "Was that money well spent?", "empowering a student"]
-literacy-numeracy: ["read a mathematical problem closely", "justify a decision", "at least", "word wall", "their own words", "number line", "Could we manage with fewer?", "more than twelve", "a message to the organiser"]
+literacy-numeracy: ["read a mathematical problem closely", "justify a decision", "reading assessments", "simplify the wording", "at least", "word wall", "number line", "Could we manage with fewer?", "more than twelve", "a message to the organiser"]
+reading-attainment: ["school’s reading assessments", "independently", "where they lose the meaning", "give them time", "Which tank holds more?", "two bars", "50 litres", "a new comparison"]
+reading-attainment-star: ["larger fall in temperature", "what the student means", "average fall per minute", "compare them fairly", "6 °C per minute", "4 °C per minute", "a fresh pair of graphs", "both rates"]
+reading-attainment-study: ["which reading skills", "a real task", "six months or a year", "which supports to offer"]
 maths-numeracy: ["make decisions", "I love numbers", "eighty metres of fencing", "same growing area", "first row of a table", "What stays the same?", "loses four", "How do you know?", "recommend a layout", "defend a conclusion"]
 maths-numeracy-star: ["Which saves you more money?", "amount saved in euro", "take a vote", "10% and 2%", "Both save €6", "divide by a hundred", "prices at the till", "A quarter of sixteen", "a euro short"]
 maths-numeracy-study: ["set a numeracy target", "evidence of learning", "four out of five", "new context"]
