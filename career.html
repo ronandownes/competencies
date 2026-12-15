@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Career · Teaching applications · Well Connected</title>
-  <meta name="description" content="Four independent study notes on preparing a teaching application, from shortlisting to pre-employment checks.">
+  <title>Career Documents · Well Connected</title>
+  <meta name="description" content="Prepare a teaching CV and a letter for a Maths or Science post. Read four printable notes on the application process.">
   <link rel="icon" type="image/svg+xml" href="./well-connected-mark.svg">
   <style>
     * {box-sizing:border-box}
@@ -23,6 +23,12 @@
     h1, h2, .cover strong {font-family:Georgia,serif; text-wrap:balance; letter-spacing:-.03em; line-height:1.1; margin:0}
     h1 {font-size:clamp(2.4rem,5vw,3.8rem)}
     .intro {max-width:67ch; margin:.9rem 0 1.5rem}
+    .documents {display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr)); gap:1.2rem; margin:1.5rem 0 2.4rem}
+    .documents section {border-top:3px solid #194c69; padding:.9rem 0 .25rem; scroll-margin-top:1rem}
+    .documents h2, .notes-heading {font-size:1.6rem; margin:0 0 .9rem}
+    .documents p {font-size:1rem; line-height:1.5}
+    .documents a {font-weight:600}
+    .documents section:target {border-color:#12675b}
     .covers {display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1rem; margin-bottom:2.4rem}
     .cover {display:flex; position:relative; flex-direction:column; gap:1rem; background:white; color:#1b2126; padding:1.3rem 1.15rem; min-height:17rem; border:1px solid #c7cfd5; border-top:4px solid currentColor; text-decoration:none; box-shadow:0 3px 4px #20252b0b}
     .cover:hover, .cover:focus-visible {border-color:#194c69; color:#194c69}
@@ -75,11 +81,35 @@
   <header id="covers">
     <nav class="bar" aria-label="Career navigation">
       <a class="brand" href="./#/applications"><img src="./well-connected-mark.svg" width="25" height="25" alt="">Applications and Interviews</a>
-      <button type="button" hidden>Print all four notes</button>
+      <a href="#notes">Application notes ↓</a>
     </nav>
-    <p class="eyebrow">Career · Independent study notes</p>
-    <h1>Teaching applications</h1>
-    <p class="intro">Use these four notes to prepare and check an application. The employer’s current recruitment pack and online form take priority.</p>
+    <p class="eyebrow">Teaching applications</p>
+    <h1>Career Documents</h1>
+    <p class="intro">Start with the advertised post. Choose a CV and one classroom example that show how you would teach the classes on the timetable.</p>
+    <div class="documents">
+      <section id="cv">
+        <h2>CV versions</h2>
+        <p>Check dates, registration and subject order before reusing a CV. Keep the version you submitted with the advert.</p>
+        <p><a href="https://chatgpt.com/library" target="_blank" rel="noopener noreferrer">Open your private Library ↗</a><br>Sign in and look for <strong>Career-Documents.pdf</strong> to find your saved versions and sample paragraphs.</p>
+        <p><a href="./science-maths-cv.html">Anonymised CV example</a></p>
+      </section>
+      <section id="maths-letter">
+        <h2>Maths letter</h2>
+        <p>Name the courses and levels you have taught. Describe a difficulty you identified in students’ work and how you adapted your teaching.</p>
+        <p>For example, after a test on algebra, how did you check whether students could apply the method to an unfamiliar question without help?</p>
+      </section>
+      <section id="science-letter">
+        <h2>Science letter</h2>
+        <p>Lead with the Science classes you have taught. Choose one investigation and explain how you would organise safe practical work.</p>
+        <p>What would students decide for themselves? How would they use their results to justify a conclusion?</p>
+        <p><a href="./science-maths-cover-letter.html">Anonymised Science and Maths letter</a></p>
+      </section>
+    </div>
+    <div class="tools" id="notes">
+      <h2 class="notes-heading">Application notes</h2>
+      <button type="button" hidden>Print all four notes</button>
+    </div>
+    <p class="intro">Use the employer’s current recruitment pack and application form to check what the post requires.</p>
     <nav class="covers" aria-label="Choose a study note">
       <a class="cover" href="#shortlisting"><span class="number">01</span><strong>How shortlisting works</strong><span class="read">Read note <span aria-hidden="true">↓</span></span></a>
       <a class="cover" href="#role"><span class="number">02</span><strong>Person specification and teaching role</strong><span class="read">Read note <span aria-hidden="true">↓</span></span></a>
@@ -103,7 +133,7 @@
     </ol>
     <p class="check"><strong>Final check</strong> · Read the application without the supporting documents. Where on the form can a reader find evidence for each requirement?</p>
     <p class="print-note">Independent study notes · The employer’s current recruitment pack and online form take priority.</p>
-    <nav class="tools" aria-label="Shortlisting note"><a href="#covers">Back to covers</a><button type="button" hidden>Print this note</button></nav>
+    <nav class="tools" aria-label="Shortlisting note"><a href="#notes">Back to notes</a><button type="button" hidden>Print this note</button></nav>
   </article>
 
   <article id="role" aria-labelledby="role-title" tabindex="-1">
@@ -124,7 +154,7 @@
     <p>The post reports to the principal and senior education leadership.</p>
     <p class="check"><strong>Preparation</strong> · Choose one example of a teaching decision informed by assessment, and one of working with colleagues on a shared priority.</p>
     <p class="print-note">Independent study notes · The employer’s current recruitment pack and online form take priority.</p>
-    <nav class="tools" aria-label="Teaching role note"><a href="#covers">Back to covers</a><button type="button" hidden>Print this note</button></nav>
+    <nav class="tools" aria-label="Teaching role note"><a href="#notes">Back to notes</a><button type="button" hidden>Print this note</button></nav>
   </article>
 
   <article id="competencies" aria-labelledby="competencies-title" tabindex="-1">
@@ -144,7 +174,7 @@
     <p>Can a reader follow the sequence from the initial need to your decision and its effect? Replace general claims with an observation. Remove identifying details and check every word count in the portal.</p>
     <p class="check"><strong>Interview check</strong> · What could the learner do independently afterwards, and how did you check?</p>
     <p class="print-note">Independent study notes · The employer’s current recruitment pack and online form take priority.</p>
-    <nav class="tools" aria-label="Competency note"><a href="#covers">Back to covers</a><button type="button" hidden>Print this note</button></nav>
+    <nav class="tools" aria-label="Competency note"><a href="#notes">Back to notes</a><button type="button" hidden>Print this note</button></nav>
   </article>
 
   <article id="terms" aria-labelledby="terms-title" tabindex="-1">
@@ -167,7 +197,7 @@
     <p>Read the accuracy declaration in full. Resolve discrepancies in dates, awards or employment history before confirming it. Keep supporting documents and referee details private.</p>
     <p class="check"><strong>After submission</strong> · Save the final application and its acknowledgement securely. Check that the portal shows a submitted application.</p>
     <p class="print-note">Independent study notes · The employer’s current recruitment pack and online form take priority.</p>
-    <nav class="tools" aria-label="Terms note"><a href="#covers">Back to covers</a><button type="button" hidden>Print this note</button></nav>
+    <nav class="tools" aria-label="Terms note"><a href="#notes">Back to notes</a><button type="button" hidden>Print this note</button></nav>
   </article>
 </main>
 <script>

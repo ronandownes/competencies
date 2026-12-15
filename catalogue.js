@@ -12,7 +12,7 @@ applicationsPanel.setAttribute("aria-label", "Applications and Interviews");
 applicationsPanel.className = "application-documents";
 applicationsPanel.hidden = true;
 applicationsPanel.innerHTML = `<h2 class="domain-heading">Applications and Interviews</h2>
-  <p><a href="./career.html"><strong>Career</strong> · Four printable notes on teaching applications</a></p>
+  <p><a href="./career.html"><strong>Career Documents</strong></a> · CVs, Maths and Science letters, and four printable application notes</p>
   <div id="school-prep"></div><h3>Public, anonymised documents</h3><div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:.8rem">
   <article class="card"><div class="answer" style="padding:1rem"><h2><a href="./science-maths-cv.html">Science and Maths CV</a></h2><p>Teaching experience, subjects and qualifications.</p></div></article>
   <article class="card"><div class="answer" style="padding:1rem"><h2><a href="./science-maths-cover-letter.html">Science and Maths Cover Letter</a></h2><p>A letter tailored to a Science and Maths teaching post.</p></div></article>
@@ -996,7 +996,15 @@ function filterCues() {
   const numbers=document.getElementById("number-cues");
   document.getElementById("number-control").hidden=!!selectedDomain;
   area.classList.toggle("numbered",!!domain || numbers.checked);
-  if(cards.length)renderQuestionMenu(prefix || !domain ? null : domain,cards);
+  // Keep the selected section's reading material while offering every section
+  // of the domain in the same menu, in the chosen study order.
+  const navigation=navigationBySection.get(selectedDomain);
+  if(navigation && !prefix && !selectedTopic && navigation.sections.length>1){
+    const members=orderedEntries().filter(({question})=>navigationBySection.get(question.domain)===navigation);
+    count=members.length;
+    renderQuestionMenu(domain,members.map(entry=>entry.card));
+  }
+  else if(cards.length)renderQuestionMenu(prefix || !domain ? null : domain,cards);
   else aside.replaceChildren();
   for (const [domain, heading] of domainGroups) heading.hidden = !visibleDomains.has(domain);
   document.getElementById("no-matches").hidden = waitingForDomain || area.hidden || count > 0;
@@ -1082,9 +1090,10 @@ function setDomain(name, topic = "") {
   selectedDomain = name;
   selectedTopic = topic;
   document.getElementById("topics").scrollTop=0;
-  const activeTab=[...domains.children].find(button=>button.dataset.domain===name);
+  const groupKey=navigationBySection.get(name)?.key;
+  const activeTab=[...domains.children].find(button=>button.dataset.domain===groupKey);
   if(activeTab && domains.scrollWidth>domains.clientWidth) domains.scrollLeft=activeTab.offsetLeft-domains.offsetLeft-16;
-  for (const button of domains.children) button.setAttribute("aria-current", String(button.dataset.domain === name));
+  for (const button of domains.children) button.setAttribute("aria-current", String(button.dataset.domain === groupKey));
 }
 
 function openFirstQuestion(){
@@ -1371,7 +1380,7 @@ for (const letter of "ABCDEFGHIJKLMNOPQRSTUVWXYZ") {
   alphabet.append(button);
 }
 
-for (const item of interviewMap) {
+for (const item of navigationDomains) {
   const {key:domain,label}=item;
   const button = document.createElement("button");
   button.type = "button";
@@ -1379,7 +1388,7 @@ for (const item of interviewMap) {
   const number=document.createElement("span");
   number.className="domain-number";
   number.textContent=item.number;
-  button.append(number,domainNavNames.get(domain) || label);
+  button.append(number,label);
   button.append(document.createElement("small"));
   button.title = label;
   button.setAttribute("aria-label", label);

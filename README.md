@@ -1,10 +1,11 @@
 # Competencies
 
-Choose a domain and select a numbered question to open its answer. The sidebar, phone menu and answer list follow the same order. Interview priority is the default. Domain and question numbers follow the priority map. Searching and sorting keep the same reference. Enter a number such as **2.10** to find that question directly. **Read & next** records a review on this device and advances. **Continue** opens the earliest unread question. Opening a card or a rehearsal slide records a study date separately. **More** offers alphabetical and recently studied order. Domain questions always show numbers.
+Choose one of eight domains and expand a section to find a question. Linked answers share one menu entry. Open it for **General**, then choose **STAR** or **In Depth**. Each answer retains its own number, bookmark, notes, rehearsal eligibility and reading progress. Search and All questions still list the individual answers. Interview priority is the default. Domain and question numbers follow the priority map. Searching and sorting keep the same reference. Enter a number such as **2.10** to find that question directly. **Read & next** records a review on this device and advances. **Continue** opens the earliest unread question. Opening a card or a rehearsal slide records a study date separately. **More** offers alphabetical and recently studied order. Domain questions always show numbers.
 
 - [St Caimin’s rehearsal](https://ronandownes.github.io/competencies/#/rehearsal/caimins) opens the school selection. [All domains](https://ronandownes.github.io/competencies/#/rehearsal) starts the full set.
 - **Signposts** shows the first phrase. Use **Reveal next** to build the sequence, select a phrase to read its paragraph or use **Show all**. **Start over** returns to the first phrase. On the answer, clear **Bold signposts** to practise without emphasis.
 - In rehearsal, use H for signposts or answer, Q for the question, Left and Right for steps, Home to restart the current question, and Escape to close. Advancing past the final answer paragraph marks it read. Revealing signposts leaves reading progress unchanged.
+- [Career Documents](https://ronandownes.github.io/competencies/career.html) has anonymised examples, Maths and Science letter guidance and application notes. The Library link opens the signed-in visitor’s own files. Keep personal CVs, private URLs and school-specific letters out of this repository.
 - [Applications and Interviews](https://ronandownes.github.io/competencies/#/applications) includes public research and anonymised examples. Sign in to your own Drive to find private records. Keep private links, application documents, results and identifying student details out of Git.
 
 ## Bold words in an answer
@@ -19,7 +20,7 @@ Write for a panel of practising principals and teachers. Use concise, spoken pro
 
 Use the shortest accurate expression. Keep signposts brief and reserve policy detail for the reading notes. Preserve statutory distinctions, direct quotations and the difference between personal experience and a hypothetical response. Anonymise classroom examples.
 
-For a new interview topic, default to three consecutive entries in this order.
+For a new interview topic, put the linked answers in the same section and in this order.
 
 1. **General approach** answers the panel’s question directly in the first sentence.
 2. **STAR** gives a specific situation, task, action and result. Use `exampleFor` with the general card ID to share the reading. Clearly label proposed scenarios and describe the result you would look for. Never invent a past result.
@@ -34,7 +35,7 @@ A numbered reading such as [ETBI Ethos](_data/cards/etbi-ethos.yml) uses `summar
 
 ## Adding a card
 
-Keep one YAML file per chosen question in `_data/cards/`. The filename is its permanent ID. Use a brief cue and put the complete wording in the question. The fields follow the original Interview bank, including `cue`, `question`, `domain`, `answer`, `headings`, `longAnswer` and `sourceHref`. Jekyll builds the question bank from these files. Assign the ID once in `_data/subdomains.yml` to set its domain, topic and priority. The key on the map overrides historical domain names. Keep the existing slug for inbound links. Use the same ID for the school selection and cross-links in `interview.js`. Write the answer once. The opening paragraph is available on the Phrase Wall. Keep explanatory headings and recall notes on the card for further study.
+Keep one YAML file per chosen question in `_data/cards/`. The filename is its permanent ID. Use a brief cue and put the complete wording in the question. The fields follow the original Interview bank, including `cue`, `question`, `domain`, `answer`, `headings`, `longAnswer` and `sourceHref`. Jekyll builds the question bank from these files. Assign the ID once in `_data/subdomains.yml` to set its domain, topic and priority. The key on the map overrides historical domain names. Use `parent` to place a section under another section’s navigation tab and `navigationLabel` to name that tab. A topic’s `menu` starts a collapsible section and applies until the next section heading. Keep section slugs stable for bookmarks and reference files. Keep the existing slug for inbound links. Use the same ID for the school selection and cross-links in `interview.js`. Write the answer once. The opening paragraph is available on the Phrase Wall. Keep explanatory headings and recall notes on the card for further study.
 
 For each new or revised answer, check its entry in `_data/signposts.yml`. Use the card ID and an ordered list of short, exact phrases copied from the spoken text. Match case and punctuation. Each phrase must fit inside one paragraph and come after the previous phrase. The same selection drives bold text, Signposts, read-aloud and rehearsal. The site skips phrases it cannot find in order. Check that the number displayed in Signposts matches the list after an edit.
 
@@ -62,7 +63,7 @@ Each entry in `_data/posts.yml` takes a `title`, a quoted ISO `advertised` date,
 
 ## Domain resources
 
-- **Curriculum and Planning** reads the selected courses from the Learning Outcomes catalogue. Manage the courses there. The direct link remains available when the catalogue cannot be loaded.
+- **Curriculum and Examinations** reads the selected courses from the Learning Outcomes catalogue. Manage the courses there. The direct link remains available when the catalogue cannot be loaded.
 - **Maths and Science** at `#/planning/cbas` uses `_data/jc_assessment.yml` for the specifications, CBA page references, teaching examples and planning supports. Check PDF page numbers against the published guidelines when changing editions. Update the cohort rules, annual dates and Senior Cycle links in `_includes/jc-assessment.html`. Examples illustrate evidence and the linked NCCA tables provide the official criteria.
 - **Posts** and **Jobs** link to **Applications and Interviews**. **Professional Development** includes reflection and CPD. It uses the same highlighted documents and saved notes as the question pages. Edit the shared reading notes in `_includes/cpd-notes.html`.
 - **Phrase Wall** brings together the current card’s phrases, the prompts in `_data/word_walls.yml`, shared phrases tagged by domain in `_includes/practice-phrases.html` and the other cards in that domain. A shared phrase can use several space-separated route names in `data-domains`. The original Phrase Wall page uses the same list.

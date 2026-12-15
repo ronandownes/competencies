@@ -3,9 +3,11 @@
     "slug": "ethos",
     "label": "Ethos and Interview Openers",
     "key": "Ethos and School Community",
+    "navigationLabel": "Ethos and Whole School",
     "topics": [
       {
         "title": "Icebreaker",
+        "menu": "Interview Openers",
         "cards": [
           "tell-us-about-yourself",
           "application-strengths",
@@ -25,6 +27,7 @@
       },
       {
         "title": "Values, Philosophy and Ethos",
+        "menu": "Ethos and School Community",
         "cards": [
           "living-school-ethos",
           "teaching-philosophy",
@@ -40,6 +43,7 @@
       },
       {
         "title": "Why Teaching?",
+        "menu": "Why Teaching?",
         "cards": [
           "why-teach-maths",
           "why-teach-science",
@@ -164,6 +168,7 @@
     "topics": [
       {
         "title": "Planning for Learning",
+        "menu": "Planning and Examinations",
         "cards": [
           "planning-learning",
           "planning-science",
@@ -181,6 +186,7 @@
       },
       {
         "title": "Science and Physics",
+        "menu": "Science and Physics",
         "cards": [
           "scientific-literacy",
           "scientific-literacy-star",
@@ -201,6 +207,7 @@
       },
       {
         "title": "Mathematics Redevelopment",
+        "menu": "Mathematics Redevelopment",
         "cards": [
           "maths-reform-current",
           "maths-reform-resignations",
@@ -218,6 +225,7 @@
       },
       {
         "title": "Transition Year",
+        "menu": "TY, LCA and Transition",
         "cards": [
           "ty-programme-statement",
           "dimensions",
@@ -242,9 +250,11 @@
     "slug": "inclusion",
     "label": "Support",
     "key": "Inclusion and Student Support",
+    "navigationLabel": "Inclusion and Support",
     "topics": [
       {
         "title": "Inclusive Education",
+        "menu": "Inclusive Practice",
         "cards": [
           "aen",
           "sen-policy"
@@ -273,6 +283,7 @@
       },
       {
         "title": "ADHD",
+        "menu": "Learning Needs",
         "cards": [
           "adhd-support",
           "adhd",
@@ -345,6 +356,7 @@
       },
       {
         "title": "SEN Team and SNA Collaboration",
+        "menu": "Support in the Classroom",
         "cards": [
           "collaboration"
         ]
@@ -390,9 +402,11 @@
     "slug": "safeguarding",
     "label": "Welfare",
     "key": "Safeguarding and Child Protection",
+    "navigationLabel": "Safeguarding, Welfare and Behaviour",
     "topics": [
       {
         "title": "Safeguarding and Child Protection",
+        "menu": "Safeguarding and Pastoral Care",
         "cards": [
           "safeguarding",
           "disclosure"
@@ -406,6 +420,7 @@
       },
       {
         "title": "Bí Cineálta and Bullying",
+        "menu": "Bullying · Bí Cineálta",
         "cards": [
           "bi-cinealta",
           "bullying",
@@ -415,6 +430,7 @@
       },
       {
         "title": "Attendance and Absenteeism",
+        "menu": "Welfare and Attendance",
         "cards": [
           "attendance"
         ]
@@ -439,6 +455,7 @@
     "slug": "autism",
     "label": "Autism",
     "key": "Autism",
+    "parent": "inclusion",
     "topics": [
       {
         "title": "Autism and the Continuum of Support",
@@ -542,6 +559,7 @@
     "topics": [
       {
         "title": "Formative Assessment",
+        "menu": "Assessment and Feedback",
         "cards": [
           "formative",
           "formative-star",
@@ -590,6 +608,7 @@
       },
       {
         "title": "School Self-Evaluation",
+        "menu": "School Self-Evaluation",
         "cards": [
           "sse-numeracy",
           "sse-reading",
@@ -599,6 +618,7 @@
       },
       {
         "title": "Diagnostic Assessment and Instruments",
+        "menu": "Assessment Tools and Testing",
         "cards": [
           "assessment-diagnostic-choice",
           "cat4",
@@ -725,9 +745,11 @@
     "slug": "classroom",
     "label": "Relationships and Behaviour",
     "key": "Relationships and Behaviour",
+    "parent": "safeguarding",
     "topics": [
       {
         "title": "NCSE Relate",
+        "menu": "Relationships and Behaviour",
         "cards": [
           "relate",
           "relate-star",
@@ -756,6 +778,7 @@
       },
       {
         "title": "Code of Behaviour",
+        "menu": "Code of Behaviour",
         "cards": [
           "cob"
         ]
@@ -772,6 +795,7 @@
       },
       {
         "title": "Expectations and Behaviour",
+        "menu": "Disruption and Safety",
         "cards": [
           "behaviours",
           "reasons"
@@ -805,9 +829,11 @@
     "slug": "contribution",
     "label": "Whole School",
     "key": "Community and Wider School Contribution",
+    "parent": "ethos",
     "topics": [
       {
         "title": "Contribution",
+        "menu": "Whole School",
         "cards": [
           "contribution-school",
           "whole-school-guidance",
@@ -842,6 +868,7 @@
       },
       {
         "title": "Inspection",
+        "menu": "Inspection and Improvement",
         "cards": [
           "inspection-whole-school",
           "inspection-classroom",
@@ -874,6 +901,7 @@
     "slug": "experience",
     "label": "Professional Practice",
     "key": "Professional Responsibilities and Reflective Practice",
+    "navigationLabel": "Professional Practice and Development",
     "topics": [
       {
         "title": "Experience and Qualifications",
@@ -902,6 +930,7 @@
     "slug": "cpd",
     "label": "Professional Development",
     "key": "CPD",
+    "parent": "experience",
     "topics": [
       {
         "title": "Professional Learning",

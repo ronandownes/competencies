@@ -3,18 +3,42 @@
 const byElementId = id => document.getElementById(id);
 const topicSlug = label => cueKey(label).replace(/[^a-z0-9]+/g,"-").replace(/-$/,"");
 let letterFilter = false;
+// Navigation groups share a reading order. Section keys still select the right
+// route, phrase wall, reference files and notes for every individual answer.
+const navigationDomains = interviewMap.filter(d=>!d.parent).map((d,i)=>({
+  key:d.key, label:d.navigationLabel || d.label, number:i+1,
+  sections:[d,...interviewMap.filter(section=>section.parent===d.slug)], questions:[]
+}));
+const navigationBySection = new Map();
+const answerSets = new Map();
 let priority = 0;
-// Assign numbers from the priority map once. Filtering and sorting never renumber a question.
-for (const [index,domain] of interviewMap.entries()) {
-  domain.number=index+1;
-  let position=0;
-  for (const topic of domain.topics) {
-    for (const id of topic.cards) {
-      const q = questionById.get(id);
-      if (q) Object.assign(q, {domain:domain.key, topic:topic.title, priority:priority++, questionNumber:domain.number+"."+(++position)});
+for (const group of navigationDomains) {
+  for (const section of group.sections) {
+    navigationBySection.set(section.key,group);
+    section.number=group.number;
+    let menu=section.label;
+    for (const topic of section.topics) {
+      menu=topic.menu || menu;
+      for (const id of topic.cards) {
+        const q=questionById.get(id);
+        if (!q) continue;
+        group.questions.push(q);
+        Object.assign(q,{domain:section.key,topic:topic.title,menu,priority:priority++,
+          questionNumber:group.number+"."+group.questions.length});
+        // Only group linked examples and guides that follow their main answer.
+        // Standalone reports can refer to a later card for study material.
+        const parent=questionById.get(q.exampleFor || q.guideFor);
+        if (parent?.menu===menu && parent.domain===section.key && !q.report) {
+          const set=answerSets.get(parent.id) || [parent];
+          set.push(q);
+          answerSets.set(parent.id,set);
+          answerSets.set(q.id,set);
+        }
+      }
     }
   }
 }
+const groupQuestions=q=>navigationBySection.get(q.domain)?.questions || [q];
 const domainTitle=d=>d.number+". "+d.label;
 const questionTitle=(q,label=shortCue(q))=>q.questionNumber ? q.questionNumber+" "+label : label;
 function questionIndex(q) {
@@ -290,30 +314,49 @@ function planningOutcomes(){
   return section;
 }
 
-// Keep topic filters for rehearsal and old links. Here each choice opens its answer directly.
+// The sidebar and phone picker share one entry per answer set. Search still
+// returns every individual answer, including its number and original cue.
 function renderQuestionMenu(domain, cards) {
   const aside=byElementId("topics");
+  const navigation=navigationBySection.get(domain?.key);
   const heading=document.createElement("strong");
-  heading.textContent=domain ? domainTitle(domain) : "Results ("+cards.length+")";
+  heading.textContent=navigation ? domainTitle(navigation) : "Results ("+cards.length+")";
   const list=document.createElement("nav");
   const select=document.createElement("select");
   select.setAttribute("aria-label","Choose a question");
-  aside.setAttribute("aria-label",(domain?.label || "Matching")+" questions");
-  list.setAttribute("aria-label",(domain?.label || "Matching")+" questions");
+  aside.setAttribute("aria-label",(navigation?.label || "Matching")+" questions");
+  list.setAttribute("aria-label",aside.getAttribute("aria-label"));
   select.onchange=()=>goToQuestion(questionById.get(select.value));
   select.add(new Option("Choose a question",""));
   select.options[0].disabled=true;
-  let group;
+  const rows=new Map();
   for(const card of cards){
     const q=questionById.get(card.id);
-    if(domain?.slug==="ethos" && q.topic && group?.label!==q.topic){
-      const label=document.createElement("strong");
-      label.textContent=q.topic;
-      label.style.cssText="margin:12px 0 3px 8px;color:#12675b;font-size:.88rem";
-      list.append(label);
-      group=document.createElement("optgroup");
-      group.label=q.topic;
-      select.append(group);
+    const set=navigation && answerSets.get(q.id);
+    const root=set ? set[0] : q;
+    if(rows.has(root.id))continue;
+    rows.set(root.id,{root,set});
+  }
+  const sections=new Map();
+  const grouped=navigation && new Set([...rows.values()].map(({root})=>root.menu)).size>1;
+  for(const {root:q,set} of rows.values()){
+    let container=list, options=select;
+    if(grouped){
+      if(!sections.has(q.menu)){
+        const part=document.createElement("details");
+        part.className="question-section";
+        part.name="question-sections";
+        const title=document.createElement("summary");
+        title.textContent=q.menu;
+        part.append(title);
+        part.open=!sections.size;
+        list.append(part);
+        const group=document.createElement("optgroup");
+        group.label=q.menu;
+        select.append(group);
+        sections.set(q.menu,[part,group]);
+      }
+      [container,options]=sections.get(q.menu);
     }
     const button=document.createElement("button");
     button.type="button";
@@ -323,20 +366,26 @@ function renderQuestionMenu(domain, cards) {
     button.onclick=()=>goToQuestion(q);
     const check=document.createElement("span");
     check.className="question-check";
-    button.append(questionIndex(q),shortCue(q),check);
-    list.append(button);
-    const option=new Option(questionTitle(q),q.id);
+    const cue=set ? shortCue(q).replace(/(?: ·)? General$/i,"") : shortCue(q);
+    if(set){
+      button.dataset.set=q.id;
+      button.title=set.map(item=>questionTitle(item)).join(" · ");
+    }
+    button.append(questionIndex(q),cue,check);
+    container.append(button);
+    const option=new Option(questionTitle(q,cue),q.id);
     option.dataset.label=option.textContent;
-    (group || select).append(option);
-    if(domain?.slug==="ethos" && q.id==="secure"){
+    if(set)option.dataset.set=q.id;
+    options.append(option);
+    if(navigation && q.id==="secure"){
       const story=questionById.get("bullying-star");
       if(story){
         const link=questionLink(story.id);
         link.title=story.question;
-        list.append(link);
+        container.append(link);
         const shortcut=new Option(questionTitle(story),story.id);
         shortcut.dataset.label=shortcut.textContent;
-        (group || select).append(shortcut);
+        options.append(shortcut);
       }
     }
   }
@@ -429,8 +478,13 @@ function renderQuestionMenu(domain, cards) {
 function syncQuestionMenu(id="") {
   const aside=byElementId("topics");
   if(aside.hidden)return;
+  const root=answerSets.get(id)?.[0];
+  const grouped=root && aside.querySelector('button[data-set="'+root.id+'"]');
+  const currentId=grouped ? root.id : id;
   for(const button of aside.querySelectorAll("button[data-question]")){
-    const current=button.dataset.question===id && (id || (!search.value && !selectedTopic));
+    const current=button.dataset.question===currentId;
+    const section=button.closest("details");
+    if(current && section) section.open=true;
     button.setAttribute("aria-current",String(!!current));
     if(current && button.offsetHeight){
       const box=button.getBoundingClientRect(), bounds=aside.getBoundingClientRect();
@@ -438,7 +492,7 @@ function syncQuestionMenu(id="") {
       else if(box.bottom>bounds.bottom)aside.scrollTop+=box.bottom-bounds.bottom;
     }
   }
-  aside.querySelector("select").value=id;
+  aside.querySelector("select").value=currentId;
 }
 function readingUrl(doc){
   return doc.localPath ? doc.localPath+"?v="+(doc.version || "guide2") : doc.url.split("#")[0];
@@ -511,8 +565,30 @@ function addInterviewTools(panel,q) {
   box.className="answer-map";
   const type=document.createElement("strong");
   type.textContent=q.kind || (q.starOnly || /^STAR/.test(q.question) ? "Classroom example" : q.topic);
+  const set=answerSets.get(q.id);
+  if(set){
+    const choices=document.createElement("div");
+    choices.className="answer-choices";
+    choices.setAttribute("role","group");
+    choices.setAttribute("aria-label","Choose an answer");
+    let example=0;
+    for(const item of set){
+      const option=document.createElement("button");
+      option.type="button";
+      const label=item===set[0] ? "General" : item.guideFor ? "In Depth" :
+        item.id==="pre-teaching-vocabulary" ? "Example" : ++example>1 ? "STAR "+example : "STAR";
+      option.textContent=label;
+      option.title=questionTitle(item)+" · "+item.question;
+      option.setAttribute("aria-pressed",String(q===item));
+      option.onclick=()=>goToQuestion(item);
+      choices.append(option);
+    }
+    box.append(choices);
+    const notes=panel.querySelector(".deep-dive-toggle");
+    if(notes && set.some(item=>item.guideFor))notes.textContent="Study notes";
+  }
   box.append(type);
-  const siblings=questions.filter(item=>item.domain===q.domain).sort(byPriority);
+  const siblings=groupQuestions(q);
   const position=siblings.indexOf(q);
   for(const [label,step] of [["Previous",-1],["Next",1]]){
     const button=document.createElement("button");
@@ -769,7 +845,7 @@ function setupRehearsal() {
   let deck=[], index=0, part=0, headings=false, allSigns=true, reveal=false, resumeFocus;
   const bank=questions.filter(q=>q.answer.length && !q.guideFor).sort(byPriority);
   const scope=()=>domain.value==="school" ? schoolSet.map(id=>questionById.get(id)).filter(q=>q?.answer.length)
-    : bank.filter(q=>!domain.value||q.domain===domain.value);
+    : bank.filter(q=>!domain.value||navigationBySection.get(q.domain)?.key===domain.value);
   const available=()=>scope().filter(q=>!topic.value||q.topic===topic.value);
   const previous=ui("previous-set"),next=ui("next-set");
   const showAll=ui("show-all-signposts");
@@ -850,7 +926,7 @@ function setupRehearsal() {
   }
   domain.add(new Option("All domains",""));
   domain.add(new Option("St Caimin’s","school"));
-  for(const d of interviewMap)if(bank.some(q=>q.domain===d.key))domain.add(new Option(domainTitle(d),d.key));
+  for(const d of navigationDomains)if(d.questions.some(q=>bank.includes(q)))domain.add(new Option(domainTitle(d),d.key));
   domain.onchange=()=>chooseTopic();
   topic.onchange=()=>chooseQuestion();
   picker.onchange=reset;
@@ -884,7 +960,7 @@ function setupRehearsal() {
     openedFrom=location.hash;
     resumeFocus=document.activeElement;
     const q=questionById.get(id);
-    domain.value=school?"school":q?.domain||name||"";
+    domain.value=school?"school":navigationBySection.get(q?.domain || name)?.key || "";
     headings=false;allSigns=true;reveal=showQuestion;filters(false);
     chooseTopic(title,id);
     if(!deck.length){domain.value="";chooseTopic();}
@@ -911,20 +987,28 @@ function paintReview() {
   resume.textContent=done?"All answers read ✓":reviewTally(questions)+" read · Continue →";
   resume.disabled=done;
   for(const button of domains.children){
-    const members=questions.filter(q=>q.domain===button.dataset.domain);
+    const group=navigationBySection.get(button.dataset.domain);
+    const members=group.questions;
     const count=reviewTally(members);
     button.querySelector("small").textContent=count;
-    button.title=domainTitle(interviewMap.find(d=>d.key===button.dataset.domain))+" · "+count+" read";
+    button.title=domainTitle(group)+" · "+count+" read";
     button.setAttribute("aria-label",button.title);
   }
   for(const check of byElementId("topics").querySelectorAll(".question-check")){
+    const set=answerSets.get(check.parentElement.dataset.set);
+    if(set){
+      check.textContent=set.every(q=>reviewed[q.id])?"✓":reviewTally(set);
+      check.setAttribute("aria-label",reviewTally(set)+" answers read");
+      continue;
+    }
     const read=!!reviewed[check.parentElement.dataset.question];
     check.textContent=read?"✓":"";
     check.setAttribute("aria-label",read?"Read":"Unread");
   }
   for(const opt of byElementId("topics").querySelectorAll("option")){
     if(opt.dataset.label){
-      opt.textContent=opt.dataset.label+(reviewed[opt.value]?" ✓":"");
+      const set=answerSets.get(opt.dataset.set);
+      opt.textContent=opt.dataset.label+(set?" · "+reviewTally(set):reviewed[opt.value]?" ✓":"");
       continue;
     }
 
@@ -960,7 +1044,7 @@ function jumpToUnread() {
 }
 function reviewNext(q) {
   if(questionScreen)closeQuestionScreen();
-  const siblings=questions.filter(item=>item.domain===q.domain).sort(byPriority);
+  const siblings=groupQuestions(q);
   setRead(q,true);
   goToQuestion(siblings[(siblings.indexOf(q)+1)%siblings.length]);
 }
