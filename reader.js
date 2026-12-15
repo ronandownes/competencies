@@ -140,8 +140,8 @@
   }
   function fit() {
     if(!showingDeck || !dialog.open || !space.clientWidth)return;
-    const area=space.clientWidth, height=space.clientHeight;
-    let lo=17, hi=Math.max(24, Math.min(115,area*.085,height*.225));
+    const area=content.clientWidth, height=space.clientHeight;
+    let lo=17, hi=Math.max(24, Math.min(86,area*.066,height*.17));
     // Fit the whole passage without cropping. Very small screens can still scroll.
     while(hi-lo>.4) {
       const px=(hi+lo)/2;
@@ -155,7 +155,7 @@
   function paint() {
     const d=group[index], [p,quote,heading,note,origin,url]=slides[position];
     const label=quote ? "Source quotation" : d.report && heading==="Selected finding" ? "Inspection summary" : "Study note";
-    find(".rd-meta b").textContent=origin || d.issuer || d.title;
+    find(".rd-meta b").textContent=origin || (d.id==="junior-framework" ? "Department of Education and Skills · Policy document" : d.issuer || d.title);
     find(".rd-meta span").textContent=label;
     find(".rd-heading").textContent=heading||"";
     content.classList.toggle("rd-study",!quote);
@@ -223,12 +223,19 @@
       else {await document.documentElement.requestFullscreen();entered=true;}
     } catch {full.textContent="Use F11";}
   };
-  let touch;
+  // Use the entire reading surface, leaving the toolbar and source link independent.
+  let touch, swiped=false;
+  space.addEventListener("pointerdown",()=>{swiped=false;});
+  space.addEventListener("click",e=>{
+    if(swiped || e.target.closest("a,button,input,select") || !window.getSelection().isCollapsed)return;
+    const rect=space.getBoundingClientRect();
+    turn(e.clientX < rect.left+rect.width/2 ? -1 : 1);
+  });
   space.addEventListener("touchstart",e=>{touch=e.touches.length===1?e.touches[0]:null;},{passive:true});
   space.addEventListener("touchend",e=>{
     if(!touch)return;
     const dx=e.changedTouches[0].clientX-touch.clientX, dy=e.changedTouches[0].clientY-touch.clientY;
-    if(Math.abs(dx)>48 && Math.abs(dx)>Math.abs(dy)*1.6)turn(dx<0?1:-1);
+    if(Math.abs(dx)>48 && Math.abs(dx)>Math.abs(dy)*1.6){swiped=true;turn(dx<0?1:-1);}
     touch=null;
   },{passive:true});
   function stop(){
