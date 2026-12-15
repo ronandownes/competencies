@@ -1,0 +1,27 @@
+{
+  "cue": "Reinforce key terms",
+  "cardTitle": "Reinforce key terms",
+  "question": "How do you reinforce key terms and encourage students to use them when explaining their mathematics?",
+  "domain": "Teaching and Learning",
+  "created_at": "2026-12-15",
+  "answer": [
+    "If students can carry out a procedure but struggle to explain it, I revisit the language. I’d agree with my Maths colleagues which terms to emphasise and how we’ll prompt students to use them.",
+    "I model the language in worked examples. During homework correction, I might ask, “Why can you collect 3y² and 5y² but not 2y?”",
+    "I want to hear, “3y² and 5y² are like terms because they have the same variable raised to the same power. Together they make 8y². In 2y, the power is one.”",
+    "In the next lesson, I listen for students using the term correctly without prompting."
+  ],
+  "headings": [
+    {
+      "heading": "Department agreement",
+      "recall": "Which terms, explanations and prompts will we use?"
+    },
+    {
+      "heading": "Classroom language",
+      "recall": "How would I help a student put an idea into mathematical language?"
+    },
+    {
+      "heading": "Independent use",
+      "recall": "Can students use the term to justify a step in a new problem?"
+    }
+  ]
+}
