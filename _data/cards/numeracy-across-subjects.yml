@@ -1,0 +1,72 @@
+{
+  "cue": "Numeracy",
+  "cardTitle": "Numeracy",
+  "question": "How do you develop students’ numeracy across the curriculum, and how do you know they’re making progress?",
+  "domain": "Teaching and Learning",
+  "created_at": "2026-12-15",
+  "kind": "General approach",
+  "answer": [
+    "I make numeracy an integral part of everyday teaching. I agree a focus with colleagues in line with the school’s numeracy targets. For each unit, I identify the skill and how I’ll assess it.",
+    "Take interpreting data. In Junior Cycle Science, students plot a cooling curve. They choose a suitable scale, label the axes with units and explain what the graph tells them.",
+    "Suppose the water cools by 8 °C in two minutes and by 12 °C in the next four. A student might say, “It cooled faster the second time. It fell by twelve degrees.” I ask, “How long did each fall take? How can we make a fair comparison?”",
+    "I want them to explain why it cooled faster at first. The average fall was four degrees Celsius per minute, then three.",
+    "In Maths, I give them a distance–time graph. “When was the cyclist travelling fastest? How do you know?” Can they apply the same reasoning independently and justify their conclusion from the data?"
+  ],
+  "headings": [
+    {
+      "heading": "Plan for numeracy",
+      "recall": "Agree the focus, name the skill and decide what would count as progress."
+    },
+    {
+      "heading": "Interpret data",
+      "recall": "Let students choose the scale and label the axes. Ask what the graph tells them."
+    },
+    {
+      "heading": "Probe the comparison",
+      "recall": "A larger fall over a longer time can mean slower cooling. What would make the comparison fair?"
+    },
+    {
+      "heading": "Explain with units",
+      "recall": "Compare the average falls of 4 °C and 3 °C per minute."
+    },
+    {
+      "heading": "Check transfer",
+      "recall": "Listen for an independent comparison of distance per unit of time on a new graph."
+    }
+  ],
+  "searchAliases": [
+    "numeracy across the curriculum",
+    "numeracy across subjects",
+    "whole-school numeracy",
+    "numeracy strategies",
+    "interpreting data",
+    "graph skills",
+    "rates of change",
+    "cooling curve",
+    "SSE numeracy targets",
+    "mathematical reasoning"
+  ],
+  "lessonPlan": [
+    {
+      "heading": "What would you agree with colleagues?"
+    },
+    "I’d bring a sample graph to the department meeting and agree what we expect students to do independently. In Maths, Science and Geography we could ask the same two questions. “What do the units tell you? Which figures support your conclusion?” I’d compare samples of work later to see whether students could do this without a prompt.",
+    {
+      "heading": "How would you support and extend the same task?"
+    },
+    "For a student struggling to start, I’d put 0, 2 and 6 minutes alongside 80, 72 and 60 °C in a table. I’d mark the two intervals on a time axis and let the student work out the fall in each. For extension, I’d ask whether three readings can tell us exactly when the water was cooling fastest. They establish the average rate over each interval. We would need more frequent readings to investigate what happened within it.",
+    {
+      "heading": "What would count as independent transfer?"
+    },
+    "On a distance–time graph, a cyclist covers 3 km in the first 10 minutes and another 4 km in the next 20 minutes. I’d look for a student to explain why the first section was faster, using the steeper line or comparing 18 km/h with 12 km/h. If a student simply chooses the section with the greater distance, I know what to revisit.",
+    {
+      "heading": "What did inspectors recommend?"
+    },
+    "At Christian Brothers College, Monkstown, inspectors recommended including whole-school approaches to numeracy in subject planning. At Mercy Secondary School, Inchicore, they asked Geography teachers to use action verbs across all three Junior Cycle years so students interpret and explain data. The cooling and cycling tasks are classroom examples of how I’d apply that advice."
+  ],
+  "showSourcesInPractice": true,
+  "sourceLabel": "Science · CBC Monkstown · Planning for numeracy, p. 6",
+  "sourceHref": "https://cbcmonkstown.ie/wp-content/uploads/2026/11/Science-Agric.-Science-Inspection-Report.pdf#page=6",
+  "resourceLabel": "Geography · Mercy Inchicore · Interpreting data, p. 4",
+  "resourceHref": "https://www.mercyinchicore.ie/_files/ugd/bcfd58_2cfd8951be1c4f919a65abaf1bcc986c.pdf#page=4"
+}

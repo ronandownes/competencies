@@ -5,40 +5,40 @@
   "created_at": "2026-12-10",
   "headingPrompts": true,
   "answer": [
-    "Plan different levels of challenge in every lesson to keep all students thinking.",
-    "I use formative assessment to identify who needs support and who is ready for greater challenge.",
-    "In Science, we might investigate how pendulum length affects the period. I make a labelled diagram available to everyone. One student may need it to get started. Another might use it to spot that we’ve measured the length from the wrong place.",
-    "I might provide a results table for some students and ask others to design the fair test. Does doubling the length double the period?",
-    "I ask everyone to explain what the results show independently. That tells me what support to withdraw and what to teach next."
+    "I make differentiation a planned feature of every lesson. I use formative assessment to establish students’ prior knowledge. I differentiate teaching activities and assessment tasks to provide appropriate levels of challenge and support.",
+    "In Junior Cycle Science, students might investigate how the length of a pendulum affects its period. I use targeted questioning to establish whether they can identify the variables and explain how to conduct a fair test.",
+    "Where students need additional support, I use a labelled diagram to show how to measure the length from the pivot to the centre of the bob. I might model one complete oscillation or provide a partially completed results table.",
+    "For extension, I ask students to test the prediction that doubling the length doubles the period, justify their choice of measurements and evaluate the reliability of their results.",
+    "I assess each student’s work against the agreed success criteria. Can they independently identify the relationship and justify their conclusion with evidence from their investigation? That informs my planning for the next lesson."
   ],
   "headings": [
     {
-      "heading": "Plan the challenge",
-      "recall": "Plan different levels of challenge in every lesson to keep all students thinking."
+      "heading": "Planned differentiation",
+      "recall": "Use evidence of prior learning to plan appropriate levels of challenge and support."
     },
     {
-      "heading": "Assess first",
-      "recall": "I use formative assessment to identify who needs support and who is ready for greater…"
+      "heading": "Targeted questioning",
+      "recall": "Can each student identify the independent, dependent and controlled variables?"
     },
     {
-      "heading": "Vary support",
-      "recall": "I make a labelled diagram available to everyone."
+      "heading": "Scaffolding",
+      "recall": "Model a complete oscillation. Provide a labelled diagram or a partially completed table where needed."
     },
     {
-      "heading": "Extend the challenge",
-      "recall": "I might provide a results table for some students and ask others to design the fair test."
+      "heading": "Extension",
+      "recall": "Test a prediction and evaluate the reliability of the measurements."
     },
     {
-      "heading": "Check independence",
-      "recall": "I ask everyone to explain what the results show independently. That tells me what support to withdraw and what to teach next."
+      "heading": "Evidence of learning",
+      "recall": "Can each student independently justify a conclusion using the results?"
     }
   ],
   "mediumAnswer": [
-    "I start with a common learning intention. A brief diagnostic task helps me decide where to model a procedure, when to withdraw a prompt and when to compact familiar work. I maintain high expectations for every student.",
+    "I use formative assessment to establish students’ prior knowledge. I plan differentiated learning activities and assessment tasks, with appropriate support and extension, so that each student can progress towards the learning intention.",
     "In Mathematics, I use the identity (x + a)(x + b) = x² + (a + b)x + ab. I fix the middle term at +7x and ask which constant terms are possible if a and b are integers. Some students use a number line and a table of sums and products. Others investigate whether the list ever ends.",
     "The boundary case is 0 + 7. Beyond it, 10 + (−3) and 11 + (−4) still give seven. For every step above seven, we take a corresponding step below zero. I ask students to express that relationship algebraically and prove that it generates infinitely many distinct constant terms.",
-    "In Science, I ask whether doubling a pendulum’s length doubles its period. I might model how to time ten complete oscillations and calculate the period of one. Students ready for further challenge design the investigation, justify their choice of controls and evaluate the evidence for the prediction.",
-    "I differentiate homework discreetly through the school’s digital platform. I want every student to experience success and enjoy the satisfaction of solving a problem that stretches them. I review their independent work to decide what support or further challenge they need."
+    "In Science, all students investigate the relationship between the length of a pendulum and its period. Where necessary, I model how to time ten complete oscillations and calculate the period. I extend the task by asking students to test a prediction, justify their choice of measurements and evaluate the reliability of their results.",
+    "I differentiate homework by varying the level of support and the complexity of the task. I assign it discreetly through the school’s digital platform. I review students’ independent work against the success criteria and use that evidence to plan the next lesson."
   ],
   "longAnswer": [
     {
@@ -56,20 +56,46 @@
     {
       "heading": "Science — testing a prediction about a pendulum",
       "points": [
-        "I ask students to predict what will happen to the period if we double the pendulum’s length. Everyone must support a conclusion with evidence.",
-        "I use a labelled diagram to show the length from the pivot to the centre of the bob. I model one complete oscillation. Students time ten oscillations, divide by ten and complete the next row of the results table independently.",
-        "For greater challenge, students select pairs of lengths, justify keeping the bob and small release angle constant, and repeat their measurements. How could they reduce the effect of reaction time?",
-        "I ask students to compare the ratio of the measured periods with the predicted ratio of two. How consistent are the repeats? How confident are they in their conclusion?"
+        "All students plan a fair test to investigate the relationship between length and period. I ask them to identify the variable they will change, the quantity they will measure and the variables they will control.",
+        "Where necessary, I use a labelled diagram to illustrate how to measure from the pivot to the centre of the bob. I model one complete oscillation. Students time ten oscillations, divide the elapsed time by ten and label the period in seconds. I can provide a partially completed results table.",
+        "For extension, I ask students to choose pairs of lengths to test the prediction that doubling the length doubles the period. They justify keeping the same bob and a constant small release angle. They repeat the measurements and compare the spread of their readings.",
+        "Can students distinguish an increase from a proportional increase? They compare the ratio of the two periods with the predicted ratio of two. I ask how the consistency of their repeated measurements affects their confidence in that conclusion."
       ]
     },
     {
-      "heading": "Planning for differentiation",
-      "points": [
-        "Teachers use a variety of forms of differentiation in their teaching.",
-        "Teachers plan for the use of higher order learning skills in their teaching.",
-        "Teachers consider and plan for different learning styles.",
-        "Teachers set high expectations for the exceptionally able students.",
-        "Teachers set homework which is challenging for the exceptionally able student."
+      "heading": "How inspectors describe lesson differentiation",
+      "paragraphs": [
+        "English at Sandford Park School, 2023. The inspector called for planned differentiation of classroom activities and assessment tasks. The distinction was between considering students’ needs at the planning stage and responding once a difficulty arose.",
+        "History at Franciscan College, 2025. The inspector recommended planning how to support and challenge students, including those learning English as an additional language.",
+        "Religious Education at St Angela’s, 2024. The inspector recommended a wider range of approaches alongside targeted questioning and individual support.",
+        "French at Portumna Community School, 2024. The inspector recommended extending differentiation to homework and providing additional challenge for those ready to progress.",
+        "Geography at Meán Scoil Mhuire, 2025. The inspector recommended continuing to offer different ways for students to access the content, participate and demonstrate their learning."
+      ],
+      "readings": [
+        [
+          "English · Sandford Park · p. 2",
+          "https://sandfordparkschool.ie/wp-content/uploads/60640C_Subject-Inspection-FINAL.pdf#page=2"
+        ],
+        [
+          "History · Franciscan College · p. 4",
+          "https://assets.gov.ie/static/documents/64420I_Subject_Inspection_41925_20250328.pdf#page=4"
+        ],
+        [
+          "Religious Education · St Angela’s · p. 4",
+          "https://assets.gov.ie/static/documents/09fe3ad4/st-angelas-secondary-school-ursuline-convent-waterford-waterford-d505cb70-e90.pdf#page=4"
+        ],
+        [
+          "French · Portumna · p. 4",
+          "https://portumnacs.ie/wp-content/uploads/2025/09/French-Report.pdf#page=4"
+        ],
+        [
+          "Geography · Meán Scoil Mhuire · p. 5",
+          "https://scoilmhuirelongford.ie/wp-content/uploads/2026/01/Geography_Subject_inspection_Report_2025.pdf#page=5"
+        ],
+        [
+          "Mathematics · Scoil Chonglais · p. 3",
+          "https://assets.gov.ie/static/documents/09fe3ad4/scoil-chonglais-baltinglass-co-wicklow-wicklow-7b3e2c72-4ffc-4e60-8585-20a1cf.pdf#page=3"
+        ]
       ]
     },
     {
@@ -101,6 +127,12 @@
         "Teach and model routines explicitly: punctuality, greeting, seating, starter, good order and tidiness.",
         "Offer icons only, icons and words, or words only. Use consistent symbols; check that each student understands their meaning.",
         "Maintain the same high expectations while varying the way students access them. Keep visual support when it remains helpful."
+      ],
+      "readings": [
+        [
+          "Classroom expectations — three visual access modes",
+          "https://ronandownes.github.io/competencies/expectations.html"
+        ]
       ]
     },
     {
@@ -111,7 +143,7 @@
         "I differentiate by method. The distributive law underpins factorisation. Some students work backwards from an area model. Others split the middle term and factorise by grouping. I teach students to recognise four structures I call unit firsts, unit factor, unit diagonal and unit lasts.",
         "I differentiate by outcome through a common investigation. Some students identify the sum and product pattern. Others construct examples and formulate and justify the algebraic generalisation, (x + a)(x + b) = x² + (a + b)x + ab.",
         "For example, which integer pairs give a middle term of +7x? I use a number line to move from 3 + 4 through the boundary case 0 + 7 to 10 − 3. Can students prove there are infinitely many such pairs?",
-        "In Science, we investigate how pendulum length affects the period. I might provide a labelled diagram and a partially completed results table, or ask students to design a fair test and assess whether doubling the length doubles the period.",
+        "In Science, all students plan a fair test and investigate the effect of length on the period of a pendulum. I vary the scaffolding and extend the task by asking students to evaluate a prediction using repeated measurements.",
         "I check what each student can do independently."
       ]
     },
@@ -124,16 +156,25 @@
         "Differentiation by outcome — Identify the pattern, construct examples, generalise algebraically and justify.",
         "Mathematics — Fix +7x. Model 3 + 4 and explore the boundary case 0 + 7.",
         "Higher-order learning skills — Why are there infinitely many pairs? Explain what stays constant.",
-        "Science — Scaffold the measurements or ask students to design and defend a fair test.",
+        "Science — Model the measurement where necessary. Extend the investigation by evaluating a prediction.",
         "Independent learning — Check what each student can do independently."
       ]
     }
   ],
-  "sourceHref": "https://ronandownes.github.io/competencies/expectations.html",
-  "sourceLabel": "Classroom expectations — three visual access modes",
+  "sourceHref": "https://sandfordparkschool.ie/wp-content/uploads/60640C_Subject-Inspection-FINAL.pdf#page=2",
+  "sourceLabel": "English · Sandford Park · Differentiated assessment, p. 2",
   "cardTitle": "Lesson Differentiation",
   "searchAliases": [
     "UDL",
-    "Universal Design for Learning"
-  ]
+    "Universal Design for Learning",
+    "planned differentiation",
+    "graduated levels of challenge",
+    "differentiated assessment tasks",
+    "scaffolding",
+    "differentiation by questioning",
+    "support and challenge"
+  ],
+  "resourceLabel": "French · Portumna · Classwork and homework, p. 4",
+  "resourceHref": "https://portumnacs.ie/wp-content/uploads/2025/09/French-Report.pdf#page=4",
+  "showSourcesInPractice": true
 }
