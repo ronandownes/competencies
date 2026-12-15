@@ -6,31 +6,41 @@
   "created_at": "2026-12-14",
   "answer": [
     "Formative assessment allows me to adapt my teaching and allows my students to adapt their learning.",
-    "I check prior learning through classwork, relevant standardised test scores and a short question at the start of the lesson.",
-    "I share the learning intention, agree the success criteria and use explicit instruction to model a worked example. Then we get straight into a differentiated worksheet with problem-solving and extension tasks.",
-    "As I circulate, I ask students to explain their reasoning. Suppose €80 goes up by 10% and then down by 10%. If several students predict €80, I draw two bars, one for €80 and one for €88. “Which amount represents 100% the second time?”",
-    "I give them time to revise their work. I want to hear, “I’m taking 10% of €88 now, so I subtract €8.80.” I use their next independent attempt to plan the following lesson."
+    "I check prior learning through classwork, relevant standardised test scores and an opening question. I share the learning intention, agree the success criteria and use explicit instruction to model an example before students tackle a differentiated worksheet.",
+    "I direct a mix of recall and higher-order questions to individual students and ask them to explain their thinking. “What fraction is 10%?” Then, “A price of €80 rises by 10% and falls by 10%. Without calculating, how do you know whether the changes cancel?”",
+    "In every lesson, students have time to compare methods and explain their mathematical reasoning. If several predict €80, I draw bars for €80 and €88. “Which amount represents 100% the second time?”",
+    "I use homework correction to teach structured peer assessment. Pairs check one step against the success criteria and explain any changes they make.",
+    "I review copybooks regularly to identify gaps and give specific written feedback on the mathematics. “Your €8 increase is correct. Underline the new whole and recalculate the decrease.”",
+    "I give students time to revise their work and explain why they now subtract €8.80. Their next independent attempt tells me what to teach next."
   ],
   "headings": [
     {
       "heading": "Adaptation",
-      "recall": "How does evidence change my teaching and the student’s approach?"
+      "recall": "How does the evidence change my teaching and the student’s approach?"
     },
     {
-      "heading": "Prior learning",
-      "recall": "Check the picture from classwork and standardised scores against an opening question."
+      "heading": "Starting point",
+      "recall": "Check prior learning, agree what success looks like and model a worked example."
     },
     {
-      "heading": "Instruction",
-      "recall": "Share the intention and criteria, model the thinking and provide practice, problems and extension."
+      "heading": "Questioning",
+      "recall": "Move from recalling a fraction to justifying a prediction."
     },
     {
-      "heading": "Misconception",
-      "recall": "Listen for the assumption that the two percentages refer to the same amount. Draw the two bars."
+      "heading": "Mathematical discussion",
+      "recall": "Listen to students comparing methods. Use the bars to expose the change of base."
     },
     {
-      "heading": "Student response",
-      "recall": "Allow time to revise and explain. Use the independent attempt to plan the next lesson."
+      "heading": "Peer assessment",
+      "recall": "Teach students to question a step against an agreed criterion and revise their own work."
+    },
+    {
+      "heading": "Written feedback",
+      "recall": "Identify one correct step and give a precise prompt about the next one."
+    },
+    {
+      "heading": "Independent evidence",
+      "recall": "Check the revised explanation and use a fresh attempt to decide what to teach."
     }
   ],
   "kind": "General approach",
@@ -50,7 +60,13 @@
     "changing percentage base",
     "explicit instruction",
     "differentiated worksheet",
-    "How do you use formative assessment during a lesson?"
+    "How do you use formative assessment during a lesson?",
+    "copybook review",
+    "written feedback",
+    "structured peer assessment",
+    "homework correction",
+    "higher-order questions",
+    "mathematical reasoning"
   ],
   "glossary": {
     "Formative assessment": "Teachers and students interpret evidence while learning is under way and use it to adapt teaching and improve learning.",

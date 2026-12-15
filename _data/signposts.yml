@@ -31,7 +31,7 @@ maths-numeracy-study: ["set a numeracy target", "evidence of learning", "four ou
 numeracy: ["make sense of measurements", "one complete oscillation", "time ten oscillations", "reaction time", "design a results table", "one oscillation or ten", "Could one take two seconds?", "1.6 seconds", "spread"]
 scientific-literacy: ["What evidence would convince me?","Longer than what?","fair test","cooling curves","a figure and a unit","limits of their evidence"]
 active-learning: ["Introduction and hypothesis","Methodology and investigation","Results and analysis","Conclusion and evaluation"]
-group-work: ["a clear objective", "a specific responsibility", "form a view", "test it against the evidence", "challenge an idea respectfully", "What did somebody else notice", "attempts independently"]
+group-work: ["pair and group tasks", "clear mathematical purpose", "a specific responsibility", "make a prediction", "bar diagram", "both representations", "challenge an idea respectfully", "What did your partner notice", "attempts independently"]
 questioning: ["develop their reasoning", "prior knowledge", "Under what conditions", "the whole class", "pause after a student answers", "change my explanation"]
 explicit-instruction: ["a new concept or procedure", "what they already know", "model the reasoning", "guided practice", "withdraw the support", "a later lesson"]
 scaffolding: ["visual scaffolding", "four arcs", "an auxiliary triangle", "withdraw prompts"]
@@ -146,7 +146,7 @@ autism-asiam: ["Autism Friendly Schools Project", "a first year", "every year gr
 autism-review: ["agreed targets", "independence as a priority", "co-regulation", "readiness to re-engage"]
 
 # Assessment
-formative: ["adapt my teaching", "adapt their learning", "prior learning", "standardised test scores", "a short question", "learning intention", "success criteria", "explicit instruction", "differentiated worksheet", "explain their reasoning", "Which amount represents 100%", "revise their work", "next independent attempt"]
+formative: ["adapt my teaching", "adapt their learning", "prior learning", "success criteria", "explicit instruction", "differentiated worksheet", "recall and higher-order questions", "individual students", "explain their thinking", "every lesson", "mathematical reasoning", "Which amount represents 100%", "structured peer assessment", "review copybooks regularly", "specific written feedback", "revise their work", "next independent attempt"]
 formative-star: ["ready to move on", "recognising the pattern", "odd one out", "sat with one student", "live scores", "choose one"]
 formative-study: ["commit to an answer", "listen to the reasoning", "next independent attempt"]
 visualiser-assessment: ["same examination paper", "sequence the argument", "an unfamiliar question", "reasoning, notation and presentation"]
@@ -221,7 +221,7 @@ persistent-disruption: ["redirect the student discreetly", "establish the patter
 challenging: ["minor breaches", "consistent response", "record what happened", "journal note", "Year Head", "immediate danger", "stay involved", "review date"]
 safety: ["immediate safety", "summon staff assistance", "first aid", "notify school leadership", "document my observations"]
 backfire: ["corrected a pupil publicly", "sought assistance", "reviewed the incident", "correct discreetly", "appropriate supervision"]
-homework: ["consolidates learning", "differentiate the challenge", "specific feedback", "individual follow-up", "supporting materials digitally"]
+homework: ["consolidates learning", "differentiate the challenge", "structured peer assessment", "greater responsibility", "two minutes", "one question", "model the discussion", "agreed success criterion", "swap roles", "their own correction", "the exact step", "specific written feedback", "follow up individually", "available digitally"]
 lab-safety: ["risks of the activity", "model the safe routine", "supervise actively", "stop unsafe work", "reporting procedures"]
 
 # Whole School
@@ -262,7 +262,7 @@ reflection: ["intended learning", "participation", "Did I intervene", "a minute 
 names-star: ["Second Year", "twenty lads", "as mathematicians", "high expectations", "standards we all owned", "every one", "shook my hand", "TY students", "how much they’d given me"]
 names-study: ["relationship", "mathematical progress", "independently"]
 
-ty-maths-plan: ["extensive student questionnaire","analysed the responses","contemporary industry applications","consensus-building exercise","four Student Dimensions","mathematical rigour","identify a gap","apply it independently"]
+ty-maths-plan: ["student-led investigations", "real-world problems", "discovery", "surveyed the students", "agreed on a shortlist", "four Student Dimensions", "four Curriculum Dimensions", "aircraft leasing in Shannon", "lower monthly fee", "spreadsheet", "cheaper option changes", "one return flight a day", "defend their recommendation", "portfolio"]
 
 physics-aac-preparation: ["investigative skills","gradual release of responsibility","remove prompts","unfamiliar data","current requirements"]
 

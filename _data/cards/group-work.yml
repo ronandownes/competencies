@@ -5,32 +5,32 @@
   "domain": "Teaching and Learning",
   "created_at": "2026-12-14",
   "answer": [
-    "I give the group a clear objective and assign each member a specific responsibility. I expect every student to be able to explain how the group reached its conclusion.",
-    "Everyone has time to form a view first. In a group of three, I might ask one student to propose an explanation, another to test it against the evidence and a third to suggest an alternative. Together they decide which explanation stands up best and why. I rotate those responsibilities.",
-    "I teach the skills of collaborative learning explicitly. To model how to challenge an idea respectfully, I might say, “I follow you up to that point. What convinced you to take the next step?”",
-    "As I circulate, I listen for students building on one another’s ideas. I’ll ask, “What did somebody else notice that you’d missed?”",
-    "I finish with a related task that each student attempts independently. That tells me who can apply the idea and what I need to revisit."
+    "I structure pair and group tasks around a clear mathematical purpose so students discuss ideas and learn from each other. I give each student a specific responsibility.",
+    "For example, a price of €100 rises by 20% and then falls by 20%. Will it return to €100? I give everyone time to make a prediction and jot down a reason.",
+    "In pairs, one student calculates the changes and the other draws a bar diagram. Together they show where the €20 rise and the €24 fall appear on the bars. In a group of three, the third student uses both representations to test the claim that the changes cancel. I rotate those roles.",
+    "I model how to challenge an idea respectfully. “I follow you as far as €120. Can you show me what you’re taking 20% of now?”",
+    "I ask, “What did your partner notice that you’d missed?” I finish with a fresh question that each student attempts independently. That tells me what to revisit."
   ],
   "headings": [
     {
-      "heading": "Shared objective",
-      "recall": "What conclusion must the group justify?"
+      "heading": "Mathematical purpose",
+      "recall": "What should students understand better by working together?"
     },
     {
-      "heading": "Individual responsibility",
-      "recall": "Give everyone thinking time, then ask students to propose, test and offer an alternative."
+      "heading": "Individual thinking",
+      "recall": "Give everyone time to predict and justify an answer."
     },
     {
-      "heading": "Teach collaboration",
-      "recall": "Model a respectful challenge to a particular step in the reasoning."
+      "heading": "Shared reasoning",
+      "recall": "Connect each amount in the calculation to the diagram. Rotate responsibility for testing the claim."
     },
     {
-      "heading": "Listen",
-      "recall": "Whose contribution changed the group’s thinking?"
+      "heading": "Respectful challenge",
+      "recall": "Model a question about the amount that represents the whole."
     },
     {
       "heading": "Individual evidence",
-      "recall": "Check what each student can now do independently and decide what to revisit."
+      "recall": "Ask what a partner contributed and check a fresh problem independently."
     }
   ],
   "searchAliases": [
@@ -46,7 +46,10 @@
     "individual responsibility",
     "roles and responsibilities",
     "Give the group a clear objective and assign each member a specific responsibility",
-    "How do you use group work effectively, and how do you know that each student is learning?"
+    "How do you use group work effectively, and how do you know that each student is learning?",
+    "pair and group tasks",
+    "mathematical discussion",
+    "structured pair work"
   ],
   "study": {
     "title": "Collaborative learning and group work",

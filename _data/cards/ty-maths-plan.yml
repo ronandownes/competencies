@@ -6,27 +6,32 @@
   "created_at": "2026-12-14",
   "headingPrompts": true,
   "answer": [
-    "In developing a TY Mathematics programme, I wanted to build on the existing scheme rather than simply bring forward Leaving Certificate content. I distributed an extensive student questionnaire, analysed the responses and identified areas of common interest.",
-    "I researched contemporary industry applications of mathematics, particularly aviation and the relevance of the Shannon region. Through a consensus-building exercise, the students had a genuine voice in selecting proposed learning experiences.",
-    "My next step was to align those experiences with the four Student Dimensions and the four Curriculum Dimensions of the TY Programme Statement. The criteria were mathematical rigour, accessibility, genuine student agency, career relevance and evidence of learning.",
-    "The intended result was a programme in which students encounter a meaningful problem, identify a gap in their mathematical knowledge, acquire the necessary mathematics and apply it independently. The proposed scheme includes portfolios, student-created videos or equivalent presentations, feedback and reflection."
+    "I built TY around student-led investigations of real-world problems that allow for discovery.",
+    "I surveyed the students, analysed their responses and researched how local industries use mathematics. We agreed on a shortlist of activities. I checked each one against the four Student Dimensions and the four Curriculum Dimensions of the TY Programme Statement.",
+    "Take aircraft leasing in Shannon. A group might ask, “Would the lease with the lower monthly fee actually cost us less?” I’d give them two sample contracts. One has a lower fixed fee but costs more per flying hour.",
+    "They’d choose a route, estimate monthly flying hours and use a spreadsheet to graph both costs. They’d discover that the cheaper option changes where the lines cross. I’d ask, “If the airline dropped one return flight a day, would you still recommend the same lease?”",
+    "Each student would use the graph to defend their recommendation and explain which assumption could change it. I’d ask them to include that reasoning in their portfolio."
   ],
   "headings": [
     {
-      "heading": "Student voice and analysis",
-      "recall": "Survey, analyse interests, identify common ground."
+      "heading": "Discovery",
+      "recall": "Students investigate a real problem and make a decision."
     },
     {
-      "heading": "Industry and consensus",
-      "recall": "Explore aviation and mathematical applications; negotiate meaningful choices."
+      "heading": "Programme design",
+      "recall": "Use the survey, local applications and discussion to select activities. Check both sets of TY dimensions."
     },
     {
-      "heading": "Curriculum alignment",
-      "recall": "Four Student Dimensions and four Curriculum Dimensions; mathematical rigour, inclusion, agency and feasibility."
+      "heading": "Student question",
+      "recall": "Does a lower fixed fee mean a cheaper lease?"
     },
     {
-      "heading": "Intended learning",
-      "recall": "Problem → identify a knowledge gap → acquire mathematics → apply → reflect."
+      "heading": "Mathematical investigation",
+      "recall": "Model monthly costs, interpret the intersection and test a change to the timetable."
+    },
+    {
+      "heading": "Evidence of learning",
+      "recall": "Each student justifies a recommendation and identifies an assumption that matters."
     }
   ],
   "longAnswer": [
@@ -58,6 +63,14 @@
       "heading": "Proposed programme",
       "paragraphs": [
         "Six adaptable blocks: aviation route planning; aircraft leasing and enterprise; engineering, geometry and design; weather and sustainability data; probability and simulation; independent mathematical investigation and communication. The proposed programme and 18 sample outcomes are linked below. Students choose contexts and presentation formats while the teacher safeguards progression and mathematical substance."
+      ]
+    },
+    {
+      "heading": "Aircraft leasing in Shannon · Sample figures for a follow-up question",
+      "paragraphs": [
+        "These are fictional figures. Lease A costs €100,000 per month plus €500 per flying hour. Lease B costs €140,000 per month plus €300 per flying hour. Ask students to predict which lease they would choose, then let them decide which flying hours to test.",
+        "At 200 hours both leases cost €200,000. Below 200 hours A is cheaper. Above 200 hours B is cheaper. A group could explain the intersection by showing that B saves €200 per flying hour, so it takes 200 hours to recover the extra €40,000 fixed fee.",
+        "Suppose the aircraft flies 240 hours in a 30-day month. Dropping a daily return flight with two hours of flying in total reduces that to 180 hours. B was cheaper by €8,000. A is now cheaper by €4,000. Ask each student to explain why a timetable change might leave another group’s recommendation unchanged."
       ]
     },
     {
@@ -113,6 +126,10 @@
     "aviation",
     "consensus",
     "student agency",
-    "industry research"
+    "industry research",
+    "student-led investigations",
+    "real-world problems",
+    "aircraft leasing",
+    "break-even point"
   ]
 }

@@ -6,30 +6,32 @@
   "created_at": "2026-12-12",
   "headingPrompts": true,
   "answer": [
-    "Homework consolidates learning and develops fluency and independence. I follow school policy, differentiate the challenge and monitor completion time.",
-    "I review students’ working, encourage peer assessment and give specific feedback. Persistent difficulty or non-completion warrants individual follow-up.",
-    "I provide assignments and supporting materials digitally to maintain continuity during absences and school activities."
+    "Homework consolidates learning and develops fluency and independence. I follow school policy, differentiate the challenge and keep an eye on how long the work takes.",
+    "I use homework correction to teach structured peer assessment and give students greater responsibility for their learning. Before I go through a solution, I give pairs two minutes to discuss one question they found difficult.",
+    "I model the discussion first. One student explains their method. Their partner checks it against an agreed success criterion and asks, “Can you show me which amount represents 100% here?” Then they swap roles.",
+    "Each student makes their own correction and explains why. If they’re still unsure, they mark the exact step where they need help. I listen in and decide whether to help a pair or take the question with the whole class.",
+    "I review copybooks regularly and give specific written feedback. I follow up individually where difficulties persist or work is missing. I also make assignments and supporting materials available digitally for students who are absent."
   ],
   "headings": [
     {
       "heading": "Purpose",
-      "recall": "School policy; consolidate learning; fluency and independence."
+      "recall": "Consolidate learning and keep the challenge and time manageable."
     },
     {
-      "heading": "Differentiation",
-      "recall": "Appropriate challenge and support; manageable workload; investigate barriers."
+      "heading": "Peer discussion",
+      "recall": "Give pairs time on a difficult question before showing a solution."
     },
     {
-      "heading": "Checking",
-      "recall": "Establish routines; circulate; observe working; collaborative checking; follow up."
+      "heading": "Model the exchange",
+      "recall": "Explain a method, check one agreed criterion, ask a question and swap roles."
     },
     {
-      "heading": "Positive reinforcement",
-      "recall": "Natural, non-coercive checking; meaningful feedback; celebrate success."
+      "heading": "Responsibility",
+      "recall": "Students revise their own work and pinpoint anything they still need help with."
     },
     {
-      "heading": "Digital accessibility",
-      "recall": "Post classwork, homework and resources; continuity of learning; participation in wider school life."
+      "heading": "Follow-up",
+      "recall": "Review copybooks, follow up individually and keep materials available online."
     }
   ],
   "longAnswer": [
@@ -52,5 +54,12 @@
     }
   ],
   "sourceHref": "https://www.saintcaimins.ie/_files/ugd/7faa15_f7f91241024a4f68aae220a822745b2a.pdf#page=9",
-  "sourceLabel": "St Caimin’s Code of Behaviour — Schoolwork and Homework, p. 9"
+  "sourceLabel": "St Caimin’s Code of Behaviour — Schoolwork and Homework, p. 9",
+  "searchAliases": [
+    "homework correction",
+    "structured peer assessment",
+    "peer homework discussion",
+    "pair work",
+    "copybooks"
+  ]
 }
