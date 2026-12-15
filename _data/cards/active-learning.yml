@@ -5,22 +5,30 @@
   "domain": "Teaching and Learning",
   "created_at": "2026-12-14",
   "answer": [
-    "I’d ask whether a longer pendulum swings more slowly. Everyone predicts first.",
-    "In pairs, students vary the length, keep the release angle small and time ten swings. They repeat their readings.",
-    "I’d finish by asking each student which measurement best supports their conclusion and what they would improve."
+    "In a practical Science lesson, I want every student to make a prediction and then decide whether the evidence supports it.",
+    "Introduction and hypothesis. I’d show the class a pendulum and ask, “If I lengthen the string, what will happen to the time for one complete swing?” Everyone makes a prediction and explains why.",
+    "Methodology and investigation. I’d check the set-up for safety and ask pairs how they’d make it a fair test. They vary the length, keep the bob and release angle the same, time ten swings and repeat each measurement.",
+    "Results and analysis. They calculate the mean time per swing, tabulate their results and plot a graph. If a point looks unusual, I ask, “What would you check before deciding what to do with that reading?”",
+    "Conclusion and evaluation. Each student identifies the evidence that supports or challenges their prediction and suggests one way to improve the investigation.",
+    "A good example of that independence was the STEM project my students entered in the BT competition. They chose a topic that interested them, planned the investigation and carried out the work themselves. I facilitated the project and guided them along the way. They won.",
+    "Their parents were invited to share in the celebration. For me, that’s where St Caimin’s values of respect and community come together. The students got the credit for their own ideas and hard work, and their families were included in that recognition."
   ],
   "headings": [
     {
-      "heading": "Predict",
-      "recall": "I’d ask whether a longer pendulum swings more slowly. Everyone predicts…"
+      "heading": "Introduction and hypothesis",
+      "recall": "I’d show the class a pendulum and ask, “If I lengthen the string, what will happen to the time for one complete swing?” Everyone makes a prediction and explains why."
     },
     {
-      "heading": "Test fairly",
-      "recall": "In pairs, students vary the length, keep the release angle small and time ten swings.…"
+      "heading": "Methodology and investigation",
+      "recall": "I’d check the set-up for safety and ask pairs how they’d make it a fair test. They vary the length, keep the bob and release angle the same, time ten swings and repeat each measurement."
     },
     {
-      "heading": "Explain the evidence",
-      "recall": "I’d finish by asking each student which measurement best supports their conclusion and…"
+      "heading": "Results and analysis",
+      "recall": "They calculate the mean time per swing, tabulate their results and plot a graph. If a point looks unusual, I ask, “What would you check before deciding what to do with that reading?”"
+    },
+    {
+      "heading": "Conclusion and evaluation",
+      "recall": "Each student identifies the evidence that supports or challenges their prediction and suggests one way to improve the investigation."
     }
   ]
 }
