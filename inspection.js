@@ -403,7 +403,18 @@ const inspectionReading = (() => {
   a.rel = "noopener";
   return a;
  }
+ function quickFindings(key, recommendations = false) {
+  const topic = ["science", "special", "maths"].includes(key) ? key : "all";
+  const a = element("a", "inspection-link", (recommendations ? "Recommendations" : "Findings") + " · " + (topic === "all" ? "40 reports" : groups[topic][0]));
+  a.href = "./inspection-findings.html#" + topic + (recommendations ? "/recommendations" : "");
+  return a;
+ }
  function addShortcuts(modes, question) {
+  if (question?.inspectionPages) {
+   const id = question.id || "";
+   const key = id.startsWith("sen-") ? "special" : id.startsWith("maths-") ? "maths" : id.startsWith("science-") ? "science" : "all";
+   modes.append(quickFindings(key, id.endsWith("-recommendations")));
+  }
   const refs = forQuestion(question);
   if (!refs.length) return;
   for (const ref of refs) {
@@ -433,7 +444,7 @@ const inspectionReading = (() => {
   directory.target = "_blank";
   directory.rel = "noopener";
   directory.textContent = "Find a school report";
-  head.append(title,directory);
+  head.append(title,quickFindings("all"),directory);
   panel.append(head);
   const documents = document.createElement("div");
   documents.className = "inspection-documents";
@@ -513,6 +524,7 @@ const inspectionReading = (() => {
   const filters = element("nav", "report-filters");
   filters.setAttribute("aria-label", "Inspection report collections");
   const caption = element("div", "report-caption");
+  const quick = element("span");
   const status = element("span");
   status.setAttribute("role", "status");
   const source = external(register, "Department records ↗");
@@ -543,6 +555,7 @@ const inspectionReading = (() => {
     if (a.dataset.collection === selected) a.setAttribute("aria-current","true");
     else a.removeAttribute("aria-current");
    }
+   quick.replaceChildren(quickFindings(selected));
    const query = groups[selected][2];
    source.href = register + (query || "");
    source.textContent = query ? "Department records ↗" : "Search gov.ie ↗";
@@ -580,7 +593,7 @@ const inspectionReading = (() => {
   search.addEventListener("input", display);
   reset.addEventListener("click", () => {search.value = ""; display(); search.focus();});
   bar.append(title, search);
-  caption.append(status, source);
+  caption.append(status, quick, source);
   section.append(bar, filters, caption, note, list, empty);
   select(selected);
   focusReports = key => {

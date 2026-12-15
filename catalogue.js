@@ -1033,7 +1033,11 @@ function arrangeCards() {
         reports.href = "#/inspection/reports/caimins";
         reports.textContent = "School reports";
         reports.onclick = () => { if (location.hash === reports.hash) inspectionReading.openReports("caimins"); };
-        heading.append(reports);
+        const findings = document.createElement("a");
+        findings.className = "ty-jump";
+        findings.href = "./inspection-findings.html#science";
+        findings.textContent = "Findings · 40 reports";
+        heading.append(findings, reports);
       }
       if (["planning", "assessment"].includes(domainSlug(domain))) {
         const cbas = document.createElement("a");
