@@ -6,33 +6,68 @@
   "created_at": "2026-12-14",
   "headingPrompts": true,
   "answer": [
-    "In my experience, the hardest part for many students is deciding how to start when the question looks unfamiliar. They can do the calculation once someone tells them which one to do. I want to find out where they got stuck.",
-    "Take a jacket reduced by 20% to €48. A student might work out 20% of €48 perfectly and add it back on. I ask, “When the shop took 20% off, was the jacket €48 then?”",
-    "I draw a bar with ten equal parts and ask the student to show me what the €48 pays for. Eight parts. So one part is €6 and the original price was €60. Now they can check it by taking 20% off €60.",
-    "Then I change the question. “A price goes up by 20% to €48. Where does the €48 go on your diagram now?” If they can explain why it covers twelve parts and find €40 independently, I know they’ve understood what the percentage refers to."
+    "In my experience, one of the biggest difficulties is recognising when to use mathematics that students already know. In a chapter on geometric sequences, the heading has done some of the thinking for them. Take the heading away and you find out whether they can recognise the relationship for themselves.",
+    "That’s why I ask students to talk me through their first decision. Can they identify the quantities involved? Can they describe how one changes in relation to the other? Can they express that relationship algebraically? Each of those difficulties calls for a different response.",
+    "Take a population that rises from 1,000 to 1,100 in a year. For the following year, I’d put two forecasts on the board, 1,200 and 1,210. I’d ask students to defend both.",
+    "One assumes a constant annual increase, the other a constant percentage increase. The figures we have are consistent with either model. I’d ask what further evidence would help them choose, then give them an unfamiliar problem where they have to make that decision independently."
   ],
   "headings": [
     {
-      "heading": "Choosing a starting point",
-      "recall": "Which part can the student already do?"
+      "heading": "Recognising structure",
+      "recall": "What has the chapter heading already told them?"
     },
     {
-      "heading": "Identifying the whole",
-      "recall": "Which price represents 100%?"
+      "heading": "Diagnosing the difficulty",
+      "recall": "Quantities, relationship or algebra?"
     },
     {
-      "heading": "Independent application",
-      "recall": "Same €48. Why twelve parts this time?"
+      "heading": "Comparing models",
+      "recall": "Could you make a case for both predictions?"
+    },
+    {
+      "heading": "Mathematical judgement",
+      "recall": "What evidence would help you choose?"
     }
   ],
   "phraseWall": [
-    "Which part can the student already do?",
-    "Which price represents 100%?",
-    "Same €48. Why twelve parts this time?"
+    "In my experience, one of the biggest difficulties is recognising when to use mathematics that students already know.",
+    "Could you make a case for both?",
+    "What evidence would help you choose?"
   ],
   "searchAliases": [
     "difficulty with maths",
     "maths misconceptions",
-    "reverse percentages"
+    "reverse percentages",
+    "strategic competence",
+    "modelling",
+    "transfer",
+    "geometric sequences"
+  ],
+  "deepDiveTitle": "Diagnosing difficulties",
+  "lessonPlan": [
+    {
+      "heading": "How would you respond to each difficulty?"
+    },
+    "If the student cannot identify the quantities, ask them to label the axes, including units, and plot the two observations. Ask what each coordinate tells us about the population.",
+    "If the student sees only one pattern, put the two forecasts in a table. Ask them to calculate successive differences and successive ratios. Which stays constant in each column?",
+    "If the student can explain the change but struggles with notation, write the first three steps together. Let n count years since the first observation. Adding 100 each year gives 1,000 + 100n. Multiplying by 1.1 each year gives 1,000(1.1)ⁿ. Ask why n is a multiplier in one and an exponent in the other.",
+    {
+      "heading": "How would you check for transfer?"
+    },
+    "Later, in a mixed set, give them a machine valued at €20,000, €18,000 and €16,200 at successive year ends. Ask for a forecast and a reason. The successive losses differ but the ratio is 0.9 each time. If that continues, the next value is €14,580. Three observations support a model without guaranteeing the forecast.",
+    "For extension, ask whether the first two population counts determine a unique model. Even if a third observation favours one of our two models, what else might affect the population? Ask how migration or a change in local employment could affect a longer-term forecast.",
+    {
+      "heading": "Further reading",
+      "links": [
+        [
+          "National Research Council · Adding It Up, chapter 4",
+          "https://www.nationalacademies.org/read/9822/chapter/7"
+        ],
+        [
+          "Institute of Education Sciences · Teaching Strategies for Improving Algebra Knowledge",
+          "https://ies.ed.gov/ncee/wwc/practiceguide/20"
+        ]
+      ]
+    }
   ]
 }
