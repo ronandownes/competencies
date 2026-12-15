@@ -1,0 +1,84 @@
+{
+  "cue": "SEN · Findings",
+  "cardTitle": "SEN · Findings",
+  "question": "What did inspectors see in special classes and special schools?",
+  "domain": "Inspection",
+  "created_at": "2026-12-15",
+  "practice_order": 106,
+  "answer": [
+    {
+      "heading": "Special classes in post-primary schools",
+      "paragraphs": [
+        "**Transfer of learning.** Students practised skills during breaks, on trips and in activities around the school. They had opportunities to use what they had learned in a different setting.",
+        "**Team teaching.** In the class for students with moderate general learning disabilities, teachers worked together to give immediate help while keeping the task challenging.",
+        "**Continuity of support.** The special class and SEN co-ordinators worked closely together. Each year group also had a designated teacher who knew the students and their support needs.",
+        "**Use of teaching hours.** Inspectors judged the allocation of teaching support to the special classes effective, although the quality of support varied elsewhere in the school."
+      ]
+    },
+    {
+      "heading": "Special schools",
+      "paragraphs": [
+        "**Functional communication.** Students used Lámh, learned language for resolving disagreements and led assemblies. Their own interests shaped project work.",
+        "**Thinking time.** Students gave fuller answers when teachers asked open questions and waited for them to process the question and respond."
+      ]
+    }
+  ],
+  "headings": [
+    {
+      "heading": "Transfer of learning.",
+      "recall": "Students practised skills during breaks, on trips and in activities around the school. They had opportunities to use what they had learned in a different setting."
+    },
+    {
+      "heading": "Team teaching.",
+      "recall": "In the class for students with moderate general learning disabilities, teachers worked together to give immediate help while keeping the task challenging."
+    },
+    {
+      "heading": "Continuity of support.",
+      "recall": "The special class and SEN co-ordinators worked closely together. Each year group also had a designated teacher who knew the students and their support needs."
+    },
+    {
+      "heading": "Use of teaching hours.",
+      "recall": "Inspectors judged the allocation of teaching support to the special classes effective, although the quality of support varied elsewhere in the school."
+    },
+    {
+      "heading": "Functional communication.",
+      "recall": "Students used Lámh, learned language for resolving disagreements and led assemblies. Their own interests shaped project work."
+    },
+    {
+      "heading": "Thinking time.",
+      "recall": "Students gave fuller answers when teachers asked open questions and waited for them to process the question and respond."
+    }
+  ],
+  "inspectionPages": [
+    [
+      "Patrician Academy, Mallow",
+      2024,
+      4
+    ],
+    [
+      "Patrician Academy, Mallow",
+      2024,
+      5
+    ],
+    [
+      "Ashbourne Community School",
+      2024,
+      6
+    ],
+    [
+      "Errigal College, Letterkenny",
+      2023,
+      6
+    ],
+    [
+      "Our Lady of Fatima Special School, Wexford",
+      2024,
+      4
+    ],
+    [
+      "St Joseph’s Special School, Waterford",
+      2025,
+      5
+    ]
+  ]
+}

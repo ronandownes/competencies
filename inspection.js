@@ -594,5 +594,16 @@ const inspectionReading = (() => {
   panel.hidden = topic !== "inspection";
   if (!panel.hidden && !panel.childElementCount) render();
  }
- return {forQuestion, addShortcuts, show, openReports};
+ function pageLink([school, year, page]) {
+  const match = reports.find(item => item.school === school && item.year === year);
+  if (!match) return null;
+  const link = document.createElement("a");
+  link.href = match.url + "#page=" + page;
+  link.target = "_blank";
+  link.rel = "noopener";
+  link.textContent = school + " · " + year + " · p. " + page;
+  link.style.cssText = "display:block;font-size:.83em;margin-top:.18rem";
+  return link;
+ }
+ return {forQuestion, addShortcuts, show, openReports, pageLink};
 })();

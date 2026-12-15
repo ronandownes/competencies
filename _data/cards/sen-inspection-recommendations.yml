@@ -1,0 +1,109 @@
+{
+  "cue": "SEN · Recommendations",
+  "cardTitle": "SEN · Recommendations",
+  "question": "What changes did inspectors recommend for students with special educational needs?",
+  "domain": "Inspection",
+  "created_at": "2026-12-15",
+  "practice_order": 107,
+  "answer": [
+    {
+      "heading": "Special classes in post-primary schools",
+      "paragraphs": [
+        "**Curriculum access.** Review each student’s programme individually. Identify mainstream subjects in which the student could learn alongside peers and plan the support needed to take part.",
+        "**Predictable routines.** Design a visual timetable for the individual student and a schedule showing the steps of a task.",
+        "**Joint planning.** Put regular meetings for special class co-ordinators on the timetable so that they can plan provision together."
+      ]
+    },
+    {
+      "heading": "Wider post-primary SEN provision",
+      "paragraphs": [
+        "**Level 2 Learning Programmes.** Reduce withdrawal for L2LP where students can work towards their learning outcomes in subject lessons with classmates.",
+        "**Small-group teaching.** Identify the particular skill that requires intensive teaching and limit the intervention to a defined period."
+      ]
+    },
+    {
+      "heading": "Special schools",
+      "paragraphs": [
+        "**Individual targets.** Use assessment evidence to identify the precise skill a learner needs to develop next in the Student Support File.",
+        "**Review of progress.** Record what will count as success and when the learner achieves each target.",
+        "**Communication.** Include a communication goal in every student’s support plan."
+      ]
+    }
+  ],
+  "headings": [
+    {
+      "heading": "Curriculum access.",
+      "recall": "Review each student’s programme individually. Identify mainstream subjects in which the student could learn alongside peers and plan the support needed to take part."
+    },
+    {
+      "heading": "Predictable routines.",
+      "recall": "Design a visual timetable for the individual student and a schedule showing the steps of a task."
+    },
+    {
+      "heading": "Joint planning.",
+      "recall": "Put regular meetings for special class co-ordinators on the timetable so that they can plan provision together."
+    },
+    {
+      "heading": "Level 2 Learning Programmes.",
+      "recall": "Reduce withdrawal for L2LP where students can work towards their learning outcomes in subject lessons with classmates."
+    },
+    {
+      "heading": "Small-group teaching.",
+      "recall": "Identify the particular skill that requires intensive teaching and limit the intervention to a defined period."
+    },
+    {
+      "heading": "Individual targets.",
+      "recall": "Use assessment evidence to identify the precise skill a learner needs to develop next in the Student Support File."
+    },
+    {
+      "heading": "Review of progress.",
+      "recall": "Record what will count as success and when the learner achieves each target."
+    },
+    {
+      "heading": "Communication.",
+      "recall": "Include a communication goal in every student’s support plan."
+    }
+  ],
+  "inspectionPages": [
+    [
+      "Patrician Academy, Mallow",
+      2024,
+      4
+    ],
+    [
+      "Patrician Academy, Mallow",
+      2024,
+      4
+    ],
+    [
+      "Patrician Academy, Mallow",
+      2024,
+      3
+    ],
+    [
+      "Ashbourne Community School",
+      2024,
+      4
+    ],
+    [
+      "Errigal College, Letterkenny",
+      2023,
+      6
+    ],
+    [
+      "Our Lady of Fatima Special School, Wexford",
+      2024,
+      4
+    ],
+    [
+      "School of the Divine Child, Cork",
+      2016,
+      3
+    ],
+    [
+      "St Joseph’s Special School, Waterford",
+      2025,
+      5
+    ]
+  ]
+}

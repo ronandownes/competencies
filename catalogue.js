@@ -544,7 +544,7 @@ function currentSseReading(selected){
 
 function showStudyMaterial(domain, entry){
   study.replaceChildren();
-  study.hidden=(area.hidden && domain!=="CPD") || (!domain && view!=="cues");
+  study.hidden=!!entry?.question.inspectionPages || (area.hidden && domain!=="CPD") || (!domain && view!=="cues");
   if(study.hidden)return;
   const topic=domainSlug(domain);
   const notes=document.createDocumentFragment();
@@ -805,7 +805,7 @@ function updateLocationTrail() {
   const question = entry?.question;
   syncQuestionMenu(question?.id);
   const domain = question?.domain || (view === "domains" ? selectedDomain : "");
-  inspectionReading.show(domainSlug(domain) === "contribution" ? "inspection" : domainSlug(domain), question);
+  inspectionReading.show(question?.inspectionPages ? "" : domainSlug(domain) === "contribution" ? "inspection" : domainSlug(domain), question);
   showWordWall(domain, question);
   resources.show(domainSlug(domain), domainNavNames.get(domain) || domain, question);
   showStudyMaterial(domain,entry);

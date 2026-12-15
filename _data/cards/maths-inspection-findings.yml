@@ -1,0 +1,74 @@
+{
+  "cue": "Maths · Findings",
+  "cardTitle": "Maths · Findings",
+  "question": "What did inspectors see students doing in Mathematics?",
+  "domain": "Inspection",
+  "created_at": "2026-12-15",
+  "practice_order": 108,
+  "answer": [
+    {
+      "heading": "Mathematical understanding",
+      "paragraphs": [
+        "**Rates of change.** Students connected the slope of a line with the derivative of a function. Examples from Chemistry and Biology gave meaning to rates of change.",
+        "**Set notation.** Pairs designed Venn diagrams. Individual students presented their diagrams and used set notation to answer questions about them."
+      ]
+    },
+    {
+      "heading": "Support and assessment",
+      "paragraphs": [
+        "**Team teaching.** Two teachers working together gave effective support to students experiencing difficulty with Mathematics.",
+        "**First-year planning.** The department produced its own booklets to develop mathematical competencies across first year.",
+        "**Gaps in understanding.** Teachers monitored work and offered help, although some checks did too little to uncover what students had misunderstood."
+      ]
+    }
+  ],
+  "headings": [
+    {
+      "heading": "Rates of change.",
+      "recall": "Students connected the slope of a line with the derivative of a function. Examples from Chemistry and Biology gave meaning to rates of change."
+    },
+    {
+      "heading": "Set notation.",
+      "recall": "Pairs designed Venn diagrams. Individual students presented their diagrams and used set notation to answer questions about them."
+    },
+    {
+      "heading": "Team teaching.",
+      "recall": "Two teachers working together gave effective support to students experiencing difficulty with Mathematics."
+    },
+    {
+      "heading": "First-year planning.",
+      "recall": "The department produced its own booklets to develop mathematical competencies across first year."
+    },
+    {
+      "heading": "Gaps in understanding.",
+      "recall": "Teachers monitored work and offered help, although some checks did too little to uncover what students had misunderstood."
+    }
+  ],
+  "inspectionPages": [
+    [
+      "Stratford College, Dublin",
+      2024,
+      4
+    ],
+    [
+      "Stratford College, Dublin",
+      2024,
+      4
+    ],
+    [
+      "St Joseph’s CBS, Fairview",
+      2025,
+      3
+    ],
+    [
+      "St Tiernan’s Community School, Balally",
+      2025,
+      3
+    ],
+    [
+      "Stratford College, Dublin",
+      2024,
+      3
+    ]
+  ]
+}

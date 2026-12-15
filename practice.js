@@ -576,6 +576,10 @@ function renderTypesetAnswer(container, question, size="short") {
  }
  body.querySelectorAll("[data-answer-line]").forEach((line,i)=>{
   renderSignpostedLine(line,question,i);
+  if (question.inspectionPages?.[i]) {
+   const source = inspectionReading.pageLink(question.inspectionPages[i]);
+   if (source) line.after(source);
+  }
  });
  container.append(body);
 }

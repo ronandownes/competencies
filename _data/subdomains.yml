@@ -812,7 +812,12 @@
           "inspection-evidence",
           "inspection-subject-preparation",
           "inspection-recommendations",
-          "science-aggregate-inspection-language"
+          "sen-inspection-findings",
+          "sen-inspection-recommendations",
+          "maths-inspection-findings",
+          "maths-inspection-recommendations",
+          "science-aggregate-inspection-language",
+          "science-inspection-recommendations"
         ]
       },
       {

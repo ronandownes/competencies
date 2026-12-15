@@ -1,0 +1,84 @@
+{
+  "cue": "Science · Recommendations",
+  "cardTitle": "Science · Recommendations",
+  "question": "How did inspectors recommend strengthening scientific inquiry?",
+  "domain": "Inspection",
+  "created_at": "2026-12-15",
+  "practice_order": 111,
+  "answer": [
+    {
+      "heading": "Teaching and learning",
+      "paragraphs": [
+        "**Investigation time.** Reduce lengthy copying of notes so that students can carry out practical investigations and test hypotheses more often.",
+        "**Scientific language.** Where possible, let students experience the phenomenon before introducing the abstract concept. Teach the meaning of unfamiliar scientific terms explicitly.",
+        "**Consolidation.** Allow time at the end of the lesson for students to bring together what they have learned."
+      ]
+    },
+    {
+      "heading": "Planning and provision",
+      "paragraphs": [
+        "**Schemes of work.** Link teaching methods and resources to specific learning outcomes. Share successful approaches to differentiation across the department.",
+        "**Laboratory access.** Review lesson length and timetabling to increase practical time in the laboratories. Give priority to upgrades needed for safety.",
+        "**Agricultural Science.** Provide growing space so TY and Leaving Certificate students can investigate plant growth over a longer period."
+      ]
+    }
+  ],
+  "headings": [
+    {
+      "heading": "Investigation time.",
+      "recall": "Reduce lengthy copying of notes so that students can carry out practical investigations and test hypotheses more often."
+    },
+    {
+      "heading": "Scientific language.",
+      "recall": "Where possible, let students experience the phenomenon before introducing the abstract concept. Teach the meaning of unfamiliar scientific terms explicitly."
+    },
+    {
+      "heading": "Consolidation.",
+      "recall": "Allow time at the end of the lesson for students to bring together what they have learned."
+    },
+    {
+      "heading": "Schemes of work.",
+      "recall": "Link teaching methods and resources to specific learning outcomes. Share successful approaches to differentiation across the department."
+    },
+    {
+      "heading": "Laboratory access.",
+      "recall": "Review lesson length and timetabling to increase practical time in the laboratories. Give priority to upgrades needed for safety."
+    },
+    {
+      "heading": "Agricultural Science.",
+      "recall": "Provide growing space so TY and Leaving Certificate students can investigate plant growth over a longer period."
+    }
+  ],
+  "inspectionPages": [
+    [
+      "Ballinrobe Community School",
+      2026,
+      3
+    ],
+    [
+      "Our Lady’s School, Terenure",
+      2024,
+      3
+    ],
+    [
+      "St Oliver’s Community College, Drogheda",
+      2025,
+      3
+    ],
+    [
+      "St Oliver’s Community College, Drogheda",
+      2025,
+      3
+    ],
+    [
+      "Ballinrobe Community School",
+      2026,
+      3
+    ],
+    [
+      "Our Lady’s School, Terenure",
+      2024,
+      3
+    ]
+  ]
+}

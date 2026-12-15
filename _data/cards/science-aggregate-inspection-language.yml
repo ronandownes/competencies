@@ -1,147 +1,74 @@
 {
-  "cue": "Science inspection language",
-  "cardTitle": "Science · Findings and recommendations",
-  "question": "What would an inspector see students doing in a good Science lesson?",
+  "cue": "Science · Findings",
+  "cardTitle": "Science · Findings",
+  "question": "What evidence of scientific thinking did inspectors observe?",
   "domain": "Inspection",
-  "practice_order": -50,
-  "created_at": "2026-12-14",
-  "headingPrompts": true,
+  "created_at": "2026-12-15",
+  "practice_order": 110,
   "answer": [
-    "I’d expect students to be making decisions about an investigation. They should be able to explain what they’re testing, why they chose that method and what their results tell them.",
-    "I check understanding across the whole class. Before we finish, I ask each student to justify a conclusion with a measurement and identify a limitation in the evidence."
+    {
+      "heading": "Learning in Science",
+      "paragraphs": [
+        "**Reasoning from observation.** Students explained what they observed, compared concepts and defended their reasoning in discussion. They also expressed their understanding in writing.",
+        "**Evidence of learning.** Students described how they demonstrated understanding through models, posters, presentations and research tasks.",
+        "**Assessment during lessons.** Teachers used a range of checks to establish what students understood and varied tasks to suit different levels of readiness."
+      ]
+    },
+    {
+      "heading": "Laboratory practice",
+      "paragraphs": [
+        "**Practical work.** Teachers organised and supervised investigations carefully. Inspectors saw close attention to safety procedures throughout the practical work.",
+        "**Facilities.** The school had four well-equipped laboratories. Inspectors identified potential safety issues in some rooms."
+      ]
+    }
   ],
   "headings": [
     {
-      "heading": "Scientific inquiry",
-      "recall": "Before I give out a method, I ask, ‘What would you change, what would you measure and what would you keep the same?’"
+      "heading": "Reasoning from observation.",
+      "recall": "Students explained what they observed, compared concepts and defended their reasoning in discussion. They also expressed their understanding in writing."
     },
     {
-      "heading": "Scientific language",
-      "recall": "I’d show droplets forming on a cold glass and ask where the water came from. Then I’d ask pupils to use ‘condensation’ to explain a misted mirror."
+      "heading": "Evidence of learning.",
+      "recall": "Students described how they demonstrated understanding through models, posters, presentations and research tasks."
     },
     {
-      "heading": "Participation and challenge",
-      "recall": "In my rainfall investigation, one pupil might need help labelling axes. Another might consider whether one station represents the whole county."
+      "heading": "Assessment during lessons.",
+      "recall": "Teachers used a range of checks to establish what students understood and varied tasks to suit different levels of readiness."
     },
     {
-      "heading": "Assessment for learning",
-      "recall": "I ask everyone to sketch a prediction. If the results disagree, I ask them to point to the evidence that changed their thinking."
+      "heading": "Practical work.",
+      "recall": "Teachers organised and supervised investigations carefully. Inspectors saw close attention to safety procedures throughout the practical work."
     },
     {
-      "heading": "Consolidation",
-      "recall": "Before we finish, I ask each pupil for one conclusion, one measurement that supports it and one limitation."
-    },
-    {
-      "heading": "Department planning",
-      "recall": "I’d bring two anonymised samples of work to a department meeting and ask colleagues what each pupil had demonstrated and what we should teach next."
+      "heading": "Facilities.",
+      "recall": "The school had four well-equipped laboratories. Inspectors identified potential safety issues in some rooms."
     }
   ],
-  "mediumAnswer": [
-    {
-      "heading": "Composite school · Science",
-      "paragraphs": [
-        "Interview rehearsal drawn from four published inspections, 2023–2026. These are paraphrased themes and illustrative classroom examples. No individual school is being evaluated here."
-      ]
-    },
-    {
-      "heading": "Scientific inquiry",
-      "paragraphs": [
-        "Finding — Students engaged with demonstrations, but teachers often made the decisions about the investigation.",
-        "Recommendation — Give students regular opportunities to formulate a hypothesis, identify variables and justify how they will test it."
-      ]
-    },
-    {
-      "heading": "Scientific language",
-      "paragraphs": [
-        "Finding — Students could describe what they saw more readily than they could explain it in scientific terms.",
-        "Recommendation — Begin with an observable event. Teach the vocabulary explicitly and ask students to apply it to a new example."
-      ]
-    },
-    {
-      "heading": "Participation and challenge",
-      "paragraphs": [
-        "Finding — Some students spent much of the lesson copying notes. The level of challenge varied between groups.",
-        "Recommendation — Protect time for investigation. Plan prompts for students who need them and extension questions for those ready to evaluate the evidence."
-      ]
-    },
-    {
-      "heading": "Assessment for learning",
-      "paragraphs": [
-        "Finding — Answers from volunteers gave limited evidence of what the whole class understood.",
-        "Recommendation — Check every student’s reasoning during the lesson and give specific feedback they can act on."
-      ]
-    },
-    {
-      "heading": "Consolidation",
-      "paragraphs": [
-        "Finding — Practical tasks were completed, but students sometimes had little time to draw conclusions.",
-        "Recommendation — Return to the learning intention and ask students to justify a conclusion using their own data."
-      ]
-    },
-    {
-      "heading": "Department planning",
-      "paragraphs": [
-        "Finding — Teachers shared resources, but subject plans did not consistently show how each activity supported learning.",
-        "Recommendation — Link each investigation to a learning outcome, agree what evidence to collect and share effective adaptations."
-      ]
-    }
-  ],
-  "longAnswer": [
-    {
-      "heading": "Composite school · Science",
-      "paragraphs": [
-        "Interview rehearsal drawn from four published inspections, 2023–2026. These are paraphrased themes and illustrative classroom examples. No individual school is being evaluated here."
-      ]
-    },
-    {
-      "heading": "Scientific inquiry",
-      "paragraphs": [
-        "Finding — Students engaged with demonstrations, but teachers often made the decisions about the investigation.",
-        "Recommendation — Give students regular opportunities to formulate a hypothesis, identify variables and justify how they will test it.",
-        "In my classroom — Before I give out a method, I ask, ‘What would you change, what would you measure and what would you keep the same?’"
-      ]
-    },
-    {
-      "heading": "Scientific language",
-      "paragraphs": [
-        "Finding — Students could describe what they saw more readily than they could explain it in scientific terms.",
-        "Recommendation — Begin with an observable event. Teach the vocabulary explicitly and ask students to apply it to a new example.",
-        "In my classroom — I’d show droplets forming on a cold glass and ask where the water came from. Then I’d ask pupils to use ‘condensation’ to explain a misted mirror."
-      ]
-    },
-    {
-      "heading": "Participation and challenge",
-      "paragraphs": [
-        "Finding — Some students spent much of the lesson copying notes. The level of challenge varied between groups.",
-        "Recommendation — Protect time for investigation. Plan prompts for students who need them and extension questions for those ready to evaluate the evidence.",
-        "In my classroom — In my rainfall investigation, one pupil might need help labelling axes. Another might consider whether one station represents the whole county."
-      ]
-    },
-    {
-      "heading": "Assessment for learning",
-      "paragraphs": [
-        "Finding — Answers from volunteers gave limited evidence of what the whole class understood.",
-        "Recommendation — Check every student’s reasoning during the lesson and give specific feedback they can act on.",
-        "In my classroom — I ask everyone to sketch a prediction. If the results disagree, I ask them to point to the evidence that changed their thinking."
-      ]
-    },
-    {
-      "heading": "Consolidation",
-      "paragraphs": [
-        "Finding — Practical tasks were completed, but students sometimes had little time to draw conclusions.",
-        "Recommendation — Return to the learning intention and ask students to justify a conclusion using their own data.",
-        "In my classroom — Before we finish, I ask each pupil for one conclusion, one measurement that supports it and one limitation."
-      ]
-    },
-    {
-      "heading": "Department planning",
-      "paragraphs": [
-        "Finding — Teachers shared resources, but subject plans did not consistently show how each activity supported learning.",
-        "Recommendation — Link each investigation to a learning outcome, agree what evidence to collect and share effective adaptations.",
-        "In my classroom — I’d bring two anonymised samples of work to a department meeting and ask colleagues what each pupil had demonstrated and what we should teach next."
-      ]
-    }
-  ],
-  "sourceLabel": "Science inspection reports",
-  "sourceHref": "./#/inspection/reports/science"
+  "inspectionPages": [
+    [
+      "Our Lady’s School, Terenure",
+      2024,
+      4
+    ],
+    [
+      "St Oliver’s Community College, Drogheda",
+      2025,
+      3
+    ],
+    [
+      "Ballinrobe Community School",
+      2026,
+      3
+    ],
+    [
+      "St Oliver’s Community College, Drogheda",
+      2025,
+      3
+    ],
+    [
+      "Ballinrobe Community School",
+      2026,
+      3
+    ]
+  ]
 }

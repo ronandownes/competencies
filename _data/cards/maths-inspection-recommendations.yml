@@ -1,0 +1,74 @@
+{
+  "cue": "Maths · Recommendations",
+  "cardTitle": "Maths · Recommendations",
+  "question": "Where did inspectors identify scope to improve Mathematics teaching?",
+  "domain": "Inspection",
+  "created_at": "2026-12-15",
+  "practice_order": 109,
+  "answer": [
+    {
+      "heading": "Classroom practice",
+      "paragraphs": [
+        "**Conceptual understanding.** Give students time to reason independently and explain why a mathematical procedure works. Check the accuracy of the terminology used.",
+        "**Targeted questioning.** Direct questions of varying difficulty to individual students. Ask them to explain their thinking to the class so the teacher can assess it during the lesson.",
+        "**Learning intentions.** Connect the intended learning to prior work. Return to it before the end of the lesson to establish what students have understood."
+      ]
+    },
+    {
+      "heading": "Department decisions",
+      "paragraphs": [
+        "**Attainment data.** Use the available assessment data to track students’ progress and inform departmental decisions.",
+        "**Differentiation.** Plan together how to vary the level of challenge for students working at different stages."
+      ]
+    }
+  ],
+  "headings": [
+    {
+      "heading": "Conceptual understanding.",
+      "recall": "Give students time to reason independently and explain why a mathematical procedure works. Check the accuracy of the terminology used."
+    },
+    {
+      "heading": "Targeted questioning.",
+      "recall": "Direct questions of varying difficulty to individual students. Ask them to explain their thinking to the class so the teacher can assess it during the lesson."
+    },
+    {
+      "heading": "Learning intentions.",
+      "recall": "Connect the intended learning to prior work. Return to it before the end of the lesson to establish what students have understood."
+    },
+    {
+      "heading": "Attainment data.",
+      "recall": "Use the available assessment data to track students’ progress and inform departmental decisions."
+    },
+    {
+      "heading": "Differentiation.",
+      "recall": "Plan together how to vary the level of challenge for students working at different stages."
+    }
+  ],
+  "inspectionPages": [
+    [
+      "St Joseph’s CBS, Fairview",
+      2025,
+      4
+    ],
+    [
+      "St Tiernan’s Community School, Balally",
+      2025,
+      3
+    ],
+    [
+      "St Tiernan’s Community School, Balally",
+      2025,
+      3
+    ],
+    [
+      "Stratford College, Dublin",
+      2024,
+      3
+    ],
+    [
+      "Stratford College, Dublin",
+      2024,
+      3
+    ]
+  ]
+}
