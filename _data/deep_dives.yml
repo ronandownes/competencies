@@ -1967,13 +1967,18 @@ questions:
   - "Consider students who can calculate the gradient of a distance–time graph. On a graph of volume against time, can they interpret the gradient as a rate of change of volume, explain why the units might be litres per minute and account for a change in steepness?"
   - "I’d compare explanations of similar difficulty with colleagues and examine the prompts students needed. An accurate calculation accompanied by an incorrect physical interpretation would lead us to revisit how we connect the two quantities in the classroom."
   effectiveness:
-  - heading: "Which part of my teaching am I evaluating?"
-  - "Start with your claim that students can interpret rate of change. Ask everyone individually what the slope of a distance–time graph means. Listen for a quantity and a unit. Record who explains it without prompting and how many still need the axis labels pointed out."
-  - heading: "What does the student add?"
-  - "“Did you enjoy the reading?” opens the conversation. Follow it with “Which sentence helped you picture the journey?” and “Where did you have to stop?” A student can dislike a passage and understand it, or enjoy it while missing the meaning of the slope."
-  - heading: "What would change next week?"
-  - "If a student explains the journey accurately aloud, work on the language of rate. If the difficulty persists in a diagram, revisit change in distance over change in time. Keep access supports in place. Ask each student to interpret a new volume–time graph and explain the unit."
-  - "Compare matched attempts and listen for transfer. Tell the class which change came from their feedback. If the next task is easier or different students are present, say how that limits your conclusion."
+  - heading: "What would tell me that my explanation had worked?"
+  - "Ask each student to explain in writing when the cyclist was travelling fastest and how the graph shows it. Compare each student’s explanation with their first attempt. Look for an accurate link between the slope and the distance covered in a given time. Keep the usual access supports in place and note any prompts you give."
+  - heading: "How would I distinguish a language difficulty from a difficulty with the concept?"
+  - "Ask the student to put the question in their own words. Try “When was the cyclist travelling fastest?” alongside “When was the rate of change of distance greatest?” If the wording is the difficulty, put both questions beside the same graph and explain why they ask the same thing."
+  - "If the student chooses the highest point, compare two equal time intervals. In which did the cyclist cover more ground? Use the axes to distinguish the total distance travelled from the speed. Tell the class which part of their feedback led you to change the explanation."
+  - heading: "What would count as retention and transfer?"
+  - "A week later, use a different journey of comparable difficulty and include the phrase “rate of change” in the question. Can students interpret it and justify their answer independently? Ask what helped after they have written their answers."
+  - "In Science, give the class a temperature–time graph for cooling water. Ask when the water cooled fastest without mentioning slope. A student who identifies the greatest fall in temperature over equal time intervals and explains why has applied the idea in a new context."
+  - heading: "What if they succeed in Maths but struggle in Science?"
+  - "Check whether they can read the axes and interpret a falling line. If they choose the lowest temperature, compare “When was the water coldest?” with “When was it cooling fastest?” Plan a further opportunity to apply the idea independently."
+  - heading: "Can you give an example of a change you made and the difference it made to students’ work?"
+  - "Use a real, anonymised example for this follow-up. Describe what students could do beforehand, what their feedback led you to change and what their subsequent work showed. If the evidence was mixed, explain whose learning still needed attention and how you responded."
   reflection:
   - heading: Which of your decisions would you examine?
   - Start with the intended learning and one piece of evidence that made you curious. Perhaps the class appeared fluent while the same few volunteers did most of the explaining. You can ask a much sharper question about your own practice. When did you first give a hint?

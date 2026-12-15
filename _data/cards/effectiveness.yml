@@ -1,36 +1,43 @@
 {
-  "cue": "Effectiveness",
-  "question": "How do you assess your own teaching and use student feedback to improve it?",
-  "domain": "Professional Responsibilities and Reflective Practice",
+  "cue": "Self-Assess My Teaching",
+  "cardTitle": "Self-Assess My Teaching",
+  "question": "How do you judge the effectiveness of your own teaching and use student feedback to improve it?",
+  "domain": "Assessment, Reporting and Feedback",
   "created_at": "2026-12-12",
   "headingPrompts": false,
   "headings": [
     {
-      "heading": "Independently",
-      "recall": "I judge my teaching by what students can do independently. Can they choose a method, explain why it works and use it in a different context?"
+      "heading": "Independent learning",
+      "recall": "What can students now do without prompting?"
     },
     {
-      "heading": "Did you enjoy the reading?",
-      "recall": "I also ask students about their experience. Did you enjoy the reading? What was clear? Was there a word or a sentence that held you up? Their answers often tell me something I couldn’t see in a mark."
+      "heading": "Success criteria",
+      "recall": "Where does the work fall short of the intended learning? What should I change?"
     },
     {
-      "heading": "Check the language",
-      "recall": "For example, if a student can explain a graph to me but struggles with the written question, I’d check the language first. I might teach the phrase “rate of change” using a distance–time graph."
+      "heading": "Student feedback",
+      "recall": "Ask the student to identify the difficulty in the written question."
     },
     {
-      "heading": "What I’ve changed",
-      "recall": "I tell the class what I’ve changed. A week later I check again with a fresh graph in Science and ask what helped. That gives me evidence of retention and transfer."
+      "heading": "Adapt my explanation",
+      "recall": "Acknowledge the feedback and connect rate of change, slope and speed."
     },
     {
       "heading": "Retention and transfer",
-      "recall": "I tell the class what I’ve changed. A week later I check again with a fresh graph in Science and ask what helped. That gives me evidence of retention and transfer."
+      "recall": "Use a new journey a week later, then ask students to interpret a cooling curve in Science."
+    },
+    {
+      "heading": "Review the impact",
+      "recall": "Compare each student’s attempts and ask what helped. Decide what to retain or revisit."
     }
   ],
   "answer": [
-    "I judge my teaching by what students can do independently. Can they choose a method, explain why it works and use it in a different context?",
-    "I also ask students about their experience. Did you enjoy the reading? What was clear? Was there a word or a sentence that held you up? Their answers often tell me something I couldn’t see in a mark.",
-    "For example, if a student can explain a graph to me but struggles with the written question, I’d check the language first. I might teach the phrase “rate of change” using a distance–time graph.",
-    "I tell the class what I’ve changed. A week later I check again with a fresh graph in Science and ask what helped. That gives me evidence of retention and transfer."
+    "I judge my teaching by what students can do independently. Can they now choose a method, explain why it works and apply it in a different context?",
+    "I compare their work with the success criteria and ask, “What do I need to teach differently?”",
+    "Suppose a student can answer “When was the cyclist travelling fastest?” but struggles with “When was the rate of change of distance greatest?” I’d ask, “Which part held you up?”",
+    "If it’s the wording, I’d tell the class how their feedback has changed my approach. I’d put both questions side by side and show how the slope of the distance–time graph represents speed.",
+    "A week later, I’d check retention with a fresh distance–time graph. For transfer, I’d show a cooling curve in Science. “When was the water cooling fastest? How do you know?”",
+    "I’d compare each student’s written explanations and ask what helped. If they can identify the right interval but can’t explain why, I’d revisit what the slope means."
   ],
   "searchAliases": [
     "teacher self-assessment",
@@ -38,7 +45,11 @@
     "student voice",
     "effectiveness",
     "reflective practice",
-    "evaluate my teaching"
+    "evaluate my teaching",
+    "judge my teaching",
+    "self-assess my teaching",
+    "retention and transfer",
+    "rate of change"
   ],
   "guideParagraph": 1
 }
