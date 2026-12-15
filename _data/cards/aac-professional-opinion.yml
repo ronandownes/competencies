@@ -1,0 +1,66 @@
+{
+  "cue": "AACs · Professional opinion",
+  "cardTitle": "Opinion on AACs",
+  "question": "What is your opinion on Additional Assessment Components (AACs)?",
+  "domain": "Curriculum and Planning",
+  "created_at": "2026-12-15",
+  "headingPrompts": true,
+  "answer": [
+    "I welcome the principle of additional assessment components. They reduce dependence on a single terminal examination and offer opportunities to assess competencies that a written examination cannot adequately capture.",
+    "However, in a high-stakes examination, we must protect the validity, reliability and integrity of assessment. Generative AI presents a significant challenge in authenticating independently produced student work.",
+    "In physics, I would favour supervised practical assessments and oral questioning. In mathematics, I would welcome opportunities to assess mathematical reasoning, investigation and problem-solving, including abstract problem-solving.",
+    "I am in favour of curriculum reform, provided it is evidence-informed, pedagogically sound and equitable, and maintains the academic integrity of the Leaving Certificate."
+  ],
+  "headings": [
+    {
+      "heading": "Principle",
+      "recall": "Broaden assessment beyond a terminal exam."
+    },
+    {
+      "heading": "Integrity",
+      "recall": "Validity, reliability, authenticity and equity."
+    },
+    {
+      "heading": "Alternatives",
+      "recall": "Supervised practicals and oral questioning; independent mathematical reasoning."
+    },
+    {
+      "heading": "Professional stance",
+      "recall": "Evidence-informed reform; implement approved SEC procedures."
+    }
+  ],
+  "longAnswer": [
+    {
+      "heading": "RTÉ interview — points to internalise",
+      "paragraphs": [
+        "In the supplied Today with David McCullagh transcript, Dr Aoibhinn Ní Shúilleabháin distinguishes opposition to a particular assessment design from opposition to reform itself.",
+        "She argues that a blanket weighting for statistics needs pedagogical justification and that problem-solving need not be restricted to real-world contexts. An assessment should measure mathematics rather than disproportionately rewarding prior exposure to other subjects.",
+        "She raises concerns about AI-enabled plagiarism, false suspicions of genuine work and the burden of authentication on teachers. She proposes supervised practical work and oral examinations as alternatives to digitally submitted reports.",
+        "She also argues for an evidence-based review of higher-level bonus points and possible gender and DEIS/non-DEIS inequities. These are claims raised in the interview, not independently verified findings here."
+      ]
+    },
+    {
+      "heading": "Professional responsibility",
+      "paragraphs": [
+        "I would implement the approved specification and SEC procedures faithfully, irrespective of my own reservations, while using appropriate professional channels to advocate for evidence-informed improvement."
+      ]
+    }
+  ],
+  "phraseWall": [
+    "Support the principle; scrutinise the design.",
+    "Validity, reliability, authenticity and equity",
+    "Assess independent mathematical judgement",
+    "Curriculum should drive assessment",
+    "Evidence-informed reform",
+    "Professional responsibility"
+  ],
+  "searchAliases": [
+    "AACs",
+    "Additional Assessment Components",
+    "RTÉ David McCullagh",
+    "Aoibhinn Ní Shúilleabháin",
+    "Examinations",
+    "Senior cycle reform",
+    "AI and assessment"
+  ]
+}
