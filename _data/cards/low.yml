@@ -1,26 +1,38 @@
-cue: Low
-question: "How would you deal with low-level disruption without stopping the learning for everyone else?"
+cue: Low-Level Disruption
+cardTitle: Low-Level Disruption
+question: "How do you deal with low-level disruption?"
 domain: Relationships and Behaviour
 practice_order: 2
 position: 6
 created_at: "2026-12-08"
 answer:
-  - "I begin with the least intrusive intervention. I take a calm, non-confrontational approach to supporting positive behaviour. A low-arousal, well-structured classroom helps students concentrate and learn. It can also reduce anxiety and make behaviours of concern less likely."
-  - "I might move closer or use an agreed non-verbal signal. I give the student time to respond while I keep teaching."
-  - "If they’re still distracting a partner, I say quietly, “Let your partner finish. I’ll come back to you.” Then I do. I acknowledge the change and let the lesson continue."
-  - "If it happens again, I speak privately with the student, listen and explain the impact on the other person. We agree what to do next time. I follow through with a proportionate consequence under the code and record any recurring pattern."
+  - "I intervene early and discreetly. I choose the least intrusive intervention that will help the student re-engage while the rest of the class continue learning."
+  - "If a student keeps interrupting a partner, I move closer or use an agreed non-verbal signal. I give the student time to respond while I continue teaching."
+  - "If necessary, I say quietly, “Let your partner finish. I’ll come back to you.” Then I do. I might ask, “Can you explain your partner’s method?”"
+  - "I check that the first student has finished explaining and that both students are contributing. I acknowledge the improvement."
+  - "If the interruption recurs, I speak to the student privately, listen to their account and agree what they’ll do differently. I follow through in line with the school’s Code of Behaviour."
 headings:
-  - heading: "Least intrusive intervention"
-    recall: "Keep the classroom calm and well organised so students can concentrate."
+  - heading: "Early intervention"
+    recall: "How can the class keep learning?"
   - heading: "Discreet cue"
-    recall: "Move closer or use an agreed signal. Give the student time to respond."
+    recall: "Move closer, use a signal and allow time for a response."
   - heading: "Quiet direction"
-    recall: "Tell the student what to do and keep the promise."
+    recall: "What exactly do I say, and how do I keep my promise?"
+  - heading: "Re-engagement"
+    recall: "Did the speaker finish? Can the other student explain the method?"
   - heading: "Follow-through"
-    recall: "Listen, explain the impact, agree a change and follow the code."
+    recall: "Listen privately, agree what changes and apply the code consistently."
 mediumAnswer:
-  - "I distinguish delayed task initiation from disruption to others. A brief, discreet intervention usually allows the lesson to continue. Where the whole class needs to refocus, I use an established hand signal or countdown."
+  - "I distinguish difficulty getting started from behaviour that is disrupting someone else’s learning. Predictable routines and a calm, low-arousal environment help students concentrate. If several students lose focus during the same transition, I check my instructions, the seating arrangements and how long students are waiting."
   - "I discuss recurring behaviour privately, explain its impact and agree a specific change with the student. I recognise improvement, record persistent difficulties and follow the school’s Ladder of Referral where appropriate."
-sourceLabel: "Autism Good Practice Guidance for Schools · Low arousal, p. 51"
-sourceHref: "https://ncseproductionsa.blob.core.windows.net/assets/2026/01/Autism_Good_Practice_Guidance_for_Schools.pdf#page=51"
+searchAliases:
+  - "low level disruption"
+  - "minor disruption"
+  - "calling out"
+  - "least intrusive intervention"
+  - "interrupting a partner"
+sourceLabel: "Inspectorate · Ratoath College · Low-level disruption, p. 5"
+sourceHref: "https://www.ratoathcollege.ie/wp-content/uploads/2024/02/290223-WSEMLL-Report.pdf#page=5"
+resourceLabel: "Autism Good Practice Guidance for Schools · Low arousal, p. 51"
+resourceHref: "https://ncseproductionsa.blob.core.windows.net/assets/2026/01/Autism_Good_Practice_Guidance_for_Schools.pdf#page=51"
 showSourcesInPractice: true

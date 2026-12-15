@@ -1,33 +1,32 @@
-cue: Positive
-question: "How do you promote positive behaviour?"
+cue: Positive Learning Environment
+cardTitle: Positive Learning Environment
+question: "How do you create a positive learning environment in your classroom?"
 domain: Relationships and Behaviour
 practice_order: 1
 position: 5
 created_at: "2026-12-08"
 headingPrompts: true
 answer:
-  - "I promote positive behaviour through strong relationships, explicit routines and purposeful learning. I greet students at the door and have an accessible opening task ready."
-  - "I plan every transition, including the final one. I put the homework up early, check that students can start it and leave time to tidy the room and move on calmly."
-  - "I teach students to recognise behaviours such as calling out and to regulate their own responses. I acknowledge effort and progress and share positive feedback with parents."
-  - "I address disruption early and apply graduated sanctions in accordance with the Code of Behaviour."
+  - "I want every student to feel they belong and to have the confidence to contribute, even when they’re unsure. I greet students by name at the door and have an accessible opening task ready."
+  - "I teach students to listen to one another and to question an idea respectfully. In Maths, if a student writes 3(x + 2) = 3x + 2, I might ask, “Show me how you got there.”"
+  - "I’d say, “You’ve multiplied the x by three. What happens to the 2?” I’d give the student time to think and the opportunity to revise their own answer."
+  - "I look for quieter students offering a method, asking for clarification and persisting when they find the work challenging. I acknowledge that progress and share it with parents."
 headings:
-  - heading: "Relationships"
-    recall: "Welcome students individually."
-  - heading: "Routines"
-    recall: "Model and rehearse expectations."
-  - heading: "Self-regulation"
-    recall: "Teach students to recognise and redirect their behaviour."
-  - heading: "Positive reinforcement"
-    recall: "Recognise progress and involve parents."
-  - heading: "Consistency"
-    recall: "Intervene early and proportionately."
+  - heading: "Belonging"
+    recall: "How does every student get a chance to participate from the start?"
+  - heading: "Mutual respect"
+    recall: "How do students respond to one another’s ideas?"
+  - heading: "Learning from mistakes"
+    recall: "Which part was correct? Who gets the opportunity to revise the answer?"
+  - heading: "Evidence of progress"
+    recall: "Who now volunteers a method, asks a question or persists with a challenge?"
 mediumAnswer:
   - heading: "Classroom climate"
     paragraphs:
       - "I welcome students individually and set clear expectations for listening, participation and mutual respect."
   - heading: "Explicit routines"
     paragraphs:
-      - "I model punctuality, readiness and transitions. Students rehearse the routines and begin the opening task promptly."
+      - "I model and rehearse routines for getting started and moving between activities. I plan the final transition too. I put homework up early, give students time to start it and allow time to tidy the room."
   - heading: "Self-regulation"
     paragraphs:
       - "I teach students to identify specific behaviours, recognise their impact on others and redirect their attention independently."
@@ -48,3 +47,13 @@ longAnswer:
       - "Set out how the school prevents poor behaviour and acknowledges good behaviour."
       - "Protect teaching and learning from disruption."
       - "Set out graduated sanctions for misbehaviour."
+searchAliases:
+  - "Positive Behaviour"
+  - "positive classroom environment"
+  - "classroom climate"
+  - "positive reinforcement"
+  - "sense of belonging"
+  - "learning from mistakes"
+sourceLabel: "Inspectorate · Looking at Our School · Learner experiences, p. 28"
+sourceHref: "https://oide.ie/wp-content/uploads/2023/10/Looking-at-Our-School-2022-A-Quality-Framework-for-Post-Primary-Schools.pdf#page=28"
+showSourcesInPractice: true

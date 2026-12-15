@@ -1,33 +1,37 @@
 {
-  "cue": "Relate General",
-  "question": "What is your approach to classroom management, and what does regulation first mean in practice?",
+  "cue": "Classroom Management",
+  "question": "What is your approach to classroom management?",
   "kind": "General approach",
   "domain": "Relationships and Behaviour",
   "created_at": "2026-12-14",
   "answer": [
-    "I start by building a positive learning environment. I set high expectations from the first lesson and teach the routines that help everyone meet them.",
-    "I **plan every transition**, from the starter to pair work and right through to the end of the lesson. Homework goes up in time for students to start it and ask a question. We put equipment away and leave the room tidy.",
-    "If a student is distracting a partner, I move closer, use a non-verbal signal and give them a moment. If I need to, I say quietly, “Let your partner finish. I’ll come back to you.” Then I do.",
-    "NCSE Relate has helped me ask, “Why is it happening now?” If a student is upset, I help them settle first. I still follow through. We discuss the impact privately, agree what to do differently and practise it.",
-    "There’s a limit to what I can resolve on my own during a lesson. If the interruptions persist despite support and a proportionate consequence, I record the facts and refer to the Year Head under the Code of Behaviour. We agree a response with the student and home, and I check back. If anyone is at risk, I act immediately and get help."
+    "I create an inclusive, purposeful learning environment based on mutual respect, affirmation and trust. I set high expectations for learning and behaviour and teach the routines that help students meet them.",
+    "In Science, I model how to set up and clear away apparatus. In a pendulum investigation, students take turns measuring the length, timing the oscillations and recording the results.",
+    "As I circulate, I ask, “What are you measuring and why?” If one student is doing all the work, I check what’s preventing others from participating and adjust the roles.",
+    "I address disruption promptly and calmly, in line with the school’s Code of Behaviour. If a student is distressed, I help them settle before we discuss what happened.",
+    "Over time, I look for students to organise the work, involve one another and regulate their own behaviour with fewer reminders."
   ],
   "headingPrompts": true,
   "headings": [
     {
-      "heading": "Prevention",
-      "recall": "High expectations and routines for everyone."
+      "heading": "Expectations",
+      "recall": "What do I expect of students, and how do I teach it?"
     },
     {
-      "heading": "Low-level disruption",
-      "recall": "Proximity, a non-verbal cue, then a quiet direction."
+      "heading": "Practical routines",
+      "recall": "How do I organise the investigation so everyone participates?"
     },
     {
-      "heading": "Regulation and accountability",
-      "recall": "Help the student settle and follow through privately."
+      "heading": "Individual participation",
+      "recall": "Can each student explain what they are measuring and why?"
     },
     {
-      "heading": "Whole-school response",
-      "recall": "Record, refer and review. Act immediately on risk."
+      "heading": "Regulation and follow-through",
+      "recall": "Address the interruption promptly. When can the student take part in the conversation?"
+    },
+    {
+      "heading": "Independence",
+      "recall": "What can students manage for themselves as the term progresses?"
     }
   ],
   "searchAliases": [
@@ -38,7 +42,13 @@
     "classroom management general",
     "behaviour is communication",
     "regulation first",
-    "NCSE Relate"
+    "NCSE Relate",
+    "Relate General",
+    "classroom management",
+    "practical work",
+    "self-regulation",
+    "purposeful learning environment",
+    "regulation first in practice"
   ],
   "highlightedReading": [
     {
@@ -47,6 +57,26 @@
       "source": "NCSE Relate",
       "heading": "Introduction",
       "focus": "Read how regulation, relationships and the environment can help a student return to learning."
+    }
+  ],
+  "cardTitle": "Classroom Management",
+  "sourceHref": "https://oide.ie/wp-content/uploads/2023/10/Looking-at-Our-School-2022-A-Quality-Framework-for-Post-Primary-Schools.pdf#page=30",
+  "sourceLabel": "Inspectorate · Looking at Our School · Classroom management, p. 30",
+  "resourceLabel": "Science and Biology inspection · St Oliver’s, p. 4",
+  "resourceHref": "https://socc.ie/wp-content/uploads/2025/09/71761C_Subject_Inspection_Science-Biology.pdf#page=4",
+  "showSourcesInPractice": true,
+  "longAnswer": [
+    {
+      "heading": "How do you plan the final transition?",
+      "paragraphs": [
+        "I put the homework up early, give students time to make a start and check that they know what to do. We review what we’ve learned, return the equipment and leave the room ready for the next class."
+      ]
+    },
+    {
+      "heading": "What does regulation first mean in practice?",
+      "paragraphs": [
+        "NCSE Relate prompts me to ask, “Why is it happening now?” I stop the interruption and help the student settle. When they can take part in the conversation, I listen, discuss the impact on others and practise a more appropriate response with them. If anyone is at immediate risk, I seek assistance straight away."
+      ]
     }
   ]
 }
