@@ -43,7 +43,8 @@ function searchableText(q){
   const titles=documents.flatMap(doc=>doc ? [doc.title,doc.issuer+" "+doc.title] : []);
   const readings=(q.highlightedReading||[]).flatMap(r=>[r.label,r.title,r.document?.replaceAll("-"," ")]);
   return cueKey([shortCue(q),q.cue,q.cardTitle,q.question,q.topic,...q.answer,...q.mediumAnswer,...q.longAnswer,
-    ...(q.guideFor ? readGuide(q) : []),...q.signposts.map(s=>s.text),...(q.searchAliases||[]),q.sourceLabel,q.resourceLabel,
+    ...(q.guideFor || q.study ? readGuide(q) : []),q.study?.title,q.study?.case,...(q.study?.pdfs||[]).map(id=>sourceRegistry.documents[id]?.title || id.label),
+    ...q.signposts.map(s=>s.text),...(q.searchAliases||[]),q.sourceLabel,q.resourceLabel,
     ...(q.documentSummary||[]).map(d=>d.heading),...titles,...documents.flatMap(d=>[d?.focus,...(d?.passages||[]).map(p=>p.label)]),...readings].filter(Boolean).join(" ")).replaceAll("visualiz","visualis");
 }
 for(const {card,question} of entries){
@@ -68,6 +69,7 @@ function syncRoute(question, domain) {
   const parts = question?.id
     ? [domain ? domainSlug(domain) : "cues", question.id]
     : domain ? [domainSlug(domain), ...(selectedTopic ? ["topic", topicSlug(selectedTopic)] : [])] : view === "domains" ? [] : [view];
+  if (question?.study && openCardPosition?.card.querySelector('.deep-dive-toggle[aria-expanded="true"]')) parts.push("study");
   const hash = parts.length ? "#/" + parts.map(encodeURIComponent).join("/") : "";
   if (location.hash !== hash) history.replaceState(history.state, "", location.pathname + location.search + hash);
 }
@@ -542,6 +544,105 @@ function currentSseReading(selected){
   return panel;
 }
 
+// A study is a view of its existing question. Keep its number, audio and review history.
+const guideBookmarks = new Set(readPreference("guideBookmarks", []));
+const bookmarkMenu = document.createElement("section");
+bookmarkMenu.className = "guide-bookmarks";
+toolsMenu.querySelector(".lookup-menu").append(bookmarkMenu);
+function studyLink(q) {
+  const link = questionLink(q.id);
+  link.href += "/study";
+  link.onclick = () => {
+    toolsMenu.open = false;
+    if (location.hash === link.hash) focusStudy(entryById.get(q.id));
+  };
+  return link;
+}
+function focusStudy(entry) {
+  if (openCardPosition?.card !== entry.card) return;
+  const toggle = entry.card.querySelector(".deep-dive-toggle");
+  if (toggle?.getAttribute("aria-expanded") === "false") toggle.click();
+  else {
+    entry.card.querySelector(".dive-play")?.focus({preventScroll:true});
+    entry.card.querySelector(".extra-reading")?.scrollIntoView({block:"start"});
+  }
+}
+function showBookmarks() {
+  const title = document.createElement("strong");
+  title.textContent = "Bookmarked studies";
+  bookmarkMenu.replaceChildren(title);
+  for (const id of guideBookmarks) {
+    const q = questionById.get(id);
+    if (q?.study) bookmarkMenu.append(studyLink(q));
+  }
+  bookmarkMenu.hidden = bookmarkMenu.childElementCount === 1;
+}
+showBookmarks();
+area.addEventListener("click", event => {
+  const q = questionById.get(openCardPosition?.card.id);
+  if (q?.study && event.target.closest(".deep-dive-toggle")) syncRoute(q, q.domain);
+});
+
+function practiceStudy(q) {
+  const section = document.createElement("section");
+  section.className = "practice-study";
+  section.setAttribute("aria-label",q.study.title);
+  const bar = document.createElement("div");
+  bar.className = "study-heading";
+  const heading = document.createElement("h2");
+  heading.textContent = q.study.title;
+  const guide = studyLink(q);
+  guide.textContent = "Open study guide";
+  const bookmark = document.createElement("button");
+  bookmark.type = "button";
+  const paint = () => {
+    const saved = guideBookmarks.has(q.id);
+    bookmark.setAttribute("aria-pressed",String(saved));
+    bookmark.textContent = saved ? "Bookmarked in More" : "Bookmark study";
+    bookmark.title = saved ? "Remove this bookmark" : "Save in More on this device";
+  };
+  bookmark.onclick = () => {
+    if (guideBookmarks.has(q.id)) guideBookmarks.delete(q.id);
+    else guideBookmarks.add(q.id);
+    savePreference("guideBookmarks",[...guideBookmarks]);
+    paint();
+    showBookmarks();
+  };
+  paint();
+  bar.append(heading,guide,bookmark);
+  const task = document.createElement("p");
+  task.textContent = q.study.case;
+  const comparison = document.createElement("div");
+  comparison.className = "practice-comparison";
+  for (const [label,example] of q.study.comparison) {
+    const block = document.createElement("div");
+    const title = document.createElement("h3");
+    title.textContent = label;
+    block.append(title,example);
+    comparison.append(block);
+  }
+  const title = document.createElement("h3");
+  title.textContent = "PDF references";
+  const list = document.createElement("ul");
+  list.className = "study-links topic-pdfs";
+  for (const ref of q.study.pdfs) {
+    const id = typeof ref === "string" ? ref : ref.id;
+    const doc = sourceRegistry.documents[id] || publications.get(id);
+    const passage = typeof ref === "string" ? doc?.passages?.[0] : ref;
+    if (!doc?.url || !passage?.page) continue;
+    const row = document.createElement("li");
+    const link = referenceLink(readingUrl(doc)+"#page="+passage.page,
+      (doc.shelfLabel || passage.label || doc.title)+" · p. "+passage.page,doc.title);
+    link.dataset.publication = id;
+    const note = document.createElement("p");
+    note.textContent = passage.note;
+    row.append(link,note);
+    list.append(row);
+  }
+  section.append(bar,task,comparison,title,list);
+  return section;
+}
+
 function showStudyMaterial(domain, entry){
   study.replaceChildren();
   study.hidden=!!entry?.question.inspectionPages || (area.hidden && domain!=="CPD") || (!domain && view!=="cues");
@@ -809,6 +910,7 @@ function updateLocationTrail() {
   showWordWall(domain, question);
   resources.show(domainSlug(domain), domainNavNames.get(domain) || domain, question);
   showStudyMaterial(domain,entry);
+  if (question?.study) study.prepend(practiceStudy(question));
   const sectionName = domainNames.get(domain) || domain || (view === "cues" ? "Cues" : "Home");
   const cardName = question && questionTitle(question);
   const text = (value, className = "") => {
@@ -1129,6 +1231,7 @@ function openLinkedQuestion() {
     readingRoute = false;
   }
   updateLocationTrail();
+  if (entry?.question.study && path[2] === "study") requestAnimationFrame(() => focusStudy(entry));
   if (route === "ethos" && id === "reading" && !entry) {
     history.replaceState(history.state, "", hash);
     requestAnimationFrame(focusReading);

@@ -1,25 +1,74 @@
 {
   "cue": "Explicit Instruction",
   "cardTitle": "Explicit Instruction",
-  "question": "When would you teach a procedure explicitly?",
+  "question": "When do you use explicit instruction, and how do you move students towards independence?",
   "domain": "Teaching and Learning",
   "created_at": "2026-12-14",
   "answer": [
-    "When students first meet an unfamiliar procedure, I model one example and explain each decision aloud. We work through the next one together.",
-    "Then I remove the prompts and change the numbers. I listen for whether they can explain the step they’ve just taken."
+    "I use explicit instruction when students are meeting a new concept or procedure and the thinking involved is unlikely to be obvious to them. I can put a perfectly correct solution on the board and still leave a student wondering how I knew what to do next.",
+    "I establish what they already know and make the learning intention clear. I then model the reasoning in manageable steps, often under the visualiser. I explain what I notice, why I choose a particular approach and how I check that it makes sense.",
+    "During guided practice, I pause at the important decisions and ask the class to make them. Their responses tell me whether to model a step again, give a prompt or withdraw the support.",
+    "I then give students an unfamiliar problem where they have to recognise when to use the method and justify their choice. I revisit it in a later lesson to see whether they can still do that independently."
   ],
   "headings": [
     {
-      "heading": "Model",
-      "recall": "When students first meet an unfamiliar procedure, I model one example and explain each…"
+      "heading": "When",
+      "recall": "Identify the knowledge or decision that students need to see modelled."
     },
     {
-      "heading": "Guide",
-      "recall": "Then I remove the prompts and change the numbers. I listen for whether they can explain…"
+      "heading": "Starting point",
+      "recall": "Check the prerequisites and establish the learning intention."
     },
     {
-      "heading": "Withdraw support",
-      "recall": "Withdraw support"
+      "heading": "Think aloud",
+      "recall": "Explain what you notice, why you choose a method and how you check it."
+    },
+    {
+      "heading": "Participation",
+      "recall": "Let students make the key decisions and give precise feedback."
+    },
+    {
+      "heading": "Independence",
+      "recall": "Reduce prompts as understanding grows."
+    },
+    {
+      "heading": "Transfer and retention",
+      "recall": "Check that students can select and justify a method independently over time."
     }
-  ]
+  ],
+  "searchAliases": [
+    "explicit teaching",
+    "modelling",
+    "worked examples",
+    "gradual release of responsibility",
+    "guided practice",
+    "independent practice",
+    "Rosenshine",
+    "think aloud",
+    "I do we do you do"
+  ],
+  "study": {
+    "title": "Explicit instruction in practice",
+    "case": "Expanding two brackets under the visualiser",
+    "comparison": [
+      [
+        "Superficial demonstration",
+        "I draw four arcs, expand the brackets and ask everyone to copy. Their pages look perfect. I still have no idea why they think there are four products."
+      ],
+      [
+        "Effective instruction",
+        "I explain how the distributive law applies twice. I stop after three products. “Which product is missing? How do you know you have them all?” Students finish and justify the expansion."
+      ]
+    ],
+    "pdfs": [
+      "rosenshine-instruction",
+      {
+        "id": "laos",
+        "page": 31,
+        "label": "Inspectorate · Looking at Our School 2022",
+        "note": "How teachers judge the level of input that will encourage students to participate, reflect and work independently."
+      },
+      "booth-algebra"
+    ]
+  }
 }

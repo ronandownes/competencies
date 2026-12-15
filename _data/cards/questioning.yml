@@ -1,25 +1,78 @@
 {
   "cue": "Questioning",
   "cardTitle": "Questioning",
-  "question": "How does questioning help you decide what to teach next?",
+  "question": "How do you use questioning to develop students’ thinking and inform your teaching?",
   "domain": "Teaching and Learning",
   "created_at": "2026-12-14",
   "answer": [
-    "I ask everyone to decide whether squaring a number always makes it bigger. I give them time and take responses on mini-whiteboards.",
-    "If everyone has tried whole numbers, I ask what happens with a half. Their explanations tell me whether we need another example."
+    "I use questioning to find out what students understand, to develop their reasoning and to decide what I need to teach next. I plan a few key questions around the learning intention and the misconceptions I’m likely to encounter.",
+    "A short, closed question can establish whether students have the prior knowledge they need. When I want to explore their thinking, I’ll ask, “What led you to that conclusion?” or “Under what conditions would that be true?”",
+    "I put the question to the whole class and give everyone thinking time. I often use mini-whiteboards so I can see the range of responses. I also pause after a student answers. Often that’s when they qualify what they’ve said or give me their reason.",
+    "If a misconception is widespread, I change my explanation and check again. If opinion is divided, I ask students to examine the competing arguments. When they can justify their position, I’ll change a condition and see how far their reasoning holds."
   ],
   "headings": [
     {
-      "heading": "Ask everyone",
-      "recall": "I ask everyone to decide whether squaring a number always makes it bigger. I give them…"
+      "heading": "Purpose",
+      "recall": "Plan questions around the learning intention and likely misconceptions."
     },
     {
-      "heading": "Probe the reason",
-      "recall": "If everyone has tried whole numbers, I ask what happens with a half. Their explanations…"
+      "heading": "Recall",
+      "recall": "Check what the class needs to know before going further."
     },
     {
-      "heading": "Adapt",
-      "recall": "Adapt"
+      "heading": "Probe",
+      "recall": "Explore the assumptions behind the answer."
+    },
+    {
+      "heading": "Participation",
+      "recall": "Give everyone time to think and collect simultaneous responses."
+    },
+    {
+      "heading": "Wait time",
+      "recall": "Allow students to develop or revise an answer."
+    },
+    {
+      "heading": "Act",
+      "recall": "Reteach, compare arguments or extend, then check again."
     }
-  ]
+  ],
+  "searchAliases": [
+    "hinge questions",
+    "diagnostic questioning",
+    "wait time",
+    "higher order questioning",
+    "Socratic questioning",
+    "counterexample",
+    "formative assessment"
+  ],
+  "study": {
+    "title": "Effective questioning",
+    "case": "Does squaring a real number always make it bigger?",
+    "comparison": [
+      [
+        "Superficial questioning",
+        "A volunteer says, “Three squared is nine.” The teacher accepts it and moves on. The class has heard one correct calculation. The general claim has gone unchallenged."
+      ],
+      [
+        "Effective questioning",
+        "Everyone commits to a view. One student offers 1, another offers ½. “Do they disprove the claim in the same way? Can you find every number whose square is smaller?”"
+      ]
+    ],
+    "pdfs": [
+      {
+        "id": "assessment-booklet-2_en.pdf",
+        "page": 6,
+        "label": "NCCA · Effective Questioning",
+        "note": "Compare weak and effective questions on page 6, plan by purpose on page 7 and examine two classroom exchanges on page 10."
+      },
+      "oide-questioning",
+      "rowe-wait-time",
+      {
+        "id": "laos",
+        "page": 31,
+        "label": "Inspectorate · Looking at Our School 2022",
+        "note": "Teachers’ individual practice. How does the range of questions elicit fuller responses and extend learning?"
+      }
+    ]
+  }
 }

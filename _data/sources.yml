@@ -1,5 +1,103 @@
 {
   "documents": {
+    "killaloe-group-work": {
+      "title": "English subject inspection · St Anne’s Community College, Killaloe",
+      "issuer": "Department of Education and Youth Inspectorate",
+      "url": "https://assets.gov.ie/static/documents/661104d9/70901K_Subject_Inspection_46592_20260415.pdf",
+      "localPath": null,
+      "shelfLabel": "Inspectorate · St Anne’s, Killaloe",
+      "passages": [
+        {
+          "page": 4,
+          "label": "Group work in six English lessons",
+          "note": "The 2026 English inspection compares routine tasks with purposeful collaboration in six lessons in Co. Clare."
+        }
+      ]
+    },
+    "ncca-working-together": {
+      "title": "Key Skills of Junior Cycle · Working with Others",
+      "issuer": "National Council for Curriculum and Assessment",
+      "url": "https://ncca.ie/media/1147/workingwithothers_april2015.pdf",
+      "localPath": null,
+      "shelfLabel": "NCCA · Working with Others",
+      "passages": [
+        {
+          "page": 12,
+          "label": "Ten tips for successful group work",
+          "note": "See pages 12–13 for planning and role cards, page 15 for a student checklist and pages 16–19 for classroom approaches, including Maths pairs."
+        }
+      ]
+    },
+    "webb-helping": {
+      "title": "Productive Helping in Cooperative Groups",
+      "issuer": "UCLA CRESST · Webb, Farivar and Mastergeorge (2001)",
+      "url": "https://files.eric.ed.gov/fulltext/ED462413.pdf",
+      "localPath": null,
+      "shelfLabel": "Webb et al. · Productive Helping",
+      "passages": [
+        {
+          "page": 8,
+          "label": "What counts as useful help?",
+          "note": "Tables 1 and 2 distinguish the help a student receives from what they do with it. Page 10 links this to later learning."
+        }
+      ]
+    },
+    "oide-questioning": {
+      "title": "Effective Questioning to Support Differentiation",
+      "issuer": "Oide",
+      "url": "https://oide.ie/wp-content/uploads/2023/10/Pathway-4-Effective-Questioning-to-Support-Differentiation.pdf",
+      "localPath": null,
+      "shelfLabel": "Oide · Questioning and differentiation",
+      "passages": [
+        {
+          "page": 7,
+          "label": "Responding to an incorrect answer",
+          "note": "Responding to errors on page 7, planning questions on page 10 and students devising their own questions on page 12."
+        }
+      ]
+    },
+    "rowe-wait-time": {
+      "title": "Wait-Time and Rewards as Instructional Variables",
+      "issuer": "Mary Budd Rowe (1972)",
+      "url": "https://files.eric.ed.gov/fulltext/ED061103.pdf",
+      "localPath": null,
+      "shelfLabel": "Mary Budd Rowe · Wait time",
+      "passages": [
+        {
+          "page": 2,
+          "label": "The two pauses in classroom questioning",
+          "note": "Two pauses in classroom discussion. See page 9 for the pause after a reply and page 34 for the data."
+        }
+      ]
+    },
+    "rosenshine-instruction": {
+      "title": "Principles of Instruction",
+      "issuer": "Barak Rosenshine · American Educator · 2012",
+      "url": "https://www.aft.org/sites/default/files/Rosenshine.pdf",
+      "localPath": null,
+      "shelfLabel": "Rosenshine · Principles of Instruction",
+      "passages": [
+        {
+          "page": 4,
+          "label": "Modelling and guided practice",
+          "note": "How to explain the decisions in a worked example and judge when students can take over."
+        }
+      ]
+    },
+    "booth-algebra": {
+      "title": "Example Problems That Improve Student Learning in Algebra",
+      "issuer": "Booth, Lange, Koedinger and Newton · Learning and Instruction · 2013",
+      "url": "https://files.eric.ed.gov/fulltext/ED543090.pdf",
+      "localPath": null,
+      "shelfLabel": "Booth et al. · Worked examples in algebra",
+      "passages": [
+        {
+          "page": 24,
+          "label": "Explaining errors in algebra",
+          "note": "Two classroom experiments examine what students learn from explaining correct and incorrect steps in equations."
+        }
+      ]
+    },
     "caimins-asiam-student": {
       "title": "Autism Friendly Schools Project · Student Information",
       "issuer": "St Caimin’s Community School",

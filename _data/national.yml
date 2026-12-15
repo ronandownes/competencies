@@ -63,6 +63,7 @@ publishers:
     focus: Curriculum, learning outcomes and assessment
     works:
       - jc-maths
+      - ncca-working-together
       - ncca-exceptional
       - gld-overview
       - maths-hol-draft
@@ -151,6 +152,7 @@ publishers:
     focus: Teacher professional learning and classroom resources
     works:
       - oide-connections
+      - oide-questioning
       - {id: dimensions, title: TY Student Dimensions poster, card: dimensions}
       - {id: flowchart, title: Bí Cineálta · Addressing bullying behaviour, card: bi-cinealta-flowchart}
   ERC:

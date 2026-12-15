@@ -1,5 +1,68 @@
 // Each point gives the PDF page (0 if unpaged), heading, key point and explanation.
 const readingSummaries = {
+  "killaloe-group-work": {
+    lead: "Every English lesson observed in Killaloe offered pair or group work. The inspector’s account of those six lessons shows how much the quality of the task mattered.",
+    points: [
+      [3, "What was observed?", "The inspector visited six lessons in January 2026, examined students’ work and spoke with students.", "Teaching and learning were good overall. Students had opportunities to express their views in every lesson."],
+      [4, "Where did group work fall short?", "Much of the time, students had a chance to talk or a routine task to finish.", "Behaviour and engagement were exemplary. The question for the teacher is how much thinking the task requires of each student."],
+      [4, "What did the strongest examples have in common?", "Teachers made the purpose clear, supported students as they began and increased the challenge as they progressed.", "The inspector also drew attention to the time and space students need to explore an idea together."]
+    ],
+    example: "In Science, I might give a group two conclusions drawn from the same results. I’d ask them to decide which claim the data support, identify the decisive reading and explain what remains uncertain. I’d then give each student a fresh set of results to interpret."
+  },
+  "ncca-working-together": {
+    lead: "The NCCA toolkit helps teachers plan a task that students need one another to solve and that each student can explain afterwards.",
+    points: [
+      [6, "Teach students how to listen", "Ask a student to put a classmate’s reasoning into their own words before offering a different view.", "The other student can clarify the idea. This gives both students a chance to identify exactly where they agree or differ."],
+      [12, "Give the group a shared problem", "Choose a task with an accessible starting point and a question that stretches the group.", "Rotate responsibilities and let students know that anyone may be asked to explain how the group reached its conclusion."],
+      [15, "Review the quality of collaboration", "The student checklist asks how well each person listened, contributed and helped others to learn.", "A useful follow-up is to ask for a specific occasion when a question or explanation helped a classmate understand."]
+    ],
+    example: "In Maths, I might ask whether dividing 12 by a positive number always gives an answer smaller than 12. One student proposes a rule and the other tests it. They swap roles and compare arguments with a second pair. I’d then ask each student to show on a number line why dividing 12 by one half gives 24."
+  },
+  "webb-helping": {
+    lead: "In six US seventh-grade maths classes, researchers recorded group discussions and tested students individually several weeks later. One of the strongest clues to later success was what a student who had been struggling did immediately after a classmate explained an idea.",
+    points: [
+      [8, "Explain the decision", "A useful explanation addresses the precise point of difficulty.", "In a problem about a 30-minute phone call, a classmate can supply the number 29. A fuller explanation accounts for the first minute, which carries a separate charge, and the 29 minutes that remain."],
+      [9, "Watch what happens next", "Students who reworked or explained a problem after receiving help were more likely to solve a similar problem later.", "Table 2 distinguishes several responses. A student might acknowledge the explanation, copy a calculation, finish a step or reconstruct the argument independently. Each gives the teacher different evidence."],
+      [16, "Allow time to reason", "The way a teacher sets and assesses a task can encourage students to take over one another’s work.", "In these classes, marks for a complete and correct group submission encouraged some students to dictate answers. The authors suggest fewer problems, time to discuss them and close attention to the explanations students exchange."]
+    ],
+    example: "I’d adapt the problem to a car park charging €3 for the first hour and €2 for each further hour. For a four-hour stay, I’d ask the group to explain the difference between €3 + 4 × €2 and €3 + 3 × €2. Then I’d ask each student to work out the cost of a six-hour stay and explain the multiplier they used."
+  },
+  "oide-questioning": {
+    lead: "Oide’s Junior Cycle workshop asks teachers to examine who answers their questions and how those answers influence the lesson. A useful test is whether a student can offer a tentative explanation, hear a challenge and revise it.",
+    points: [
+      [5, "Who gets heard?", "Check whose responses inform your judgement of the class.", "If the same few volunteers answer each time, ask everyone to record a prediction before you invite explanations. You can then select two different lines of reasoning for discussion."],
+      [7, "What can an error tell me?", "Give the student a chance to explain how they arrived at an answer.", "Invite the class to test the idea against an example. Return to the student afterwards so they can explain what they would keep or change."],
+      [12, "What would students ask?", "Ask students to devise questions about a topic and put them in order of difficulty.", "Listen to their reasons for the order. The discussion can reveal which ideas they find straightforward and where they see a difficulty."]
+    ],
+    example: "I might ask everyone to solve x² = 16. If some students give 4 alone, I would ask them to test −4. I would then put √16 and x² = 16 side by side and ask why one has a single value and the other has two solutions. I would check the distinction individually with 25."
+  },
+  "rowe-wait-time": {
+    lead: "Mary Budd Rowe studied the pace of discussion in primary science. Teachers typically gave children about a second to start answering and spoke again within a second of a reply. The second pause matters because a student may still be forming an explanation.",
+    points: [
+      [8, "When is an answer finished?", "Students often pause in the middle of an explanation.", "Rowe found gaps of several seconds between parts of the same thought. A teacher who steps in at the first silence may miss the reasoning that follows."],
+      [10, "What changed in the discussion?", "With longer pauses, students more often connected evidence to a conclusion.", "They also posed more questions and suggested further experiments. In a science lesson, listen for a student moving from an observation to a possible explanation and a way to test it."],
+      [34, "How strong is the evidence?", "In the recordings compared in Table I, the average reply grew from 8 to 27 words.", "The comparison covers 76 of 95 teachers who had achieved the longer pauses by the sixth recording. It describes a selected group during training. A longer answer alone tells us little about its accuracy."]
+    ],
+    example: "If a student says that a cold glass is wet because it is leaking, I would give them time to finish. I might then ask how we could distinguish a leak from water condensing on the outside. A student who proposes chilling an empty, dry glass can explain what each prediction would mean."
+  },
+  "rosenshine-instruction": {
+    lead: "Rosenshine draws on research into memory, classroom teaching and learning support. A recurring question for the teacher is how much guidance students need at each stage of a new task.",
+    points: [
+      [2, "What must students already know?", "Check the knowledge the new task depends on.", "If students are still struggling to recall a basic fact, they have less attention available for the new idea. A brief review can reveal that difficulty before the demonstration begins."],
+      [4, "What does the teacher model?", "Explain the reason for each decision as you work.", "A fully worked example lets students concentrate on the reasoning. In the next example, leave a step for them to supply and justify."],
+      [8, "When can students work alone?", "Start with a task closely related to the one practised together.", "Circulate during the first attempts. If the same difficulty appears across the class, pause and revisit that part of the explanation."]
+    ],
+    example: "Before teaching gradients, I’d check that students can read both scales on a graph. I’d mark two points and explain why I read both changes in the same direction. On a second graph, I’d ask students to draw the triangle and explain the sign of the gradient before calculating it independently."
+  },
+  "booth-algebra": {
+    lead: "What does a student learn by explaining a mistake? Booth and colleagues studied students solving equations with a computer tutor. They assessed understanding of algebraic ideas separately from the ability to solve equations.",
+    points: [
+      [11, "Ask for two explanations", "Students identified what had changed in a worked step and explained why it was valid or invalid.", "The tutor told students whether the step was correct. It then guided them to describe the operation and explain the reasoning behind their judgement."],
+      [23, "What improved?", "In the second experiment, students who explained both correct and incorrect examples scored higher on a test of algebraic concepts than those who explained correct examples alone.", "The group averages on this measure were 72% and 53% respectively. The questions addressed the equals sign, negative signs and like terms."],
+      [24, "What still needs checking?", "The researchers found no statistically significant difference in procedural fluency between the example groups.", "In class, I would check two things separately. Can the student explain why a line is wrong? Can they then solve a fresh equation independently?"]
+    ],
+    example: "I’d show the incorrect step from 3x + 5 = 17 to 3x = 17. I’d ask what happened to each side and how to restore equality. Once students explain why the right-hand side must become 12, I’d ask them to solve 4x − 3 = 13 and check their answer by substitution."
+  },
   "gov-privacy": {
     lead: "This January 2026 policy explains how the Department of Children, Disability and Equality meets its own data protection obligations. It is a useful public-sector example. At St Caimin’s, staff follow the school’s own procedures.",
     points: [
