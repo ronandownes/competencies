@@ -1,40 +1,41 @@
 {
   "cue": "Abstract Maths",
   "cardTitle": "Abstract Maths",
-  "question": "How do you help students who find maths difficult because it’s so abstract?",
+  "question": "How would you support a student who engages well with concrete materials and visual representations but finds the transition to abstract mathematical thinking difficult?",
   "domain": "Teaching and Learning",
   "created_at": "2026-12-14",
   "headingPrompts": true,
   "answer": [
-    "The more familiar I become with an idea, the more concrete it becomes to me. What’s quite concrete to me may still be very abstract to a student. So I find out what they can already picture.",
-    "Take differentiation. We’ve spent years teaching students to find a slope using two points. Then we ask them for the slope of a curve at one point. I think we sometimes underestimate the intellectual leap we’re asking them to make.",
-    "I start with a ball thrown vertically upwards. On its height–time graph, students identify two instants when the ball is at the same height. Join those points and the slope is zero. So I ask, “What have we just established about the motion of the ball?”",
-    "That zero is the average vertical velocity over the interval. To find the velocity at either instant, we fix one point and bring a second point towards it. The limit of those slopes gives us the derivative.",
-    "I then ask students to sketch the velocity graph and explain how two identical heights can correspond to velocities of opposite sign."
+    "I’d first establish whether the difficulty lies in understanding the concept, generalising it or expressing it in mathematical notation.",
+    "I use a concrete–pictorial–abstract approach. For example, I’d ask the student to arrange counters in three equal rows, with two extra counters to one side, and sketch what they’ve made.",
+    "I’d ask, “If I change the number of counters in each row, how could you always work out the total?”",
+    "If they say, “Multiply the number in one row by three and add two,” they’ve already made the leap to abstraction. They’ve expressed a general rule in words. I’d write 3x + 2 beside their sketch and ask, “What does x represent? Where can you see the 3 and the 2?”",
+    "I’d gradually withdraw my prompts and check for transfer of learning. In a later lesson, I’d ask them to write an expression for the cost of four tickets at €x each, with a single €2 booking fee.",
+    "Then I’d ask, “What would have to change for the expression to become 4(x + 2)?” If they can explain independently that the fee would apply to each ticket, I know they understand what the brackets mean."
   ],
   "headings": [
     {
-      "heading": "Prior understanding",
-      "recall": "What can they already picture?"
+      "heading": "Identify the difficulty",
+      "recall": "Can they explain the concept, generalise it and express it in symbols?"
     },
     {
-      "heading": "The difficulty",
-      "recall": "Two points for a slope. How can one point be enough?"
+      "heading": "Concrete materials and a sketch",
+      "recall": "What stays the same when I change the number in each row?"
     },
     {
-      "heading": "Making the connection",
-      "recall": "What does the zero slope actually tell us?"
+      "heading": "A general rule in words",
+      "recall": "What does each part of 3x + 2 represent in the sketch?"
     },
     {
-      "heading": "Independent reasoning",
-      "recall": "Can they sketch velocity from height?"
+      "heading": "Independent application",
+      "recall": "What would have to change for the total to be 4(x + 2)?"
     }
   ],
   "phraseWall": [
-    "The more familiar I become with an idea, the more concrete it becomes to me.",
-    "Two points to find a slope. Now we ask for the slope at one point.",
-    "What have we just established about the motion of the ball?",
-    "Identical heights and velocities of opposite sign."
+    "Can the student express a general rule in words?",
+    "How could you always work out the total?",
+    "What does x represent?",
+    "What would have to change for the expression to become 4(x + 2)?"
   ],
   "searchAliases": [
     "teaching abstract ideas",
@@ -50,7 +51,14 @@
     "maths anxiety",
     "derivative",
     "limits",
-    "instantaneous velocity"
+    "instantaneous velocity",
+    "concrete pictorial abstract",
+    "CPA",
+    "generalising",
+    "mathematical notation",
+    "counters",
+    "booking fee",
+    "transfer of learning"
   ],
   "glossary": {
     "Spatial reasoning": "Thinking about how parts fit together. An arrangement can be physical, sketched or held in mind.",
@@ -58,6 +66,19 @@
   },
   "deepDiveTitle": "Lesson plan",
   "lessonPlan": [
+    {
+      "heading": "Moving from counters to symbols"
+    },
+    "If the student counts each counter individually, cover two complete rows. Ask, “You can see one row and the two extra counters. How could you find the total now?” Change the row length and ask them to explain what stays the same. Let them choose whether to sketch it.",
+    "For the tickets, 4x + 2 includes one €2 fee for the whole booking. The expression 4(x + 2) includes a €2 fee for each ticket. Ask the student to explain why the second booking costs €6 more, whatever the ticket price.",
+    {
+      "heading": "Leaving Certificate follow-up · How would you teach differentiation?"
+    },
+    "The more familiar I become with an idea, the more concrete it becomes to me. What’s quite concrete to me may still be very abstract to a student. So I find out what they can already picture.",
+    "Take differentiation. We’ve spent years teaching students to find a slope using two points. Then we ask them for the slope of a curve at one point. I think we sometimes underestimate the intellectual leap we’re asking them to make.",
+    "I start with a ball thrown vertically upwards. On its height–time graph, students identify two instants when the ball is at the same height. Join those points and the slope is zero. So I ask, “What have we just established about the motion of the ball?”",
+    "That zero is the average vertical velocity over the interval. To find the velocity at either instant, we fix one point and bring a second point towards it. The limit of those slopes gives us the derivative.",
+    "I then ask students to sketch the velocity graph and explain how two identical heights can correspond to velocities of opposite sign.",
     {
       "heading": "What exactly does the limit contribute?"
     },
