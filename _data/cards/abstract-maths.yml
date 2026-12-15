@@ -7,29 +7,34 @@
   "headingPrompts": true,
   "answer": [
     "The more familiar I become with an idea, the more concrete it becomes to me. What’s quite concrete to me may still be very abstract to a student. So I find out what they can already picture.",
-    "Even when we’re working with symbols, I can make the process visual. Factorising is still a spatial exercise. I give them six little squares. “How many different rectangles can you make?” One by six or two by three.",
-    "Now we’ve a large x-squared tile and five x-strips. “Which way will the six fit in the corner?” Two strips down one side and three across the other. They can read the factors off the sides, x plus two and x plus three.",
-    "Then I put the tiles away. “Keep the six. What if I give you seven strips?” I want them to explain why it has to be one and six this time and check it by expanding. If they choose to draw their own diagram, that’s independent thinking too."
+    "Take differentiation. We’ve spent years teaching students to find a slope using two points. Then we ask them for the slope of a curve at one point. I think we sometimes underestimate the intellectual leap we’re asking them to make.",
+    "I start with a ball thrown vertically upwards. On its height–time graph, students identify two instants when the ball is at the same height. Join those points and the slope is zero. So I ask, “What have we just established about the motion of the ball?”",
+    "That zero is the average vertical velocity over the interval. To find the velocity at either instant, we fix one point and bring a second point towards it. The limit of those slopes gives us the derivative.",
+    "I then ask students to sketch the velocity graph and explain how two identical heights can correspond to velocities of opposite sign."
   ],
   "headings": [
     {
-      "heading": "Familiarity",
-      "recall": "What can this student already picture?"
+      "heading": "Prior understanding",
+      "recall": "What can they already picture?"
     },
     {
-      "heading": "Spatial reasoning",
-      "recall": "Two rectangles use six squares. Which fits five strips?"
+      "heading": "The difficulty",
+      "recall": "Two points for a slope. How can one point be enough?"
     },
     {
-      "heading": "Generality",
-      "recall": "Keep the six. Change the five. What has to change?"
+      "heading": "Making the connection",
+      "recall": "What does the zero slope actually tell us?"
+    },
+    {
+      "heading": "Independent reasoning",
+      "recall": "Can they sketch velocity from height?"
     }
   ],
   "phraseWall": [
     "The more familiar I become with an idea, the more concrete it becomes to me.",
-    "Even when we’re working with symbols, I can make the process visual.",
-    "What stays the same? What has to change?",
-    "If they choose to draw their own diagram, that’s independent thinking too."
+    "Two points to find a slope. Now we ask for the slope at one point.",
+    "What have we just established about the motion of the ball?",
+    "Identical heights and velocities of opposite sign."
   ],
   "searchAliases": [
     "teaching abstract ideas",
@@ -42,7 +47,10 @@
     "elimination",
     "algebra tiles",
     "atoms",
-    "maths anxiety"
+    "maths anxiety",
+    "derivative",
+    "limits",
+    "instantaneous velocity"
   ],
   "glossary": {
     "Spatial reasoning": "Thinking about how parts fit together. An arrangement can be physical, sketched or held in mind.",
@@ -50,6 +58,26 @@
   },
   "deepDiveTitle": "Lesson plan",
   "lessonPlan": [
+    {
+      "heading": "What exactly does the limit contribute?"
+    },
+    "Take h(t) = 20t − 5t² metres for 0 ≤ t ≤ 4 seconds, with upwards positive. At one and three seconds the height is 15 metres. A student who joins those two points gets zero. Ask, “What question have you just answered correctly?” The average vertical velocity over those two seconds is zero. The ball has returned to its starting height for that interval.",
+    "Fix the first point at t = 1. Put the second at 1 + k. For k ≠ 0, the average velocity is [h(1 + k) − h(1)]/k = 10 − 5k. Try k = −0.1 and 0.1. The slopes are 10.5 and 9.5 m/s. The expression shows why both sides approach 10 m/s. We never divide by zero.",
+    "Repeat at t = 3 to get −10 m/s. Now ask for the whole graph. The derivative assigns a velocity to each interior time. Here v(t) = 20 − 10t. At the highest point the height is 20 m and the vertical velocity is zero.",
+    "For a fresh check, move the reference level down by five metres. Every height increases by five metres. What changes on the velocity graph? Ask the student to justify their prediction from the slopes and then from the difference quotient.",
+    {
+      "heading": "Reading on representations and the derivative",
+      "links": [
+        [
+          "David Tall · Local straightness",
+          "https://www.davidtall.com/graphiccalculus/local-straightness.html"
+        ],
+        [
+          "OpenStax · Calculus Volume 1, §3.1",
+          "https://openstax.org/books/calculus-volume-1/pages/3-1-defining-the-derivative"
+        ]
+      ]
+    },
     {
       "heading": "Factorising · a 35-minute lesson",
       "graph": "factor-tiles"
