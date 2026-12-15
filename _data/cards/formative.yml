@@ -7,11 +7,11 @@
   "answer": [
     "Formative assessment allows me to adapt my teaching and allows my students to adapt their learning.",
     "I check prior learning through classwork, relevant standardised test scores and an opening question. I share the learning intention, agree the success criteria and use explicit instruction to model an example before students tackle a differentiated worksheet.",
-    "I direct a mix of recall and higher-order questions to individual students and ask them to explain their thinking. “What fraction is 10%?” Then, “A price of €80 rises by 10% and falls by 10%. Without calculating, how do you know whether the changes cancel?”",
-    "In every lesson, students have time to compare methods and explain their mathematical reasoning. If several predict €80, I draw bars for €80 and €88. “Which amount represents 100% the second time?”",
+    "I direct a mix of recall and higher-order questions to individual students and ask them to explain their thinking. “What fraction is 10%?” Then, “A price of €80 rises by 10% and then falls by 10%. Without calculating, would you expect the final price to be above, below or exactly €80? Why?”",
+    "In every lesson, students have time to compare methods and explain their mathematical reasoning. If several predict €80, I draw bars for €80 and €88 and ask, “Which amount represents 100% the second time?”",
     "I use homework correction to teach structured peer assessment. Pairs check one step against the success criteria and explain any changes they make.",
-    "I review copybooks regularly to identify gaps and give specific written feedback on the mathematics. “Your €8 increase is correct. Underline the new whole and recalculate the decrease.”",
-    "I give students time to revise their work and explain why they now subtract €8.80. Their next independent attempt tells me what to teach next."
+    "I review copybooks regularly to identify gaps and give specific written feedback on what students did well, what they need to improve and how to do it. I might write, “You’ve correctly increased the price to €88. You used €80 again for the decrease. Underline the new price and work out 10% of that amount.”",
+    "I give students time to revise their work and explain why the decrease is €8.80 and the increase was €8. I change the figures for their next independent attempt to see whether I can move on or need to revisit the idea."
   ],
   "headings": [
     {
@@ -36,7 +36,7 @@
     },
     {
       "heading": "Written feedback",
-      "recall": "Identify one correct step and give a precise prompt about the next one."
+      "recall": "Identify what the student did well, pinpoint what needs to improve and show them how to do it."
     },
     {
       "heading": "Independent evidence",
