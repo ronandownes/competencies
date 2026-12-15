@@ -7,16 +7,18 @@
   "headingPrompts": true,
   "question": "How do you develop numeracy in Maths and across the curriculum?",
   "answer": [
-    "I teach students to use mathematics to make decisions. I love numbers, and I want them to enjoy discovering patterns for themselves.",
-    "Suppose we’ve eighty metres of fencing for a rectangular school garden. “If we use it all, do we always get the same growing area?”",
-    "I sketch a square, twenty metres each way, and model the first row of a table. Students sketch other layouts and record the dimensions, perimeter and area.",
-    "“What stays the same? What changes?” Compared with the square, nineteen by twenty-one loses one square metre. Eighteen by twenty-two loses four. “What would we lose at seventeen by twenty-three? How do you know?”",
-    "I ask them to recommend a layout and justify it. Later, in Science, can they design their own table and use the figures to defend a conclusion?"
+    "I develop numeracy through practical investigations in which students use mathematics to make informed decisions. I love numbers, and I want students to enjoy discovering patterns for themselves.",
+    "“We have eighty metres of fencing for a rectangular school garden. If we use it all, will the growing area always be the same?” I ask students to make a prediction and explain their reasoning.",
+    "I sketch a square, twenty metres on each side, and model the first row of a table. In pairs, students sketch other layouts and record dimensions, perimeter and area using appropriate units.",
+    "“What stays the same? What changes?” Compared with the square, nineteen by twenty-one gives one square metre less. Eighteen by twenty-two gives four less. “What would you predict for seventeen by twenty-three? How do you know?”",
+    "“Which two rows answer our original question?” I ask each pair to recommend a layout and justify their choice using the data.",
+    "In Science, I check for transfer of learning. Can students independently construct a results table and use their measurements to explain how the length of a pendulum affects its period?"
   ],
   "phraseWall": [
-    "I teach students to use mathematics to make decisions. I love numbers, and I want them to enjoy discovering patterns for themselves.",
-    "If we use it all, do we always get the same growing area?",
+    "I develop numeracy through practical investigations in which students use mathematics to make informed decisions. I love numbers, and I want students to enjoy discovering patterns for themselves.",
+    "If we use it all, will the growing area always be the same?",
     "What stays the same? What changes?",
+    "Which two rows answer our original question?",
     "Which figures support your recommendation?",
     "Could you show me why that pattern holds?"
   ],
@@ -39,30 +41,39 @@
     "reading and constructing tables",
     "school garden",
     "spatial reasoning",
-    "numeracy targets"
+    "numeracy targets",
+    "mathematical reasoning",
+    "transfer of learning",
+    "area and perimeter",
+    "interpreting data",
+    "pendulum"
   ],
   "sourceLabel": "NCCA · Junior Cycle Mathematics · U.4, U.13, N.4, GT.2 and AF.1",
   "sourceHref": "https://curriculumonline.ie/getmedia/6a7f1ff5-9b9e-4d71-8e1f-6d4f932191db/JC_Mathematics_Specification.pdf#page=14",
   "headings": [
     {
-      "heading": "Numeracy",
-      "recall": "Recognise where mathematics helps us make a decision."
+      "heading": "Numeracy in context",
+      "recall": "Use mathematics to make an informed decision about the school garden."
     },
     {
-      "heading": "Prediction",
-      "recall": "Will a fixed length of fencing always give us the same area?"
+      "heading": "Prior knowledge",
+      "recall": "Ask students to predict whether a fixed perimeter always gives the same area and explain their reasoning."
     },
     {
-      "heading": "Explicit teaching",
-      "recall": "Sketch the square and model one row. Let the class choose other dimensions."
+      "heading": "Modelling",
+      "recall": "Model one row for the square. Students choose other dimensions and distinguish metres from square metres."
     },
     {
-      "heading": "Pattern",
-      "recall": "The area falls by 1, 4 and 9 square metres relative to the square. Ask for an explanation."
+      "heading": "Targeted questioning",
+      "recall": "Compare each area with the original 400 square metres. Ask students to predict, explain and check the pattern of 1, 4 and 9 square metres less."
     },
     {
-      "heading": "Independent use",
-      "recall": "Listen for a recommendation supported by figures. Check the same reasoning in Science."
+      "heading": "Justifying a conclusion",
+      "recall": "Two layouts with the same perimeter and different areas settle the original question. Ask students to justify their recommendation."
+    },
+    {
+      "heading": "Transfer of learning",
+      "recall": "In Science, look for a table students construct independently and a conclusion supported by measurements."
     }
   ],
   "resourceLabel": "30 numeracy targets and official documents",
