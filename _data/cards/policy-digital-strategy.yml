@@ -1,0 +1,62 @@
+{
+  "cue": "Digital Strategy to 2027",
+  "cardTitle": "Digital Strategy to 2027 · 16 December",
+  "question": "How does the Digital Strategy for Schools to 2027 inform your use of technology?",
+  "domain": "Digital Learning Technologies and AI",
+  "created_at": "2026-12-16",
+  "kind": "General approach",
+  "answer": [
+    "I take guidance from the Digital Strategy for Schools to 2027. My starting point is pedagogy: I select digital learning technologies where they enhance teaching, learning, assessment or inclusion.",
+    "For instance, I use a graphing application to ask students to predict how changing a coefficient affects a graph. They test their predictions, discuss the results and explain why the graph changes. I then ask each student to sketch and reason independently without the application.",
+    "I also develop digital resources that can be printed, enlarged or read aloud, reducing barriers to participation without reducing the mathematical challenge.",
+    "I would share a successful approach with colleagues, use school-approved platforms and evaluate impact through students’ work. It is not the number of devices or applications used that demonstrates effective digital learning; it is the quality of the learning and students’ increasing independence."
+  ],
+  "headings": [
+    {
+      "heading": "Professional judgement",
+      "recall": "I take guidance from the Digital Strategy for Schools to 2027. My starting point is pedagogy: I select digital learning technologies where they enhance teaching, learning, assessment or inclusion."
+    },
+    {
+      "heading": "Classroom or school action",
+      "recall": "For instance, I use a graphing application to ask students to predict how changing a coefficient affects a graph. They test their predictions, discuss the results and explain why the graph changes. I then ask each student to sketch and reason independently without the application."
+    },
+    {
+      "heading": "Check or safeguard",
+      "recall": "I also develop digital resources that can be printed, enlarged or read aloud, reducing barriers to participation without reducing the mathematical challenge."
+    },
+    {
+      "heading": "Impact and follow-up",
+      "recall": "I would share a successful approach with colleagues, use school-approved platforms and evaluate impact through students’ work. It is not the number of devices or applications used that demonstrates effective digital learning; it is the quality of the learning and students’ increasing independence."
+    }
+  ],
+  "documentSummary": [
+    {
+      "heading": "Digital Strategy for Schools to 2027 · pp. 16–17, 22, 28, 38",
+      "points": [
+        "Digital learning, pedagogy-led technology, inclusion and self-reflection."
+      ]
+    },
+    {
+      "heading": "Inspectorate · Our Lady’s School, Terenure, 2009, p. 5",
+      "points": [
+        "Digital recordings can support analysis of practical technique and sources of error."
+      ]
+    },
+    {
+      "heading": "Inspectorate · Holy Child Killiney, 2025, p. 4",
+      "points": [
+        "Use digital annotation alongside actionable feedback in students’ work."
+      ]
+    }
+  ],
+  "sourceHref": "https://oide.ie/wp-content/uploads/2023/12/Digital-Strategy-to-2027.pdf",
+  "sourceLabel": "Digital Strategy for Schools to 2027",
+  "resourceHref": "https://ronandownes.github.io/competencies/inspection-findings.html",
+  "resourceLabel": "Inspectorate findings · 40-report collection",
+  "searchAliases": [
+    "digital strategy schools 2027",
+    "technology integration",
+    "digital pedagogy",
+    "inclusive digital learning"
+  ]
+}

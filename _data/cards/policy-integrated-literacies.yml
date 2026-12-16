@@ -1,0 +1,62 @@
+{
+  "cue": "Literacy, Numeracy and Digital Literacy",
+  "cardTitle": "Literacy, Numeracy and Digital Literacy · 16 December",
+  "question": "How does the national strategy for literacy, numeracy and digital literacy inform your teaching?",
+  "domain": "Teaching and Learning",
+  "created_at": "2026-12-16",
+  "kind": "General approach",
+  "answer": [
+    "I take guidance from Ireland’s Literacy, Numeracy and Digital Literacy Strategy 2024–2033. I see these as connected responsibilities across subjects: students need to understand, apply and communicate what they learn independently.",
+    "I explicitly teach subject-specific vocabulary and give students opportunities to explain their reasoning orally and in writing. In Maths and Science, I ask them to estimate, use appropriate units, interpret data and justify their conclusions rather than just carry out calculations.",
+    "For example, I might give students rainfall totals and rainfall rates on two graphs. Students identify the units, compare the representations and evaluate a misleading headline. They can use a spreadsheet to investigate the data, but each student must defend the conclusion in their own words.",
+    "I use formative assessment to identify whether the barrier is language, numerical reasoning or digital literacy. I adapt the support while retaining the learning intention, then check transfer with a new graph in a different context."
+  ],
+  "headings": [
+    {
+      "heading": "Professional judgement",
+      "recall": "I take guidance from Ireland’s Literacy, Numeracy and Digital Literacy Strategy 2024–2033. I see these as connected responsibilities across subjects: students need to understand, apply and communicate what they learn independently."
+    },
+    {
+      "heading": "Classroom or school action",
+      "recall": "I explicitly teach subject-specific vocabulary and give students opportunities to explain their reasoning orally and in writing. In Maths and Science, I ask them to estimate, use appropriate units, interpret data and justify their conclusions rather than just carry out calculations."
+    },
+    {
+      "heading": "Check or safeguard",
+      "recall": "For example, I might give students rainfall totals and rainfall rates on two graphs. Students identify the units, compare the representations and evaluate a misleading headline. They can use a spreadsheet to investigate the data, but each student must defend the conclusion in their own words."
+    },
+    {
+      "heading": "Impact and follow-up",
+      "recall": "I use formative assessment to identify whether the barrier is language, numerical reasoning or digital literacy. I adapt the support while retaining the learning intention, then check transfer with a new graph in a different context."
+    }
+  ],
+  "documentSummary": [
+    {
+      "heading": "National strategy · printed pp. 28–35",
+      "points": [
+        "Disciplinary literacy, quantitative reasoning and critical use of digital information; all teachers contribute."
+      ]
+    },
+    {
+      "heading": "Inspectorate · Scoil Chonglais, 2024, p. 4; Coláiste Iósaef, 2017, p. 4",
+      "points": [
+        "Explicitly reinforce specialist vocabulary and prompt students to use it in explanations."
+      ]
+    },
+    {
+      "heading": "Inspectorate · De La Salle College, Macroom, 2018, p. 4",
+      "points": [
+        "Give students regular opportunities to explain and defend mathematical methods."
+      ]
+    }
+  ],
+  "sourceHref": "https://oide.ie/wp-content/uploads/2023/09/Irelands-Literacy-Numeracy-and-Digital-Strategy-2024-2033.pdf",
+  "sourceLabel": "Ireland’s Literacy, Numeracy and Digital Literacy Strategy 2024–2033 — Every Learner from Birth to Young Adulthood",
+  "resourceHref": "https://ronandownes.github.io/competencies/inspection-findings.html",
+  "resourceLabel": "Inspectorate findings · 40-report collection",
+  "searchAliases": [
+    "national literacy strategy",
+    "disciplinary literacy",
+    "cross curricular numeracy",
+    "digital literacy"
+  ]
+}

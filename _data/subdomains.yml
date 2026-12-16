@@ -84,6 +84,7 @@
       {
         "title": "Literacy",
         "cards": [
+          "policy-integrated-literacies",
           "literacy-numeracy"
         ]
       },
@@ -561,6 +562,7 @@
         "title": "Formative Assessment",
         "menu": "Assessment and Feedback",
         "cards": [
+          "policy-jc-maths-assessment",
           "formative",
           "formative-star",
           "formative-study"
@@ -610,6 +612,7 @@
         "title": "School Self-Evaluation",
         "menu": "School Self-Evaluation",
         "cards": [
+          "policy-numeracy-implementation",
           "sse-numeracy",
           "sse-reading",
           "sse-2026",
@@ -653,6 +656,7 @@
       {
         "title": "Digital Pedagogy",
         "cards": [
+          "policy-digital-strategy",
           "digital-tools",
           "digital-tools-star",
           "digital-tools-study",
@@ -710,6 +714,7 @@
       {
         "title": "Risks and Governance",
         "cards": [
+          "policy-dpc-toolkit-ai",
           "ai-privacy",
           "ai-privacy-star",
           "ai-privacy-study"

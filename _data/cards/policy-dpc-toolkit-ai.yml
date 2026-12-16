@@ -1,0 +1,64 @@
+{
+  "cue": "Data Protection Toolkit · New Technology",
+  "cardTitle": "Data Protection Toolkit · New Technology · 16 December",
+  "question": "How would you introduce a new AI or digital assessment tool while protecting student data?",
+  "domain": "Digital Learning Technologies and AI",
+  "created_at": "2026-12-16",
+  "kind": "General approach",
+  "answer": [
+    "I take guidance from the Data Protection Commission’s Data Protection Toolkit for Schools, together with the school’s data protection and acceptable use policies. I establish the educational purpose first and seek the school’s approval before introducing a new system that processes student information.",
+    "I can trial the tool using fictional or genuinely anonymous data. I would not upload identifiable student work, support plans or other records to an unapproved provider. I minimise the personal data used and ensure the school's controller can assess the lawful basis, supplier arrangements and risks.",
+    "A data protection impact assessment must precede processing likely to present a high risk. The DPC also advises particular care when processing children’s personal data. I would work with the school’s designated data protection contact rather than make those decisions alone.",
+    "In assessment, I retain professional responsibility, checking any AI-generated suggestions against the agreed criteria and the student’s actual work. If a concern arises, I report it promptly through the school’s procedures. Innovation must be safe, fair and educationally defensible."
+  ],
+  "headings": [
+    {
+      "heading": "Professional judgement",
+      "recall": "I take guidance from the Data Protection Commission’s Data Protection Toolkit for Schools, together with the school’s data protection and acceptable use policies. I establish the educational purpose first and seek the school’s approval before introducing a new system that processes student information."
+    },
+    {
+      "heading": "Classroom or school action",
+      "recall": "I can trial the tool using fictional or genuinely anonymous data. I would not upload identifiable student work, support plans or other records to an unapproved provider. I minimise the personal data used and ensure the school's controller can assess the lawful basis, supplier arrangements and risks."
+    },
+    {
+      "heading": "Check or safeguard",
+      "recall": "A data protection impact assessment must precede processing likely to present a high risk. The DPC also advises particular care when processing children’s personal data. I would work with the school’s designated data protection contact rather than make those decisions alone."
+    },
+    {
+      "heading": "Impact and follow-up",
+      "recall": "In assessment, I retain professional responsibility, checking any AI-generated suggestions against the agreed criteria and the student’s actual work. If a concern arises, I report it promptly through the school’s procedures. Innovation must be safe, fair and educationally defensible."
+    }
+  ],
+  "documentSummary": [
+    {
+      "heading": "DPC Data Protection Toolkit for Schools · pp. 11–12, 31, 34",
+      "points": [
+        "Controller responsibilities, provider arrangements, high-risk processing and impact assessment."
+      ]
+    },
+    {
+      "heading": "DPC toolkit · pp. 14, 22, 58",
+      "points": [
+        "Lawful basis, additional protection of special-category data, and DPIA guidance."
+      ]
+    },
+    {
+      "heading": "Looking at Our School 2022 · individual and collective practice",
+      "points": [
+        "Professional judgement and shared evidence of the effectiveness of an assessment approach."
+      ]
+    }
+  ],
+  "sourceHref": "https://www.dataprotection.ie/sites/default/files/uploads/2024-12/DataProtection-ToolkitforSchools_EN_0.pdf",
+  "sourceLabel": "Data Protection Toolkit for Schools",
+  "resourceHref": "https://ronandownes.github.io/competencies/inspection-findings.html",
+  "resourceLabel": "Inspectorate findings · 40-report collection",
+  "searchAliases": [
+    "DPC toolkit",
+    "DPIA",
+    "data protection and AI",
+    "supplier risks",
+    "lawful basis",
+    "student privacy"
+  ]
+}

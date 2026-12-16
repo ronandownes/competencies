@@ -2160,6 +2160,95 @@
           "phrase": ""
         }
       ]
+    },
+    "literacy-implementation": {
+      "title": "Ireland’s Literacy, Numeracy and Digital Literacy Strategy 2024–2033 — Implementation Plan to 2028",
+      "issuer": "Government of Ireland",
+      "url": "https://oide.ie/wp-content/uploads/2023/09/Irelands-Literacy-Numeracy-and-Digital-Literacy-Strategy-2024-2033-Implementation-Plan-to-2028.pdf",
+      "localPath": null,
+      "passages": [
+        {
+          "page": 14,
+          "label": "Cross-curricular numeracy, digital and financial literacy",
+          "phrase": ""
+        },
+        {
+          "page": 18,
+          "label": "Assessment and measurable targets",
+          "phrase": ""
+        },
+        {
+          "page": 19,
+          "label": "Inclusive design",
+          "phrase": ""
+        }
+      ]
+    },
+    "digital-strategy-2027": {
+      "title": "Digital Strategy for Schools to 2027",
+      "issuer": "Department of Education",
+      "url": "https://oide.ie/wp-content/uploads/2023/12/Digital-Strategy-to-2027.pdf",
+      "localPath": null,
+      "passages": [
+        {
+          "page": 16,
+          "label": "Strategy pillars",
+          "phrase": ""
+        },
+        {
+          "page": 22,
+          "label": "Pedagogy and technology",
+          "phrase": ""
+        },
+        {
+          "page": 28,
+          "label": "Inclusive digital learning",
+          "phrase": ""
+        },
+        {
+          "page": 38,
+          "label": "Self-reflection",
+          "phrase": ""
+        }
+      ]
+    },
+    "jc-maths-assessment-guidelines": {
+      "title": "Junior Cycle Mathematics — Assessment Guidelines",
+      "issuer": "NCCA",
+      "url": "https://www.curriculumonline.ie/getmedia/f5af815d-5916-4dc9-bfda-4f3d73bc4787/Assessment_Guidelines_Mathematics.pdf",
+      "localPath": null,
+      "passages": [
+        {
+          "page": 9,
+          "label": "Authentic student work",
+          "phrase": ""
+        },
+        {
+          "page": 10,
+          "label": "Mathematical investigation",
+          "phrase": ""
+        },
+        {
+          "page": 28,
+          "label": "Technology and data",
+          "phrase": ""
+        },
+        {
+          "page": 34,
+          "label": "Effective feedback",
+          "phrase": ""
+        },
+        {
+          "page": 38,
+          "label": "Communication",
+          "phrase": ""
+        },
+        {
+          "page": 40,
+          "label": "SLAR",
+          "phrase": ""
+        }
+      ]
     }
   },
   "references": {
@@ -3547,6 +3636,47 @@
         1,
         2,
         3
+      ]
+    },
+    "policy-integrated-literacies": {
+      "literacy-strategy": [
+        0,
+        1,
+        2,
+        4
+      ]
+    },
+    "policy-numeracy-implementation": {
+      "literacy-implementation": [
+        0,
+        1,
+        2
+      ]
+    },
+    "policy-digital-strategy": {
+      "digital-strategy-2027": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "policy-jc-maths-assessment": {
+      "jc-maths-assessment-guidelines": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "policy-dpc-toolkit-ai": {
+      "toolkit": [
+        0,
+        1,
+        4,
+        7
       ]
     }
   },
