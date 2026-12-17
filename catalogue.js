@@ -948,7 +948,15 @@ function updateLocationTrail() {
 
 function filterCues() {
   const waitingForDomain = view === "domains" && !selectedDomain && !search.value.trim();
-  document.getElementById("home-prompt").hidden = !waitingForDomain;
+  const home = document.getElementById("home-prompt");
+  const homeSlot = document.getElementById("home-domain-slot");
+  home.hidden = !waitingForDomain;
+  reader.classList.toggle("at-home", waitingForDomain);
+  // One domain navigator: a roomy grid on home, compact navigation while studying.
+  if (waitingForDomain && homeSlot && domains.parentElement !== homeSlot) homeSlot.append(domains);
+  else if (!waitingForDomain && domains.parentElement !== document.getElementById("lookup-bar")) {
+    document.getElementById("location-trail").before(domains);
+  }
   const selectedPanel = view === "domains" && contentPanels.get(selectedDomain);
   for (const panel of contentPanels.values()) panel.hidden = panel !== selectedPanel;
   postsPanel.hidden = selectedPanel !== applicationsPanel;

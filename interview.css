@@ -358,3 +358,50 @@ body.plain-signposts .guide-anchor strong{font-weight:inherit}
 
 .domain-study .school-directory {margin-left:.5rem;font-size:.88rem;font-weight:600;color:#12695d}
 .domain-study .cover-grid [data-book^="cbs-"] .file-title {line-height:1.28}
+
+/* Home is a destination, not a second set of navigation controls. */
+#study-layout main.at-home{max-width:1120px;padding:clamp(22px,4vw,48px) 0 42px}
+#study-layout main.at-home .catalogue-meta{display:none}
+#home-prompt.home-dashboard{margin:0;color:var(--ink);font:inherit}
+.home-dashboard h2{margin:0 0 14px;font-size:clamp(21px,2.1vw,28px);font-weight:700;letter-spacing:-.025em}
+#home-domain-slot #domain-picker:not([hidden]){
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;
+  overflow:visible;margin:0;padding:0;align-items:stretch
+}
+#home-domain-slot #domain-picker .domain{
+  display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;text-align:left;
+  min-height:110px;min-width:0;max-width:none;gap:8px;
+  padding:13px 15px;white-space:normal;overflow-wrap:normal;
+  border:1px solid #cddbe0;border-radius:8px;
+  font:650 clamp(14px,1.3vw,17px)/1.3 system-ui
+}
+#home-domain-slot #domain-picker .domain-number{font:700 13px/1 system-ui;color:#12675b}
+#home-domain-slot #domain-picker .domain small{font-size:12px;color:var(--muted);font-weight:500;opacity:1}
+#home-domain-slot #domain-picker .domain:hover{background:#edf5f2;border-color:#76a29b}
+#home-domain-slot #domain-picker .domain:focus-visible{outline:2px solid #12675b;outline-offset:2px}
+.home-resources{margin-top:30px}
+.home-resource-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.home-resource-grid a{
+  display:flex;flex-direction:column;gap:6px;min-width:0;padding:15px 44px 15px 16px;position:relative;
+  border:1px solid #cddbe0;border-radius:8px;background:var(--paper);color:var(--ink);text-decoration:none
+}
+.home-resource-grid a::after{content:"→";position:absolute;right:16px;top:15px;color:#12675b;font-size:20px;line-height:1.2}
+.home-resource-grid a strong{font-size:16px;line-height:1.3}
+.home-resource-grid a span{font-size:13px;color:var(--muted);line-height:1.4;font-weight:400}
+.home-resource-grid a:is(:hover,:focus-visible){background:#edf5f2;border-color:#76a29b}
+.home-resource-grid a:focus-visible{outline:2px solid #12675b;outline-offset:2px}
+body:has(main.at-home) #lookup-bar .secondary-navigation{display:none}
+body:has(main.at-home) #lookup-bar #practice-search{flex:1 1 200px;max-width:400px}
+footer #build-stamp{display:inline-block;margin-top:.6rem;font-size:11px;color:var(--muted);text-decoration:none}
+footer #build-stamp:hover{text-decoration:underline}
+@media(max-width:850px){
+  #home-domain-slot #domain-picker:not([hidden]){grid-template-columns:repeat(2,minmax(0,1fr))}
+  #home-domain-slot #domain-picker .domain{min-height:92px;padding:10px 12px}
+  .home-resources{margin-top:24px}
+}
+@media(max-width:520px){
+  .home-resource-grid{grid-template-columns:1fr}
+  #home-domain-slot #domain-picker .domain{font-size:14px}
+  body:has(main.at-home) #lookup-bar #practice-search{max-width:none}
+}
+@media print{.home-dashboard{display:none!important}}
