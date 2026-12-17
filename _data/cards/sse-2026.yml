@@ -1,67 +1,49 @@
 {
-  "cue": "SSE 2026–27",
-  "cardTitle": "St Caimin’s · SSE 2026–27",
-  "question": "What is the focus of our 2026–27 school improvement plan, and how would you contribute?",
+  "cue": "SSE in practice",
+  "cardTitle": "School self-evaluation in my classroom",
+  "question": "How would you contribute to school self-evaluation at St Mary’s CBS, Portlaoise?",
   "answer": [
-    "Your priority this year is the ethical and effective use of AI in teaching and learning, particularly in the Additional Assessment Components. You’re also continuing to monitor wellbeing, attendance and sustainability.",
-    "What struck me was that 80% of teachers surveyed were already using AI, yet the starting figure for staff confidence in guiding its use was 50%. That’s an area where I could contribute.",
-    "I’d work with the Science department on the one-page guide you’ve proposed. I’d use examples to show students and parents what assistance is permitted, what has to be acknowledged and what students must produce themselves.",
-    "Then I’d give students a new scenario and ask them to justify their decision. Their answers would tell us where the guidance still needed clarification."
+    "I’d start with the school’s current priority and agree with colleagues what progress would look like in a student’s work.",
+    "One idea I’d bring comes from the 2023 Computer Science inspection here. In some lessons, teachers recorded difficulties that students raised and used them to plan the next lesson.",
+    "In Maths, I’d ask everyone to mark where a graph shows the fastest change and explain why. If students choose the highest point, I’d compare two intervals of equal length and ask how much the value changed in each.",
+    "I’d use a fresh graph a week later and compare the explanations with a colleague. Can students now justify their choice independently? I’d bring that evidence and the students’ own feedback to our review."
   ],
   "searchAliases": [
-    "St Caimin’s Shannon",
-    "Caimins SSE 2026 2027",
-    "SIP 2026–2027",
+    "St Mary’s CBS",
+    "Portlaoise",
     "school self-evaluation",
     "school improvement plan",
-    "three AI targets",
-    "AI policy",
-    "AAC implementation",
-    "TY and LC1",
-    "staff confidence",
-    "AI V2"
+    "SIP",
+    "digital learning",
+    "student feedback",
+    "department review"
   ],
   "glossary": {
     "SSE": "School self-evaluation",
-    "SIP": "School Improvement Plan",
-    "AAC": "Additional Assessment Component",
-    "LC1": "First year of the two-year Leaving Certificate programme",
-    "SEC": "State Examinations Commission"
+    "SIP": "School Improvement Plan"
   },
   "domain": "Assessment, Reporting and Feedback",
   "created_at": "2026-12-14",
   "headings": [
     {
-      "heading": "ethical and effective use of AI",
-      "recall": "Your priority this year is the ethical and effective use of AI in teaching and learning, particularly in the Additional Assessment Components. You’re also continuing to monitor wellbeing, attendance and sustainability."
+      "heading": "current priority",
+      "recall": "I’d start with the school’s current priority and agree with colleagues what progress would look like in a student’s work."
     },
     {
-      "heading": "Additional Assessment Components",
-      "recall": "Your priority this year is the ethical and effective use of AI in teaching and learning, particularly in the Additional Assessment Components. You’re also continuing to monitor wellbeing, attendance and sustainability."
+      "heading": "2023 Computer Science inspection",
+      "recall": "One idea I’d bring comes from the 2023 Computer Science inspection here. In some lessons, teachers recorded difficulties that students raised and used them to plan the next lesson."
     },
     {
-      "heading": "wellbeing, attendance and sustainability",
-      "recall": "Your priority this year is the ethical and effective use of AI in teaching and learning, particularly in the Additional Assessment Components. You’re also continuing to monitor wellbeing, attendance and sustainability."
+      "heading": "fastest change",
+      "recall": "In Maths, I’d ask everyone to mark where a graph shows the fastest change and explain why. If students choose the highest point, I’d compare two intervals of equal length and ask how much the value changed in each."
     },
     {
-      "heading": "80%",
-      "recall": "What struck me was that 80% of teachers surveyed were already using AI, yet the starting figure for staff confidence in guiding its use was 50%. That’s an area where I could contribute."
-    },
-    {
-      "heading": "50%",
-      "recall": "What struck me was that 80% of teachers surveyed were already using AI, yet the starting figure for staff confidence in guiding its use was 50%. That’s an area where I could contribute."
-    },
-    {
-      "heading": "one-page guide",
-      "recall": "I’d work with the Science department on the one-page guide you’ve proposed. I’d use examples to show students and parents what assistance is permitted, what has to be acknowledged and what students must produce themselves."
-    },
-    {
-      "heading": "what has to be acknowledged",
-      "recall": "I’d work with the Science department on the one-page guide you’ve proposed. I’d use examples to show students and parents what assistance is permitted, what has to be acknowledged and what students must produce themselves."
-    },
-    {
-      "heading": "justify their decision",
-      "recall": "Then I’d give students a new scenario and ask them to justify their decision. Their answers would tell us where the guidance still needed clarification."
+      "heading": "fresh graph",
+      "recall": "I’d use a fresh graph a week later and compare the explanations with a colleague. Can students now justify their choice independently? I’d bring that evidence and the students’ own feedback to our review."
     }
-  ]
+  ],
+  "sourceHref": "https://portlaoisecbs.com/wp-content/uploads/2021/04/Digital-Learning-Framework-2018.2021.pdf#page=4",
+  "sourceLabel": "St Mary’s CBS, Portlaoise · Digital Learning Framework 2018–21, pp. 1 and 4",
+  "resourceHref": "https://portlaoisecbs.com/wp-content/uploads/2023/06/63430G_Subject-Inspection_33635_20230210.pdf#page=4",
+  "resourceLabel": "Portlaoise CBS · Computer Science and digital subjects inspection, 2023, pp. 3–4"
 }

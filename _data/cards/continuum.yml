@@ -28,30 +28,6 @@
     }
   ],
   "headingPrompts": true,
-  "highlightedReading": [
-    {
-      "document": "Community-School-SEN-Policy",
-      "page": 20,
-      "source": "A Community School SEN Policy",
-      "heading": "All, some, a few",
-      "focus": "Read the three headings across the provision map. Cover the headings and say them aloud in order."
-    },
-    {
-      "document": "Community-School-SEN-Policy",
-      "page": 26,
-      "source": "A Community School SEN Policy",
-      "heading": "Numeracy provision",
-      "focus": "Read across the three columns. Pick one universal approach, one targeted intervention and one individualised support."
-    },
-    {
-      "document": "Community-School-SEN-Policy",
-      "page": 14,
-      "source": "A Community School SEN Policy",
-      "heading": "Student voice and support",
-      "focus": "Students help to set and review their targets. Notice how the school gives priority to the greatest level of need.",
-      "printed": 13
-    }
-  ],
   "sourceLabel": "NEPS · All, some, a few · p. 2",
   "sourceHref": "https://ncse.ie/wp-content/uploads/2022/04/neps_post_primary_continuum_resource_pack_0.pdf#page=2",
   "searchAliases": [

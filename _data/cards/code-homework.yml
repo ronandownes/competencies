@@ -1,26 +1,26 @@
 {
   "cue": "Homework Journal",
-  "question": "Where is homework covered?",
+  "question": "How do you make sure students know what homework to do?",
   "domain": "Relationships and Behaviour",
   "created_at": "2026-12-14",
   "searchAliases": [
     "Classroom management",
-    "St Caimin’s Code of Behaviour",
+    "Portlaoise CBS Code of Behaviour",
     "Relationships and Behaviour"
   ],
   "answer": [
-    "It’s on page 9 of St Caimin’s Code of Behaviour, under School work and Homework. There’s also a separate Homework Policy.",
-    "Students record all homework in their journal, including study and oral work. They show it at home each evening and a parent signs it at least weekly. Work is due on time. If there’s a valid reason for a delay, the school expects a note from a parent.",
+    "I use the journal as the common record. At Portlaoise CBS, the Homework Policy and the Code of Behaviour work together.",
+    "Students record all homework in the journal, including oral work and tasks posted on Teams. The school asks parents or guardians to check and sign it each week.",
     "Before the class leaves, I check that they’ve recorded exactly what to do. For revision, I might ask them to explain why a graph levels off."
   ],
   "headings": [
     {
       "heading": "Location",
-      "recall": "Page 9 and the separate Homework Policy."
+      "recall": "Read the Homework Policy alongside the Code of Behaviour."
     },
     {
       "heading": "Journal",
-      "recall": "Record written and non-written work. Show it nightly and have it signed at least weekly."
+      "recall": "Record written and oral work, including tasks on Teams. Parents check and sign weekly."
     },
     {
       "heading": "Clarity",
@@ -31,8 +31,12 @@
     {
       "heading": "What if a student misses class for a school activity?",
       "paragraphs": [
-        "The student is expected to find out what was set and make every effort to complete it. I make the task and resources available digitally and check in when they return."
+        "The February 2024 policy asks students to check with a classmate or on Teams. I post the lesson materials there and check in on their return. If a student missed the introduction to a topic, I would model the first example before asking them to catch up."
       ]
     }
-  ]
+  ],
+  "sourceHref": "https://portlaoisecbs.com/wp-content/uploads/2024/02/Code-of-Behaviour-Jan24.pdf#page=6",
+  "sourceLabel": "St Mary’s CBS Portlaoise · Code of Behaviour · January 2024 · p. 6",
+  "resourceHref": "https://portlaoisecbs.com/wp-content/uploads/2024/03/Homework-Policy-Feb-2024.pdf#page=3",
+  "resourceLabel": "St Mary’s CBS Portlaoise · Homework Policy · February 2024 · p. 3"
 }

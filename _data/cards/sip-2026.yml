@@ -1,70 +1,54 @@
 {
   "cue": "SIP priorities",
-  "cardTitle": "St Caimin’s · SIP priorities 2012–2027",
-  "kind": "St Caimin’s · Published plans and separate worked example",
-  "question": "What have St Caimin’s school improvement priorities been since 2012?",
+  "cardTitle": "SIP priorities · A worked example",
+  "kind": "In Depth · Illustrative plan",
+  "question": "How would you turn a classroom difficulty into a school improvement priority?",
   "domain": "Community and Wider School Contribution",
   "created_at": "2026-12-14",
   "guideFor": "sip-evolution",
   "answer": [
-    "The 2026–27 priority is the effective and ethical use of AI in teaching, learning and assessment, with particular attention to Additional Assessment Components. The school is also monitoring wellbeing, attendance and sustainability."
+    "I’d show colleagues two pieces of work. The student can follow a worked example but struggles to choose a method when the prompt disappears. I’d check how widespread that difficulty is before suggesting a target."
   ],
   "report": [
     {
-      "heading": "Illustrative 2026–27 plan for discussion",
+      "heading": "A proposed six-week trial in Maths and Science",
       "jump": "Sample plan"
     },
-    "The following is a worked example. The proposed deadlines, activities and review arrangements are illustrative. The school’s published priorities are listed above.",
+    "This is a classroom example for discussion. The numbers are illustrative.",
     {
-      "heading": "Starting point"
+      "heading": "What are students finding difficult?"
     },
-    "In this example, four in five teachers and three in four students report using AI. Half of staff feel confident guiding its use. A student can produce a polished report and still struggle to explain the graph. How will we know what the student has learned?",
+    "Give students a short problem without naming the method. Ask them to choose a way to solve it and explain why it works. Keep their usual access supports in place. Record method selection and justification separately.",
     {
-      "heading": "1. Agree what help students may use"
+      "heading": "How would we set a target?"
     },
-    "By October 2026, each subject department will prepare a one-page guide for its students. It will distinguish practice, school tests and certified coursework. For each task, it will explain what help is allowed, what must be acknowledged and what the student must produce independently.",
-    "The subject coordinator will check the guide against current SEC rules and the subject brief. AI must not generate the coursework. Students will try three examples and tell us where the wording is unclear.",
+    "Suppose 12 of 24 students can choose and justify a suitable method. Agree a provisional target of 18 of those 24 on a comparable task in six weeks. Ask students which part of the first problem made it hard to start.",
     {
-      "heading": "2. Build staff confidence"
+      "heading": "What would I change?"
     },
-    "By December 2026, the aim is to raise staff confidence in guiding AI use from 50% to at least 75%. The AI team will run a practical workshop. Departments will bring one teaching example and one assessment decision to discuss.",
-    "The school self-evaluation team will repeat the same confidential survey and report the response rate. Teachers who want further support can bring a task to a follow-up session.",
+    "I’d model the decision aloud. “I could draw a graph or make a table. Which would let me see when the two prices are equal?” Pairs would compare their choices before trying a new problem individually.",
     {
-      "heading": "3. Check what students and families understand"
+      "heading": "How would we check transfer?"
     },
-    "By March 2027, at least 75% of each group surveyed — TY students, fifth years and parents — should be able to distinguish permitted support from work that must be completed independently. Year heads will organise workshops for students and a short information session for families.",
-    "Each group will consider three scenarios. Can I check a definition? Can a tool write my conclusion? How do I acknowledge permitted help? We will record each group’s responses separately and revisit any common misunderstanding.",
+    "In Science, ask students to compare two sets of cooling data. Let them choose how to present the evidence. Can they justify their choice and point to the readings that support their conclusion?",
     {
-      "heading": "A classroom trial in Science and Maths"
+      "heading": "What would we report?"
     },
-    "The teacher selects and checks an AI-generated example before the lesson. In class, students test the claim that doubling a pendulum’s length doubles its period. They compare repeated timings, plot the results and explain whether the measurements support the claim. Each student then gets unfamiliar data and a new claim to evaluate independently.",
-    "Teachers will compare an initial task with the follow-up. Can the student identify the claim, choose relevant evidence and justify a conclusion? Students can explain orally or in writing. The same three criteria apply.",
-    {
-      "heading": "Review in May 2027"
-    },
-    "The SSE team will compare staff confidence, responses to the scenarios and samples of independent reasoning. If confidence rises but students still accept unsupported claims, departments will model how to challenge a claim and repeat the check. The team will share the findings and agree the next priority."
+    "Compare work from students who attempted both tasks. Note absences and changes in support. A rise to 16 of 24 would mean four more students met the criteria, with two more needed to reach the target. Look at individual changes as well as the total.",
+    "If students can now select a method but struggle to justify it, model two contrasting explanations. Repeat the check with fresh data and agree with colleagues what to keep."
   ],
   "searchAliases": [
-    "School Improvement Plan 2026",
-    "SIP 2026–2027",
+    "school improvement plan",
+    "SIP",
     "SSE",
-    "2026 SIP",
-    "AAC implementation",
-    "AI use in AACs",
     "sample plan",
-    "model report",
-    "school improvement planning",
-    "SIP priorities since 2012",
-    "SIP timeline",
-    "school improvement history",
-    "SIP 2026"
+    "independent reasoning",
+    "shared assessment",
+    "method selection"
   ],
   "glossary": {
     "SIP": "School Improvement Plan",
-    "SSE": "School self-evaluation",
-    "AAC": "Additional Assessment Component",
-    "AACs": "Additional Assessment Components",
-    "SEC": "State Examinations Commission"
+    "SSE": "School self-evaluation"
   },
   "reportAfterGuide": true
 }

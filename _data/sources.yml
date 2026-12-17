@@ -98,40 +98,6 @@
         }
       ]
     },
-    "caimins-asiam-student": {
-      "title": "Autism Friendly Schools Project · Student Information",
-      "issuer": "St Caimin’s Community School",
-      "shelfLabel": "AsIAm · Students",
-      "date": "24 January 2022",
-      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_46f53e6977aa4bdeb4c931d7c9a8c243.pdf",
-      "localPath": null,
-      "cover": "./reading/AsIAm-Student.png",
-      "focus": "Student Council and year representatives",
-      "passages": [
-        {
-          "page": 1,
-          "label": "Volunteering",
-          "note": "Students from every year could approach a year representative or any member of the Student Council."
-        }
-      ]
-    },
-    "caimins-asiam-parent": {
-      "title": "Autism Friendly Schools Project · Parent Information",
-      "issuer": "St Caimin’s Community School",
-      "shelfLabel": "AsIAm · Parents",
-      "date": "24 January 2022",
-      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_21df7cc9a5934e128dada4e63c9d1ea2.pdf",
-      "localPath": null,
-      "cover": "./reading/AsIAm-Parent.png",
-      "focus": "School self-evaluation and targets",
-      "passages": [
-        {
-          "page": 1,
-          "label": "Working group",
-          "note": "The invitation describes how parents, management, staff and students would review inclusion together."
-        }
-      ]
-    },
     "gld-overview": {
       "title": "Guidelines for Teachers of Students with General Learning Disabilities · Overview",
       "issuer": "NCCA",
@@ -559,211 +525,6 @@
       ],
       "localPath": null
     },
-    "caimins-guidance": {
-      "title": "Whole School Guidance Plan",
-      "issuer": "St Caimin’s Community School",
-      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_4715195ee99f4c739903994d48930449.pdf",
-      "localPath": "./reading/Whole-School-Guidance-Highlighted-V1.pdf",
-      "passages": [
-        {
-          "page": 18,
-          "label": "My role as a teacher",
-          "phrase": "sharing a common responsibility for pastoral care",
-          "note": "Listen privately, liaise with the Year Head and check back with the student."
-        },
-        {
-          "page": 76,
-          "label": "Who to approach",
-          "phrase": "the Chaplain has the main responsibility for personal counselling",
-          "note": "The Guidance Counsellor leads on educational and vocational guidance. Students can also refer themselves."
-        },
-        {
-          "page": 102,
-          "label": "Check before changing level",
-          "phrase": "Dropping a Science, Dropping their MFL, switching from HL-OL Maths",
-          "note": "The Vice-Principal checks feasibility. The Guidance Counsellor explains the implications. The student and family review course entry requirements before signing."
-        },
-        {
-          "page": 111,
-          "label": "Student feedback in 2025",
-          "phrase": "Around half do not know how to make an appointment with either.",
-          "note": "The September 2025 survey asked about the Guidance Counsellor and the Chaplain. Knowing their names was only the first step."
-        },
-        {
-          "page": 115,
-          "label": "The proposed response",
-          "phrase": "Introduce a \"Who to Go To\" campaign each term",
-          "note": "The plan set a target of at least 90% knowing how to make an appointment by May 2026. It gives no final result."
-        },
-        {
-          "page": 5,
-          "label": "The three areas",
-          "phrase": "Personal and Social Development",
-          "note": "Educational guidance and career development complete the three areas."
-        },
-        {
-          "page": 7,
-          "label": "The continuum",
-          "phrase": "Guidance For All",
-          "note": "Guidance for some adds targeted help, particularly at transitions. A few students need more intensive individual support."
-        },
-        {
-          "page": 46,
-          "label": "Learning to Learn",
-          "phrase": "Checking and Reflecting",
-          "note": "Ask which question was least secure. Agree what to practise and check a fresh example next lesson."
-        },
-        {
-          "page": 74,
-          "label": "Junior and Senior support teams",
-          "phrase": "Each student support team meets once a week.",
-          "note": "The team assigns responsibility for following up and reviews progress."
-        },
-        {
-          "page": 91,
-          "label": "Pathways beyond school",
-          "phrase": "PLCS, Apprenticeships and traineeships",
-          "note": "Give these routes the same attention as CAO options."
-        },
-        {
-          "page": 100,
-          "label": "Subject choice",
-          "phrase": "The Role of Teaching Staff in Subject Choice",
-          "note": "Explain what your subject involves and flag a student’s strengths as well as any concerns."
-        },
-        {
-          "page": 107,
-          "label": "Interpreting CAT4",
-          "phrase": "only form part of the picture of a student’s ability",
-          "note": "Look at classroom work and listen to the student alongside the test results."
-        },
-        {
-          "page": 110,
-          "label": "Local employers",
-          "phrase": "Local employers help with mock interviews",
-          "note": "Ask students to identify a skill from a placement and explain where they used it."
-        },
-        {
-          "page": 116,
-          "label": "A way to contribute",
-          "phrase": "Science Week etc – consult with subject teachers",
-          "note": "One idea for Shannon is to invite a technician to show how measurements inform a decision at work."
-        }
-      ],
-      "shelfLabel": "Whole School Guidance Plan",
-      "focus": "The subject teacher’s role"
-    },
-    "caimins-safeguarding": {
-      "title": "Child Safeguarding Statement and Risk Assessment",
-      "issuer": "St Caimin’s Community School",
-      "date": "2026",
-      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_e130843528424b68833d036617f20503.pdf",
-      "passages": [
-        {
-          "page": 2,
-          "label": "School procedures · DLP and Deputy DLP · printed p. 4",
-          "phrase": "Deputy Designated Liaison Person"
-        },
-        {
-          "page": 4,
-          "label": "Staff training and reporting routes · printed p. 6",
-          "phrase": "all school personnel"
-        },
-        {
-          "page": 6,
-          "label": "School activities and supervision",
-          "phrase": "Child Safeguarding Risk Assessment"
-        }
-      ],
-      "localPath": "./reading/Community-Safeguarding.pdf",
-      "shelfLabel": "Child Safeguarding Statement",
-      "focus": "School procedures and risk assessment"
-    },
-    "caimins-bi": {
-      "title": "Bí Cineálta Policy to Prevent and Address Bullying Behaviour",
-      "issuer": "St Caimin’s Community School",
-      "date": "2026",
-      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_a50c1a0084b04147a867a34a7db5843a.pdf",
-      "passages": [
-        {
-          "page": 9,
-          "label": "Reporting and responsibility",
-          "phrase": "confidential online reporting form"
-        },
-        {
-          "page": 10,
-          "label": "Section C · Recording and early contact with parents",
-          "phrase": "Appendix B"
-        },
-        {
-          "page": 10,
-          "label": "Follow-up with students and parents",
-          "phrase": "20 school days after the initial engagement"
-        },
-        {
-          "page": 17,
-          "label": "Appendix B · Recording template",
-          "phrase": "Template for Recording Bullying Behaviour"
-        }
-      ],
-      "localPath": "./reading/Community-Bi-Cinealta.pdf",
-      "shelfLabel": "Bí Cineálta Policy",
-      "focus": "Preventing and addressing bullying behaviour"
-    },
-    "caimins-admission": {
-      "title": "Admission Policy",
-      "issuer": "St Caimin’s Community School",
-      "date": null,
-      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_634136d947c848d58f91fb9b525f62fa.pdf",
-      "passages": [
-        {
-          "page": 3,
-          "originalPage": 2,
-          "label": "Section 4 · Characteristic spirit and general objectives",
-          "phrase": "care, respect, community, inclusion, equality, justice and fairness",
-          "shortcut": "St Caimin’s seven values · PDF p. 2",
-          "note": "In a Science practical, I’d rotate who sets up the apparatus, takes the measurements and explains the result. I’d check who still needs a turn. That’s how I’d make inclusion visible."
-        },
-        {
-          "page": 3,
-          "originalPage": 2,
-          "label": "Community School · Joint patronage",
-          "phrase": "joint patronage",
-          "note": "St Caimin’s describes itself as a co-educational, multi-denominational Community School. The Bishop of Killaloe and Limerick and Clare Education and Training Board (LCETB) share patronage. The school draws on both the Bishop’s Christian tradition and the ETB’s values. “Comprehensive” describes the breadth of education offered."
-        },
-        {
-          "page": 4,
-          "originalPage": 3,
-          "label": "How the school sums up its ethos",
-          "phrase": "care and respect for self, others and our environment",
-          "note": "In the laboratory, that includes looking after one another and leaving the bench ready for the next group."
-        }
-      ],
-      "localPath": "./reading/Community-Admission.pdf",
-      "shelfLabel": "Admission Policy",
-      "focus": "St Caimin’s · Section 4",
-      "profile": {
-        "url": "https://www.gov.ie/en/department-of-education/schools/st-caimins-community-school/",
-        "label": "Department school profile · Community School · Non-DEIS ↗"
-      },
-      "version": "ethos3"
-    },
-    "caimins-materials": {
-      "title": "Required Classroom Resources",
-      "issuer": "St Caimin’s Community School",
-      "date": "2026–27",
-      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_ef0bd7a94a44496e8fffae3d4ee8138d.pdf",
-      "passages": [
-        {
-          "page": 2,
-          "label": "Schoolbooks Scheme · Junior and Senior Cycle",
-          "phrase": "all new textbooks will be provided for students"
-        }
-      ],
-      "localPath": "./reading/Community-Resources.pdf",
-      "shelfLabel": "Classroom Resources",
-      "focus": "Preparing for lessons"
-    },
     "cognitive-load-guide": {
       "title": "Cognitive load theory in practice · Examples for the classroom",
       "issuer": "NSW Department of Education",
@@ -777,132 +538,6 @@
         }
       ],
       "localPath": null
-    },
-    "caimins-code": {
-      "title": "Code of Behaviour",
-      "issuer": "St Caimin’s Community School",
-      "date": "2020-08-21",
-      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_f7f91241024a4f68aae220a822745b2a.pdf",
-      "passages": [
-        {
-          "page": 3,
-          "label": "Mission statement · Equality, care and respect",
-          "phrase": "Every person is valued equally",
-          "shortcut": "Code of Behaviour · p. 3",
-          "note": "The code links equal treatment with care, safety, fairness and respect. These values shape how I welcome students and how I correct behaviour."
-        },
-        {
-          "page": 7,
-          "label": "Standards of Behaviour",
-          "phrase": "Good Manners and Respect",
-          "shortcut": "Code of Behaviour · p. 7",
-          "note": "The code asks students to follow staff instructions and treat one another with respect. I explain how both help everyone learn."
-        },
-        {
-          "page": 9,
-          "label": "School work and Homework",
-          "phrase": "record all homework",
-          "shortcut": "Code of Behaviour · p. 9",
-          "note": "Students bring their journal to every class and record all homework, including oral work. A parent signs the journal at least once a week."
-        },
-        {
-          "page": 12,
-          "label": "Acknowledging positive behaviour",
-          "phrase": "Verbal praise",
-          "shortcut": "Code of Behaviour · p. 12",
-          "note": "A teacher can praise a student privately or in class. A positive note in the journal lets the family know what went well."
-        },
-        {
-          "page": 15,
-          "label": "Level 2 · Disrupting the learning environment",
-          "phrase": "Shouting in class",
-          "shortcut": "Code of Behaviour · p. 15",
-          "note": "The code lists shouting and repeatedly refusing to follow classroom routines under Level 2 because they disrupt other students’ learning."
-        },
-        {
-          "page": 20,
-          "label": "Disciplinary procedures and referral",
-          "phrase": "online incident referral system",
-          "note": "The subject teacher handles minor breaches. A parent countersigns a journal note. If the note and sanction do not resolve the problem, or the incident is more serious, refer to the Year Head by incident sheet or online."
-        },
-        {
-          "page": 27,
-          "label": "Appendix 2 · Actions and consequences",
-          "phrase": "Referral to year head"
-        },
-        {
-          "page": 8,
-          "label": "Punctuality",
-          "phrase": "punctual in arriving at school",
-          "note": "Students are expected to arrive on time for lessons. Each student has an assigned seat for the class."
-        },
-        {
-          "page": 19,
-          "label": "Detention and interventions",
-          "phrase": "Detention is a sanction"
-        },
-        {
-          "page": 14,
-          "label": "Level 1 · Readiness for learning",
-          "phrase": "No Homework"
-        },
-        {
-          "page": 3,
-          "label": "Rationale",
-          "phrase": "Learning, relationships and behaviour are inextricably linked.",
-          "note": "With a starter on the board, I can greet each student by name at the door while those already seated get to work."
-        }
-      ],
-      "localPath": "./reading/Community-Behaviour.pdf",
-      "shelfLabel": "Code of Behaviour",
-      "focus": "Relationships, expectations and responses"
-    },
-    "caimins-sse": {
-      "title": "School Self-Evaluation Report and Improvement Plan 2026–2027",
-      "issuer": "St Caimin’s Community School",
-      "date": "2026",
-      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_5a68a7bf06b6452c878e255285859e5a.pdf",
-      "passages": [
-        {
-          "page": 2,
-          "label": "Review of previous targets",
-          "phrase": "21% to 15.3%",
-          "note": "Healthy food satisfaction rose from 37% to 65%. The share missing 20 days or more fell from 21% to 15.3%. Weekly recycling collections rose from four bins to five."
-        },
-        {
-          "page": 3,
-          "label": "Survey findings and the 2026–2027 priority",
-          "phrase": "80% of teachers",
-          "note": "AI use was reported by 80% of teachers and 75% of students surveyed. The final lines distinguish the new AI focus from continued monitoring of wellbeing, attendance and sustainability."
-        },
-        {
-          "page": 4,
-          "label": "Target 1 · School guidelines and the subject guide for AACs",
-          "phrase": "AI Use in AACs",
-          "note": "Discuss implementation in departments and prepare a one-page guide."
-        },
-        {
-          "page": 5,
-          "label": "Target 2 · Staff confidence",
-          "phrase": "50% to 75%+",
-          "note": "The school plans a staff survey in December 2026. Compare confidence with the 50% baseline. Training attendance measures participation."
-        },
-        {
-          "page": 6,
-          "label": "Target 3 · Understanding among TY and LC1 students and parents",
-          "phrase": "75%+",
-          "note": "The plan sets a target of at least 75%. The March 2027 student check is separate from workshop attendance and feedback from parents."
-        },
-        {
-          "page": 3,
-          "label": "Three areas still being monitored",
-          "phrase": "Wellbeing, Attendance & Sustainability",
-          "note": "These were the three priorities in 2025–26. The progress report is on the preceding page."
-        }
-      ],
-      "localPath": "./reading/SIP-2026-2027.pdf",
-      "shelfLabel": "Improvement plan 2026–2027",
-      "focus": "Ethical use of AI in teaching and assessment"
     },
     "dey-testing": {
       "title": "Circular 0023/2026 • Assessment in Post-Primary Schools",
@@ -1147,42 +782,6 @@
       ],
       "localPath": null
     },
-    "caimins-assessment": {
-      "title": "Assessment Policy",
-      "issuer": "St Caimin’s Community School",
-      "date": "2024-06-26",
-      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_9a6eaf12bb26459390e8b674c27726ec.pdf",
-      "passages": [
-        {
-          "page": 4,
-          "label": "Teacher responsibilities and results · Teams and VSware",
-          "phrase": "TEAMS/VS-ware/Teacher Journal"
-        },
-        {
-          "page": 9,
-          "label": "Attainment and tracking · CAT4 and Athena Tracker",
-          "phrase": "The Athena Tracker uses all past results"
-        },
-        {
-          "page": 13,
-          "label": "Standardised testing and student support",
-          "phrase": "CAT4 Level E"
-        },
-        {
-          "page": 13,
-          "label": "Reviewing assessment practice",
-          "phrase": "student reflections and evaluations"
-        },
-        {
-          "page": 8,
-          "label": "Classroom-Based Assessments",
-          "phrase": "Classroom Based Assessments"
-        }
-      ],
-      "localPath": "./reading/Community-Assessment.pdf",
-      "shelfLabel": "Assessment Policy",
-      "focus": "From classroom feedback to reporting"
-    },
     "maths-schedule": {
       "title": "Schedule of senior cycle subjects for redevelopment",
       "issuer": "NCCA",
@@ -1366,453 +965,6 @@
       ],
       "localPath": null
     },
-    "sse-cycle": {
-      "issuer": "St Caimin’s Community School",
-      "title": "SSE · Cycle 1 review 2012–2016 · Literacy, numeracy and learning to learn",
-      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_9c896232406f4c429502197449f52b67.pdf",
-      "passages": [
-        {
-          "page": 2,
-          "label": "Numeracy targets",
-          "phrase": "24.78% to 40.0%",
-          "note": "Encouragement to estimate, success with fractions and percentages, and liking Maths are three different measures."
-        },
-        {
-          "page": 3,
-          "label": "Progress in literacy",
-          "phrase": "6.39 months",
-          "note": "A mean gain in reading age. The report does not give the spread of individual gains."
-        },
-        {
-          "page": 3,
-          "label": "Numeracy practice",
-          "phrase": "plotting graphs",
-          "note": "A common approach to percentages and graphing, estimation when returning tests and a graph template in the journal."
-        },
-        {
-          "page": 4,
-          "label": "What teachers agreed to embed",
-          "phrase": "estimation of results"
-        },
-        {
-          "page": 2,
-          "label": "Literacy target",
-          "phrase": "6 months"
-        }
-      ],
-      "localPath": "./reading/SSE-Cycle-1.pdf",
-      "shelfLabel": "Cycle 1 review 2012–2016",
-      "focus": "Literacy, numeracy and learning to learn"
-    },
-    "sse-managing": {
-      "issuer": "St Caimin’s Community School",
-      "title": "SSE · Managing Myself 2016–2018 · Setting goals and reviewing progress",
-      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_f9c73c5b32bc41519e35677a8f752cf7.pdf",
-      "passages": [
-        {
-          "page": 2,
-          "label": "What carried forward from Cycle 1?",
-          "phrase": ""
-        },
-        {
-          "page": 3,
-          "label": "How often did students set their own targets?",
-          "phrase": ""
-        },
-        {
-          "page": 4,
-          "label": "How can students use their exam results?",
-          "phrase": ""
-        },
-        {
-          "page": 4,
-          "label": "Where does Science contribute?",
-          "phrase": ""
-        }
-      ],
-      "localPath": "./reading/SSE-Managing-Myself.pdf",
-      "shelfLabel": "Managing Myself 2016–2018",
-      "focus": "Setting goals and reviewing progress"
-    },
-    "sse-2018": {
-      "issuer": "St Caimin’s Community School",
-      "title": "SSE · Improvement plan 2018–2019 · Feedback, assessment and reporting",
-      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_e2fda24133824a668a2c723d38e0eb73.pdf",
-      "passages": [
-        {
-          "page": 2,
-          "label": "How did the school follow up on numeracy?",
-          "phrase": ""
-        },
-        {
-          "page": 3,
-          "label": "What did students and teachers report?",
-          "phrase": ""
-        },
-        {
-          "page": 5,
-          "label": "How should reports help students improve?",
-          "phrase": ""
-        },
-        {
-          "page": 6,
-          "label": "How can departments coordinate assessment?",
-          "phrase": ""
-        }
-      ],
-      "localPath": "./reading/SIP-2018-2019.pdf",
-      "shelfLabel": "Improvement plan 2018–2019",
-      "focus": "Feedback, assessment and reporting"
-    },
-    "sse-2019": {
-      "issuer": "St Caimin’s Community School",
-      "title": "SSE · Improvement plan 2019–2020 · Reviewing classroom practice and study skills",
-      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_2fcf35b47ac94cc29b8c2adc3e0d00d5.pdf",
-      "passages": [
-        {
-          "page": 2,
-          "label": "Which practices were already embedded?",
-          "phrase": ""
-        },
-        {
-          "page": 2,
-          "label": "What needed further attention?",
-          "phrase": ""
-        },
-        {
-          "page": 3,
-          "label": "How were study skills developed?",
-          "phrase": ""
-        },
-        {
-          "page": 4,
-          "label": "How can families support learning?",
-          "phrase": ""
-        }
-      ],
-      "localPath": "./reading/SIP-2019-2020.pdf",
-      "shelfLabel": "Improvement plan 2019–2020",
-      "focus": "Reviewing classroom practice and study skills"
-    },
-    "sse-2020": {
-      "issuer": "St Caimin’s Community School",
-      "title": "SSE · Improvement plan 2020–2021 · Digital learning and formative feedback",
-      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_0fce72da048148fbaaaaeffba915e988.pdf",
-      "passages": [
-        {
-          "page": 2,
-          "label": "Why review the Digital Learning Plan?",
-          "phrase": ""
-        },
-        {
-          "page": 5,
-          "label": "What did students and staff report?",
-          "phrase": ""
-        },
-        {
-          "page": 6,
-          "label": "How could teachers share success criteria?",
-          "phrase": ""
-        },
-        {
-          "page": 6,
-          "label": "What practical training would help?",
-          "phrase": ""
-        },
-        {
-          "page": 7,
-          "label": "What can families do with feedback?",
-          "phrase": ""
-        }
-      ],
-      "localPath": "./reading/SIP-2020-2021.pdf",
-      "shelfLabel": "Improvement plan 2020–2021",
-      "focus": "Digital learning and formative feedback"
-    },
-    "sse-2021": {
-      "issuer": "St Caimin’s Community School",
-      "title": "SSE · Improvement plan 2021–2022 · Student feedback and homework",
-      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_f52dc3223a554539aa07f33af89e1133.pdf",
-      "passages": [
-        {
-          "page": 2,
-          "label": "How were digital tools used for feedback?",
-          "phrase": ""
-        },
-        {
-          "page": 2,
-          "label": "How was student opinion gathered?",
-          "phrase": ""
-        },
-        {
-          "page": 3,
-          "label": "What was the homework target for 2022–2023?",
-          "phrase": "",
-          "note": "The school lists this under 2022–23. The report is dated 2021–22 and sets a target for the following year."
-        },
-        {
-          "page": 3,
-          "label": "How could teachers vary homework?",
-          "phrase": ""
-        }
-      ],
-      "localPath": "./reading/SIP-2021-2022.pdf",
-      "shelfLabel": "Improvement plan 2021–2022",
-      "focus": "Student feedback and the 2022–23 homework target"
-    },
-    "sse-2024": {
-      "issuer": "St Caimin’s Community School",
-      "title": "SSE · Improvement plan 2024–2025 · Wellbeing, participation and differentiation",
-      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_0e9e00250de647bbacdfb9d17fbce81c.pdf",
-      "passages": [
-        {
-          "page": 2,
-          "label": "What did the 2023–24 student surveys and focus groups tell the school?",
-          "phrase": "",
-          "note": "Page 2 also records the school’s wellbeing work in 2022–23."
-        },
-        {
-          "page": 3,
-          "label": "What evidence informed the plan?",
-          "phrase": ""
-        },
-        {
-          "page": 4,
-          "label": "How was participation to be reviewed?",
-          "phrase": ""
-        },
-        {
-          "page": 6,
-          "label": "How could assessment be differentiated?",
-          "phrase": "Looking at differentiating assessment",
-          "note": "The original plan lists this classroom action on page 5 alongside differentiated teaching and homework. The study copy includes a cover page."
-        }
-      ],
-      "localPath": "./reading/SIP-2024-2025.pdf",
-      "shelfLabel": "Improvement plan 2024–2025",
-      "focus": "Wellbeing, participation and differentiation"
-    },
-    "sse-2025": {
-      "issuer": "St Caimin’s Community School",
-      "title": "SSE · Improvement plan 2025–2026 · Wellbeing, attendance and sustainability",
-      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_7d75ff83a71d4288980080096dac9762.pdf",
-      "passages": [
-        {
-          "page": 2,
-          "label": "What did the school learn from surveys?",
-          "phrase": ""
-        },
-        {
-          "page": 3,
-          "label": "What were the three targets?",
-          "phrase": ""
-        },
-        {
-          "page": 5,
-          "label": "How would attendance be monitored?",
-          "phrase": ""
-        },
-        {
-          "page": 6,
-          "label": "What could students measure?",
-          "phrase": ""
-        }
-      ],
-      "localPath": "./reading/SIP-2025-2026.pdf",
-      "shelfLabel": "Improvement plan 2025–2026",
-      "focus": "Wellbeing, attendance and sustainability"
-    },
-    "caimins-sen": {
-      "issuer": "St Caimin’s Community School",
-      "title": "Special Educational Needs Policy",
-      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_2f2a09356df5431ca06fb3369440bc4a.pdf",
-      "passages": [
-        {
-          "page": 4,
-          "label": "What are the aims of the policy?",
-          "phrase": ""
-        },
-        {
-          "page": 12,
-          "label": "What is the mainstream teacher’s role?",
-          "phrase": ""
-        },
-        {
-          "page": 13,
-          "label": "How can colleagues share differentiated work?",
-          "phrase": ""
-        },
-        {
-          "page": 14,
-          "label": "How do students help to set their own targets?",
-          "phrase": ""
-        },
-        {
-          "page": 17,
-          "label": "The Hub · Resources, section 11",
-          "phrase": "Sensory Room",
-          "note": "How do subject teachers and the Hub team agree with a student when to use the room and how to rejoin the lesson?"
-        }
-      ],
-      "localPath": "./reading/Community-School-SEN-Policy-Highlighted-V1.pdf",
-      "shelfLabel": "Special Educational Needs Policy",
-      "focus": "Inclusion and the continuum of support"
-    },
-    "caimins-aup": {
-      "issuer": "St Caimin’s Community School",
-      "title": "Internet Acceptable Usage Policy (AUP)",
-      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_9461702ea1094566bfd33dc7e3c5e5d6.pdf",
-      "passages": [
-        {
-          "page": 3,
-          "label": "Scope",
-          "phrase": "own devices"
-        },
-        {
-          "page": 4,
-          "label": "Accounts and confidentiality",
-          "phrase": "Passwords and accounts"
-        },
-        {
-          "page": 5,
-          "label": "Digital learning platform",
-          "phrase": "Microsoft 365"
-        },
-        {
-          "page": 6,
-          "label": "Staff and social media",
-          "phrase": "confidential information"
-        },
-        {
-          "page": 7,
-          "label": "Sharing images and student work",
-          "phrase": "consent"
-        }
-      ],
-      "localPath": "./reading/Community-Acceptable-Use.pdf",
-      "shelfLabel": "Acceptable Usage Policy",
-      "focus": "Digital learning and professional boundaries"
-    },
-    "caimins-data": {
-      "issuer": "St Caimin’s Community School",
-      "title": "Data Protection Policy",
-      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_1a691de853d648a5addb80e6a54d37c4.pdf",
-      "passages": [
-        {
-          "page": 3,
-          "label": "Who is responsible for personal data?",
-          "phrase": ""
-        },
-        {
-          "page": 4,
-          "label": "How should information be processed?",
-          "phrase": ""
-        },
-        {
-          "page": 6,
-          "label": "What constitutes a breach?",
-          "phrase": ""
-        },
-        {
-          "page": 7,
-          "label": "How does the school respond?",
-          "phrase": ""
-        },
-        {
-          "page": 10,
-          "label": "Where are the key terms explained?",
-          "phrase": ""
-        },
-        {
-          "page": 12,
-          "label": "Privacy by design and breach records",
-          "phrase": ""
-        },
-        {
-          "page": 15,
-          "label": "Staff access, retention and confidentiality",
-          "phrase": ""
-        },
-        {
-          "page": 19,
-          "label": "Responding to rights requests",
-          "phrase": ""
-        }
-      ],
-      "localPath": "./reading/Community-Data-Protection.pdf",
-      "shelfLabel": "Data Protection Policy",
-      "focus": "St Caimin’s · Responsibility, access and breach response"
-    },
-    "caimins-homework": {
-      "issuer": "St Caimin’s Community School",
-      "title": "Homework Policy",
-      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_546416a6c31146989c2b85f22718dc7c.pdf",
-      "passages": [
-        {
-          "page": 2,
-          "label": "What is the purpose of homework?",
-          "phrase": ""
-        },
-        {
-          "page": 3,
-          "label": "What is expected of the subject teacher?",
-          "phrase": ""
-        },
-        {
-          "page": 3,
-          "label": "Where can students get help?",
-          "phrase": ""
-        },
-        {
-          "page": 4,
-          "label": "How does the school follow up?",
-          "phrase": ""
-        }
-      ],
-      "localPath": "./reading/Community-Homework.pdf",
-      "shelfLabel": "Homework Policy",
-      "focus": "Student responsibility and teacher support"
-    },
-    "caimins-induction": {
-      "issuer": "St Caimin’s Community School",
-      "title": "Induction and Mentoring",
-      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_c2a7cdeff92f4bc192c8242dc652d45f.pdf",
-      "passages": [
-        {
-          "page": 5,
-          "label": "How are new teachers introduced?",
-          "phrase": ""
-        },
-        {
-          "page": 8,
-          "label": "How does Droichead work?",
-          "phrase": ""
-        },
-        {
-          "page": 10,
-          "label": "What is the focus of observation?",
-          "phrase": ""
-        },
-        {
-          "page": 13,
-          "label": "What supports professional development?",
-          "phrase": ""
-        },
-        {
-          "page": 16,
-          "label": "How are learning needs identified?",
-          "phrase": ""
-        },
-        {
-          "page": 18,
-          "label": "How is the process reviewed?",
-          "phrase": ""
-        }
-      ],
-      "localPath": "./reading/Community-Induction.pdf",
-      "shelfLabel": "Induction and Mentoring",
-      "focus": "Joining the staff and supporting colleagues"
-    },
     "erc-reasoning": {
       "title": "Drumcondra Reasoning Test · Explainer",
       "issuer": "ERC",
@@ -1836,7 +988,7 @@
           "page": 6,
           "label": "Staff learning and collaboration",
           "phrase": "professional collaboration",
-          "note": "This is a historical example from another school. It does not set expectations at St Caimin’s."
+          "note": "A historical example from another school. Check the current local plan before proposing an activity."
         },
         {
           "page": 7,
@@ -1919,7 +1071,7 @@
           "page": 6,
           "label": "The five ETB values",
           "phrase": "excellence in education, care, equality, community and respect",
-          "note": "Four of the five also appear in St Caimin’s list. The school names inclusion, justice and fairness separately and links all seven to excellence in teaching and learning."
+          "note": "Compare the ETB values with a decision in your own classroom. How did you make the task accessible and keep the challenge?"
         },
         {
           "page": 14,
@@ -1959,7 +1111,7 @@
           "page": 14,
           "label": "The five CEIST values",
           "phrase": "Showing Respect for Every Person",
-          "note": "CEIST (Catholic Education, an Irish Schools Trust) links respect with spiritual and human growth, good teaching, community and acting justly. Use this Charter for comparison. St Caimin’s has its own joint patrons."
+          "note": "The CEIST Charter connects respect for each person with faith, community, learning and justice. Use it when considering the ethos of a CEIST school."
         },
         {
           "page": 16,
@@ -2112,24 +1264,6 @@
         }
       ]
     },
-    "caimins-rights": {
-      "title": "Data Subject Rights Procedure",
-      "issuer": "St Caimin’s Community School",
-      "url": "https://www.saintcaimins.ie/_files/ugd/7faa15_a70e1338de2e4b70868d4db39683cbee.pdf",
-      "localPath": null,
-      "passages": [
-        {
-          "page": 1,
-          "label": "When to refer a request",
-          "phrase": ""
-        },
-        {
-          "page": 2,
-          "label": "Identity, authority and response",
-          "phrase": ""
-        }
-      ]
-    },
     "gov-privacy": {
       "title": "Data Protection Policy · January 2026",
       "shelfLabel": "Government · Data Protection Policy",
@@ -2249,6 +1383,441 @@
           "phrase": ""
         }
       ]
+    },
+    "cbs-homework": {
+      "title": "Homework Policy",
+      "issuer": "St Mary’s CBS, Portlaoise",
+      "date": "February 2024",
+      "url": "https://portlaoisecbs.com/wp-content/uploads/2024/03/Homework-Policy-Feb-2024.pdf",
+      "localPath": null,
+      "shelfLabel": "Homework",
+      "focus": "Portlaoise CBS · February 2024",
+      "cover": "./reading/cbs-homework.jpg",
+      "pages": 8,
+      "passages": [
+        {
+          "page": 2,
+          "label": "Choose the purpose",
+          "note": "Homework gives students another chance to practise a skill or investigate an idea. Revision, model making and preparation for an assessment all count."
+        },
+        {
+          "page": 3,
+          "label": "Make the work accessible",
+          "note": "Students record homework in their journal. Teachers put each lesson’s work on Teams so that absent students can catch up."
+        },
+        {
+          "page": 6,
+          "label": "Check the learning",
+          "note": "Teachers adapt the length and challenge of tasks to students’ needs and give feedback. This edition mentions VSware for recording missed work. Check which system the school uses now."
+        }
+      ]
+    },
+    "cbs-behaviour": {
+      "title": "Code of Behaviour",
+      "issuer": "St Mary’s CBS, Portlaoise",
+      "date": "January 2024",
+      "url": "https://portlaoisecbs.com/wp-content/uploads/2024/02/Code-of-Behaviour-Jan24.pdf",
+      "localPath": null,
+      "shelfLabel": "Code of Behaviour",
+      "focus": "Portlaoise CBS · January 2024",
+      "cover": "./reading/cbs-behaviour.jpg",
+      "pages": 23,
+      "passages": [
+        {
+          "page": 3,
+          "label": "Set the tone",
+          "note": "Teachers recognise good work and respond to students consistently and courteously. They keep a record of serious incidents and repeated difficulties."
+        },
+        {
+          "page": 6,
+          "label": "Recognise progress",
+          "note": "A teacher can praise a contribution in class or draw the Year Head’s attention to it. The code also suggests a positive note in the student’s journal."
+        },
+        {
+          "page": 7,
+          "label": "Respond proportionately",
+          "note": "Teachers can usually address an isolated disruption in class. For persistent disruption, the referral process can involve agreeing a strategy with parents, while serious incidents may go straight to senior management."
+        }
+      ]
+    },
+    "cbs-aen-assessment": {
+      "title": "AEN Assessment Policy",
+      "issuer": "St Mary’s CBS, Portlaoise",
+      "date": "May 2021 · 2021/22",
+      "url": "https://portlaoisecbs.com/wp-content/uploads/2021/05/AEN-Assessments-Policy-May2021.pdf",
+      "localPath": null,
+      "shelfLabel": "AEN assessment",
+      "focus": "Portlaoise CBS · 2021/22",
+      "cover": "./reading/cbs-aen-assessment.jpg",
+      "pages": 9,
+      "passages": [
+        {
+          "page": 2,
+          "label": "Look beyond a score",
+          "note": "The AEN team considers classroom observations, family information and the student’s own perspective alongside test results. A student’s command of English can affect performance on a test."
+        },
+        {
+          "page": 4,
+          "label": "Read the profile",
+          "note": "CAT4 looks at verbal, non-verbal, quantitative and spatial reasoning. The policy highlights the relevance of reasoning with diagrams to Maths and Science."
+        },
+        {
+          "page": 5,
+          "label": "Check attainment",
+          "note": "The Progress Test in Maths gives teachers a separate measure of mathematical attainment. Teachers can compare this evidence with their own judgements about a student’s work."
+        }
+      ]
+    },
+    "cbs-solas": {
+      "title": "ASD Class Policy",
+      "issuer": "St Mary’s CBS, Portlaoise",
+      "date": "June 2021",
+      "url": "https://portlaoisecbs.com/wp-content/uploads/2021/06/ASD-Class-Policy.pdf",
+      "localPath": null,
+      "shelfLabel": "Solas · ASD class",
+      "focus": "Portlaoise CBS · June 2021",
+      "cover": "./reading/cbs-solas.jpg",
+      "pages": 33,
+      "passages": [
+        {
+          "page": 5,
+          "label": "Prepare for participation",
+          "note": "The special class can support learning before or after a mainstream lesson. The timetable reflects individual needs and can change during the year."
+        },
+        {
+          "page": 6,
+          "label": "Give notice of tests",
+          "note": "Subject teachers give students advance notice of class tests. The policy allows students in the special class to take a classroom test there with support."
+        },
+        {
+          "page": 8,
+          "label": "Agree a learning target",
+          "note": "The class teacher remains responsible for each student’s progress. The class teacher and special class team agree targets and adapt classroom activities to help students reach them."
+        }
+      ]
+    },
+    "cbs-guidance": {
+      "title": "Whole-School Guidance and Counselling Plan",
+      "issuer": "St Mary’s CBS, Portlaoise",
+      "date": "2024/25",
+      "url": "https://portlaoisecbs.com/wp-content/uploads/2025/03/Whole-School-Guidacne-plan-2024.pdf",
+      "localPath": null,
+      "shelfLabel": "Guidance and counselling",
+      "focus": "Portlaoise CBS · 2024/25",
+      "cover": "./reading/cbs-guidance.jpg",
+      "pages": 79,
+      "passages": [
+        {
+          "page": 9,
+          "label": "Include subject teachers",
+          "note": "The plan gives subject teachers a role in guidance alongside specialist staff. Departments can build relevant guidance activities into their subject plans."
+        },
+        {
+          "page": 10,
+          "label": "Show what a subject involves",
+          "note": "The school used workshops and sample lessons to help students choose Senior Cycle subjects. Teachers explained what students would study and how their work would be assessed."
+        },
+        {
+          "page": 12,
+          "label": "Connect with Guidance",
+          "note": "Sixth years can benefit from group sessions and individual guidance when planning their next steps. The plan covers routes into apprenticeships, work, further education and higher education."
+        }
+      ]
+    },
+    "cbs-aen": {
+      "title": "Additional Educational Needs Brochure",
+      "issuer": "St Mary’s CBS, Portlaoise",
+      "date": "Undated · February 2024 upload",
+      "url": "https://portlaoisecbs.com/wp-content/uploads/2024/02/AEN-Open-Night-Brochure.pdf",
+      "localPath": null,
+      "shelfLabel": "AEN support",
+      "focus": "Portlaoise CBS · 2024 upload",
+      "cover": "./reading/cbs-aen.jpg",
+      "pages": 2,
+      "passages": [
+        {
+          "page": 1,
+          "label": "Identify useful evidence",
+          "note": "The brochure lists assessments of reading, mathematics and handwriting. The Maths measures include the Progress Test in Maths and a Drumcondra test."
+        },
+        {
+          "page": 2,
+          "label": "Choose the setting",
+          "note": "The team provides support individually, in small groups or through team teaching. The choice depends on the student’s needs and available staffing."
+        },
+        {
+          "page": 2,
+          "label": "Review together",
+          "note": "Mainstream teachers help identify the particular difficulty to work on. The team reviews support and can set further targets with input from students and families."
+        }
+      ]
+    },
+    "cbs-links": {
+      "title": "Home School Links Policy",
+      "issuer": "St Mary’s CBS, Portlaoise",
+      "date": "April 2021",
+      "url": "https://portlaoisecbs.com/wp-content/uploads/2021/04/HomeSchoolLinks-Policy-apr21.pdf",
+      "localPath": null,
+      "shelfLabel": "Home–school links",
+      "focus": "Portlaoise CBS · April 2021",
+      "cover": "./reading/cbs-links.jpg",
+      "pages": 4,
+      "passages": [
+        {
+          "page": 2,
+          "label": "Invite a conversation",
+          "note": "Parents can discuss progress privately at a parent–teacher meeting. If the scheduled time is unsuitable, the policy suggests arranging another appointment with the Year Head."
+        },
+        {
+          "page": 2,
+          "label": "Share progress",
+          "note": "The policy provides for two formal reports each year. The 2021 document refers to VSware. The school’s parents’ portal now lists Tyro."
+        },
+        {
+          "page": 4,
+          "label": "Coordinate support",
+          "note": "The home–school liaison coordinator works with tutors and the Care Team on students’ needs. The role includes monitoring unexplained absences and advising on individual attendance plans."
+        }
+      ]
+    },
+    "cbs-bi": {
+      "title": "Bí Cineálta Policy",
+      "issuer": "St Mary’s CBS, Portlaoise",
+      "date": "May 2026",
+      "url": "https://portlaoisecbs.com/wp-content/uploads/2026/11/Bi-Cinealtas-Policy-May26.pdf",
+      "localPath": null,
+      "shelfLabel": "Bí Cineálta",
+      "focus": "Portlaoise CBS · May 2026",
+      "cover": "./reading/cbs-bi.jpg",
+      "pages": 27,
+      "passages": [
+        {
+          "page": 12,
+          "label": "Listen and refer",
+          "note": "Listen privately, reassure the student and refer the concern promptly to the Year Head, Deputy Principal or Principal. The Year Head leads the response with support from senior management."
+        },
+        {
+          "page": 13,
+          "label": "Involve families",
+          "note": "When bullying has occurred, the school contacts the families involved early to discuss action. If a student is worried about parents being told, the school plans with the student how to handle that conversation."
+        },
+        {
+          "page": 14,
+          "label": "Record and review",
+          "note": "The staff dealing with the incident record facts on Appendix A, including dates and the views of students and parents. The Year Head or senior management checks back with students and parents within 20 school days of initial contact and reviews the response if bullying continues."
+        },
+        {
+          "page": 18,
+          "label": "Appendix A",
+          "note": "Locate the recording form and check who leads the response."
+        }
+      ]
+    },
+    "cbs-attendance": {
+      "title": "Attendance Strategy and Policy",
+      "issuer": "St Mary’s CBS, Portlaoise",
+      "date": "April 2021",
+      "url": "https://portlaoisecbs.com/wp-content/uploads/2021/04/School-Attendance-Strategy.Attendance-Policy-apr21.pdf",
+      "localPath": null,
+      "shelfLabel": "Attendance",
+      "focus": "Portlaoise CBS · April 2021",
+      "cover": "./reading/cbs-attendance.jpg",
+      "pages": 8,
+      "passages": [
+        {
+          "page": 2,
+          "label": "Take the roll",
+          "note": "Subject teachers check attendance throughout the day. This 2021 policy highlights the first lessons in the morning and after lunch. Check the current recording system with the school."
+        },
+        {
+          "page": 4,
+          "label": "Raise concerns early",
+          "note": "The Year Head contacts parents when a pattern of attendance causes concern. Tutors, guidance staff and school leaders can help the family identify practical supports."
+        },
+        {
+          "page": 5,
+          "label": "Support a return",
+          "note": "The Care Team tracks students who need help with attendance. The strategy encourages staff to recognise improvement and help students re-engage with school."
+        }
+      ]
+    },
+    "cbs-aup": {
+      "title": "Acceptable Use Policy",
+      "issuer": "St Mary’s CBS, Portlaoise",
+      "date": "June 2020",
+      "url": "https://portlaoisecbs.com/wp-content/uploads/2020/12/1.-Acceptable-Use-Policy-1-1.pdf",
+      "localPath": null,
+      "shelfLabel": "Acceptable use",
+      "focus": "Portlaoise CBS · June 2020",
+      "cover": "./reading/cbs-aup.jpg",
+      "pages": 28,
+      "passages": [
+        {
+          "page": 4,
+          "label": "Teach safe use",
+          "note": "Teachers explain appropriate online behaviour in language students can understand. The policy requires teachers to report incidents of online bullying."
+        },
+        {
+          "page": 7,
+          "label": "Protect private information",
+          "note": "Staff only share confidential information with people who need it for their role. The policy places specific restrictions on using personal information in presentations, training and testing."
+        },
+        {
+          "page": 8,
+          "label": "Protect accounts",
+          "note": "Staff keep school passwords private and separate from passwords for personal accounts. Anyone who suspects that someone else knows their password must change it immediately."
+        }
+      ]
+    },
+    "cbs-wse": {
+      "title": "Whole-school evaluation · Management, leadership and learning",
+      "issuer": "Inspectorate · St Mary’s CBS, Portlaoise",
+      "date": "February 2025",
+      "url": "https://acrobat.adobe.com/id/urn:aaid:sc:EU:9d217a9d-24a4-43c9-afae-d5cc2a1a017c",
+      "localPath": "./reading/Portlaoise-CBS-WSE-2025.pdf",
+      "shelfLabel": "Whole-school evaluation",
+      "focus": "Portlaoise CBS · February 2025",
+      "cover": "./reading/cbs-wse.jpg",
+      "pages": 13,
+      "passages": [
+        {
+          "page": 5,
+          "label": "Build on prior learning",
+          "note": "In effective lessons teachers linked the intention to something students already knew and returned to it before the end. Pairs worked well when each partner knew the goal, the role and the time available."
+        },
+        {
+          "page": 5,
+          "label": "Plan the level of challenge",
+          "note": "Inspectors found that relying heavily on teacher talk and the same handout for everyone could leave some students disengaged. They recommended planning for different needs and giving students a more active part in lessons."
+        },
+        {
+          "page": 6,
+          "label": "Check the reasoning",
+          "note": "Strong questioning gave students time to expand on their answers. The report recommends matching assessment to learning outcomes. Written feedback helped most when it addressed the success criteria."
+        },
+        {
+          "page": 8,
+          "label": "School self-evaluation",
+          "note": "The 2025 report describes the 2021–24 school improvement plan. Check the current priorities with colleagues."
+        },
+        {
+          "page": 6,
+          "label": "Solas",
+          "note": "Inspectors observed strong engagement when students connected their learning to real situations in Solas."
+        }
+      ]
+    },
+    "cbs-safeguarding": {
+      "title": "Child Safeguarding Statement",
+      "issuer": "St Mary’s CBS, Portlaoise",
+      "date": "May 2026",
+      "url": "https://portlaoisecbs.com/wp-content/uploads/2026/11/Mandatory-Template-1.-May2026.pdf",
+      "localPath": null,
+      "shelfLabel": "Safeguarding statement",
+      "focus": "Portlaoise CBS · May 2026",
+      "cover": "./reading/cbs-safeguarding.jpg",
+      "pages": 2,
+      "passages": [
+        {
+          "page": 1,
+          "label": "Identify the contacts",
+          "note": "The school names its designated liaison person and deputy on the first page. Check the staff notice for the current contacts and how to reach them."
+        },
+        {
+          "page": 1,
+          "label": "Apply the statement",
+          "note": "The statement covers school activities and procedures for managing identified risks. Read the separate risk assessment when planning activities outside the usual classroom routine."
+        },
+        {
+          "page": 2,
+          "label": "Keep training up to date",
+          "note": "The statement sets out arrangements for information and training for staff. It also describes how the board reviews the statement and makes it available to the school community."
+        }
+      ]
+    },
+    "cbs-risk": {
+      "title": "Child Safeguarding Risk Assessment",
+      "issuer": "St Mary’s CBS, Portlaoise",
+      "date": "May 2026",
+      "url": "https://portlaoisecbs.com/wp-content/uploads/2026/11/Child-Safeguarding-Risk-Assessment-May-2026.pdf",
+      "localPath": null,
+      "shelfLabel": "Safeguarding risks",
+      "focus": "Portlaoise CBS · May 2026",
+      "cover": "./reading/cbs-risk.jpg",
+      "pages": 8,
+      "passages": [
+        {
+          "page": 1,
+          "label": "Map the activity",
+          "note": "The assessment lists one-to-one teaching, learning support and counselling. Check which procedures apply to the setting before arranging a session."
+        },
+        {
+          "page": 2,
+          "label": "Recognise the risks",
+          "note": "The school identifies supervision, online communication and individual teaching as areas of risk. Consider how a concern would be recognised and reported promptly."
+        },
+        {
+          "page": 3,
+          "label": "Check local procedures",
+          "note": "The school describes arrangements for providing the safeguarding statement to new staff and supporting training. Ask where to find the current procedures and how to reach the designated liaison person."
+        }
+      ]
+    },
+    "cbs-incident": {
+      "title": "Critical Incident Policy",
+      "issuer": "St Mary’s CBS, Portlaoise",
+      "date": "2023",
+      "url": "https://portlaoisecbs.com/wp-content/uploads/2023/09/Critical-Incident-Policy-2023.pdf",
+      "localPath": null,
+      "shelfLabel": "Critical incidents",
+      "focus": "Portlaoise CBS · 2023",
+      "cover": "./reading/cbs-incident.jpg",
+      "pages": 14,
+      "passages": [
+        {
+          "page": 2,
+          "label": "Recognise the scope",
+          "note": "A critical incident can overwhelm the school’s usual capacity to respond. The policy includes events on trips and in the wider community."
+        },
+        {
+          "page": 3,
+          "label": "Use agreed information",
+          "note": "The response team checks facts and coordinates what staff communicate. Staff have a role in supervision and in keeping the atmosphere calm."
+        },
+        {
+          "page": 4,
+          "label": "Support the return",
+          "note": "Planning continues as students return to school. Staff watch for continuing distress and bring concerns to the appropriate team."
+        }
+      ]
+    },
+    "cbs-digital": {
+      "title": "Digital Learning Framework",
+      "issuer": "St Mary’s CBS, Portlaoise",
+      "date": "2018–21 · Historical",
+      "url": "https://portlaoisecbs.com/wp-content/uploads/2021/04/Digital-Learning-Framework-2018.2021.pdf",
+      "localPath": null,
+      "shelfLabel": "Digital learning",
+      "focus": "Portlaoise CBS · 2018–21 · Historical",
+      "cover": "./reading/cbs-digital.jpg",
+      "pages": 13,
+      "passages": [
+        {
+          "page": 1,
+          "label": "Start with learning",
+          "note": "The school linked its digital plan to its self-evaluation of teaching and learning. Its stated aim was to support engagement and access for different learners."
+        },
+        {
+          "page": 4,
+          "label": "Ask staff",
+          "note": "The digital learning team used a staff questionnaire and discussion to identify needs. The school considered short demonstrations and colleagues who could offer practical support."
+        },
+        {
+          "page": 5,
+          "label": "Share and review",
+          "note": "The plan focused on collaboration between teachers. It asked teachers to evaluate tools together and share approaches that helped students learn."
+        }
+      ]
     }
   },
   "references": {
@@ -2260,6 +1829,10 @@
       ]
     },
     "general-learning-disability": {
+      "cbs-aen": [
+        2,
+        1
+      ],
       "gld-overview": [
         0,
         1
@@ -2269,6 +1842,10 @@
       ]
     },
     "low-numeracy": {
+      "cbs-aen": [
+        2,
+        1
+      ],
       "literacy-strategy": [
         1
       ]
@@ -2284,6 +1861,10 @@
       ]
     },
     "dyscalculia": {
+      "cbs-aen": [
+        2,
+        1
+      ],
       "sen-mainstream": [
         1
       ],
@@ -2292,28 +1873,40 @@
       ]
     },
     "autism-training": {
-      "autism-indicators": [
+      "cbs-solas": [
+        0,
+        1,
+        2
+      ],
+      "cbs-wse": [
         4
       ],
-      "caimins-sen": [
+      "autism-indicators": [
         4
       ]
     },
     "autism-asiam": {
-      "caimins-asiam-student": [
-        0
+      "cbs-solas": [
+        0,
+        1,
+        2
       ],
-      "caimins-asiam-parent": [
-        0
+      "cbs-wse": [
+        4
       ],
       "autism-indicators": [
         2
-      ],
-      "caimins-sen": [
-        4
       ]
     },
     "autism-general": {
+      "cbs-solas": [
+        0,
+        1,
+        2
+      ],
+      "cbs-wse": [
+        4
+      ],
       "sen-mainstream": [
         2
       ],
@@ -2333,6 +1926,14 @@
       ]
     },
     "working-in-a-special-class": {
+      "cbs-solas": [
+        0,
+        1,
+        2
+      ],
+      "cbs-wse": [
+        4
+      ],
       "autism-indicators": [
         7,
         6
@@ -2364,11 +1965,16 @@
       ]
     },
     "autism-learning-environment": {
+      "cbs-solas": [
+        0,
+        1,
+        2
+      ],
+      "cbs-wse": [
+        4
+      ],
       "autism-indicators": [
         11
-      ],
-      "caimins-sen": [
-        4
       ]
     },
     "autism-belonging": {
@@ -2388,6 +1994,14 @@
       ]
     },
     "autism-collaboration": {
+      "cbs-solas": [
+        0,
+        1,
+        2
+      ],
+      "cbs-wse": [
+        4
+      ],
       "autism-indicators": [
         4
       ]
@@ -2398,6 +2012,10 @@
       ]
     },
     "dyspraxia": {
+      "cbs-aen": [
+        2,
+        1
+      ],
       "dcd-secondary": [
         0,
         1,
@@ -2406,11 +2024,19 @@
       "dcd-research": []
     },
     "dyspraxia-star": {
+      "cbs-aen": [
+        2,
+        1
+      ],
       "dcd-secondary": [
         0
       ]
     },
     "handwriting": {
+      "cbs-aen": [
+        2,
+        1
+      ],
       "dcd-secondary": [
         0
       ],
@@ -2444,6 +2070,14 @@
       ]
     },
     "school-avoidance": {
+      "cbs-attendance": [
+        2,
+        1,
+        0
+      ],
+      "cbs-links": [
+        2
+      ],
       "neps-attendance": [
         0,
         1
@@ -2454,14 +2088,28 @@
       ]
     },
     "attendance": {
-      "neps-attendance": [
+      "cbs-attendance": [
+        2,
+        1,
+        0
+      ],
+      "cbs-links": [
         2
       ],
-      "caimins-sse": [
-        0
+      "neps-attendance": [
+        2
       ]
     },
     "pastoral": {
+      "cbs-guidance": [
+        2,
+        0,
+        1
+      ],
+      "cbs-links": [
+        0,
+        2
+      ],
       "neps-attendance": [
         2
       ],
@@ -2483,6 +2131,13 @@
       ]
     },
     "aen": {
+      "cbs-aen": [
+        1,
+        2
+      ],
+      "cbs-aen-assessment": [
+        0
+      ],
       "sen-mainstream": [
         1
       ],
@@ -2495,19 +2150,28 @@
       ]
     },
     "continuum": {
+      "cbs-aen": [
+        2,
+        1
+      ],
       "sen-mainstream": [
         1
       ]
     },
     "assessment-diagnostic-choice": {
+      "cbs-aen-assessment": [
+        0,
+        1,
+        2
+      ],
+      "cbs-aen": [
+        0
+      ],
       "sen-mainstream": [
         1
       ],
       "dey-testing": [
         0
-      ],
-      "caimins-assessment": [
-        2
       ],
       "erc-maths-report": [
         0
@@ -2527,10 +2191,6 @@
         0,
         1,
         4
-      ],
-      "sse-cycle": [
-        4,
-        1
       ]
     },
     "numeracy-across-subjects": {
@@ -2542,14 +2202,13 @@
         5,
         4,
         2
-      ],
-      "sse-cycle": [
-        0,
-        2,
-        3
       ]
     },
     "literacy": {
+      "cbs-aen": [
+        2,
+        1
+      ],
       "literacy-strategy": [
         0
       ]
@@ -2557,12 +2216,17 @@
     "scientific-literacy": {
       "literacy-strategy": [
         0
-      ],
-      "sse-2020": [
-        2
       ]
     },
     "maths-numeracy": {
+      "cbs-aen-assessment": [
+        0,
+        1,
+        2
+      ],
+      "cbs-aen": [
+        0
+      ],
       "literacy-strategy": [
         3,
         4,
@@ -2574,11 +2238,6 @@
         0,
         1,
         2
-      ],
-      "sse-cycle": [
-        0,
-        2,
-        3
       ],
       "sse-circular": [
         0
@@ -2596,24 +2255,33 @@
         1,
         2
       ],
-      "sse-cycle": [
-        0,
-        2,
-        3
-      ],
       "sse-circular": [
         0
       ]
     },
     "digital-tools": {
-      "literacy-strategy": [
+      "cbs-aup": [
+        0,
+        1
+      ],
+      "cbs-digital": [
+        1,
         2
       ],
-      "caimins-aup": [
+      "literacy-strategy": [
         2
       ]
     },
     "pedagogy": {
+      "cbs-wse": [
+        0,
+        1,
+        2
+      ],
+      "cbs-homework": [
+        1,
+        2
+      ],
       "jc-maths": [
         0
       ]
@@ -2624,25 +2292,45 @@
       ]
     },
     "questioning": {
+      "cbs-wse": [
+        2
+      ],
+      "cbs-homework": [
+        2
+      ],
       "jc-maths": [
         0
       ]
     },
     "safeguarding": {
-      "child-protection": [
+      "cbs-safeguarding": [
+        0,
+        1
+      ],
+      "cbs-risk": [
         0,
         1,
         2
       ],
-      "caimins-safeguarding": [
+      "child-protection": [
         0,
-        1
+        1,
+        2
       ],
       "teaching-council-code": [
         1
       ]
     },
     "disclosure": {
+      "cbs-safeguarding": [
+        0,
+        1
+      ],
+      "cbs-risk": [
+        0,
+        1,
+        2
+      ],
       "child-protection": [
         3,
         4,
@@ -2651,43 +2339,42 @@
         2,
         6,
         7
-      ],
-      "caimins-safeguarding": [
-        1,
-        2
       ]
     },
     "bi-cinealta": {
-      "bi-procedures": [
+      "cbs-bi": [
         0,
         1,
-        2
+        2,
+        3
       ],
-      "caimins-bi": [
+      "bi-procedures": [
         0,
         1,
         2
       ]
     },
     "bullying": {
-      "bi-procedures": [
+      "cbs-bi": [
         0,
         1,
-        2
+        2,
+        3
       ],
-      "caimins-bi": [
+      "bi-procedures": [
         0,
         1,
         2
       ]
     },
     "bi-cinealta-flowchart": {
-      "bi-procedures": [
+      "cbs-bi": [
+        0,
+        1,
         2,
         3
       ],
-      "caimins-bi": [
-        1,
+      "bi-procedures": [
         2,
         3
       ],
@@ -2701,7 +2388,14 @@
       ]
     },
     "teaching-philosophy": {
-      "caimins-admission": [
+      "cbs-behaviour": [
+        0
+      ],
+      "cbs-wse": [
+        0,
+        4
+      ],
+      "cbs-solas": [
         0
       ],
       "teaching-council-code": [
@@ -2715,10 +2409,14 @@
       ]
     },
     "living-school-ethos": {
-      "caimins-admission": [
+      "cbs-behaviour": [
         0
       ],
-      "caimins-code": [
+      "cbs-wse": [
+        0,
+        4
+      ],
+      "cbs-solas": [
         0
       ],
       "etbi-ethos": [
@@ -2736,23 +2434,15 @@
       ]
     },
     "school-community": {
-      "caimins-admission": [
+      "cbs-behaviour": [
         0
       ],
-      "caimins-materials": [
-        0
-      ],
-      "caimins-code": [
-        0
-      ],
-      "caimins-bi": [
-        0
-      ],
-      "caimins-sse": [
-        1,
-        2,
-        3,
+      "cbs-wse": [
+        0,
         4
+      ],
+      "cbs-solas": [
+        0
       ],
       "etbi-ethos": [
         1,
@@ -2760,60 +2450,53 @@
       ]
     },
     "inspection-sse": {
-      "caimins-sse": [
-        1,
-        2,
+      "cbs-wse": [
         3,
-        4
+        2
       ],
-      "sse-circular": [],
-      "sse-cycle": [
-        0,
+      "cbs-digital": [
+        1
+      ],
+      "sse-circular": []
+    },
+    "whole-school-guidance": {
+      "cbs-guidance": [
         2,
-        3
+        0,
+        1
       ],
-      "sse-2025": [
+      "cbs-links": [
+        0,
+        2
+      ]
+    },
+    "contribution-school": {
+      "cbs-guidance": [
+        2,
+        0,
+        1
+      ],
+      "cbs-links": [
+        0,
+        2
+      ]
+    },
+    "entry-routine": {
+      "cbs-behaviour": [
+        0,
         1,
         2
       ]
     },
-    "whole-school-guidance": {
-      "caimins-guidance": [
+    "assessment-cat4-iq": {
+      "cbs-aen-assessment": [
         0,
         1,
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13
-      ]
-    },
-    "contribution-school": {
-      "caimins-sse": [
-        1,
-        2,
-        3,
-        4
-      ]
-    },
-    "dimensions": {
-      "caimins-sse": [
-        4
-      ]
-    },
-    "entry-routine": {
-      "caimins-code": [
-        10
-      ]
-    },
-    "assessment-cat4-iq": {
+        2
+      ],
+      "cbs-aen": [
+        0
+      ],
       "pearson-wisc-v-example": [
         0,
         1,
@@ -2867,27 +2550,45 @@
       "erc-ppad-e-faq": []
     },
     "assessment-numeracy-interpret": {
+      "cbs-aen-assessment": [
+        0,
+        1,
+        2
+      ],
+      "cbs-aen": [
+        0
+      ],
       "erc-maths-report": [
         0,
         1
       ],
       "erc-reasoning": [
         0
-      ],
-      "caimins-assessment": [
-        2
       ]
     },
     "assessment-reading-in-maths": {
-      "dey-instruments": [
+      "cbs-aen-assessment": [
+        0,
         1,
         2
       ],
-      "sse-cycle": [
-        1
+      "cbs-aen": [
+        0
+      ],
+      "dey-instruments": [
+        1,
+        2
       ]
     },
     "assessment-cat4-percentile": {
+      "cbs-aen-assessment": [
+        0,
+        1,
+        2
+      ],
+      "cbs-aen": [
+        0
+      ],
       "gl-cat4-ireland": [
         0
       ]
@@ -2908,12 +2609,16 @@
       ]
     },
     "cat4": {
-      "gl-cat4-ireland": [
+      "cbs-aen-assessment": [
         0,
         1,
         2
       ],
-      "caimins-assessment": [
+      "cbs-aen": [
+        0
+      ],
+      "gl-cat4-ireland": [
+        0,
         1,
         2
       ]
@@ -2942,20 +2647,11 @@
     "ai-approach": {
       "ai-schools-v2": [
         0
-      ],
-      "caimins-sse": [
-        1
       ]
     },
     "ai-contribution": {
       "ai-schools-v2": [
         0
-      ],
-      "caimins-sse": [
-        1,
-        2,
-        3,
-        4
       ]
     },
     "ai-differentiation": {
@@ -2966,19 +2662,15 @@
     "digital-ai-classroom": {
       "ai-schools-v2": [
         2
-      ],
-      "caimins-sse": [
-        1
       ]
     },
     "ai-privacy": {
-      "ai-schools-v2": [
+      "cbs-aup": [
+        1,
         2
       ],
-      "caimins-aup": [
-        1,
-        3,
-        4
+      "ai-schools-v2": [
+        2
       ]
     },
     "ai-assessment": {
@@ -2987,36 +2679,26 @@
       ]
     },
     "ai-plan": {
-      "ai-schools-v2": [
+      "cbs-aup": [
+        0,
+        1
+      ],
+      "cbs-digital": [
+        1,
         2
       ],
-      "caimins-sse": [
-        1,
-        2,
-        3,
-        4
-      ],
-      "sse-2020": [
-        2,
-        3
+      "ai-schools-v2": [
+        2
       ]
     },
     "ai-authenticity": {
       "ai-schools-v2": [
         1
-      ],
-      "caimins-sse": [
-        2,
-        4
       ]
     },
     "viva": {
       "ai-schools-v2": [
         1
-      ],
-      "caimins-sse": [
-        2,
-        4
       ]
     },
     "maths-reform-ai": {
@@ -3025,23 +2707,20 @@
       ]
     },
     "school-systems": {
-      "caimins-assessment": [
+      "cbs-aup": [
         0,
         1
       ],
-      "caimins-aup": [
-        2
-      ],
-      "sse-2020": [
+      "cbs-digital": [
+        1,
         2
       ]
     },
     "formative": {
-      "caimins-assessment": [
-        0,
-        1
+      "cbs-wse": [
+        2
       ],
-      "sse-2020": [
+      "cbs-homework": [
         2
       ]
     },
@@ -3113,6 +2792,15 @@
       ]
     },
     "planning-learning": {
+      "cbs-wse": [
+        0,
+        1,
+        2
+      ],
+      "cbs-homework": [
+        1,
+        2
+      ],
       "oide-connections": [
         2,
         3
@@ -3125,6 +2813,15 @@
       ]
     },
     "subject-planning": {
+      "cbs-wse": [
+        0,
+        1,
+        2
+      ],
+      "cbs-homework": [
+        1,
+        2
+      ],
       "oide-connections": [
         2,
         3,
@@ -3135,58 +2832,43 @@
       ]
     },
     "sse-numeracy": {
-      "sse-cycle": [
-        0,
-        2,
-        3
+      "cbs-wse": [
+        3,
+        2
       ],
-      "sse-managing": [
-        0
-      ],
-      "sse-2019": [
-        0
+      "cbs-digital": [
+        1
       ]
     },
     "sse-reading": {
-      "sse-cycle": [
-        4,
-        1
+      "cbs-wse": [
+        3,
+        2
       ],
-      "sse-managing": [
-        0
+      "cbs-digital": [
+        1
       ],
       "literacy-strategy": [
         0
       ]
     },
     "self-assessment": {
-      "sse-managing": [
-        1,
+      "cbs-wse": [
         2
       ],
-      "sse-2019": [
-        1
+      "cbs-homework": [
+        2
       ]
     },
     "effectiveness": {
-      "caimins-assessment": [
-        3
+      "cbs-wse": [
+        2
       ],
-      "sse-cycle": [
-        1
-      ],
-      "sse-2024": [
-        0,
-        3
+      "cbs-homework": [
+        2
       ],
       "cosan": [
         0
-      ]
-    },
-    "studentvoice": {
-      "sse-2021": [
-        1,
-        3
       ]
     },
     "assessment-confidence": {
@@ -3198,48 +2880,46 @@
       ]
     },
     "summative": {
-      "sse-2018": [
+      "cbs-wse": [
+        2
+      ],
+      "cbs-homework": [
         2
       ]
     },
     "parent-teacher-meeting": {
-      "sse-2018": [
-        2
+      "cbs-links": [
+        0,
+        1
       ],
-      "caimins-assessment": [
-        0
+      "cbs-homework": [
+        2
       ]
     },
     "reassessment": {
-      "sse-managing": [
+      "cbs-wse": [
+        2
+      ],
+      "cbs-homework": [
         2
       ]
     },
-    "formative-star": {
-      "caimins-assessment": [
-        0
-      ]
-    },
     "visualiser-assessment": {
-      "caimins-assessment": [
-        0
+      "cbs-wse": [
+        2
+      ],
+      "cbs-homework": [
+        2
       ]
     },
     "digital-responsibilities": {
-      "caimins-aup": [
+      "cbs-aup": [
+        0,
+        1
+      ],
+      "cbs-digital": [
         1,
-        2,
-        3,
-        4
-      ],
-      "sse-2020": [
-        2,
-        3
-      ],
-      "caimins-sse": [
-        2,
-        3,
-        4
+        2
       ],
       "digital-example": [
         0,
@@ -3250,6 +2930,12 @@
       ]
     },
     "development": {
+      "cbs-digital": [
+        2
+      ],
+      "cbs-wse": [
+        2
+      ],
       "cosan": [
         3,
         6,
@@ -3262,9 +2948,6 @@
       ],
       "jc-maths": [
         0
-      ],
-      "caimins-induction": [
-        3
       ]
     },
     "cpd-current": {
@@ -3277,6 +2960,12 @@
       ]
     },
     "cpd-selection": {
+      "cbs-digital": [
+        2
+      ],
+      "cbs-wse": [
+        2
+      ],
       "cosan": [
         4,
         5,
@@ -3285,14 +2974,13 @@
       ],
       "teaching-council-code": [
         3
-      ],
-      "caimins-induction": [
-        3
       ]
     },
     "collegiality": {
-      "caimins-induction": [
-        0,
+      "cbs-digital": [
+        2
+      ],
+      "cbs-wse": [
         2
       ],
       "cosan": [
@@ -3306,26 +2994,22 @@
       "cosan": [
         0,
         1
-      ],
-      "sse-2024": [
-        3
       ]
     },
     "homework": {
-      "caimins-homework": [
+      "cbs-homework": [
         1,
-        3
-      ],
-      "sse-2021": [
         2,
-        3
+        0
+      ],
+      "cbs-behaviour": [
+        0
       ]
     },
     "gdpr": {
-      "caimins-data": [
-        0,
+      "cbs-aup": [
         1,
-        6
+        2
       ],
       "toolkit": [
         0,
@@ -3334,10 +3018,6 @@
         6
       ],
       "teaching-council-code": [
-        1
-      ],
-      "caimins-rights": [
-        0,
         1
       ],
       "gov-privacy": [
@@ -3346,19 +3026,14 @@
       ]
     },
     "secure": {
-      "caimins-data": [
-        3,
-        5,
-        6
+      "cbs-aup": [
+        1,
+        2
       ],
       "toolkit": [
         5,
         3,
         4
-      ],
-      "caimins-aup": [
-        1,
-        2
       ],
       "gov-privacy": [
         1,
@@ -3366,51 +3041,20 @@
       ]
     },
     "sen-policy": {
-      "caimins-sen": [
-        0,
+      "cbs-aen": [
         1,
-        2,
-        3
+        2
+      ],
+      "cbs-aen-assessment": [
+        0
       ]
     },
     "sip-2026": {
-      "caimins-sse": [
-        0,
-        1,
-        2,
+      "cbs-wse": [
         3,
-        4
-      ],
-      "sse-2024": [
-        3,
-        0,
         2
       ],
-      "sse-cycle": [
-        0,
-        2
-      ],
-      "sse-managing": [
-        1,
-        2
-      ],
-      "sse-2018": [
-        2,
-        3
-      ],
-      "sse-2019": [
-        2
-      ],
-      "sse-2020": [
-        0,
-        2
-      ],
-      "sse-2021": [
-        2,
-        3
-      ],
-      "sse-2025": [
-        0,
+      "cbs-digital": [
         1
       ],
       "ai-schools-v2": [
@@ -3419,50 +3063,19 @@
       ]
     },
     "sip-evolution": {
-      "sse-2024": [
+      "cbs-wse": [
         3,
-        0,
         2
       ],
-      "sse-cycle": [
-        0,
-        2
-      ],
-      "sse-managing": [
-        1,
-        2
-      ],
-      "sse-2018": [
-        2,
-        3
-      ],
-      "sse-2019": [
-        2
-      ],
-      "sse-2020": [
-        0,
-        2
-      ],
-      "sse-2021": [
-        2,
-        3
-      ],
-      "sse-2025": [
-        0,
+      "cbs-digital": [
         1
-      ],
-      "caimins-sse": [
-        0,
-        1,
-        2,
-        3,
-        4
       ]
     },
     "cob": {
-      "caimins-code": [
+      "cbs-behaviour": [
         0,
-        6
+        1,
+        2
       ],
       "newb-code": [
         0,
@@ -3470,8 +3083,10 @@
       ]
     },
     "code-values": {
-      "caimins-code": [
-        0
+      "cbs-behaviour": [
+        0,
+        1,
+        2
       ],
       "newb-code": [],
       "teaching-council-code": [
@@ -3480,61 +3095,61 @@
       ]
     },
     "code-expectations": {
-      "caimins-code": [
+      "cbs-behaviour": [
+        0,
         1,
-        7
+        2
       ],
       "newb-code": []
     },
     "code-homework": {
-      "caimins-code": [
-        2
+      "cbs-homework": [
+        1,
+        2,
+        0
       ],
-      "caimins-homework": [
-        0,
-        1
+      "cbs-behaviour": [
+        0
       ],
       "newb-code": []
     },
     "code-recognition": {
-      "caimins-code": [
-        3
+      "cbs-behaviour": [
+        1
       ],
       "newb-code": []
     },
     "code-disruption": {
-      "caimins-code": [
-        4,
-        5,
-        6,
-        8,
-        9
+      "cbs-behaviour": [
+        2,
+        0
       ],
       "newb-code": [
         1
       ]
     },
     "know-our-school": {
-      "caimins-admission": [
-        1,
+      "cbs-behaviour": [
         0
       ],
-      "caimins-asiam-student": [
-        0
+      "cbs-wse": [
+        0,
+        4
       ],
-      "caimins-asiam-parent": [
+      "cbs-solas": [
         0
-      ],
-      "caimins-sse": [
-        1,
-        2
       ]
     },
     "why-st-caimins": {
-      "caimins-admission": [
-        1,
+      "cbs-behaviour": [
+        0
+      ],
+      "cbs-wse": [
         0,
-        2
+        4
+      ],
+      "cbs-solas": [
+        0
       ],
       "etbi-ethos": [
         0
@@ -3548,6 +3163,13 @@
       ]
     },
     "differentiation": {
+      "cbs-wse": [
+        1,
+        0
+      ],
+      "cbs-aen": [
+        1
+      ],
       "teaching-council-code": [
         2
       ],
@@ -3566,9 +3188,10 @@
       ]
     },
     "relate": {
-      "caimins-code": [
-        10,
-        5
+      "cbs-behaviour": [
+        0,
+        1,
+        2
       ],
       "newb-code": [
         0,
@@ -3576,24 +3199,25 @@
       ]
     },
     "positive": {
-      "caimins-code": [
+      "cbs-behaviour": [
         0,
-        3
+        1,
+        2
       ]
     },
     "low": {
+      "cbs-behaviour": [
+        2,
+        0
+      ],
       "newb-code": [
         1
-      ],
-      "caimins-code": [
-        1,
-        3
       ]
     },
     "challenging": {
-      "caimins-code": [
-        5,
-        6
+      "cbs-behaviour": [
+        2,
+        0
       ],
       "newb-code": [
         0,
@@ -3601,9 +3225,9 @@
       ]
     },
     "persistent-disruption": {
-      "caimins-code": [
-        5,
-        4
+      "cbs-behaviour": [
+        2,
+        0
       ],
       "newb-code": [
         0,
@@ -3611,12 +3235,12 @@
       ]
     },
     "sse-2026": {
-      "caimins-sse": [
-        1,
-        2,
+      "cbs-wse": [
         3,
-        4,
-        5
+        2
+      ],
+      "cbs-digital": [
+        1
       ],
       "ai-schools-v2": [
         1,
@@ -3628,14 +3252,13 @@
       ]
     },
     "sse-monitoring": {
-      "caimins-sse": [
-        0,
-        5
-      ],
-      "sse-2025": [
-        1,
+      "cbs-attendance": [
         2,
-        3
+        1,
+        0
+      ],
+      "cbs-links": [
+        2
       ]
     },
     "policy-integrated-literacies": {
@@ -3678,22 +3301,167 @@
         4,
         7
       ]
+    },
+    "planning-science": {
+      "cbs-wse": [
+        0,
+        1,
+        2
+      ],
+      "cbs-homework": [
+        1,
+        2
+      ]
+    },
+    "group-work": {
+      "cbs-wse": [
+        1,
+        0
+      ],
+      "cbs-aen": [
+        1
+      ]
+    },
+    "active-learning": {
+      "cbs-wse": [
+        1,
+        0
+      ],
+      "cbs-aen": [
+        1
+      ]
+    },
+    "scaffolding": {
+      "cbs-wse": [
+        1,
+        0
+      ],
+      "cbs-aen": [
+        1
+      ]
+    },
+    "feedback": {
+      "cbs-wse": [
+        2
+      ],
+      "cbs-homework": [
+        2
+      ]
+    },
+    "sen-department": {
+      "cbs-aen": [
+        1,
+        2
+      ],
+      "cbs-aen-assessment": [
+        0
+      ]
+    },
+    "referral": {
+      "cbs-aen": [
+        1,
+        2
+      ],
+      "cbs-aen-assessment": [
+        0
+      ]
+    },
+    "school-support-plus": {
+      "cbs-guidance": [
+        0
+      ],
+      "cbs-aen": [
+        1,
+        2
+      ],
+      "cbs-aen-assessment": [
+        0
+      ]
+    },
+    "school-support-for-some": {
+      "cbs-aen": [
+        1,
+        2
+      ],
+      "cbs-aen-assessment": [
+        0
+      ]
+    },
+    "support-for-all": {
+      "cbs-aen": [
+        1,
+        2
+      ],
+      "cbs-aen-assessment": [
+        0
+      ]
+    },
+    "ask-panel-skills-for-life": {
+      "cbs-solas": [
+        0,
+        1,
+        2
+      ],
+      "cbs-wse": [
+        4
+      ]
+    },
+    "adhd": {
+      "cbs-aen": [
+        2,
+        1
+      ]
+    },
+    "adhd-support": {
+      "cbs-aen": [
+        2,
+        1
+      ]
+    },
+    "collaboration": {
+      "cbs-aen": [
+        2,
+        1
+      ]
+    },
+    "complex-needs": {
+      "cbs-aen": [
+        2,
+        1
+      ]
+    },
+    "dyslexia": {
+      "cbs-aen": [
+        2,
+        1
+      ]
+    },
+    "dyslexia-star": {
+      "cbs-aen": [
+        2,
+        1
+      ]
+    },
+    "student-support-file": {
+      "cbs-aen": [
+        2,
+        1
+      ]
+    },
+    "visualiser-inclusion": {
+      "cbs-aen": [
+        2,
+        1
+      ]
     }
   },
-  "sse": [
-    "sse-cycle",
-    "sse-managing",
-    "sse-2018",
-    "sse-2019",
-    "sse-2020",
-    "sse-2021",
-    "sse-2024",
-    "sse-2025",
-    "caimins-sse"
-  ],
+  "sse": [],
   "domainPdfs": {
     "assessment": [
-      "caimins-assessment",
+      "cbs-wse",
+      "cbs-aen-assessment",
+      "cbs-homework",
+      "cbs-links",
       "sse-circular",
       "erc-maths-report",
       "gl-cat4-ireland",
@@ -3701,92 +3469,78 @@
       "dey-instruments"
     ],
     "ethos": [
-      "caimins-guidance",
-      "caimins-safeguarding",
-      "caimins-code",
-      "caimins-data",
+      "cbs-behaviour",
+      "cbs-guidance",
+      "cbs-wse",
+      "cbs-aen",
       "toolkit"
     ],
     "teaching": [
-      "caimins-assessment",
-      "caimins-homework",
-      "sse-2024",
-      "sse-cycle",
-      "sse-managing"
+      "cbs-wse",
+      "cbs-homework",
+      "cbs-aen"
     ],
     "planning": [
-      "caimins-assessment",
-      "caimins-sse",
-      "sse-2019",
+      "cbs-wse",
+      "cbs-homework",
+      "cbs-aen",
+      "cbs-guidance",
       "jc-maths"
     ],
     "inclusion": [
-      "caimins-sen",
-      "caimins-guidance",
-      "sse-2024",
-      "caimins-assessment"
+      "cbs-aen",
+      "cbs-aen-assessment",
+      "cbs-solas",
+      "cbs-guidance"
     ],
     "autism": [
-      "caimins-sen",
-      "caimins-guidance",
-      "caimins-code"
+      "cbs-solas",
+      "cbs-aen",
+      "cbs-wse"
     ],
     "safeguarding": [
-      "caimins-safeguarding",
-      "caimins-bi",
-      "caimins-guidance",
-      "caimins-code",
-      "sse-2025",
+      "cbs-safeguarding",
+      "cbs-risk",
+      "cbs-bi",
+      "cbs-incident",
+      "cbs-guidance",
+      "cbs-behaviour",
       "child-protection"
     ],
     "digital": [
-      "caimins-aup",
-      "caimins-sse",
-      "sse-2020",
-      "sse-2021",
-      "caimins-assessment",
-      "caimins-data",
+      "cbs-aup",
+      "cbs-digital",
+      "cbs-wse",
       "digital-example"
     ],
     "classroom": [
-      "caimins-code",
-      "caimins-homework",
-      "caimins-materials",
-      "caimins-aup",
-      "caimins-bi",
-      "sse-2021"
+      "cbs-behaviour",
+      "cbs-homework",
+      "cbs-bi",
+      "cbs-attendance",
+      "cbs-links"
     ],
     "contribution": [
-      "caimins-guidance",
-      "caimins-induction",
-      "caimins-sen",
-      "caimins-aup",
+      "cbs-wse",
+      "cbs-guidance",
+      "cbs-links",
+      "cbs-digital",
       "sse-circular"
     ],
     "experience": [
-      "caimins-induction",
-      "caimins-data",
-      "caimins-aup",
-      "caimins-guidance",
-      "caimins-assessment"
+      "cbs-wse",
+      "cbs-guidance",
+      "cbs-behaviour"
     ],
     "cpd": [
+      "cbs-wse",
+      "cbs-digital",
       "cosan",
       "teaching-council-code",
-      "caimins-induction",
-      "sse-2020",
-      "sse-2024",
-      "caimins-sse",
-      "caimins-guidance",
       "sse-circular"
     ]
   },
   "ethosGuide": {
-    "caimins-admission": [
-      1,
-      0,
-      2
-    ],
     "etbi-ethos": [
       0,
       1,

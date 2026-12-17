@@ -7,8 +7,8 @@ headingPrompts: true
 answer:
   - "I’m responsible for the confidentiality, integrity and availability of the records I use. In practice, that means controlling access, keeping an accurate record and ensuring that colleagues with a legitimate need can retrieve it when it matters."
   - "When I marked a set of sixth-year examination scripts, I scanned them, returned the originals and shared the feedback individually through the school’s approved system. For whole-class feedback, I recreate the mathematical error. Even with the name removed, students can recognise one another’s handwriting."
-  - "At St Caimin’s, I’d use the school’s Microsoft 365 environment. Before releasing results, I’d check the student, the attachment and the sharing permissions. I keep paper records under lock and key and follow the school’s retention and secure disposal arrangements."
-  - "If I sent a report to the wrong parent, I’d report it immediately to the Principal under the school’s breach procedure and restrict access wherever possible. I’d record the time, the information disclosed, who received it and the steps taken to contain it. The controller assesses the risk to those affected and decides what notifications are required."
+  - "I use the system approved for that purpose. Before releasing results through Microsoft 365, for instance, I’d check the student, the attachment and the sharing permissions. I keep paper records under lock and key and follow the school’s retention and secure disposal arrangements."
+  - "If I sent a report to the wrong parent, I’d report it immediately to the designated contact under the school’s breach procedure and restrict access wherever possible. I’d record the time, the information disclosed, who received it and the steps taken to contain it. The controller assesses the risk to those affected and decides what notifications are required."
 headings:
   - heading: Security of processing
     recall: Confidentiality, integrity and availability.
@@ -31,7 +31,7 @@ longAnswer:
     paragraphs:
       - "I would review how the error occurred. For example, returning work through individual assignments may remove the need to select an email address and attach a file manually. I would check the revised process before the next release."
 documentSummary:
-  - heading: St Caimin’s · sections 6.1 and 6.3
+  - heading: GDPR · Article 4(12)
     points:
       - "Loss, unauthorised alteration and destruction can constitute a breach as well as disclosure."
   - heading: DPC toolkit · pp. 38–40

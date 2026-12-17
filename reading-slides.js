@@ -1,5 +1,167 @@
 // Each row gives the physical PDF page (0 if unpaged), quotation, optional heading, teaching note, source and link. An empty quotation displays a labelled study note.
 const readingSlides = {
+  "63430g_subject-inspection_33635_20230210.pdf": [
+    [
+      4,
+      "",
+      "Planning from student questions",
+      "Teachers recorded terms and difficulties raised by students and used them to plan subsequent lessons."
+    ],
+    [
+      4,
+      "",
+      "Sequencing practical work",
+      "Some lessons began with vocabulary and theory before students moved to research and programming."
+    ],
+    [
+      4,
+      "",
+      "Sharing the thinking",
+      "The inspector saw effective pair work and recommended more planned collaboration and peer assessment."
+    ],
+    [
+      4,
+      "",
+      "Making code readable",
+      "Students solved problems confidently. The report encouraged more comments in their code to support review."
+    ],
+    [
+      5,
+      "",
+      "Checking access to feedback",
+      "A few students needed closer monitoring to check completion and help them find their feedback online."
+    ]
+  ],
+  "63430g_subject-inspection_14633_20200129.pdf": [
+    [
+      3,
+      "",
+      "Individual responses",
+      "The report recommends directing more questions to individuals to check learning and pitch the challenge."
+    ],
+    [
+      4,
+      "",
+      "What a chorus can hide",
+      "When students answered together, some errors in grammar or pronunciation went undetected."
+    ],
+    [
+      5,
+      "",
+      "Homework feedback",
+      "Homework was set and monitored regularly. Few written responses explained what worked and how to improve."
+    ],
+    [
+      3,
+      "",
+      "Department goals",
+      "Inspectors encouraged language teachers to agree measurable targets for attainment."
+    ]
+  ],
+  "63430g_subject-inspection_4819_20171005.pdf": [
+    [
+      4,
+      "",
+      "Learning with others",
+      "Inspectors saw discussion, pair work or group work in every lesson. Some activities needed clearer structure."
+    ],
+    [
+      4,
+      "",
+      "Classroom layout",
+      "Larger discussions could benefit from seating that allows students to face one another."
+    ],
+    [
+      4,
+      "",
+      "Reviewing work",
+      "Teachers kept portfolios of students’ work. The inspector recommended more written guidance."
+    ],
+    [
+      4,
+      "",
+      "Consolidation",
+      "Learning intentions were particularly helpful when students revisited them at the end of the lesson."
+    ]
+  ],
+  "business-subjects-inspection-report-jan-2016.pdf": [
+    [
+      3,
+      "",
+      "Checking the learning intention",
+      "In the strongest lessons students knew what they should learn and reviewed their progress before finishing."
+    ],
+    [
+      3,
+      "",
+      "Questioning",
+      "Questions often gave students at different levels opportunities to think critically."
+    ],
+    [
+      3,
+      "",
+      "An enterprise project",
+      "Transition Year students applied their learning by developing products and services for mini-companies."
+    ],
+    [
+      2,
+      "",
+      "Department meetings",
+      "The inspector recommended making teaching methods a regular item for discussion."
+    ]
+  ],
+  "transition-year-inspection-report2014.pdf": [
+    [
+      3,
+      "",
+      "Student interests",
+      "A teacher used a survey to plan activities around students’ interests. One Irish lesson involved commentary on Gaelic football."
+    ],
+    [
+      3,
+      "",
+      "Participation",
+      "Teachers drew on students’ ideas in the closing discussion and asked questions that helped them explore concepts."
+    ],
+    [
+      4,
+      "",
+      "Reflection",
+      "Peer review and self-assessment helped students identify areas for improvement. Students also selected work for their portfolios."
+    ],
+    [
+      2,
+      "",
+      "Sharing practice",
+      "The report recommended that teachers observe one another’s lessons to share successful approaches."
+    ]
+  ],
+  "whole-school-inspection-report-may-2012.pdf": [
+    [
+      3,
+      "",
+      "Matching support to need",
+      "In 2012 inspectors recommended recording how allocated supports related to individual learning needs."
+    ],
+    [
+      3,
+      "",
+      "School improvement",
+      "The board was encouraged to set measurable targets and plan the work needed to meet them."
+    ],
+    [
+      6,
+      "",
+      "Lesson purpose",
+      "Clear aims characterised the strongest lessons, and inspectors noted the respectful atmosphere."
+    ],
+    [
+      3,
+      "",
+      "Expectations",
+      "The evaluation encouraged higher expectations for attainment and greater uptake of Higher Level in some subjects."
+    ]
+  ],
   "killaloe-group-work": [
     [3, "", "What did the inspector examine?", "The English inspection at St Anne’s Community College included six lessons, a review of students’ work and discussions with students. The findings describe practice in that setting."],
     [4, "", "What could an observer see?", "Students were engaged and behaved exceptionally well. Every lesson offered a chance to work in pairs or groups. To judge the learning, look at what students had to do with one another’s ideas."],
@@ -886,18 +1048,6 @@ const readingSlides = {
     [0, "without undue delay and, where feasible, not later than 72 hours after having become aware of it", "The controller’s deadline", "The controller notifies the DPC unless risk to rights and freedoms is unlikely. I report immediately and assist with containment.", "GDPR · Article 33", "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/"],
     [0, "Where a breach is likely to result in a high risk to the affected individuals, organisations must also inform those individuals without undue delay.", "When individuals must be told", "The controller considers the Article 34 exceptions and records the decision. My incident record helps establish the actual risk.", "DPC · Breach notification", "https://www.dataprotection.ie/en/organisations/know-your-obligations/breach-notification"]
   ],
-  "caimins-asiam-student": [
-    [1, "Identify challenges and solutions to teaching and learning in an autism-friendly school."],
-    [1, "Foster a school culture that is inclusive of students with autism."],
-    [1, "Build knowledge and understanding of autism amongst staff and students."],
-    [1, "Attend meetings with other staff, parent and student representatives."]
-  ],
-  "caimins-asiam-parent": [
-    [1, "We will be supported by AsIAm in reflecting on our current practices, exploring challenges and identifying solutions."],
-    [1, "We will investigate ways in which we can further refine what it truly means to be ‘Autism Friendly’ in St Caimin’s Community School."],
-    [1, "As part of the working group parents will participate in monthly online meetings with school management, staff and student representatives."],
-    [1, "The working group will set and action short term, medium term and long term targets to ensure as a school community we develop and foster a positive learning environment."]
-  ],
   "gld-overview": [
     [2, "These guidelines have been developed to assist teachers and others in meeting the needs of students with general learning disabilities.", "", "", "", ""]
   ],
@@ -1117,86 +1267,6 @@ const readingSlides = {
     [68, "Schools must list specific support strategies for individuals experiencing bullying behaviour, those who witness bullying behaviour and those displaying bullying behaviour."],
     [69, "Schools must engage with students who have experienced bullying behaviour to decide the actions to be taken to address the incident of bullying behaviour."]
   ],
-  "caimins-guidance": [
-    [33, "Regular contact is maintained with parents, Year Head, the Student Support Team, the Chaplain, LCVP and LCA Co-ordinator, the SEN Co-ordinator, the Principal and Deputy Principals to identify students who may be at risk or who may need support."],
-    [39, "LCA students will have the opportunity to begin to understand the labour market through a combination of classroom learning, career guidance activities, and real-world engagement."],
-    [41, "Third Years are also referred for VGIs by their Year Head/parents/teachers/themselves if struggling with study skills, stress management or motivation."],
-    [43, "The SPHE teachers use these resources to support their teaching and the Guidance Counsellor supports this learning running her own Guidance related module as outlined previously."],
-    [44, "To allow students the opportunities to explore new subjects and make an informed decision regarding subject choice to allow a successful transition from primary to post-primate."],
-    [50, "Each student is profiled yearly; teachers receive information for class planning, feedback from parents, and English support classes for those with Irish exemptions."],
-    [71, "Parent/Teacher Meetings are held to enable parents/guardians to discuss the progress and behaviour of their student."],
-    [76, "Notes on the meeting are written up as soon as possible and feedback is given, where necessary, to teachers/parents/student support team."],
-    [77, "For planned appointments the student must provide their relevant teacher with this appointment slip before attending their appointment."],
-    [79, "By creating a welcoming and responsive environment, the SST empowers parents to actively engage in their child's educational and personal development journey."],
-    [80, "The Act promotes the use of tailored supports—such as decision-making assistants or co-decision-makers—to help individuals understand information, weigh options, and communicate their preferences."],
-    [98, "At these pivotal moments—such as the transition into the Senior Cycle—the guidance counsellor serves as a vital support, helping students explore their interests, strengths, and aspirations."],
-    [100, "Teachers of JC core subjects give their classes an overview of that particular subject at LC level."],
-    [105, "Assessment includes all the processes that are used to gather and interpret information concerning a student’s level of attainment, learning strengths and needs."],
-    [107, "PASS provides measurable insights into students’ attitudes towards learning, helping you to improve engagement and strengthen their sense of belonging."],
-    [108, "Use the results to identify students at risk, inform teaching strategies, and improve pupil wellbeing by creating targeted interventions and fostering discussion with staff and students to develop actionable plans."],
-    [109, "The programme helps students explore their interests and aptitudes, make informed subject choices, and understand the link between education and employment."],
-    [110, "Local employers help with mock interviews, visit the school as guest speakers and advertise apprenticeship vacancies."]
-  ],
-  "caimins-safeguarding": [
-    [3, "The board of management recognises that child protection and safeguarding permeate all aspects of school life and must be reflected in all of the school's policies, procedures, practices and activities."],
-    [3, "Recognise that the protection and welfare of children is of paramount importance, regardless of all other considerations."],
-    [3, "Fully co-operate with the relevant statutory authorities in relation to child protection and welfare matters."],
-    [3, "Develop a practice of openness with parents and encourage parental involvement in the education of their children."],
-    [3, "Adhere to the above principles in relation to any vulnerable adult."],
-    [4, "The school is required to adhere to the requirements of the Vetting Act."],
-    [4, "The school ensures that members of school personnel have availed of relevant training and completed child protection training."],
-    [4, "The school encourages board of management members to avail of any relevant training and complete child protection training."],
-    [4, "The board of management ensures that records of all staff and board member child protection training are maintained."],
-    [4, "Mandated reporting applies to all registered teachers and any other mandated person who may be employed by the school, for example a chaplain or nurse."],
-    [4, "There is a procedure in place to maintain a list of mandated persons."],
-    [4, "Schools may on occasion employ additional staff who are mandated by virtue of their profession."],
-    [5, "There is a procedure in place for appointing a relevant person."],
-    [5, "A written assessment setting out the areas of risk identified and the school's procedures for managing those risks is included with the Child Safeguarding Statement."],
-    [9, "While it is not possible to foresee and remove all risk of harm, the school has in place the procedures listed in this risk assessment to manage and reduce risk to the greatest possible extent."]
-  ],
-  "caimins-bi": [
-    [2, "We all, as a school community, have a responsibility to work together to prevent and address bullying behaviour and to deal with the negative impact of bullying behaviour."],
-    [3, "All members of our school community were provided with the opportunity to input into the development/review of this policy."],
-    [4, "Staff should support this strategy by letting students know that they can talk to them."],
-    [4, "The trusted adult should reassure the student that they have done the right thing by reporting the behaviour."],
-    [5, "The student-friendly policy uses language that is easy for students and parents to understand."],
-    [6, "The student support team within the school offers support, advice, protection, detection and expertise in this area."],
-    [6, "The role of the parent’s association is to support the school and its students in its efforts to prevent bullying behaviour."],
-    [7, "The school uses a centrally managed digital communications platform where certain student restrictions are in place for internal and external communications with the aim of safeguarding students."],
-    [8, "The policy is enforced by monitoring school-provided digital platforms and promptly addressing any cases of online bullying that is identified."],
-    [9, "The student council is actively involved in providing feedback on areas where supervision can be improved and helps in enhancing monitoring strategies across the school."],
-    [9, "Students are encouraged to report bullying behaviour, either directly to a teacher or through a confidential online reporting form, ensuring that any incidents are promptly addressed."],
-    [10, "Strategies to deal with inappropriate behaviour are provided for within the school’s Code of Behaviour."],
-    [10, "When identifying if bullying behaviour has occurred teachers will consider what, where, when and why?"],
-    [12, "The school will work with parents to support school interventions and the programme of support."],
-    [12, "The school is mindful that students who experience bullying behaviour outside of school may need support during school time."],
-    [13, "The actions and supports agreed to address bullying behaviour will be documented."],
-    [14, "Posting a single harmful message/image/video online, and which is highly likely to be reposted or shared with others can therefore be seen as bullying behaviour."]
-  ],
-  "caimins-admission": [
-    [2, "In drafting this policy, the board of management of the school has consulted with school staff, the school patron and with parents of children attending the school."],
-    [2, "The application form for admission is published on the school’s website and will be made available in hardcopy on request to any person who requests it."],
-    [3, "Our students are drawn from a variety of backgrounds and cultures to give the school its own characteristic spirit."],
-    [3, "Community Schools provide a comprehensive system of post-primary education open to all the children of the local community."],
-    [3, "An innovative approach to delivery of a wide-ranging curriculum contributes to the spiritual, moral, mental, physical and social well-being of students within their community."],
-    [3, "Community Schools may also provide for life-long learning within their local community through the provision of adult education programmes."],
-    [3, "These values combine to provide and support an atmosphere which is conducive to excellence in teaching and learning."],
-    [3, "Our school promotes a fully inclusive education which recognises the plurality of identities, beliefs and values held by students, parents and staff."],
-    [3, "Our school is multi-denominational where we welcome, respect and support students of all religions and beliefs."],
-    [4, "Students can opt to complete the Transition Year programme prior to the commencement of the Senior Cycle programmes."],
-    [6, "Existing eligible students in mainstream, prioritised in consultation with the SENO and the NCSE."],
-    [6, "Two independent monitors agreed by the Board of Management will supervise this process."],
-    [7, "Applicants will be informed in writing as to the decision of the school, within the timeline outlined in the annual admissions notice."],
-    [8, "Schools in areas of high demand may be requested to share data on applications for admissions with each other, the Department of Education and Youth (DEY) / the National Council for Special Education(NCSE) (in respect of applications for admission to special classes)."],
-    [10, "Religious education is open to all pupils regardless of their commitment to any particular religion or worldview."]
-  ],
-  "caimins-materials": [
-    [2, "Please note students should retain all textbooks from last year."],
-    [2, "all new textbooks will be provided for students.", "Schoolbooks Scheme"],
-    [2, "Core classroom resources as per the scheme will also be provided."],
-    [2, "2 x Clear Mesh Bag Folder A4 size or bigger (Maths and English)", "Family list"],
-    [2, "Mathematical Set", "Mathematics"]
-  ],
   "cognitive-load-guide": [
     [4, "Understanding how human brains learn can help teachers to employ more effective teaching methods."],
     [4, "When information is easy for students to understand, teachers can gradually increase the complexity of the lesson to maximise students' learning."],
@@ -1216,45 +1286,6 @@ const readingSlides = {
     [31, "Using long, complex sentences in spoken language places large demands on working memory because the student has to retain lots of information in order to understand each sentence."],
     [34, "Recalling something takes up a lot of mental resources, so these strategies will only be effective if there is enough mental space available in the working memory."],
     [37, "Encouraging the students to visualise the correct stance and grip forces the students to access this information in their long-term memory and process it in their working memory."]
-  ],
-  "caimins-code": [
-    [3, "A school needs a Code of Behaviour to enable it to function effectively and to ensure the health and safety of pupils and staff."],
-    [3, "We believe that teachers, parents and students need a shared understanding of the factors that influence behaviour."],
-    [4, "An understanding of this administrative structure will help parents and students if they are making representation in relation to behavioural matters."],
-    [5, "In the normal course of teaching and learning, subject teachers make clear, reasonable, fair and carefully explained demands on their students."],
-    [6, "Parents are further encouraged to involve themselves in positive participation in school life in order to facilitate the development of mutual and beneficial links between school and home."],
-    [7, "Students are required to behave responsibly and to treat one another with respect."],
-    [7, "When leaving the school following the granting of such approval, the student must sign out at reception."],
-    [8, "The uniform is the public image of the school and it is the responsibility of each member of the school community to promote that image."],
-    [10, "All students are expected to care for their own property and that of others in their day to day activities."],
-    [18, "From time to time it will emerge that the student causing difficulties does so in response to significant problems outside of the school."],
-    [20, "If a teacher considers an incident to be sufficiently serious a note is placed in the student’s journal; this note must be countersigned by the parent."],
-    [20, "The year head may, depending on the circumstances, speak to the student, inform the parents, or consult the Deputy Principal, Principal, school chaplain or guidance counsellor."],
-    [21, "The aim would be to achieve an amicable solution going forward for the student’s behaviour to improve."],
-    [22, "The student is interviewed by the Principal and given an opportunity to respond."],
-    [23, "The Board may decide to suspend the student from school during this period."]
-  ],
-  "caimins-sse": [
-    [3,"","The focus for 2026–27","The school has chosen ethical and effective use of AI in teaching, learning and Additional Assessment Components. It continues to monitor wellbeing, attendance and sustainability."],
-    [2,"","Wellbeing and sustainability","Satisfaction with healthy food options rose from 37% to 65%. Weekly recycling collections increased from four bins to five. What else would tell us whether less waste is being produced?"],
-    [2,"","Attendance","The share of students missing at least 20 days fell from 21% to 15.3%. That is a fall of 5.7 percentage points. The target was 12%."],
-    [3, "80% of teachers surveyed are using AI for planning, assessment, differentiation, administration, data analysis, etc."],
-    [3, "The main concerns for staff around the use of AI include the accuracy of information, the over-reliance on AI by students, a lack of critical thinking and independent learning and its use in coursework/AACs."],
-    [3, "There is a desire for a clear policy or protocols around AI use in our school."],
-    [3, "75% of students surveyed are using AI."],
-    [3, "Most students surveyed are using AI for research purposes."],
-    [3, "Most parents surveyed were not fully aware if students are using AI."],
-    [4, "Promote a culture of reflection, improvement, collaboration, innovation and creativity in teaching, learning and assessment."],
-    [4, "Present policy to BOM for review and publish on school website, issue summary to parents and students."],
-    [4, "Embed guidelines into practice through department planning, classroom guidance sheet, and inclusion in student handbook."],
-    [5, "Teachers value and engage in professional learning and professional collaboration."],
-    [5, "Deliver whole-staff CPD session on AI & AAC guidance."],
-    [5, "Create a shared digital resource & AI prompt bank, lesson ideas, subject-specific AAC guidance."],
-    [5, "Review AI use at subject department meetings and December staff meeting."],
-    [6, "Students experience opportunities to develop the skills and attitudes necessary for lifelong learning."],
-    [6, "Build and maintain relationships with parents, with other schools, and with the wider community."],
-    [5,"","Staff confidence","The target is a rise from 50% to at least 75% by December 2026. The staff survey and follow-up clinics should identify where teachers still need support."],
-    [6,"","Student and parent understanding","The school aims for at least 75% understanding among TY students, first-year Leaving Certificate students and parents. A quiz or reflection checks what students have understood."]
   ],
   "dey-testing": [
     [1, "It provides clarification on the administration of assessment instruments, the interpretation and provision of feedback on test scores, and the retention of assessment information."],
@@ -1426,26 +1457,6 @@ const readingSlides = {
     [23,"","Interview answer: how would I use AI?","I start from a learning need, use authorised tools, check outputs against the curriculum, protect student information and evaluate independent learning. I retain responsibility for assessment and follow SEC rules."],
     [23,"","Maths and Science application","Ask AI for hypothetical misconceptions or practice questions. Verify the reasoning, use the resources to stimulate discussion, then test students independently with a new problem."]
   ],
-  "caimins-assessment": [
-    [3, "In fulfilling this requirement, schools develop assessment procedures, which provide an accurate account of a student’s progress and achievement."],
-    [5, "Liaise with teachers, students, and parents to identify students who would be best suited to alternative learning programmes such as the L2LP learning programme."],
-    [6, "Assessment of Learning is assessment for accountability purposes, to determine a student's level of performance on a specific task or at the conclusion of a unit of teaching and learning."],
-    [6, "Assessment for Learning, on the other hand, is a continuous process which combines a grade with advice to the student towards further improvement."],
-    [7, "Formative Formative assessment is ongoing and involves teachers and students reflecting on how learning is progressing and deciding on the next steps to ensure successful outcomes."],
-    [7, "A vital part of formative assessment is the feedback that teachers provide to their students and students’ feedback to teachers."],
-    [7, "Through a range of assessment for learning strategies the teacher helps the student to identify what has been achieved and where there is room for further learning and development."],
-    [8, "CBAs provide students with opportunities to demonstrate their learning and skills in ways not possible in a pen and paper examination, for example, their verbal communication and investigation skills."],
-    [8, "This assessment is conducted by teachers and where appropriate, is moderated by means of a Subject Learning and Assessment Review (SLAR) meeting."],
-    [8, "Once the descriptors are agreed on, feedback will be provided to the student in class and on the school report cards."],
-    [9, "In the case where illness precludes a student from engaging with an assessment task event, we will endeavour to offer a deferred session to students who provide a medical certificate."],
-    [9, "In exceptional circumstances where a student is precluded from engaging with an assessment event, parents/guardians should contact the Year Head."],
-    [10, "The Learning to Learn classroom programme is a structured course for second level students, equipping them with the essential skills to be successful in their academic life."],
-    [12, "Student Journal – the teacher may communicate the outcome of any assessment to the parents/guardian of a student by writing the result or a note in the student journal."],
-    [12, "Direct Contact - the teacher may decide, as they see fit, to contact the parent/guardian directly with respect to the outcome of any assessment undertaken by a student."],
-    [12, "At these meetings it will be possible for teachers to relay the outcomes of varying assessments to parents/guardians of individual students that generate an accurate picture of the student’s progress."],
-    [13, "A programme is devised by the SEN coordinator/resource teacher depending on timetabling and availability of learning support staff."],
-    [16, "The Classroom-Based Assessment will ask students to research, analyse and draw conclusions on the application of engineering from their chosen engineering discipline."]
-  ],
   "maths-hol-draft": [
     [5, "Senior cycle aims to educate the whole person and contribute to human flourishing."],
     [6, "Mathematics in senior cycle offers continuity and progression from junior cycle."],
@@ -1540,250 +1551,6 @@ const readingSlides = {
     [4, "Plays games and participates in singing, actions, games and rhymes where objects are added or taken away."],
     [4, "Applies a range of strategies, including visual strategies, to solve problems involving more than one operation."],
     [4, "Uses estimation when solving problems involving operations with whole numbers, decimals, percentages, integers, and fractions to help judge the reasonableness of a solution."]
-  ],
-  "sse-cycle": [
-    [2, "Staff will receive training in or-der to increase the use of ICT in their lessons."],
-    [2, "All teachers to introduce estimat-ing as part of returning exams using the cover sheet."],
-    [2, "Seating plans will be devised to accom-modate students that work well to-gether."],
-    [3, "During this period students take part in the ‘accelerated reading’ initiative."],
-    [3, "The reading material in the school library has been in-creased over the last three years and the opening times of the library have also increased."],
-    [3, "A special duties post is in place to facilitate the admini-stration of the school library."],
-    [3, "Subject teach-ers also use these bands to help identify students who are underperform-ing in their subject area."],
-    [3, "Teachers share learning intentions and success criteria with students at the start of each lesson and subject plans include formative assessment techniques."],
-    [3, "The staff have also been pro-vided with training on formative assessment."],
-    [3, "All teachers have introduced estimating as part of returning exams and calculation of percentages in their lesson."],
-    [3, "A presentation was made by the Math's department on the agreed approach to calculating percentages and plotting graphs."],
-    [3, "The student journal includes blank graphing tem-plates from students to track results in their different subjects."],
-    [3, "Sign posts are used to highlight the distances to various destinations and heights in the school."],
-    [4, "Facilitation of Math’s week events and the further development of a numeracy rich environment."],
-    [4, "Subject plans identify areas where the use of percentages and graphing can be developed in the subject."],
-    [4, "Subject departments outline the use of formative assessment strategies suit-able for their subject."],
-    [4, "Teachers share learning intentions, success criteria and key words with stu-dents."],
-    [4, "Teachers facilitate the estimation of results when returning class tests, calcu-lating percentages and generate graphs using the common approach demon-strated by the Math’s department."]
-  ],
-  "sse-managing": [
-    [2, "During this period students take part in the ‘accelerated reading’ initiative."],
-    [2, "The reading material in the school library has been increased over the last three years and the opening times of the library have also increased."],
-    [2, "A special duties post is in place to facilitate the administration of the school library."],
-    [2, "All teachers have introduced estimating as part of returning exams and calculation of percentages in their lesson."],
-    [2, "The student journal includes blank graphing templates from students to track results in their different subjects."],
-    [2, "A numeracy rich environment has been created in the school."],
-    [2, "Sign posts are used to highlight the distances to various destinations and heights in the school."],
-    [2, "Students who have been identified as ‘underperforming’ are aided by the Deputy Principal, the Year Head and their parents to decide and put in place actions that will see an increase in their grades from Christmas to Summer."],
-    [2, "Subject teachers also use these bands to help identify students who are underperforming in their subject area."],
-    [2, "Teachers share learning intentions and success criteria with students at the start of each lesson and subject plans include formative assessment techniques."],
-    [2, "At the start of the year academic study seminars are provided to exam groups."],
-    [2, "The staff has also been provided with training on formative assessment."],
-    [2, "The SharePoint site includes the materials developed by the NCCA on formative assessment."],
-    [2, "This is effective / very effective practice in our school List the main strengths of the school in teaching and learning."],
-    [3, "Refer to students’ dispositions, attainment, knowledge and skills."],
-    [3, "The Key skills that were identified as underdeveloped were: being creative and managing myself."],
-    [3, "Student reflections on their learning were also examined."],
-    [3, "Help students ask for explanations to improve their learning."]
-  ],
-  "sse-2018": [
-    [2, "Subject teachers also use these bands to help identify students who are underperforming in their subject area."],
-    [2, "Teachers share learning intentions with students at the start of each lesson and subject plans include formative assessment techniques."],
-    [2, "The staff has also been provided with training on formative assessment."],
-    [3, "As part of the Christmas assessments student were awarded marks for class work, project work and end of term work (continuous assessment)."],
-    [3, "Assessment for Learning Techniques were discussed in staff meetings and suggestions were included in the teacher handbook."],
-    [3, "Most teachers also felt that students performed better in the new arrangements for the Christmas assessments."],
-    [4, "Students understand and can explain the purpose of the learning tasks they are engaged in as a result of the sharing or learning intentions and success criteria."],
-    [5, "To further develop feedback and reporting practices to ensure students know where improvements can be made."],
-    [5, "NCCA material on formative feedback will be accessed and explored by staff and management."],
-    [5, "Students will receive focused feedback on their Classroom Based Assessment."],
-    [5, "Students will be provided with focused feedback and will be clear on where mistakes were made and how work can be improved."],
-    [6, "To develop continuous assessment practices and increase the percentage of students and staff that feel the modes of assessment are effective."],
-    [6, "Teachers will communicate and display details and timelines for assessments in their classrooms."],
-    [6, "Assessment posters will be designed and provided to each teacher for their subject area."],
-    [6, "Management, teaching staff and students are aware of the different periods in the school year when assessment is taking place."],
-    [6, "Classroom walls will display assessment information for the Christmas and Summer terms."]
-  ],
-  "sse-2019": [
-    [2, "This programmed aims to develop the key skills of managing myself and managing information and thinking."],
-    [2, "Staff CPD was required in the area of Assessment for Learning."],
-    [3, "Given that there was time available to embed the targets and actions of the previous School Improvement Plans, management, staff and the SSE team decided to focus on this as opposed to moving on with the development of another Improvement plan."],
-    [3, "The programme looked at Growth Mindset and study techniques that students could use to help with their homework and performance in assignments and assessments."],
-    [3, "A bank of comments (general and subject specific) was created and shared with staff."],
-    [4, "They should be clear on where they are achieving in a subject and what are the steps they should take to reach their full potential."],
-    [4, "Check your son/daughter’s journal regularly and sign weekly."],
-    [5, "The Department sets out a standardised school year and school holidays."],
-    [5, "Our board of management has agreed in writing to do this."],
-    [5, "We have an admissions policy and it is published."],
-    [5, "We reviewed (and updated) our admissions policy during this academic year."],
-    [5, "We keep accurate attendance records and report them as required."],
-    [5, "Encourage attendance at assembles and information evenings with parents."],
-    [5, "Our code of behaviour describes and supports positive behaviour."],
-    [5, "YES/NO We have a very clear and high-profile anti-bullying policy in our school."]
-  ],
-  "sse-2020": [
-    [3, "NCCA material on formative feedback will be accessed and explored by staff and management."],
-    [3, "Students will receive focused feedback on their Classroom Based Assessment."],
-    [3, "Students will be provided with focused feedback and will be clear on where mistakes were made and how work can be improved."],
-    [4, "To develop continuous assessment practices and increase the percentage of students and staff that feel the modes of assessment are effective."],
-    [4, "Subject departments Assessment posters will be designed and provided to each teacher for their subject area."],
-    [4, "Management, teaching staff and students are aware of the different periods in the school year when assessment is taking place."],
-    [4, "Subject plans will include information about continuous assessment Classroom walls will display assessment information for the Christmas and Summer terms."],
-    [5, "Staff and students engagement with ICT to assist Learning and Teaching I(in school and online) and teachers individual and collective practice is working well."],
-    [5, "Sharing of classroom practices and capturing examples of best practice is proving effective and is well received by staff."],
-    [5, "There is an ongoing focus and discussion on Assessment for Learning, in particular the sharing of Learning Intentions, Success Criteria and the provision of Formative Feedback strategies."],
-    [6, "The programme looked at growth mindset and study techniques that students could use to help with their homework and performance in assignments and assessments."],
-    [6, "The focus of these resources was to use ICT strategies to support Assessment for Learning strategies in the classroom."],
-    [8, "In lieu of parent teacher meeting year heads of exam classes were freed up for a day to filed calls from parents giving informed reports on students’ progress and answering questions that parents had."]
-  ],
-  "sse-2021": [
-    [2, "The SSE process in particular focused on the monitoring and review of previous improvement plans and on the development of a positive school culture towards homework."],
-    [2, "Teachers’ engagement with Formative Feedback at classroom level."],
-    [2, "Teachers’ use of digital technologies for the provision of regular Formative Feedback."],
-    [2, "Subject department inclusion of approaches to oral and written Formative Feedback in subject planning."],
-    [2, "Staff and students’ engagement with ICT to assist Learning and Teaching (in school and online) and teachers individual and collective practice is working well."],
-    [3, "To this end, the SSE team and Management Team engaged in data collection and consultation and set specific targets and actions through our School Improvement Plan."],
-    [3, "Use student feedback to include tasks/activities they enjoy completing as part of homework."],
-    [3, "Provide formative feedback on the homework completed."],
-    [3, "Coordinate as a staff the amount of homework assigned to students to that it is in line with our homework policy."],
-    [3, "Provide supported homework session four times a week for a target group of students after school."],
-    [3, "Work with parents, staff and students to develop homework norms."],
-    [3, "Read your student’s report at the end of term and discuss the Formative Feedback your child has received with them."],
-    [3, "Check your child’s homework to see if there is a choice of homework tasks available to them."],
-    [3, "Encourage your child to pay particular attention to the Formative Feedback they receive from teachers on a regular basis."],
-    [3, "Remind your child to reflect regularly on their learning and to note areas for improvement on their work."],
-    [3, "Encourage your child to plan their own revision, to set targets and to track their progress and use the skills developed in the Learning to Learn sessions."],
-    [4, "In lieu of the other parent teacher meeting year heads of classes were freed up to facilitate calls from parents."],
-    [4, "The Department requires schools to have and publish an admissions policy, to record and report attendance accurately, and to encourage high attendance and participation."]
-  ],
-  "sse-2024": [
-    [2, "While there are a lot of extra-curricular activities running, we wanted to establish how effective they were at promoting wellbeing and if they positively improved student experiences and engagement in school."],
-    [2, "We also wanted to develop a healthy eating policy to promote good lifestyle choices and to build on the good habits promoted by our feeder primary schools."],
-    [2, "Finally, we wanted to find ways of supporting students who may have lost key learning opportunities due to Covid 19, and to create inclusive learning and teaching approaches across the school."],
-    [3, "Focus group interviews highlighted that there was a clear need to educate students on what food were healthy and to build better understanding of the nutritional value of canteen food."],
-    [4, "Children, young people, and staff experience a sense of belonging and feel safe, connected and supported."],
-    [4, "Systems are in place so that the voice of the child/young person, teacher and parent are heard and lead to improvements in school culture and ethos."],
-    [4, "To establish if non-competitive lunchtime activities help develop student overall wellbeing and engagement in school."],
-    [4, "Create a schedule of both lunch times clubs and extra-curricular activities to reflect both student and teacher wellbeing."],
-    [4, "To test if lunchtime activities help develop students' sense of wellbeing and their levels of engagement in school."],
-    [4, "Students will be tested before and after each activity to establish if they helped improve wellbeing indicators."],
-    [4, "Each Department will focus on active teaching and learning methodologies during a calendar week."],
-    [6, "Children and young people experience positive, high-quality teaching, learning and assessment which provides opportunities for success for all."],
-    [6, "To provide CPD to staff on Universal Design for learning to support teachers develop their methodologies."],
-    [6, "Attendance at training. - Reflection survey after training session. - Evidence in Schemes of work. - Student surveys increase by 7%."],
-    [7, "Encourage your child to attend school and to engage to the best of their ability."],
-    [7, "Browse the material available on healthy eating choices and encourage your child to take greater ownership and responsibility for making healthy eating choices."],
-    [7, "Have conversations with your child about their preferences for learning and support them to present work in a way that maximises their strengths."],
-    [7, "The Department requires schools to have and publish an admissions policy, to record and report attendance accurately, and to encourage high attendance and participation."]
-  ],
-  "sse-2025": [
-    [2, "Student surveys and focus groups to establish the level of satisfaction with the healthy eating options available in our school."],
-    [3, "Focus group interviews highlighted that there was a clear need to educate students on what food were healthy and to build better understanding of the nutritional value of canteen food."],
-    [3, "A review of waste management and recycling at our school revealed that more work is needed around education and awareness."],
-    [3, "Facility management (Apleona) feedback and waste management review."],
-    [4, "Schools and centres for education incorporate wellbeing promotion into whole school policies and practices."],
-    [5, "Children and young people access curricular activities to promote their physical, social and emotional competence to enhance their overall wellbeing."],
-    [5, "Children, young people and staff experience a sense of belonging and feel safe, connected and supported."],
-    [5, "The relationship between academic achievement and a child/young person’s wellbeing is understood by all children and young people and staff in the school."],
-    [5, "Raise awareness of the attendance tracking process to parents and students at year group assemblies and parent meetings."],
-    [5, "Positive attendance rewards: Attendance drives done for year groups at different months with high achievers rewarded."],
-    [5, "Raising awareness of the importance of high levels of attendance using continuous assessment and regular communication with the students of when these assessments will occur."],
-    [6, "The school values and promotes a commitment to sustainable development and implements practices and policies that embed the principles of sustainability in the daily routines of the school."],
-    [6, "Drop everything and learn session to educate and raise awareness of school recycling bins and to eliminate contamination of recycling bins."],
-    [7, "Browse the material available on healthy eating choices and encourage your child to take greater ownership and responsibility for making healthy eating choices."],
-    [7, "Model recycling and sustainability at home and encourage your child to act more responsibly at home and school for a more sustainable world."],
-    [7, "Remind your child to reflect regularly on their learning and to note areas for improvement on their work."],
-    [7, "Have conversations with your child about their preferences for learning and support them to present work in a way that maximises their strengths."],
-    [7, "The Department requires schools to have and publish an admissions policy, to record and report attendance accurately, and to encourage high attendance and participation."]
-  ],
-  "caimins-sen": [
-    [5, "Placement is subject to ongoing review, and students may access varying levels of integration in mainstream classes where appropriate."],
-    [6, "Parents/guardians and relevant professionals are involved in the planning and review process."],
-    [10, "To support the creation of an inclusive climate within the school and contribute significantly to thework of the special education needs support team."],
-    [10, "Facilitate the inclusion of individual students with special educational needs by monitoring the student’s progress within the year group."],
-    [11, "Plan, implement and review individual and/or group interventions, involved in drawingup/ implementing and reviewing Student Support Plans."],
-    [11, "Liaise with students and parents/guardians to identify barriers to attendance, provide supportive engagement, and implement suitable strategies in line with the school’s Attendance Policy."],
-    [12, "Be responsible for the safety of student when opening and closing doors prior to ‘stop’ and ‘move off.’ Assist students to board and alight safely from the school bus."],
-    [12, "Keep up to date on who in their class has SEN, what their student support file targets are, and ensure learning opportunities are available in class to support these targets."],
-    [13, "Parents can provide valuable support to a child with SEN while the child is making thetransition."],
-    [13, "Informing parents about the range of extracurricular activities available for first-year students sothat the parents can encourage their child to participate."],
-    [14, "Our response to the needs of students is organised according to NEPS’s Continuum of Support."],
-    [14, "A flexible range of support models is used, including in-class support, team teaching, small group instruction, targeted withdrawal and individual support, to enable students to access the curriculum and participate fully in school life."],
-    [16, "Some students will need further individual or diagnostic testing to identify the nature of their needs (both learning and behavioural)."],
-    [17, "Where in-coming students are identified as having SEN, the SEN Co-ordinator will meet parents and students to build a picture of the individual, their strengths and their specific learning needs."],
-    [18, "Teachers are required to familiarise themselves with the SEN profile of all their students and to differentiate their teaching, planning and assessments accordingly."],
-    [18, "Information is also communicated via the year head and student support structures such as the Student Support Team."],
-    [19, "Writtennotification that the review has been completed will be made available to the school community onthe school website."]
-  ],
-  "caimins-aup": [
-    [3, "Moreover, it raises an awareness of online safety issues and good practice among students and staff."],
-    [4, "All Internet use should be appropriate to the professional development of staff and/or the education of students."],
-    [4, "Basic training and support in the area of digital learning will be made available to students and teachers."],
-    [5, "Parents and guardians should regularly check their child’s online activity / digital footprint."],
-    [5, "Parents should check social media apps on mobile phones and electronic devices to ensure they are aware of their child’s online interaction with others and approve of same."],
-    [5, "Ideally communication and learning should be consolidated within one platform’."],
-    [5, "The various applications contained with this platform allow for two-way communication which supports teaching and learning both inside and outside of school."],
-    [5, "All teachers and students are provided with individual password-protected computer accounts."],
-    [6, "Must not use discussion forums or other electronic communication forums that have not been approved by their teacher."],
-    [6, "Must not publish video, audio or photographs of any member of the school community, without the consent of the student, parent or staff member."],
-    [6, "Staff must not share confidential information pertaining to the school, its employees, volunteers, students, parents and others in the school community."],
-    [7, "Staff must ensure that they do not access, download or otherwise have in their possession while engaged in school activities, inappropriate materials/images in electronic or other format."],
-    [7, "Where a staff member chooses to identify him/herself as an employee of the School, s/he must make it clear that their communications do not represent the school, its ethos, position, opinions or views."],
-    [7, "Where possible and practical, images of students should not be accompanied by their full name."],
-    [7, "The website includes information and supports on the various programmes run in the school."],
-    [10, "I will respect my peers and teachers by not using technology inappropriately in or out of class."]
-  ],
-  "caimins-data": [
-    [3, "Formally, the statutory responsibility of Controller is assigned to the Board of Management.", "Who is accountable?", "The school determines why and how it processes personal data. Staff act within that authority."],
-    [3, "The Principal is assigned the role of co-ordinating the implementation of this Policy and for ensuring that all staff who handle or have access to Personal Data are familiar with their responsibilities.", "Who implements the policy?", "I would establish the reporting arrangements at induction and know who covers the role in the Principal’s absence."],
-    [3, "It helps to clarify what data is collected, why it is collected, for how long it will be stored and with whom it will be shared.", "Transparency", "A student should understand why I am keeping a record of progress and how it will inform support."],
-    [4, "GDPR also establishes Accountability as a core data processing principle.", "Accountability", "I should be able to justify each entry in the Student Support File. What did I observe, what did we agree and when will we review it?"],
-    [4, "When processing special category personal data, the school will ensure that it has additionally identified an appropriate lawful basis under GDPR Article 9.", "Health information", "A report disclosing a medical condition requires an Article 9 condition in addition to the Article 6 lawful basis."],
-    [13, "The school will not rely on consent as the basis for processing personal data if another lawful condition is more appropriate.", "Consent", "The lawful basis depends on the purpose. Statutory attendance records and an optional publicity photograph raise different questions."],
-    [12, "A Privacy by Default approach means that minimal processing of personal data is the school’s default position.", "Privacy by default", "When setting up an assessment, I restrict access before the first student submits work."],
-    [15, "Staff will not access personal data unless processing is essential to deliver on their role within the school.", "Access within the school", "A colleague may need an agreed classroom accommodation. That seldom calls for circulation of an entire psychological report."],
-    [15, "Personal data is kept in a form which permits the identification of data subjects for no longer than is necessary for the purposes for which it is being processed.", "Retention", "I follow the school’s retention schedule for each category of record, including working copies."],
-    [19, "The school will log the date of receipt and subsequent steps taken in response to any valid request.", "Recognising a request", "I pass a request to the person responsible for data protection immediately and preserve the relevant records."],
-    [8, "The school in responding to a right of access must ensure that it does not adversely affect the rights of others.", "Third-party information", "A request for incident notes may involve several students. The school considers what can be released and what needs redaction."],
-    [6, "A personal data breach is defined as a breach of security leading to the accidental or unlawful destruction, loss, alteration, unauthorised disclosure of, or access to, personal data transmitted, stored or otherwise processed.", "A personal data breach", "A missing folder, an overwritten results file and a report sent to the wrong parent can all raise concerns."],
-    [7, "As soon as the school becomes aware that an incident has occurred, measures will be taken to assess and address the breach appropriately, including actions to mitigate any possible adverse effects.", "Containment", "I report immediately, revoke a shared link if possible and establish what was exposed. I do not wait for a reply before reporting."],
-    [12, "These records will clearly set out the facts relating to any personal data breach, its effects and the remedial action taken.", "A record of the response", "I record the time, the information involved, who received it, what I did and what remains uncertain."],
-    [7, "Where the school believes that there is a risk to the affected individuals, the school will (within 72 hours of becoming aware of the incident) submit a report to the Data Protection Commission.", "Notification to the DPC", "Article 33 requires the controller to act without undue delay and, where feasible, within 72 hours of awareness unless a risk to rights and freedoms is unlikely."],
-    [7, "Where a breach is likely to result in a high risk to the affected individuals, the school will inform those individuals without undue delay.", "Communicating with families", "Article 34 concerns the people affected. The controller considers the likely harm, what they need to know and whether an exception applies."]
-  ],
-  "caimins-homework": [
-    [2, "To extend the learning process into the home, in order that the pupil can grow and develop so that he/she can cope with the world beyond the school."],
-    [2, "To develop students goal setting, planning and organisational skills."],
-    [2, "Facilitate students’ preparation for classroom based assessments."],
-    [2, "It is the combined responsibility of the pupil, subject teacher and the parent."],
-    [2, "The teacher will set homework tasks suitable to the level and ability of the student, in order to reinforce the content of the lesson."],
-    [2, "The duration of the task should be appropriate to the level and ability of a student."],
-    [2, "Parents and guardians should ensure that the student completes all homework to the best of his/her ability."],
-    [2, "The school will endeavour to assist students develop good attitudes and methods towards study and homework."],
-    [2, "Students will record all homework in journals and will complete all homework on time and to the best of their abilities."],
-    [3, "To provide a quiet and appropriate environment conducive to undertaking quality study and homework."],
-    [3, "To provide supports through workshops where appropriate."],
-    [3, "To provide advice through the Career Guidance counsellor and SPHE classes."],
-    [3, "To provide a Homework Club after school hours and encourage first year pupils develop independent learning skills for the future."],
-    [3, "Study skill advisors may be engaged from time to time to provide expertise in learning methods."],
-    [4, "Pupil record all homework/work covered in class in their School Journal."],
-    [4, "Teachers allow time at an appropriate period during class for same."],
-    [4, "Parents to inform the teacher of any difficulties by means of a written note."],
-    [4, "All communication pertaining to homework issues are made via the School Journal."]
-  ],
-  "caimins-induction": [
-    [3, "The overall aim of this policy is to develop a whole school practice that involves new teachers, student teachers and newly qualified teachers (NQTs) in the school and to ensure a wide-ranging structure of support for all."],
-    [4, "Provide essential background information to assist the newly appointed teacher/NQT/student teacher with their work in the school."],
-    [4, "Ensure the newly appointed teacher/NQT/student teacher is aware of policies and procedures, where to access them and their responsibilities in relation to these policies and procedures."],
-    [5, "Examination and assessment procedures are explained and the entering of results on ePortal is demonstrated."],
-    [6, "The student teachers will rotate amongst the staff, whenever feasible, to ensure that no one teacher may be asked to accommodate a student teacher placement year after year."],
-    [6, "Placement time gives the student the opportunity to observe teaching and learning in the classroom and to engage with pupils and teacher."],
-    [6, "Student teachers should be sensitive to and adhere to staff-room routines and conventions and to any health & safety requirements and policies of the school."],
-    [7, "Guide student teacher on curriculum content to be covered, department plans, Learning Outcomes and assessment procedures."],
-    [8, "At the same time, it recognises that induction is a distinct phase of the continuum of teacher education, a socialisation process into the teaching profession."],
-    [8, "A joint declaration is made by the teacher and experienced colleagues, following collective reflection, that through their engagement in Droichead, they have participated in a quality teaching and learning process."],
-    [9, "Have demonstrated an ability to engage in reflective practice that supports their professional learning and practice, both individually and collaboratively."],
-    [10, "Observations by the PST of the NQT’s practice should focus on areas where the NQT feels that they need advice, help and support."],
-    [10, "The school is committed to an inclusive Droichead process that recognises the diversity of NQT roles and individual needs."],
-    [10, "Supports will be tailored to the NQT’s teaching context and professional learning needs through collaborative planning, professional conversations, and engagement with Oide where necessary."],
-    [10, "The NQT is required to share one selected element of their Taisce with the PST solely for the purpose of professional conversation and support."],
-    [11, "Responsibilities directly relating to support and mentoring relate to all team members while other responsibilities are designated to a named team member."],
-    [12, "The PST annually review the supports on offer, the progress made on goals set previously and any outstanding areas are discussed."]
   ],
   "erc-reasoning": [
     [1, "It is used to see if your child might have particular strengths or weaknesses on verbal or numeric ability"],
@@ -2803,215 +2570,6 @@ const readingSlides = {
   "ty.fet-retrofit": [
     [1, "NZEB Retrofit for Transition Year - Encouraging careers in construction 2."],
     [1, "This course will introduce students to careers within the Construction Sector – specifically in the area of NZEB and Retrofit."]
-  ],
-  "91447i_subject_inspection_43195_20250228.pdf": [
-    [3, "Among the school’s supports are two special classes for students with autism."],
-    [3, "Teachers of English displayed high levels of subject knowledge and set high expectations for their students."],
-    [3, "Strong links were developed between the English and special education needs (SEN) departments; student learning needs and specific targets were shared with teachers."],
-    [3, "The subject department need to devise and implement strategies and initiatives to assist students in processing and retaining vocabulary."],
-    [3, "Teachers should develop and extend their approaches to learning intentions by sharing and revisiting these consistently in lessons."],
-    [3, "Subject and individual planning should be adapted and progressed to take account of team-teaching when provided."],
-    [3, "Very effective approaches to questioning were observed in lessons for the purposes of activating prior learning and extending student understanding and engagement."],
-    [4, "Peer-assessment and feedback were observed in a small number of lessons where students were given opportunities to peer-assess and exchange feedback; in the best examples the teacher made the peer-assessment activity very clear and purposeful for students."],
-    [4, "Positive approaches to process-writing, drafting and redrafting, as well as formative feedback, were observed in some lessons as well as in student copybooks."],
-    [4, "First year students engaged in an accelerated reader programme which made effective use of the school’s recently updated library."],
-    [4, "Teachers’ individual planning was of a very high quality overall; all lessons observed were prepared in a very effective manner."],
-    [4, "The role of the English co-ordinator was rotated, and it was reported that collaboration was strong in the department supported by a focus on common assessment and regular formal subject meetings."],
-    [4, "The subject plan and individual units of learning should be adapted for the team-teaching context to be of optimum benefit to students."],
-    [4, "In the context of this very good planning, some further development of the subject plan is recommended to clarify the intended learning and assessment."],
-    [4, "Learning intentions should be reviewed to provide a clear focus on the skills being developed."],
-    [4, "In addition, assessment tasks linked to key learning for each unit should be further developed, with the inclusion of associated success criteria."],
-    [4, "The English department have developed a shared online platform for subject planning which supported the sharing of resources among English teachers and with students."],
-    [6, "Thank you for taking the time to read this page."]
-  ],
-  "st-caimins-community-school-tullyvarraga-shannon-clare-c29046e6-85a0-4b0f-8b5.pdf": [
-    [3, "The school caters for wide range of academic abilities and learning needs including the operation of two classes for students with autistic spectrum disorders."],
-    [3, "Collaborative learning opportunities such as group and pair work were present in all the lessons observed, and allowed for meaningful and productive learner experiences."],
-    [3, "Teachers have engaged positively and meaningfully with subject learning and assessment review (SLAR) meetings."],
-    [3, "Modelling of students’ work to reinforce good practice should be further developed by the Business Studies teachers, as it is key to preparing students for self-assessment and helps students in preparing for classroom-based assessments (CBAs)."],
-    [4, "The interactions between students and teachers were very respectful and students’ engagement with their learning was focused."],
-    [4, "Students’ participation in classroom activities was monitored closely by teachers."],
-    [4, "Good circulation by teachers among the students improved participation levels and facilitated an opportunity for teachers to provide one-to-one support to students when necessary."],
-    [4, "Clear learning intentions help students focus on the activity taking place and encourages students to take responsibility for their own learning throughout the lesson."],
-    [4, "Strategies to assess the achievement of planned learning intentions need to be progressed and embedded in all lessons."],
-    [4, "Teachers in the business department should now use this terminology when grading class examinations."],
-    [4, "Greater modelling of students’ work is recommended, as it would allow students to view a piece of work in real time and engage in active constructive feedback."],
-    [4, "Students displayed good subject knowledge and an ability to apply their knowledge to everyday business-related contexts when provided with opportunities."],
-    [5, "Thereafter, flexibility is provided to students who wish to transfer to, or from, other subjects."],
-    [5, "Teachers have actively engaged in the continuous professional development training provided for the subject and are members of their subject association."],
-    [5, "A shared online platform is used for departmental planning and supports the sharing of resources within the subject department and with students."],
-    [5, "Going forward, a specific teaching and learning agenda item for meetings should be included in addition to the practical considerations for the department."],
-    [5, "Each individual unit of learning should be further progressed to include greater detail under key headings such as learner experiences, assessment strategies and key skill development."],
-    [5, "The SLAR meetings associated with CBAs provide another opportunity for teachers to reflect on student learning and skill development."]
-  ],
-  "st-caimins-community-school-tullyvarraga-shannon-clare-f8195e35-9a73-4ac4-83e.pdf": [
-    [3, "Very good progress has been achieved in advancing teachers’ collaborative planning and in embedding continuous assessment practices; assessment for learning, in-class support for learning needs, and formative feedback are areas for further development."],
-    [4, "A culture of collaborative peer review, contributing to very effective teaching practice, has been established, in conjunction with the Droichead programme."],
-    [5, "Currently, over two-thirds of the teaching staff provide elements of AEN support."],
-    [5, "A smaller core team of teachers providing AEN support needs to be created, for collaborative planning and review."],
-    [6, "Slower progress has been made in teachers’ incorporation of digital technologies to support learning beyond the use of PowerPoint, internet clips, and internet research."],
-    [6, "Also, specific training on the use of mobile devices would be beneficial to support formative feedback and assessment for learning approaches."],
-    [6, "Significant time and energy are invested in developing social media feeds of school and student activities to communicate with parents, students and the wider school community."],
-    [6, "To address questionnaire feedback from parents regarding subject-choice support, the posting of additional materials in relation to subject choice and other guidance information on the school website is advised."],
-    [7, "Where the learner experience was most effective, concrete or digital resources were used to activate students’ interest in topics and to support their learning."],
-    [7, "In the small number of lessons where the learner experience needed to be improved, a greater balance of teacher/student activity and assessment for learning strategies needed to be incorporated."],
-    [7, "Teachers shared learning intentions with students at the outset of most lessons, but generally did not revisit them effectively to assess students’ understanding."],
-    [8, "Two areas for development were noted in the area of in-class support for students’ learning needs."],
-    [8, "Also, a greater range of information needs to be provided to mainstream teachers on how to support the learning of students with AENs."],
-    [8, "The formulation of a whole-school assessment policy is advised to support parents’ understanding of the key changes that have been introduced in school assessment practices."],
-    [9, "Key progress has been made in relation to the literacy, numeracy and learning to learn plans, in subject department planning, and in developing continuous assessment at junior cycle."],
-    [9, "Returning to the Focus on Learning resource created by the National Council for Curriculum and Assessment (NCCA) and using it as a source of in-house CPD is recommended, to ensure a common understanding of the rationale for formative assessment strategies."],
-    [11, "The SSE team have worked on providing formal and informal CPD in the area of Assessment for Learning with particular focus on Learning Intentions, Success Criteria and Formative Feedback."]
-  ],
-  "st-caimins-community-school-tullyvarraga-shannon-clare-638fab7f-bb53-422c-b82.pdf": [
-    [3, "The school provides all programmes including an optional Transition Year (TY)."],
-    [3, "Very effective negotiation and sharing of success criteria with students, promotion of a process approach to writing from first year, and feedback approaches have been agreed as collective practice, with excellent implementation noted in some lessons."],
-    [3, "Over the coming years, a departmental plan needs to be agreed for senior cycle English, building on the senior cycle plans that have been developed and implemented by individual teachers."],
-    [4, "Very high levels of uptake at higher level in both junior and senior cycle English were noted, with very good learner outcomes achieved in state examinations."],
-    [4, "To support students’ achievement in relation to other oral learning outcomes, it is encouraged that communicative approaches and listening exercises be formally discussed and shared at subject department meetings."],
-    [4, "Practices currently in use by individual teachers should be shared and a collective approach to comprehension teaching should be agreed."],
-    [4, "Students are now led to accumulate written work reflecting different genres from first year onward, with feedback to support redrafting and improvement."],
-    [4, "The teachers’ professionalism and very diligent work will facilitate future steps to support even higher student writing outcomes."],
-    [4, "To enhance those practices, it is advised that more scaffolds and graphic organisers to support the study of prescribed texts be gathered electronically and made available to students."],
-    [5, "Most teachers of English have their own base room and good work has been done in developing stimulating learning environments in these base classrooms."],
-    [5, "Also, devices are available to the English teachers to support the recording of oral communication tasks."],
-    [5, "The teachers of English reported that their engagement in subject learning and review meetings (SLAR) last year was very productive, providing them with a model for formally discussing teaching methods leading to the emergence of particular examples of student work."],
-    [5, "A key area for development is to explicitly timetable “show and tell” segments as part of departmental meetings, where colleagues would share expertise in different methodologies to support particular aspects of student learning."],
-    [6, "All class group plans should be uploaded to the school’s shared platform over time, to support substitute teachers and also discussions of possible planning approaches."],
-    [8, "Members of the English Department, individually and collectively, store their resources on the school’s shared online platform."],
-    [8, "To enable all teachers to get optimal value from this shared resource area, ongoing CPD will be offered to teachers to upskill in this area."],
-    [8, "Following initial training, ongoing support will be available in-house to support teachers in this area."]
-  ],
-  "st-caimins-community-school-8b16a988-a839-492e-897a-63cad7b6c5ea.pdf": [
-    [3, "Is iad an Teastas Sóisearach, an Idirbhliain roghnach, an Ardteistiméireacht bhunaithe, an Ardteistiméireacht Fheidhmeach agus Gairmchláir na hArdteistiméireachta na cláir atá ar churaclam na scoile."],
-    [4, "Bhí cleachtas na difreála sna straitéisí ceistiúcháin, sna tascanna ceachta agus sna bileoga oibre in úsáid go maith sna ceachtanna ab fhearr."],
-    [4, "Bhí claonadh ró-mhór sna ceachtanna eile i dtreo an mhúinteora mar dháileoir eolais seachas réamheolas na scoláirí a fhiosrú agus a aithint."],
-    [5, "Is céimithe le Gaeilge iad na múinteoirí Gaeilge sa scoil agus glactar páirt ghníomhach in oiliúint ghairmiúil leanúnach (OGL) ag leibhéil éagsúla."],
-    [5, "Bhain cáilíocht mheasartha le caighdeán na pleanála don Ghaeilge agus réimse chun forbartha is ea rannpháirtíocht chomoibríoch na roinne i bpróiseas na pleanála don ábhar."],
-    [6, "Tugadh deis do bhord bainistíochta na scoile a thuairim a léiriú ar thorthaí agus ar mholtaí na tuairisce i scríbhinn; ní bhfuarthas freagra ón mbord."],
-    [7, "Ní bhíonn tionchar rómhór ag an líon beag réimsí atá le feabhsú ar cháilíocht an tsoláthair ar an iomlán."],
-    [7, "I gcásanna áirithe, b’fhéidir go mbeidh gá le hionchur ó ghníomhaireachtaí eile le tacú leis na feabhsuithe."],
-    [10, "The extended use of collaborative learning, the integrated thematic approach and practice of differientation is recommended in all lessons."],
-    [10, "The planning process for the teaching and learning of Irish in the school should be reviewed and an action plan should be developed to guide the implememtation of this programme for improvement."],
-    [11, "In other lessons there was an over reliance on the teacher being a dispenser of knowledge instead of investigating and recognising the students’ prior understanding."],
-    [11, "Students’ learning experience was good or very good in most lessons and differentiated learning targets were achieved during these class periods."],
-    [11, "Lessons had a purposeful pace; time limits were set for tasks, the students’ learning was scaffolded during tasks and feedback from learners was recorded as a closure to the task-based work."],
-    [11, "In another significant minority of lessons the same attention was not provided to met students’ learning needs or students were not enabled to participate according to their ability in class activities."],
-    [12, "The Irish teachers in the school are all Irish language graduates and an active part is taken in continuing professional development (CPD) at various levels."],
-    [12, "Regular corrections were evident in most copybooks and a system was in use in some copy books to provide students with feedback on aspects of grammar and syntax."],
-    [12, "The department should discuss providing developmental feedback in written form to the different year groups and agree an approach accordingly."],
-    [12, "The quality of planning for Irish was fair and the collaborative participation of all department members in the planning process for the subject is an area for improvement."]
-  ],
-  "st-caimins-community-school-19b3dca0-ba55-4905-8733-7e4639d074b6.pdf": [
-    [3, "Effective practices such as peer demonstration of practical woodwork skills and group discussions featured in very good lessons."],
-    [3, "Students’ answering of teachers’ questions displayed growing knowledge and understanding."],
-    [3, "Where group work was used, it empowered students to explore and develop the particular topic being investigated."],
-    [3, "The well-ordered learning environment facilitated easy interaction between students and teachers and supported an atmosphere that was conducive to learning."],
-    [3, "Worksheets were used commendably in a number of lessons to aid students’ understanding of the key terms, skills and applications."],
-    [3, "Assessment was an integral part of the teaching observed, with strategies ranging from teacher-led questioning to student-based reflection and sharing."],
-    [3, "Questioning was generally well structured and differentiated to provide a meaningful indication of students’ learning."],
-    [4, "Oral feedback to students was a significant strength of the observed teaching."],
-    [4, "Further opportunities for expanding the use of AfL should be explored, such as increasing the annotation of students’ homework and theory elements of the lessons."],
-    [4, "The teachers of the subjects take individual responsibility for ensuring the maintenance of the rooms in which each is predominantly based."],
-    [4, "Good practice is followed with regard to the encouragement and support of teachers’ continuing professional development (CPD)."],
-    [4, "Further development of these plans should describe clear links between specific programme content and learning outcomes."],
-    [4, "A very good level of individual planning for lessons was observed and this included the preparation and provision of materials for students’ use."],
-    [5, "Certificate examination results are analysed by each subject department and this informs future planning."],
-    [5, "To further develop the effectiveness of this planning time, a greater focus on teaching and learning, as opposed to operational tasks, should be considered."],
-    [5, "Students’ attendance and achievements are recorded and parents are informed of these at parent-teacher meetings, in formal school reports and through the student journal."],
-    [7, "Teachers’ engagement in relevant CPD was evident in their teaching."]
-  ],
-  "st-caimins-community-school-4d652ede-f013-4c52-aea2-abb6aa82936b.pdf": [
-    [3, "Teachers demonstrated high levels of confidence and competence in their lesson delivery and a strong commitment to the implementation of Project Maths methodologies was evident."],
-    [3, "The elicitation of students’ prior knowledge as a basis for further learning was a key feature of most lessons and allowed teachers to tailor the lesson content very effectively."],
-    [3, "In most cases, the desired learning outcomes were shared with students at the outset and these learning outcomes were revisited at the end of lessons."],
-    [3, "In a small minority of lessons, learning would have benefited from the inclusion of more student activity, either individual or collaborative."],
-    [3, "The approach adopted involves one teacher taking a lead role in the delivery of the lesson content while the second teacher assists in providing focussed support to individual groups of students."],
-    [3, "Peer assessment was used to very good effect in some lessons as a means of ensuring good progress through the homework exercises and allowing students to focus their attention on areas of difficulty."],
-    [3, "Particularly effective use was made of graphing software to demonstrate concepts efficiently and thus to facilitate good progress through the lesson content."],
-    [3, "Teachers have developed very good working relationships with students and all interactions were respectful and constructive."],
-    [4, "Teachers also demonstrate high levels of volunteerism by providing additional tuition outside of regular class time as and when a need is identified."],
-    [4, "All teachers have attended the workshops provided as part of the national roll out of Project Maths and some teachers have also attended additional workshops in their own time."],
-    [4, "Students in need of additional numeracy support are catered for primarily through the facilitation of smaller class groups."],
-    [4, "The LCA programme is a good option for a cohort of senior cycle students and the provision of team teaching for this group is commended."],
-    [4, "Exceptionally able students have access to a range of extra-curricular activities related to Mathematics including a variety of quizzes and other competitions."],
-    [4, "Department meetings are held regularly throughout the year and the minutes of these meetings are retained in the subject planning folder."],
-    [4, "Many teachers also use an online platform for the sharing of resources with students."],
-    [5, "Future development of schemes of work should include more detail in relation to teaching methodologies, resources and assessment modes."],
-    [5, "The plan also includes a broadened view of assessment in which verbal reasoning and group discussion are key components."],
-    [7, "Links to relevant resources will be included in both the long and short term schemes of work."]
-  ],
-  "st-caimins-community-school-11e0e0bd-ca13-46ea-9a1c-f2fdddb10688.pdf": [
-    [3, "Subject-specific expectations and practices for the presentation and organisation of student work need to be communicated to students, in conjunction with periodic written feedback from teachers on that work."],
-    [3, "The school has also identified other areas for development by seeking feedback from students and parents of certain year groups, from the student council, and from staff."],
-    [4, "Also, post holders‟ willingness to take on different posts to support the changing needs of the school, and the fact that the schedule of posts is revised through whole-staff review, evidences a collaborative school culture."],
-    [4, "As has already been done by the school in a number of areas, baseline data should be gathered."],
-    [4, "Specific, measurable targets for improvement should be set, addressing trends emerging from the school‟s baseline data."],
-    [5, "The subject sampling arrangements in place for students during the first half-term of first year are particularly valued by students, parents and staff."],
-    [5, "Also, the issue of more students remaining in the school building at lunchtime, needing spaces to sit down and socialise, should continue to be engaged with."],
-    [6, "The school may wish to research the possibility of training student mentors to provide additional support to students in areas ranging beyond first year transition, as is currently the case."],
-    [6, "Finally, greater use could be made of the school‟s website and virtual learning environment (VLE) to support guidance provision into the future."],
-    [6, "To help address this, space on the school website could be allocated for student council use."],
-    [6, "The school campus offers very good supports for teaching and learning and is very well maintained."],
-    [7, "Teachers should share and model these active learning strategies for each other."],
-    [7, "Second, in some classes observed, working on examination questions was the only approach being taken to prepare students for the certificate examinations."],
-    [8, "Good foundations for this work include initiatives undertaken within the school to address absenteeism and to develop staff awareness of learning-to -learn strategies for students."],
-    [10, "Parents have expressed high levels of satisfaction with how the school is run, and with how their children are progressing."],
-    [10, "Also, the new careers‟ portal will provide direction and assistance to both students and parents."],
-    [11, "Further, a member of staff was appointed recently to a post of responsibility to support the ongoing development of this initiative."],
-    [11, "Further, the school chaplain regularly draws the attention of students to the ready availability of these supports."]
-  ],
-  "st-caimins-community-school-15aa8be8-75b8-4618-9b27-76811624bc65.pdf": [
-    [3, "Good interpersonal relations exist between teachers and students."],
-    [3, "Very positive teacher affirmation of students was observed in some classes."],
-    [3, "It is commended that a programme to teach spelling strategies and to encourage students’ study of keywords is being developed for first-year students."],
-    [3, "There is good communication between the teachers of English and the co-ordinators of literacy and resource support."],
-    [3, "Language support is provided to those English as an Additional Language (EAL) students identified as experiencing particular difficulties."],
-    [3, "Collaboration between the support teacher and the mainstream teachers is reported in relation to those students’ needs."],
-    [3, "To build on this, it is advised that further EAL-specific resources and methodologies be sourced and implemented."],
-    [3, "Homework was being set and monitored and written comments of varying depth were being given in the sample of copies reviewed."],
-    [3, "It is recommended that the department share practices that have been developed by individuals before agreeing a shared formative feedback policy and process for supporting students’ writing development."],
-    [4, "Established practice in organising class groups of students preparing to sit higher-level examinations has been to group them on ability, creating top and middle higher-level classes."],
-    [4, "The mixing of students aspiring to higher-level but who are of different abilities within that group is recommended, to support the development of their critical thinking and responding skills."],
-    [4, "Good progress has been made in organising, covering, and modestly increasing library stock."],
-    [4, "Preparing book boxes for different year groups and taking them to classes would be another means of promoting personal reading."],
-    [4, "Teachers had engaged in individual planning for all lessons visited."],
-    [4, "Subject department meetings appear to have focussed on logistical planning to date, with no formal inputs on teaching methods taking place."],
-    [4, "It is recommended that the key learning outcomes and skills for development in each year of study be identified through subject department discussion."],
-    [4, "Those learning outcomes and skills can then be used as the framework for redrafting the programmes of work for the different year groups."],
-    [4, "In particular, the first-year programme should be reviewed, in consultation with the additional educational needs department, to provide a consistent, skills-focused foundation for students."]
-  ],
-  "st-caimins-community-school-shannon-clare.htm": [
-    [0, "Home Economics, thus illustrating its popularity as a subject choice."]
-  ],
-  "st-caimins-community-school-shannon-clare-56190f45-117c-4bea-9783-59ca371ac2e.htm": [
-    [0, "The guidance plan has identified this issue for attention."],
-    [0, "First year students attend a mandatory seminar on study skills."],
-    [0, "As required, individual students are met on an individual basis."],
-    [0, "Counsellors (IGC) which covered a wide range of guidance related topics."]
-  ],
-  "st-caimins-secondary-school-shannon-clare.pdf": [
-    [3, "The school has a clear understanding of the key roles of the mainstream teacher in promoting inclusive learning."],
-    [3, "The good practice of regular engagement between colleagues and the special educational needs support team is central to promoting an effective whole-school response."],
-    [3, "The extension of team-teaching is also an opportunity to provide context-sensitive professional learning opportunities in real time and in real classrooms."],
-    [3, "Building on such good practice the school may wish to consider engaging in timetabled cross-age supports between Transition Year students and those in first year."],
-    [4, "Individual files are constructed and all staff are made aware, in a timely manner, of the needs and strengths of students newly enrolled in the school."],
-    [4, "Any future review of policy would be served well by reiterating the key role of the mainstream teacher in promoting effective inclusive practices."],
-    [4, "The aforementioned document could also be used to convey agreed understandings on the roles and responsibilities of the teaching staff and the instructional practices that promote inclusive learning."],
-    [4, "Tracking of the allocation of additional resources, and how it is used to support learning, forms part of the school’s planning and preparation."],
-    [5, "Teacher questioning was used effectively in a variety of ways to monitor not only learning but also the pace of the lesson and the diverse needs presenting."],
-    [5, "Knowledge of both content and student were combined to advance learning and the learner’s sense of belonging and achievement."],
-    [5, "In the larger classes, skills associated with framing and distributing questions were particularly important to ensure all students had an opportunity to participate."],
-    [6, "The school is encouraged to create opportunities for those involved in team-teaching to share their experiences with colleagues and to examine how the resources allocated may be used to extend the practice."],
-    [6, "Students’ progress is also assessed on a daily basis by subject teachers and by class-based examinations."],
-    [7, "In order to promote a collaborative and whole-school response, it is recommended that the findings from retesting, along with other student gains, should be appropriately shared with colleagues."],
-    [7, "Participation and achievement in certificate examinations are rightfully a source of pride for all concerned."],
-    [7, "Feedback to students was provided in a number of ways and students were appreciative of the teachers’ efforts to use the opportunity to encourage and guide future learning."],
-    [8, "Greater use of team-teaching merits consideration as does the exploration of opportunities for staff to share practices that promote inclusive learning."]
-  ],
-  "st-caimins-community-school-tullyvarraga-shannon-clare.htm": [
-    [0, "Certificate (LC) Biology, LC Chemistry and LC Physics."],
-    [0, "Assessment course committees and delivery of in-service education courses."]
   ],
   "subject-inspection-maths-jan-2025.pdf": [
     [3, "The school is included in DEIS (Delivering Equality of Opportunity in Schools), the Department of Education action plan for educational inclusion."],
@@ -5076,9 +4634,6 @@ const readingSlides = {
     [38, "Teachers can access all the same data that students see, and they can monitor students' real-time and overall progress."],
     [46, "SQ3R stands for Survey, Question, Read, Recite and Review and is a reading method to improve comprehension."]
   ],
-  "caimins-rights": [
-    [1, "Such requests should be notified to the person responsible for Data Protection as soon as they are received.", "The teacher’s first action"]
-  ],
   "erc-pisa-maths-2022": [
     [86, "I often worry that it will be difficult for me in mathematics classes.", "PISA questionnaire · Mathematics anxiety", "In Ireland, 63.6% of students agreed or strongly agreed with this statement."],
     [86, "I get very tense when I have to do mathematics homework.", "PISA questionnaire · Mathematics anxiety", "In Ireland, 39.2% of students agreed or strongly agreed with this statement."],
@@ -5115,3 +4670,12 @@ const readingSlides = {
     [12, "", "Recognising a breach", "A misdirected letter can disclose information to the wrong person. A record that is lost, altered or destroyed can also constitute a personal data breach."]
   ]
 };
+
+// Use the same physical pages and classroom example in both study modes.
+for (const [id, study] of Object.entries(readingSummaries)) {
+  if (!id.startsWith("cbs-") && !["digital-strategy-2027","jc-maths-assessment-guidelines","literacy-implementation"].includes(id)) continue;
+  readingSlides[id] = [
+    ...study.points.map(([page, title, point, detail]) => [page, "", title, point+" "+detail]),
+    [0, "", "How I might use this in Maths", study.example]
+  ];
+}

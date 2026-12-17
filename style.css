@@ -602,7 +602,7 @@ dialog.cue-notes{width:min(36rem,94vw);max-height:90dvh;overflow:auto;overscroll
 .report-note{font-size:.87rem;line-height:1.55;color:#455c69;margin:0 0 .65rem}
 .report-note:empty{display:none}
 .inspection-reports>div{grid-template-columns:minmax(8rem,18%) minmax(14rem,32%) 1fr;font-size:.87rem;overflow-wrap:anywhere}
-.shannon-reports>div{grid-template-columns:4rem minmax(14rem,32%) 1fr}
+.single-school-reports>div{grid-template-columns:4rem minmax(14rem,32%) 1fr}
 .report-links{display:grid;justify-items:start;gap:.32rem;line-height:1.48}
 #inspection-reading .report-links a+a{font-size:.8rem}
 .inspection-reports span{color:#455c69}
@@ -610,8 +610,8 @@ dialog.cue-notes{width:min(36rem,94vw);max-height:90dvh;overflow:auto;overscroll
  .school-reading input{width:100%;font-size:1rem}
  .report-links a{padding:.1rem 0}
  .inspection-reports>div{padding:.8rem 0}
- .inspection-reports.shannon-reports>div{grid-template-columns:3rem 1fr}
- .shannon-reports span{grid-column:1/-1}
+ .inspection-reports.single-school-reports>div{grid-template-columns:3rem 1fr}
+ .single-school-reports span{grid-column:1/-1}
  .school-reading{scroll-margin-top:.5rem}
  .inspection-documents>div,.inspection-reports>div{grid-template-columns:1fr;gap:.35rem}
  .inspection-documents small{display:inline-block;margin-left:.5rem}

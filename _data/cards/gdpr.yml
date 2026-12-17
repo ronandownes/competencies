@@ -16,13 +16,13 @@ glossary:
   ICT: Information and Communication Technology
   SAR: Subject Access Request
 answer:
-  - "My duty of care extends to the information students and families entrust to me. The student is the data subject. At St Caimin’s, the Board of Management is the data controller and must be able to demonstrate compliance. The Principal co-ordinates implementation."
+  - "My duty of care extends to the information students and families entrust to me. The student is the data subject. When the school decides why and how to use that information, the school is the data controller and must be able to demonstrate compliance."
   - "Two principles in Article 5 shape my practice. The first is purpose limitation. I use an assessment to identify misconceptions when I’m planning my next lesson. If I wanted to use identifiable work in a presentation outside the school, I’d need to establish whether that further use was lawful."
   - "In Science, a colleague planning a practical may need to know the agreed supports and any precautions necessary for a student to participate safely. I share those recommendations securely. Circulating the entire psychological report would rarely be justified. That’s the second principle, data minimisation."
   - "If a parent asks for a copy of my notes, I recognise a potential subject access request. I refer it immediately under the school’s procedure and preserve the relevant records. The school considers the student’s capacity, the parent’s authority and the privacy of others identified in the record."
 headings:
   - heading: Students’ rights and accountability
-    recall: The student is the data subject. The Board is the controller. The Principal co-ordinates implementation.
+    recall: The student is the data subject. The school is the controller for the processing it determines.
   - heading: Purpose limitation
     recall: Use assessment evidence to decide what to revisit in the next lesson.
   - heading: Data minimisation
@@ -62,19 +62,19 @@ star:
   - heading: "Reflection"
     recall: "I use a fresh example to address common errors while preserving confidentiality."
 documentSummary:
-  - heading: St Caimin’s · section 1.6 and Appendix 2
+  - heading: DPC toolkit · p. 11
     points:
-      - "The Board has formal responsibility as controller. Access depends on the work a member of staff is authorised to undertake."
+      - "The school identifies who handles data protection queries on its behalf. I check the school’s privacy policy for the appropriate contact."
   - heading: DPC toolkit · pp. 14 and 22
     points:
       - "Identify the lawful basis for the purpose. Health data also require an Article 9 condition."
   - heading: DPC toolkit · pp. 26 and 50
     points:
       - "The rights belong to the student. The school assesses the circumstances of a request made on the student’s behalf."
-sourceLabel: "St Caimin’s · GDPR documents"
-sourceHref: "https://www.saintcaimins.ie/gdpr-material"
+sourceLabel: "DPC · Data Protection Toolkit for Schools"
+sourceHref: "https://www.dataprotection.ie/sites/default/files/uploads/2024-12/DataProtection-ToolkitforSchools_EN_0.pdf#page=11"
 resourceLabel: "GDPR · Articles 5, 6, 9 and 15"
 resourceHref: "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng"
-studyHref: "https://ronandownes.github.io/policy/references.html#gdpr"
+studyHref: "https://www.dataprotection.ie/en/dpc-guidance/data-protection-toolkit-schools"
 showSourcesInPractice: true
 searchAliases: [data protection, confidentiality, GDPR, lawful basis, subject access request, special category data]

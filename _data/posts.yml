@@ -1,72 +1,6 @@
 [
   {
-    "title": "Next Job",
-    "specification": [
-      {
-        "label": "Application dates",
-        "detail": "Closing date 9 December 2026 at 4 p.m. Start date 21 December 2026."
-      },
-      {
-        "label": "Required subject",
-        "detail": "Science."
-      },
-      {
-        "label": "Additional subject",
-        "detail": "Mathematics."
-      },
-      {
-        "label": "Contract",
-        "detail": "Specific Purpose – Maternity Leave."
-      },
-      {
-        "label": "Hours and vacancies",
-        "detail": "22 hours per week; one vacancy."
-      },
-      {
-        "label": "School type",
-        "detail": "Community school; Droichead school."
-      },
-      {
-        "label": "Teaching remit",
-        "detail": "Junior Cycle Science and Mathematics; Senior Cycle including Higher Level; Transition Year (TY); Leaving Certificate Applied (LCA). Exact teaching allocation is not specified."
-      },
-      {
-        "label": "Experience expressly valued",
-        "detail": "Teaching learning support and working with students in a special class."
-      },
-      {
-        "label": "Application documents",
-        "detail": "Digital CV, evidence of qualifications (degrees and certificates), Teaching Council registration number and National Vetting Bureau disclosure."
-      },
-      {
-        "label": "Appointment conditions",
-        "detail": "Medical fitness certificate; valid Statutory Declaration; completed Form of Undertaking on offer; vetting. Post subject to redeployment and hours may change."
-      },
-      {
-        "label": "Further conditions",
-        "detail": "No receipt acknowledgement. Shortlisting possible. Late applications excluded. Canvassing disqualifies. Appointment may not proceed. Department pay and service conditions apply. Equal opportunities employer. Interviews planned promptly after shortlisting."
-      },
-      {
-        "label": "Not specified",
-        "detail": "Maternity cover end date, precise timetable and particular Senior Cycle Science subject."
-      },
-      {
-        "label": "Source and privacy",
-        "detail": "EducationPosts advertisement; direct school identifiers are intentionally omitted. This is a summary, not a verbatim copy."
-      },
-      {
-        "label": "Suggested interview priorities — very high",
-        "detail": "Science pedagogy and practical investigations; Mathematics pedagogy; inclusion and AEN; differentiation and scaffolding; learning support; special-class provision."
-      },
-      {
-        "label": "Suggested interview priorities — high",
-        "detail": "Laboratory safety and risk assessment; classroom management; assessment and formative feedback; TY; LCA; collaboration with SETs and SNAs; child safeguarding; educational technology."
-      },
-      {
-        "label": "Preparation emphasis",
-        "detail": "Science is the primary subject. Prepare evidence of Science teaching and laboratory safety alongside Mathematics, learning support, inclusion and special-class provision. These priorities are preparation recommendations, not official selection criteria."
-      }
-    ],
+    "title": "Reviewing my teaching practice",
     "checklists": [
       {
         "id": "principal",
@@ -105,9 +39,7 @@
           "Which questions should I practise again before the interview?"
         ]
       }
-    ],
-    "advertised": "2026-11-30",
-    "documents": true
+    ]
   },
   {
     "title": "Special Needs Assistant",

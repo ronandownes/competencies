@@ -49,23 +49,6 @@
     "low numeracy vs dyscalculia",
     "intervals"
   ],
-  "highlightedReading": [
-    {
-      "document": "Community-School-SEN-Policy",
-      "page": 26,
-      "source": "A Community School SEN Policy",
-      "heading": "Numeracy provision",
-      "focus": "Read across the three columns. Pick one universal approach, one targeted intervention and one individualised support."
-    },
-    {
-      "document": "Community-School-SEN-Policy",
-      "page": 15,
-      "source": "A Community School SEN Policy",
-      "heading": "Student Support Plans",
-      "focus": "Find the priority, target, teaching strategies and review date. For more complex needs, notice the additional Behavioural Care Needs Plan.",
-      "printed": 14
-    }
-  ],
   "sourceHref": "https://www.oecd.org/en/publications/pisa-2022-results-volume-i-and-ii-country-notes_ed6fbcc5-en/ireland_01173012-en.html",
   "sourceLabel": "OECD · PISA 2022 in Ireland"
 }

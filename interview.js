@@ -48,12 +48,19 @@ function questionIndex(q) {
   return num;
 }
 const schoolSet = [
-  "tell-us-about-yourself","application-strengths","know-our-school","why-teach-maths","why-teach-science","good-teacher","teaching-evolution","why-st-caimins","living-school-ethos","teaching-philosophy","school-community","recent-science-maths","pedagogy","group-work","abstract-maths","maths-difficulties","science-difficulties","maths-numeracy","planning-learning","planning-science","atom-model-star","scientific-literacy","scientific-literacy-star","physics-investigation","ty-maths-plan","physics-assessment","physics-aac-preparation","physics-aac-brief","physics-aac-authentication","physics-aac-ai","physics-aac-professional","active-learning","lab-safety",
-  "differentiation","aen","sen-policy","continuum","support-for-all","school-support-for-some","school-support-plus","complex-needs","adhd-support","adhd","working-in-a-special-class","dun-chaoin","pre-teaching-vocabulary","sen-department","formative","formative-star","feedback","reassessment","parent-teacher-meeting",
-  "assessment-recognise-maths-potential","sse-numeracy","sse-reading","sse-2026","sse-monitoring","digital-tools","digital-tools-star","digital-responsibilities",
-  "relate","relate-star","names-star","entry-routine","challenging","code-values","code-expectations","code-homework","code-recognition","code-disruption",
-  "safeguarding","disclosure","gdpr","secure","bi-cinealta","sip-evolution","ai-plan","digital-ai-classroom","digital-ai-current","contribution-school","whole-school-guidance","effectiveness",
-  "development","cpd-current","cpd-selection"
+  "know-our-school", "planning-learning", "differentiation", "formative", "feedback", "autism-asiam", "school-systems",
+  "homework", "whole-school-guidance", "tell-us-about-yourself", "application-strengths", "why-teach-maths", "why-teach-science", "good-teacher",
+  "teaching-evolution", "why-st-caimins", "living-school-ethos", "teaching-philosophy", "school-community", "recent-science-maths", "pedagogy",
+  "group-work", "abstract-maths", "maths-difficulties", "science-difficulties", "maths-numeracy", "planning-science", "atom-model-star",
+  "scientific-literacy", "scientific-literacy-star", "physics-investigation", "ty-maths-plan", "physics-assessment", "physics-aac-preparation", "physics-aac-brief",
+  "physics-aac-authentication", "physics-aac-ai", "physics-aac-professional", "active-learning", "lab-safety", "aen", "sen-policy",
+  "continuum", "support-for-all", "school-support-for-some", "school-support-plus", "complex-needs", "adhd-support", "adhd",
+  "working-in-a-special-class", "dun-chaoin", "pre-teaching-vocabulary", "sen-department", "formative-star", "reassessment", "parent-teacher-meeting",
+  "assessment-recognise-maths-potential", "sse-numeracy", "sse-reading", "sse-2026", "sse-monitoring", "digital-tools", "digital-tools-star",
+  "digital-responsibilities", "relate", "relate-star", "names-star", "entry-routine", "challenging", "code-values",
+  "code-expectations", "code-homework", "code-recognition", "code-disruption", "safeguarding", "disclosure", "gdpr",
+  "secure", "bi-cinealta", "sip-evolution", "ai-plan", "digital-ai-classroom", "digital-ai-current", "contribution-school",
+  "effectiveness", "development", "cpd-current", "cpd-selection"
 ];
 const relatedQuestions = {
   "ty-maths-plan":["ty-programme-statement","dimensions","planning-learning"],
@@ -228,8 +235,8 @@ const signpostLinks = {
   "autism-training":{"communication checklist":"autism-communication","sensory differences":"autism-sensory-needs"},
   "autism-asiam":{"Science practical":"autism-star"},
   "autism-star":{"break card":"autism-emotional-regulation","uncertainty":"autism-sensory-needs"},
-  "know-our-school":{"AsIAm’s Autism Friendly Schools Project":"autism-asiam","school improvement plan":"ai-plan"},
-  "why-st-caimins":{"AsIAm project":"autism-asiam"},
+  "know-our-school":{"Solas":"autism-asiam","Christian care":"living-school-ethos"},
+  "why-st-caimins":{"LCA":"lca","special class":"working-in-a-special-class"},
   positive:{"plan every transition":"entry-routine"},
   relate:{"plan every transition":"entry-routine"},
   "working-in-a-special-class":{"School Support Plus for a Few":"school-support-plus","discuss sensory difficulties explicitly":"autism-sensory-needs"},
@@ -558,7 +565,7 @@ const inspectionExamples={
   "planning-learning":[["Consolidation · Drogheda","science/recommendations/02"]],
   "planning-science":[["Matching assessment to the verb","science/recommendations/06"]],
   "scientific-literacy-star":[["Student choice of apparatus","science/recommendations/03"]],
-  "active-learning":[["Designing investigations","science/recommendations/04"],["St Caimin’s · Practical skills, 2007","science/recommendations/05"]]
+  "active-learning":[["Designing investigations","science/recommendations/04"],["Portlaoise CBS · Pair work, 2023","science/recommendations/05"]]
 };
 function addInterviewTools(panel,q) {
   const box=document.createElement("div");
@@ -807,15 +814,15 @@ function setupInterview() {
     {id:openCardPosition?.question.guideFor || openCardPosition?.card.id,domain:selectedDomain,topic:selectedTopic});
   const prep=byElementId("school-prep");
   prep.innerHTML=`
-    <h3>St Caimin’s Community School · Shannon</h3>
-    <p>Prepare one Science investigation, one example of removing a barrier and one way to check independent learning.</p>
-    <button class="primary-action" type="button">Rehearse St Caimin’s</button>
+    <h3>St Mary’s CBS · Portlaoise</h3>
+    <p>Choose one lesson. What did students find difficult, what did you change and what could they do independently afterwards?</p>
+    <button class="primary-action" type="button">Rehearse Portlaoise CBS</button>
     <nav aria-label="School research">
-      <a href="https://www.educationposts.ie/post/view/264523">Advertisement</a>
-      <a href="https://www.saintcaimins.ie/about-us">Ethos and facilities</a>
-      <a href="https://www.saintcaimins.ie/policies">Policies</a>
-      <a href="https://www.saintcaimins.ie/sse">School improvement</a>
-      <a href="#/inspection/reports/caimins">Inspection reports</a>
+      <a href="./portlaoise.html">All CBS documents</a>
+      <a href="https://portlaoisecbs.com/who-we-are/">Ethos</a>
+      <a href="https://portlaoisecbs.com/policies/">Policies</a>
+      <a href="https://portlaoisecbs.com/parents/child-protection/">Child protection</a>
+      <a href="#/inspection/reports/portlaoise">Inspection reports</a>
     </nav>
     <h3>ETB interview practice</h3>
     <p>Use these four areas to check your examples. Each panel sets its own criteria.</p>
@@ -925,7 +932,7 @@ function setupRehearsal() {
     ui("choose-set").setAttribute("aria-expanded",String(open));
   }
   domain.add(new Option("All domains",""));
-  domain.add(new Option("St Caimin’s","school"));
+  domain.add(new Option("Portlaoise CBS","school"));
   for(const d of navigationDomains)if(d.questions.some(q=>bank.includes(q)))domain.add(new Option(domainTitle(d),d.key));
   domain.onchange=()=>chooseTopic();
   topic.onchange=()=>chooseQuestion();

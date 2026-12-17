@@ -1,13 +1,13 @@
 {
-  "cue": "St Caimin’s and AsIAm",
-  "cardTitle": "St Caimin’s and AsIAm",
-  "kind": "School research",
-  "question": "What struck you about our work with AsIAm on the Autism Friendly Schools Project, and how would you contribute?",
+  "cue": "Solas and Student Voice",
+  "cardTitle": "Solas and Student Voice",
+  "kind": "Classroom application",
+  "question": "How would you work with a student and the Solas team to make a Science practical more accessible?",
   "domain": "Autism",
   "created_at": "2026-12-14",
   "headingPrompts": true,
   "answer": [
-    "What struck me about your poster for AsIAm’s Autism Friendly Schools Project was that a first year could have a say in how I teach Science. You invited students from every year group, through their year rep or the Student Council, to sit down with parents and staff and suggest changes.",
+    "Solas supports students in their subjects and with regulation. I’d start by asking the student and the team what helps in a busy lab.",
     "I’d ask students about their last Science practical. “Was there a point where you wanted to join in but found it difficult?” They could tell me privately or mark the step on the sheet.",
     "Take the hydrogen test. If I warn the class at nine o’clock that there’ll be a pop, a student could spend half the lesson waiting for it. If that’s the difficulty, we could mark the exact step together and agree how I’ll signal it’s over.",
     "I’d go back to the student after the next practical. “Did that help you work with your partner?” I’d share what worked with the Science department and the special education team.",
@@ -16,7 +16,7 @@
   "headings": [
     {
       "heading": "Student voice",
-      "recall": "Students from every year group can influence what happens in the lab."
+      "recall": "What helps this student participate in a busy lab?"
     },
     {
       "heading": "Find the barrier",
@@ -36,25 +36,19 @@
     }
   ],
   "searchAliases": [
-    "school audit",
-    "school self-evaluation",
+    "Portlaoise CBS",
+    "Solas",
     "autism-friendly schools",
-    "autism initiative",
-    "working group",
-    "student council",
-    "reflection survey",
-    "As I Am",
-    "St Caimins",
+    "AsIAm",
     "student voice",
-    "student representatives",
-    "AsIAm poster",
-    "school reflection tool",
-    "working group priorities"
+    "sensory needs",
+    "Science practical",
+    "school inclusion"
   ],
-  "sourceHref": "https://www.saintcaimins.ie/_files/ugd/7faa15_46f53e6977aa4bdeb4c931d7c9a8c243.pdf#page=1",
-  "sourceLabel": "St Caimin’s · Student invitation to the project",
+  "sourceHref": "https://portlaoisecbs.com/special-asd-class-solas/",
+  "sourceLabel": "St Mary’s CBS, Portlaoise · Solas",
   "resourceHref": "https://asiam.ie/what-we-do/training-accreditation-new/autism-friendly-schools-project",
-  "resourceLabel": "AsIAm · Autism Friendly Schools Project",
+  "resourceLabel": "Further reading · AsIAm · Autism Friendly Schools Project",
   "highlightedReading": [
     {
       "document": "Autism",
@@ -65,6 +59,5 @@
     }
   ],
   "recallLabel": "Test my recall",
-  "recallPrompt": "What did the poster invite students to do? How would I find a barrier, try a change and report back? Which changes have students found most helpful here?",
-  "studyHref": "https://www.saintcaimins.ie/news"
+  "recallPrompt": "What did the student identify? What would we change together? How would we know it helped?"
 }

@@ -6,34 +6,36 @@
   "created_at": "2026-12-14",
   "headingPrompts": true,
   "answer": [
-    "I’ve taught here briefly on cover, so it’s lovely to be back. St Caimin’s has served Shannon and the surrounding parishes since 1985. It’s a co-educational, multi-denominational community school under the joint patronage of LCETB and the Bishop of Killaloe.",
-    "What struck me was how you put inclusion into practice. You invited students from every year group to work with staff and parents on AsIAm’s Autism Friendly Schools Project and suggest what needed to change.",
-    "I also read this year’s school improvement plan. The focus on the ethical use of AI in assessment interests me as a Maths and Science teacher. When a student shows me a graph, I want to hear their own reasoning. I’ll ask, “Which results support your conclusion? Is there one that makes you question it?”"
+    "What stays with me about St Mary’s CBS in Portlaoise is your motto, “From each, their best.” Your mission brings Christian care and inclusion together with high expectations for learning.",
+    "I see a practical example in Solas. Alongside literacy and numeracy, the team supports students with regulation and everyday skills. That makes me think about what a student needs in order to take part in my class.",
+    "In Science, I might ask a student to choose how to present a set of results. They could point to a graph and talk me through it. I’d still ask, “Which results support your conclusion? Is there one that makes you question it?” I want to hear their own reasoning."
   ],
   "headings": [
     {
-      "heading": "School and community",
-      "recall": "Short cover here. Opened in 1985. The catchment includes Shannon, Newmarket-on-Fergus, Sixmilebridge and Cratloe. The joint patrons are Limerick and Clare Education and Training Board and the Bishop of Killaloe."
+      "heading": "Mission",
+      "recall": "From each, their best. What would that mean in my lesson?"
     },
     {
-      "heading": "Inclusion and student voice",
-      "recall": "The school names care, respect, community, inclusion, equality, justice and fairness as its core values. In 2022, students from every year group could volunteer for the AsIAm working group through their year representative or the Student Council."
+      "heading": "Solas",
+      "recall": "Support for learning, regulation and life skills. What would help this student join in?"
     },
     {
-      "heading": "School improvement in 2026–27",
-      "recall": "The plan focuses on the ethical use of AI in teaching and assessment, including Additional Assessment Components. The graph question is my example of how to hear a student reason from evidence."
+      "heading": "My classroom",
+      "recall": "Offer a choice of response and ask the student to defend the conclusion."
     }
   ],
   "searchAliases": [
-    "What do you know about St Caimin’s?",
+    "What do you know about St Mary’s CBS?",
     "What do you know about us?",
     "Tell us about our school",
-    "St Caimin's Community School",
-    "Shannon",
+    "Portlaoise CBS",
     "school ethos",
-    "student voice",
-    "school self-evaluation"
+    "mission statement",
+    "Solas",
+    "student participation"
   ],
-  "sourceLabel": "St Caimin’s Community School · Principal’s welcome and school aims",
-  "sourceHref": "https://www.saintcaimins.ie/about-us"
+  "sourceLabel": "St Mary’s CBS, Portlaoise · Mission statement",
+  "sourceHref": "https://portlaoisecbs.com/who-we-are/",
+  "resourceLabel": "St Mary’s CBS, Portlaoise · Solas",
+  "resourceHref": "https://portlaoisecbs.com/special-asd-class-solas/"
 }

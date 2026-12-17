@@ -1,61 +1,41 @@
 {
   "cue": "SSE Monitoring",
-  "cardTitle": "Wellbeing, attendance and sustainability",
-  "question": "What did our review of the previous plan show, and how would you contribute to the work that continues?",
+  "cardTitle": "Attendance and return to learning",
+  "question": "How would you help evaluate an initiative to improve attendance?",
   "answer": [
-    "Two of the three measures reached their targets. Satisfaction with healthy food options rose from 37% to 65%, well above the 46% target. The number of recycling bins collected each week rose from four to five.",
-    "Attendance improved too. The proportion of students missing 20 days or more fell from 21% to 15.3%. That’s a reduction of 5.7 percentage points, with some way to go to reach 12%.",
-    "As a class teacher, I’d keep an accurate roll and flag emerging patterns to the year head. When a student returns, I’d find out what they’ve missed, agree a manageable first task and check back with them. I want them to feel they can take part in the lesson straight away."
+    "I’d check two things. Are students attending more regularly, and can they take part in the work when they return?",
+    "I’d keep an accurate roll and flag emerging patterns through the school’s agreed process. After an absence, I’d welcome the student back and ask privately which part of the work they need help with.",
+    "If they missed our first lesson on equations, we could solve one together and agree a manageable first task. Next time I’d ask them to show me how they would start a fresh equation.",
+    "At review, I’d compare attendance over similar periods and bring an example of what the student can now do. I’d ask the student what helped and agree the next step with colleagues."
   ],
   "searchAliases": [
-    "St Caimin’s SSE 2026 2027",
-    "2025–26 SIP review",
-    "healthy eating",
+    "attendance",
+    "return to learning",
     "absenteeism",
-    "20 days or more",
-    "recycling",
-    "wellbeing",
     "school self-evaluation",
-    "sustainability"
+    "wellbeing",
+    "student feedback"
   ],
   "domain": "Assessment, Reporting and Feedback",
   "created_at": "2026-12-14",
   "headings": [
     {
-      "heading": "Two of the three measures",
-      "recall": "Two of the three measures reached their targets. Satisfaction with healthy food options rose from 37% to 65%, well above the 46% target. The number of recycling bins collected each week rose from four to five."
+      "heading": "attending more regularly",
+      "recall": "I’d check two things. Are students attending more regularly, and can they take part in the work when they return?"
     },
     {
-      "heading": "37% to 65%",
-      "recall": "Two of the three measures reached their targets. Satisfaction with healthy food options rose from 37% to 65%, well above the 46% target. The number of recycling bins collected each week rose from four to five."
-    },
-    {
-      "heading": "four to five",
-      "recall": "Two of the three measures reached their targets. Satisfaction with healthy food options rose from 37% to 65%, well above the 46% target. The number of recycling bins collected each week rose from four to five."
-    },
-    {
-      "heading": "20 days or more",
-      "recall": "Attendance improved too. The proportion of students missing 20 days or more fell from 21% to 15.3%. That’s a reduction of 5.7 percentage points, with some way to go to reach 12%."
-    },
-    {
-      "heading": "21% to 15.3%",
-      "recall": "Attendance improved too. The proportion of students missing 20 days or more fell from 21% to 15.3%. That’s a reduction of 5.7 percentage points, with some way to go to reach 12%."
-    },
-    {
-      "heading": "5.7 percentage points",
-      "recall": "Attendance improved too. The proportion of students missing 20 days or more fell from 21% to 15.3%. That’s a reduction of 5.7 percentage points, with some way to go to reach 12%."
-    },
-    {
-      "heading": "12%",
-      "recall": "Attendance improved too. The proportion of students missing 20 days or more fell from 21% to 15.3%. That’s a reduction of 5.7 percentage points, with some way to go to reach 12%."
-    },
-    {
-      "heading": "flag emerging patterns",
-      "recall": "As a class teacher, I’d keep an accurate roll and flag emerging patterns to the year head. When a student returns, I’d find out what they’ve missed, agree a manageable first task and check back with them. I want them to feel they can take part in the lesson straight away."
+      "heading": "accurate roll",
+      "recall": "I’d keep an accurate roll and flag emerging patterns through the school’s agreed process. After an absence, I’d welcome the student back and ask privately which part of the work they need help with."
     },
     {
       "heading": "manageable first task",
-      "recall": "As a class teacher, I’d keep an accurate roll and flag emerging patterns to the year head. When a student returns, I’d find out what they’ve missed, agree a manageable first task and check back with them. I want them to feel they can take part in the lesson straight away."
+      "recall": "If they missed our first lesson on equations, we could solve one together and agree a manageable first task. Next time I’d ask them to show me how they would start a fresh equation."
+    },
+    {
+      "heading": "similar periods",
+      "recall": "At review, I’d compare attendance over similar periods and bring an example of what the student can now do. I’d ask the student what helped and agree the next step with colleagues."
     }
-  ]
+  ],
+  "sourceHref": "https://portlaoisecbs.com/wp-content/uploads/2021/04/School-Attendance-Strategy.Attendance-Policy-apr21.pdf#page=5",
+  "sourceLabel": "St Mary’s CBS, Portlaoise · School Attendance Strategy and Attendance Policy, April 2021, pp. 4–5"
 }

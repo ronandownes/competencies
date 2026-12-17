@@ -96,30 +96,6 @@
     "confidence",
     "SET"
   ],
-  "highlightedReading": [
-    {
-      "document": "Community-School-SEN-Policy",
-      "page": 13,
-      "source": "A Community School SEN Policy",
-      "heading": "Accessible assessment",
-      "focus": "Which part of the task assesses mathematical understanding? Which part depends on organising the page?",
-      "printed": 12
-    },
-    {
-      "document": "Community-School-SEN-Policy",
-      "page": 26,
-      "source": "A Community School SEN Policy",
-      "heading": "Numeracy provision",
-      "focus": "Read across the three columns. Pick one universal approach, one targeted intervention and one individualised support."
-    },
-    {
-      "document": "Community-School-SEN-Policy",
-      "page": 20,
-      "source": "A Community School SEN Policy",
-      "heading": "All, some, a few",
-      "focus": "Read the three headings across the provision map. Cover the headings and say them aloud in order."
-    }
-  ],
   "glossary": {
     "Support for a Few": "School Support Plus. Intensive, individualised support for students whose needs have a significant and lasting impact on learning and participation.",
     "Special education teacher": "A special education teacher (SET) works with students, subject teachers and others to plan, provide and review additional teaching support.",

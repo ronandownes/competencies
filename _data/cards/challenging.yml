@@ -1,14 +1,13 @@
 cue: Persistent
-question: "When would you move from individual classroom support to a whole-school response at St Caimin’s?"
+question: "When would you move from individual classroom support to a whole-school response?"
 domain: Relationships and Behaviour
 practice_order: 3
 position: 4
 created_at: "2026-12-08"
-# Code of Behaviour wording for reference: acting in loco parentis.
 answer:
   - "I deal with minor breaches myself. If the same disruption keeps happening despite support, I need a consistent response across the school. A more serious incident can warrant referral straight away."
-  - "For example, if a student repeatedly prevents others from speaking, I record what happened, what I tried and the student’s response. Where the code calls for a journal note, I ask a parent to countersign it."
-  - "If the note and an appropriate sanction haven’t worked, or the incident is more serious, I refer to the Year Head through the incident sheet or online system. If there’s immediate danger, I get help straight away."
+  - "For example, if a student repeatedly prevents others from speaking, I record what happened, what I tried and the student’s response. I contact home to agree how we can support a change."
+  - "If the disruption continues after classroom interventions, I follow the code for referral to the Year Head. If there’s immediate danger, I get help straight away."
   - "I stay involved. We agree one change with the student, involve home as appropriate and set a review date. I want to know whether the other students can finish speaking and whether this student is contributing in turn."
 headings:
   - heading: "Threshold"
@@ -16,15 +15,17 @@ headings:
   - heading: "Evidence"
     recall: "Record the facts, intervention and response."
   - heading: "Procedure"
-    recall: "Use the journal and Year Head referral procedures as appropriate."
+    recall: "Contact home and follow the code for referral."
   - heading: "Review"
     recall: "Keep supporting the student and check the agreed change."
 mediumAnswer:
   - "I distinguish difficulty initiating a task from deliberate refusal. I restate the expectation, provide a brief prompt where necessary and check that the student can proceed independently."
   - "In private, I explain the impact on learning, listen to the student and agree a specific change. I acknowledge improvement and document repeated disruption."
-  - "I follow the school’s Ladder of Referral, using the journal, incident record or online system as prescribed. I refer persistent or serious breaches to the Year Head. Sanctions such as detention rest with the staff authorised under the code. Where safety is at risk, I seek immediate assistance."
+  - "I use the school’s agreed record and referral system. For serious breaches I involve school management promptly. Where safety is at risk, I seek immediate assistance."
 longAnswer:
-  - heading: "Intervention and referral"
+  - heading: "Portlaoise CBS · Intervention and referral · pp. 7–8"
     points:
-      - "For persistent misbehaviour, I record what happened, the interventions I tried and how the pupil responded. The Code gives a transparent framework for applying interventions and sanctions fairly and proportionately."
-      - "The Discipline Committee is a later step if other interventions haven’t worked. Parents are informed in advance, the pupil has an impartial advocate and a chance to explain, and a three-person panel looks for a way forward."
+      - "The January 2024 code gives teachers a range of responses. For routine disruption it expects several of the listed sanctions before referral to the Year Head. I keep an objective record and submit the Student Behaviour Report Form to the Year Head before the end of the day when referring."
+      - "For a serious incident the Deputy Principal or Principal may need to intervene immediately. If I send a student to either of them for a serious incident, I make prompt contact and follow up in writing by 4 pm that day."
+sourceLabel: "St Mary’s CBS Portlaoise · Code of Behaviour · January 2024 · pp. 7–8"
+sourceHref: "https://portlaoisecbs.com/wp-content/uploads/2024/02/Code-of-Behaviour-Jan24.pdf#page=7"

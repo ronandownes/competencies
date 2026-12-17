@@ -5,12 +5,12 @@
   "created_at": "2026-12-14",
   "searchAliases": [
     "Classroom management",
-    "St Caimin’s Code of Behaviour",
+    "Portlaoise CBS Code of Behaviour",
     "Relationships and Behaviour"
   ],
   "answer": [
     "I intervene promptly and calmly so the class can keep learning. If a student shouts over a classmate, I might say, “Let your classmate finish. I’ll come back to you.” Then I make sure I do.",
-    "St Caimin’s lists shouting in class under Level 2. I record the facts, including the impact on others. For a more serious incident, or if a journal note and an appropriate sanction haven’t worked, I refer to the Year Head using the incident sheet or the online system.",
+    "If the interruption recurs, I record the facts, explain the impact on learning and contact home to agree a response. I follow the school’s code for referral to the Year Head. If anyone is at risk, I seek help immediately.",
     "I speak privately with the student, listen to their account and agree what they’ll do differently. I follow up next lesson and acknowledge improvement."
   ],
   "headings": [
@@ -20,7 +20,7 @@
     },
     {
       "heading": "Referral",
-      "recall": "Distinguish a minor breach from Level 2. Record the incident and follow the school’s referral procedure."
+      "recall": "Record the pattern, involve home and follow the code. Act straight away if safety is at risk."
     },
     {
       "heading": "Follow-up",
@@ -29,11 +29,12 @@
   ],
   "longAnswer": [
     {
-      "heading": "Where is the distinction between Levels 1 and 2?",
+      "heading": "When would you seek help?",
       "paragraphs": [
-        "A missed homework assignment falls under Level 1. A pattern of missed assignments without a written explanation from home falls under Level 2. I check what is getting in the way and record the support I have offered.",
-        "The code places detention with the Year Head, Deputy Principal or Principal. The subject teacher can explain the impact of the behaviour, agree a change and check whether it lasts."
+        "The January 2024 Portlaoise CBS code distinguishes routine classroom intervention from serious incidents. Pages 7–8 describe the options available to a class teacher and when to involve the Year Head. A serious incident can require immediate intervention by the Deputy Principal or Principal."
       ]
     }
-  ]
+  ],
+  "sourceHref": "https://portlaoisecbs.com/wp-content/uploads/2024/02/Code-of-Behaviour-Jan24.pdf#page=7",
+  "sourceLabel": "St Mary’s CBS Portlaoise · Code of Behaviour · January 2024 · p. 7"
 }

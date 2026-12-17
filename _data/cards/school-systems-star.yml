@@ -1,7 +1,7 @@
 {
   "cue": "School Systems · STAR",
-  "kind": "STAR · Rehearsal example",
-  "question": "Tell us about a student whose Science results fell sharply. How did you use the school’s digital records to decide what to do?",
+  "kind": "STAR · Illustrative scenario",
+  "question": "Suppose a student’s Science results fell sharply. How would you use the school’s digital records to decide what to do?",
   "domain": "Digital Learning Technologies and AI",
   "created_at": "2026-12-14",
   "exampleFor": "school-systems",
@@ -10,27 +10,27 @@
     {
       "heading": "Situation",
       "paragraphs": [
-        "In my Second Year Science class, one student went from one standard deviation above the class mean to one below it. What puzzled me was that they were still first to volunteer for practical work."
+        "Imagine a Second Year Science student whose mark has dropped from one standard deviation above the class mean to one below it. They’re still first to volunteer for practical work."
       ]
     },
     {
       "heading": "Task",
       "paragraphs": [
-        "I wanted to find out where I’d lost them and what would get them involved again."
+        "I’d want to find out where I’d lost them and what would help them get involved again."
       ]
     },
     {
       "heading": "Action",
       "paragraphs": [
-        "I compared the two scripts and checked the work submitted on Teams. The results tables were complete. The conclusions were blank.",
-        "When we sat down privately, I asked, ‘What did you enjoy investigating?’ They loved testing insulation but saw no point in writing out the same figures twice. That’s what they thought a conclusion was.",
-        "I asked, ‘Which cup would you choose to keep your tea hot? Convince me using two readings.’ They did it straight away. We agreed they’d use that same approach in the next two reports. I shared the target with the Year Head."
+        "I’d compare the two scripts and check the submitted work. Suppose the results tables were complete but the conclusions were blank.",
+        "I’d ask privately, “What did you enjoy investigating?” They might have loved testing insulation but seen no point in writing out the same figures twice. That’s what they thought a conclusion was.",
+        "I’d ask, “Which cup would you choose to keep your tea hot? Convince me using two readings.” We could agree to use that approach in the next two reports. If the difficulty extended beyond Science, I’d liaise with the Year Head."
       ]
     },
     {
       "heading": "Result",
       "paragraphs": [
-        "In both reports, they drew their own conclusion and backed it up with data, without a prompt. I could see that change in their work before the next house exam."
+        "I’d look for the student to draw a conclusion and back it up with data in both reports, without a prompt. I’d review the work with them before the next house exam."
       ]
     }
   ],
@@ -38,7 +38,7 @@
     "School Systems STAR",
     "School Systems example",
     "Second Year Science",
-    "Athena Tracker",
-    "CAT4"
+    "standard deviation",
+    "written conclusions"
   ]
 }

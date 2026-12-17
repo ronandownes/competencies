@@ -456,21 +456,19 @@ questions:
   - heading: What followed?
   - At Thomond Community College the four Middletown and NCSE sessions covered communication, emotional regulation, sensory processing and Make and Take. The example to bring to the panel is the communication checklist and the time you now give a student to reply.
   autism-asiam:
-  - {"heading":"What did the school invite students to do?"}
-  - "On 24 January 2022 St Caimin’s invited volunteers for a working group. The poster invites students from every year group to approach their year representative or any member of the Student Council. They could attend meetings with staff, parents and other students and suggest changes. The parent leaflet describes monthly online meetings with school management, staff and student representatives."
-  - {"heading":"What were the three aims on the poster?"}
-  - "Find and address barriers to teaching and learning. Build a school culture where students with autism feel included. Help students and staff understand autism better."
-  - {"heading":"How would I put those aims into practice?","jump":"Contribution"}
+  - {"heading": "What would I ask the student?", "links": [["St Mary’s CBS, Portlaoise · Solas", "https://portlaoisecbs.com/special-asd-class-solas/"]]}
+  - "Solas describes supports for learning, regulation and daily living. I’d ask a student to show me one point in a lesson where they feel confident and one where they would like something to change."
+  - {"heading": "What could I change in a practical?", "jump": "Contribution"}
   - "Teaching and learning. I’d ask students to mark the part of a practical that was hard to follow and invite them to help redesign one instruction. A private reply works as well as a suggestion at a meeting."
   - "Inclusion. I’d teach every pair how to pause and pick up where they left off. Keep the observations for both partners, show the next step and leave the conclusion open for discussion. Nobody has to explain a personal need to the class."
   - "Understanding. I’d show colleagues the revised sheet without identifying a student. I’d ask the class which cues helped them to concentrate and why different people might choose different supports. No one has to speak on behalf of everyone with autism."
   - {"heading":"How do I give students an answer?","jump":"Report back"}
   - "At the next lesson I’d show the two versions side by side. “You told me the warning came too early. We’ve marked the noisy step and the point where it ends. Did that help? What still gets in the way?” I’d bring the feedback to the Science department and report back on what we’re keeping."
-  - {"heading":"What did the school reflection tool cover?","jump":"Reflection"}
-  - "The school’s notice of 8 March 2022 identifies four areas for reflection. Teaching and learning, building an inclusive culture, leadership and management, and staff development. The aim was to identify priorities and agree targets. These notices confirm participation in 2022. They give no current award status or findings."
+  - {"heading": "How would I check the effect?", "jump": "Reflection"}
+  - "Ask the student privately how the revised instructions worked. Check whether they could find the next step after a pause. Agree which cue to keep and ask if another lesson presents a similar difficulty."
   - {"heading":"What might I ask the panel?","jump":"Ask the panel"}
   - "“Which change suggested by students has made the biggest difference here, and how could I build on it in Maths and Science?”"
-  - "“How do students in the Hub and in mainstream classes let you know which changes are making a difference day to day?”"
+  - "“How do subject teachers and the Solas team hear from students about which changes help them take part in class?”"
   autism-general:
   - {"heading": "Start with a strength and one question"}
   - "A student may predict a cooling curve accurately and still find the move to a busy bench difficult. At a calm time I might ask, “Which part would you change?” Then I wait. They might tell me, point to a photograph, draw or use their usual communication system."
@@ -586,12 +584,12 @@ questions:
   - "Imagine water at 80 °C, 68 °C, 60 °C and 55 °C at successive one-minute readings. It is coldest at the end. The falls in temperature are 12 °C, 8 °C and 5 °C. The biggest drop, and therefore the fastest average cooling over a one-minute interval, is in the first minute."
   - heading: How do you know they understood?
   - "Give each student a fresh graph of water warming. Ask them to mark the minute in which it warmed fastest and justify their choice. Listen for a comparison of temperature changes over equal times. If they can do that without your prompt, you can step back."
-  - heading: How does that reflect St Caimin’s?
-  - "Section 4 of the Admission Policy links the school’s seven values to excellence in teaching and learning. In the example, care and respect shape your response. Inclusion and equality are visible when both partners get to explain, even if one needs help reading the axes. That shared responsibility for learning builds community."
+  - {"heading": "How do I make participation possible?"}
+  - "If one partner finds the axes hard to read, offer a larger graph with clear labels. Give both students a turn to explain a change in the data. Listen for whose reasoning reaches the group’s final answer."
   - "If a student is ridiculed for a wrong answer, justice and fairness come into play. Intervene, listen to those involved, follow the school’s Code of Behaviour and check back with the student. Can they contribute comfortably again?"
   living-school-ethos:
   - heading: What would students say about you?
-  - "St Caimin’s names seven values in section four of its admission policy. Practise them in the school’s order. Care and respect are about how you meet a student. Community is about who else you bring into the conversation. Inclusion and equality are visible in who gets to learn and how far you take them. Justice and fairness show up when something goes wrong."
+  - "Pick one decision a student could describe. How did you respond to a mistake, notice a strength or help someone feel safe enough to speak again? Show what the student was then able to do."
   - heading: Care and respect
   - "Think of the student whose hand is usually up. Today it stays down. A quiet word after class gives you a chance to find out why. In the lesson, think of the risk a student takes in offering a wrong answer. When you say, ‘Talk me through your thinking,’ give the student time to do that. Your next question shows the class you listened."
   - heading: Community
@@ -604,8 +602,8 @@ questions:
   - heading: Justice and fairness beyond the classroom
   - "Use your example of a student being mocked on the stairs. Keep the student anonymous. A friend raised the concern. You listened, recorded what was reported, passed it on and checked back. Distinguish acting promptly to protect a student from deciding the facts before hearing the accounts. Finish with the follow-up. How did you know the student felt safer?"
   school-community:
-  - heading: Why come back?
-  - You have an opening that belongs to you. You have already taught here on short cover and would welcome the chance to return. Use one detail that you can genuinely recall from that time. Then explain how you would contribute to the school’s emphasis on care and respect.
+  - {"heading": "What could you contribute here?"}
+  - "Connect your Maths teaching and learning support experience to a choice a student makes in a lesson. Can a student who finds writing slow still take the lead in explaining a graph? Describe the change you would make and how you would check its effect."
   - example: pair
   - heading: What could you bring to both subjects?
   - Carry that practice into a Science investigation. Let the student who notices a change in a cooling graph explain it to the group. You can offer colleagues a way of developing shared language for graphs in Maths and Science. That gives the panel a specific reason to picture you here.
@@ -702,11 +700,11 @@ questions:
   - heading: Where does your responsibility sit?
   - Bring the evidence back to the student and support team. You remain the Maths teacher. You decide what to teach next and check the mathematical reasoning, even where another colleague is working on an aspect of access.
   sen-policy:
-  - heading: What stood out in the school’s own policy?
-  - The school expects me to know the targets in the Student Support File and create opportunities to work on them in my subject. I can show that in a lesson plan, in a student’s work and in what I bring to a review.
-  - The policy also includes exceptionally able students. If a student can already read a graph accurately, I can ask whether a change of scale makes the same trend look more dramatic and how they know. That keeps the whole class working on one idea.
+  - {"heading": "How would I put a support plan into practice?"}
+  - "I read the agreed targets in the Student Support File and create opportunities to work on them in my subject. I can show that in a lesson plan, in a student’s work and in what I bring to a review."
+  - If a student can already read a graph accurately, I can ask whether a change of scale makes the same trend look more dramatic and how they know. That keeps the whole class working on one idea.
   - heading: What would I contribute to the department?
-  - The school asks subject teachers to share differentiated resources. I could contribute a graph task with a clear first step, a version with less reading, and a question that asks students to justify their interpretation. I would share what students could do independently on the next graph.
+  - I could contribute a graph task with a clear first step, a version with less reading, and a question that asks students to justify their interpretation. I would share what students could do independently on the next graph.
   - heading: How would a student recognise the policy?
   - A student should be able to give you an everyday example of being heard, getting appropriate support and doing work that stretches them. Describe one change you can make as a subject teacher and how it relates to the shared plan.
   - example: pair
@@ -733,8 +731,8 @@ questions:
   school-support-for-some:
   - heading: Which difficulty needs targeted teaching?
   - I might notice that a student reads a scale marked in ones but counts each interval as one on a scale marked in fives. I ask them to show me how they worked it out. I compare that with examples of their work and what colleagues have seen.
-  - heading: What does the school ask teachers to do?
-  - For an emerging learning need, the policy encourages teachers to consider the student’s CAT4 results and speak with at least two other subject teachers before completing the referral form. A useful question for a Science colleague is whether the student can read an unfamiliar measuring scale. I continue to support the student while we gather that information.
+  - {"heading": "Who else sees the student using this skill?"}
+  - "I’d ask a Science colleague whether the student can read an unfamiliar measuring scale. I’d bring examples to the special education team and follow the school’s referral arrangements. I continue to teach the skill while we gather that information."
   - heading: What is the plan?
   - With the student, parents and special education teacher, I would agree a target and a review date. For example, after three weeks the student will read four out of five values on unfamiliar scales without a verbal prompt. We could pre-teach scales with number lines, then use them in Maths. We compare progress with the starting point and decide what to change.
   school-support-plus:
@@ -751,10 +749,10 @@ questions:
   - heading: What would you put back into the process?
   - Share a brief factual observation through the agreed confidential channel. Include the task, support available and what the student did unaided. “Started after one verbal reminder and completed the next example independently” gives a colleague something useful to compare at review.
   complex-needs:
-  - heading: What is specific to this school?
-  - The policy provides for a Behavioural Care Needs Plan alongside the Student Support Plan for students with more complex needs. I would check both. I need to know the learning target, how the student communicates and how we consistently support care, regulation and participation.
-  - heading: Which curriculum is appropriate?
-  - Many students in the special class follow the full Level 3 Junior Cycle programme. Where a Level 1 or Level 2 Learning Programme is appropriate, I plan from the student’s own outcomes. The policy highlights differentiated mainstream teaching for Level 2. I would work with colleagues to identify a meaningful part of my lesson in which the student can participate.
+  - {"heading": "What would I need to know about this student?"}
+  - "I’d check the agreed support and care arrangements with the student and the team. I need to know the learning goal, how the student communicates and how we support care, regulation and participation consistently."
+  - {"heading": "Which curriculum is appropriate?", "links": [["Portlaoise CBS · Programmes supported by Solas", "https://portlaoisecbs.com/special-asd-class-solas/"]]}
+  - "Solas supports a range of programmes, including Level 1 and Level 2 Learning Programmes. I’d start with the outcomes agreed for the individual student and work with colleagues to identify a meaningful part of my lesson in which they can participate."
   - heading: How would I check the learning?
   - In Paying for a snack, I could model choosing coins for one price and then offer a different price. I would record which choices the student made independently. With the student and team, I would check whether that learning carries over to a real purchase.
   - heading: What would make a difference today?
@@ -1145,8 +1143,8 @@ questions:
   - {"example": "pack"}
   - {"heading": "How can a student ask for a break?", "jump": "Calming space"}
   - "A calming space can be a quiet area of the classroom. Agree a word, symbol or break card with the student. Practise asking for a break when things are calm and agree a manageable first step back into learning."
-  - {"heading": "A question for St Caimin’s", "jump": "The Hub"}
-  - "“I read in your SEN policy that the Hub has a sensory room. How do subject teachers and the Hub team work with a student to agree when to use it and how to rejoin the lesson?”"
+  - {"heading": "Planning a return to the lesson", "links": [["Portlaoise CBS · Solas", "https://portlaoisecbs.com/special-asd-class-solas/"]], "jump": "Solas"}
+  - "“Your Solas page describes a sensory room and a sensory garden. How do you work with a student to agree what helps them regulate and how to rejoin the lesson?”"
   - {"heading": "How do I know the change helped?", "jump": "Review"}
   - "Ask the student how the change felt. Compare participation and independence with your starting observations. Record the agreed target, the support and what changed in the Student Support Plan. Review it with the student, family and school team."
   autism-belonging:
@@ -1264,61 +1262,51 @@ questions:
   - heading: "What would I do on Monday?"
   - "For a student showing strong spatial reasoning, offer a net with one square misplaced. Ask them to predict which faces collide and justify a repair before folding. Watch what they can explain on a different net next time."
   sse-numeracy:
-  - heading: "What was the school actually measuring?"
-  - "Cycle 1 ran from 2012 to 2016. Read the numeracy column on PDF page 2 beside the progress account on page 3. The first sets targets. The second describes what teachers put into practice. It does not supply final percentages for all three targets."
-  - "Encouragement to estimate in all classes was to rise from 54% to 65%, an increase of 11 percentage points. Success on fractions and percentages was to rise from 24.78% to 40%, an increase of 15.22 points. Liking Maths was to rise from 54% to 60%, an increase of six points."
-  - "A further line gives 12.82% to 40% but leaves the skill unnamed. The review separately mentions a common approach to graphing. There is no basis for assigning that unnamed target to graphs."
+  - {"heading": "What would I measure?"}
+  - "Suppose a student reports that estimating helps, but goes straight to the calculator. Ask what they expect the display to show. Record their choice of strategy, the calculation and their explanation separately."
   - heading: "What would a Maths and Science department agree?"
   - "Before returning a test, ask for a reasoned estimate of the percentage. For 38 marks out of 50, three quarters of 50 is 37.5 so the result should be just above 75%. Compare with 76%. Students can plot results in their journal and annotate one change in study strategy."
   - "In Science the same reasoning gives 150 mL for three quarters of 200 mL. Suppose the reading is 148 mL. That is 74% of capacity. Ask whether the instrument supports reporting to the nearest millilitre. Agree axis labels, units and scale with colleagues."
   - heading: "How would I evaluate it?"
   - "Give an equivalent task later without an instruction to estimate. Record who estimates spontaneously and who converts correctly. Ask separately about encouragement and enjoyment. Report counts alongside percentages, compare like groups and note absences. A student can enjoy Maths more while still needing help with fractions."
   sse-2026:
-  - {"heading":"What prompted the focus on AI?"}
-  - "St Caimin’s reports that 80% of teachers surveyed and 75% of students surveyed used AI. Staff questioned the accuracy of outputs and the implications for independent thinking and coursework. Parents wanted clear advice on school expectations and acknowledgement. The three targets respond to different needs."
-  - {"heading":"1 · Agree and implement whole-school guidance"}
-  - "The plan proposes consultation, Board review and communication with families. Departments are asked to build the guidance into subject planning and prepare a one-page classroom guide to AI in AACs. To check implementation, I’d look at a department plan, the guidance students receive and whether teachers give consistent answers to the same question."
-  - {"heading":"2 · Develop staff confidence"}
-  - "The aim is to move from 50% to at least 75% by December 2026. The plan includes an AI Ambassador Team of three to five staff, whole-staff professional learning, follow-up clinics and a shared bank of prompts and resources. I’d compare staff survey responses with the baseline and ask what issues still arise in particular subjects."
-  - {"heading":"3 · Check student and parent understanding"}
-  - "The plan aims for at least 75% of TY students, first-year Leaving Certificate students and parents to understand appropriate use. It envisages workshops and a quiz or reflection for students, with information and feedback for parents. Full participation by first-year Leaving Certificate students and demonstrated understanding by March 2027 are separate measures."
-  - {"heading":"A question for a Science workshop"}
-  - "“I measured the cooling of water and plotted the graph myself. Can I ask AI to write the conclusion if I acknowledge it?” For certified coursework the answer is no. The student has to interpret the evidence and write the conclusion. Acknowledgement applies to permitted help. Check the current SEC rules and the subject instructions."
-  - {"heading":"What evidence would I bring back?"}
-  - "I’d ask the class to decide individually before we discuss it. Later I’d give them a different case involving research or editing. I’d bring an anonymous breakdown of the decisions and reasons to the department. If students think declaring a tool makes any use permissible, we need to teach that distinction again."
-  - {"heading":"Which document applies?"}
-  - "The school plan cites the Department’s 2025 guidance. Version 2 appeared on 10 December 2026. It explains how to judge risk and protect professional judgement. For certification, check the SEC coursework rules for the relevant examination year and the subject-specific instructions. The school’s targets describe intentions. The published plan does not certify that each action has been completed."
+  - {"heading": "What is the evidence from Portlaoise CBS?", "links": [["Digital Learning Framework 2018–21 · pp. 1 and 4", "https://portlaoisecbs.com/wp-content/uploads/2021/04/Digital-Learning-Framework-2018.2021.pdf#page=4"]]}
+  - "The framework linked digital learning to teaching and learning in school self-evaluation. Its 2018 review drew on a staff questionnaire and discussion. I’d ask what the current plan prioritises and how students describe their experience now."
+  - {"heading": "What could I adapt in Maths?", "links": [["Computer Science and digital subjects inspection · pp. 3–4", "https://portlaoisecbs.com/wp-content/uploads/2023/06/63430G_Subject-Inspection_33635_20230210.pdf#page=4"]]}
+  - "The 2023 inspection describes students reflecting on their learning and teachers using difficulties raised in class to plan ahead. The recommendation on structured collaboration gives me a question for my own teaching. How will each partner contribute a mathematical idea?"
+  - {"heading": "What would a pair do?"}
+  - "Give one partner a cooling graph and the other a table of the same readings. Ask each to identify the minute with the greatest fall in temperature. Compare the evidence, then swap representations. If the answers differ, check the units and intervals together."
+  - {"heading": "What evidence would I bring back?"}
+  - "Give everyone an unfamiliar warming graph to interpret individually. Compare their explanations with the first attempt and ask which part of the paired discussion helped. If students locate the steepest section but struggle to justify it, model one comparison and check again."
   sse-monitoring:
-  - {"heading":"What was measured?"}
-  - "The 2025–26 plan sets the targets. The first page of the 2026–27 report gives the outcomes. The school continues to monitor these three areas alongside the new AI focus."
-  - {"heading":"Wellbeing · What did students say?"}
-  - "Satisfaction with healthy options rose by 28 percentage points, from 37% to 65%, exceeding the target of 46%. A separate 75% noticed an improvement. One question asks about satisfaction and the other asks about change. Neither measures what students actually ate."
-  - "In Science, I’d ask students to compare nutritional information per 100 grams and per serving. I’d ask the student council or a focus group what makes a healthier option practical at break time."
-  - {"heading":"Attendance · Who still needs support?"}
-  - "The proportion missing at least 20 days finished 3.3 percentage points above the 12% target. A whole-school figure tells me where to ask questions. I’d look for patterns, speak privately with the student and liaise with the year head and attendance team. I’d check whether the student is participating and keeping up after returning."
-  - {"heading":"Sustainability · What does a fifth bin tell us?"}
-  - "The collection target was met. Bin counts alone cannot establish whether contamination fell or whether the school produced less waste. The report records three litter audits. In Maths, I’d use comparable audit data to calculate the proportion of items sorted correctly and ask students to justify their choice of denominator."
+  - {"heading": "What does the school’s published strategy say?", "links": [["St Mary’s CBS, Portlaoise · Attendance strategy, 2021, pp. 4–5", "https://portlaoisecbs.com/wp-content/uploads/2021/04/School-Attendance-Strategy.Attendance-Policy-apr21.pdf#page=5"]]}
+  - "The 2021 strategy describes comparing attendance rates over time and involving teachers, parents and students in the review. I’d confirm the arrangements now in use before recording or following up an absence."
+  - {"heading": "What makes the comparison fair?"}
+  - "Compare the same students over comparable periods. For example, 18 out of 20 possible days gives 90% attendance. Nineteen out of 22 gives about 86%. The number of days attended rose while the proportion fell."
+  - {"heading": "What would I look for on return?"}
+  - "A student who has missed the first lesson on equations may need one worked example and a clear starting point. I’d ask privately which part they want to go through, then watch how they begin the next question. I’d share concerns through the agreed route."
+  - {"heading": "How else could students evaluate a change?"}
+  - "In Science, compare nutritional information per 100 grams and per serving. Ask what makes a healthier option practical at break time. In Maths, use comparable litter audits to calculate the proportion of items sorted correctly and ask students to justify their denominator."
   - {"heading":"How would you review progress?"}
   - "I’d agree the measure and review date with colleagues, keep the questions and definitions consistent, and bring student feedback alongside the figures. I’d use the findings to agree which actions to retain and what to change."
   sse-reading:
-  - heading: "Was it plus six or minus six?"
-  - "The Cycle 1 aim was to raise reading age by six months. The recorded mean pre-to-post increase was 6.39 months, 0.39 months above the target. There is no plus-or-minus interval in that statement. It does not compare a student’s reading age with their chronological age."
+  - {"heading": "What did we set out to improve?"}
+  - "Choose a skill a subject teacher can observe. Could a student read a short account of a Science practical, identify what changed and use two measurements to explain the result? Agree a comparable follow-up before you start."
   - heading: "Why ask about the time between tests?"
-  - "Six months of gain over six months and the same gain over a full school year would prompt different questions. Check the testing interval, instrument, comparability and pupils included before discussing progress relative to expectations. The report alone does not establish the effect of the reading initiative."
+  - "Check how far apart the assessments were, whether the same students took both and whether the scores can be compared. A change in the average alone cannot tell me what caused it."
   - heading: "What could a mean hide?"
-  - "As an illustration, gains of 0, 6 and 12 months have the same mean as 6, 6 and 6. Only two students in the first group reached six months. Look at individual changes, the median and spread. No distribution or confidence interval can be recovered from the published mean alone."
+  - "Imagine a short comprehension task scored out of ten. Scores of 2, 6 and 10 have the same mean as 6, 6 and 6. Look at individual changes and the kinds of questions students found difficult before deciding what to teach next."
   - heading: "How do you ask about enjoyment without leading the student?"
   - "Try “What did you enjoy, if anything?”, “Where did you stop or go back?” and “What would you choose to read next?” Ask separately for a short explanation of a Science text. Enjoying reading, finding classes interesting and understanding a passage are three different outcomes."
   - "If the phrase “falls at a decreasing rate” causes difficulty, compare two cooling curves. Follow with a new passage on a graph and ask students which words helped them interpret it."
   digital-responsibilities:
-  - heading: "What comes from this school?"
-  - "The 2020–2021 report records digital sharing of learning intentions, success criteria and feedback, alongside professional learning for staff. The 2021–2022 review reports regular digital feedback. Page 5 of the Acceptable Usage Policy identifies Microsoft 365. The separate Holy Family plan is a historical comparison only."
+  - {"heading": "What can I take from a school inspection?", "links": [["Portlaoise CBS · Computer Science and digital subjects inspection, 2023, p. 4", "https://portlaoisecbs.com/wp-content/uploads/2023/06/63430G_Subject-Inspection_33635_20230210.pdf#page=4"]]}
+  - "In the lessons observed, teachers used the digital platform to share the learning intentions and returned to them at the end. I’d ask students to show me one feature of their graph that meets a success criterion and one change they still need to make."
   - heading: "What would the student actually do?"
   - "In Teams, give students a small data set and ask them to plot temperature against time. Share two criteria up front. Each axis needs a quantity and unit. Each conclusion needs evidence from the graph. Use a school account and a private return channel. Make an accessible alternative available."
   - "A comment such as “Which two readings show that cooling slowed?” asks for a decision. Ask students to revise their conclusion, then interpret a new graph unaided. Compare the reasoning before and after, keeping the information within approved systems."
-  - heading: "What does the 2026–2027 plan ask of departments?"
-  - "The plan sets out a one-page subject guide on AI in Additional Assessment Components, support for staff, workshops for TY and first-year Leaving Certificate students, and information for parents. Check the applicable assessment brief and current school procedures before specifying what assistance is permitted."
-  - "The survey reports AI use by 80% of teachers and 75% of students surveyed. The target for staff confidence is to move from 50% to at least 75%. A separate target concerns understanding among TY and first-year Leaving Certificate students and parents. Participation, confidence and demonstrated understanding need different evidence."
+  - {"heading": "How would I explain permitted help?"}
+  - "Check the applicable assessment brief and current school procedures. With colleagues, prepare a short guide using examples relevant to the subject. Can students distinguish help they may use, help they must acknowledge and work they must produce themselves?"
   - heading: "How would you evaluate the work?"
   - "Offer three short scenarios. Ask students to decide what is allowed, what must be acknowledged and when to seek guidance. Discuss the least secure decision with colleagues. Share an anonymised example and repeat with a new scenario. Ask parents what the guide still leaves unclear."
   assessment-diagnostic-choice:
@@ -1359,7 +1347,7 @@ questions:
   - {"heading":"Reading the four CAT4 scores","jump":"Scores","graph":"standard-score"}
   - "The scores in these scenarios are illustrative. In the Irish sample, a Standard Age Score of 100 is the mean for students of the same age. A spatial score of 103 alongside a quantitative score of 124 is a relative difference. Describing 103 as low for the student’s age would be misleading."
   - "Read the confidence bands and check how many questions the student attempted. Compare the profile with attainment, their explanations and recent work. There is no automatic classroom intervention, diagnosis or level placement attached to a pair of scores."
-  - "At St Caimin’s, the published Assessment Policy describes CAT4 Level E before entry and Level F in the first term of Third Year. The school uses CAT4 and earlier results in the Athena Tracker. A gap between expected and actual performance is a reason to look at the work with the student."
+  - "If a student’s work differs from what their earlier results might suggest, I look at the task with the student. I’d check what the scores measured and when, then ask what the student found difficult this time."
   - {"heading":"A useful follow-up for the panel","links":[["GL Assessment · Irish teacher report, pp. 2–5","https://support.gl-assessment.co.uk/media/2795/group-report-for-teachers-c4i_grt_g.pdf#page=2"],["GL Assessment · Strategies for learning, p. 6","https://support.gl-assessment.co.uk/media/2792/cat4-and-strategies-for-learning.pdf#page=6"]]}
   - "“If a student tells me the missing length is three metres, I want to see where they put the three. That tells me whether to work on the calculation, the interpretation of the diagram or the connection between the two.”"
   assessment-cat4-iq:
@@ -1430,7 +1418,7 @@ questions:
   - "Ask the student to mark three quarters on a one-litre jug. If they can mark it but cannot compare it with 700 mL, ask how many millilitres are in a quarter. Build up 250, 500, 750. The difference is 50 mL. Their explanation identifies which step needs teaching."
   - "In a later Science lesson, ask whether two fifths of a litre will fit into a 350 mL container. Listen for 400 mL and the reason it exceeds the capacity. A correct answer with a defensible estimate is stronger evidence than repeating the first conversion."
   - heading: "What can I say about this school?"
-  - "Page 13 of the school’s assessment policy names CAT4 and literacy testing. Use Drumcondra Maths as an example of interpreting attainment. The policy does not establish that the school administers it."
+  - "Use Drumcondra Maths as an example of interpreting attainment. Check which tests colleagues currently use, when they give them and what decisions the results inform."
   assessment-reading-in-maths:
   - heading: "Can the student read the relationship?"
   - "“After a fall of 20%, a quantity is 80. What was it at the start?” First ask the student to describe what the 80 represents. Then offer an equivalent example orally or as a bar with four fifths shaded. Keep the mathematical demand constant."
@@ -1532,7 +1520,7 @@ questions:
   - "Suppose I ask for a question about a pendulum and the first draft gives away the relationship I want the students to discover. I’d remove that hint, check what the numbers imply and decide which question to hold back. That work belongs in my preparation."
   - heading: Can you still model critical thinking?
   - "Yes. I can put a prepared claim on the board, let students predict the outcome and ask what evidence would change their minds. If the class raises a question I haven’t anticipated, I can explore it with them or check it and come back to them. I want that discussion to be live."
-  - heading: How does that fit the School Improvement Plan?
+  - {"heading": "How could we evaluate this as a department?"}
   - "I’d agree a short task with the Science and Maths departments. Could each student use a fresh graph to accept or reject a claim and point to the evidence? That gives us a practical way to check whether their judgement is improving. Choosing to prepare the AI example in advance is my teaching decision."
   - heading: Give the class the role of reviewer
   - Say you would use a teacher-checked sample. Have students annotate the first doubtful step individually. Ask a partner to suggest a counterexample. Keep the origin of the explanation for later so the argument has to stand on its own merits.
@@ -1586,12 +1574,12 @@ questions:
   - heading: "Where is the professional responsibility?"
   - "Use invented examples for the departmental discussion. Check the current assessment rules and approved systems. You retain the final judgement and should be able to explain each mark to a student. A successful demonstration with invented work does not establish permission to upload student scripts."
   school-systems:
-  - heading: "How does St Caimin’s track attainment?"
-  - "The Assessment Policy (pp. 4 and 9) names Teams, VSware and the teacher journal. Teachers enter house exam results in VSware. Athena Tracker uses CAT4 and previous results to establish a baseline for each student in each subject. Year Heads review results after summative exams, meet students whose progress causes concern and agree SMART goals."
-  - heading: "Which test feeds Athena?"
-  - "The policy names CAT4, the pre-entry reasoning assessment. It also mentions primary passport scores in English and Maths. It does not list CAT5, WISC-V or PPAD-E as baseline inputs. WISC-V assesses cognitive functioning individually. PPAD-E assesses literacy. Neither is needed to compare two Science marks with their class means."
+  - {"heading": "What can I check on the school website?", "links": [["Portlaoise CBS · Parents’ ICT Portal", "https://portlaoisecbs.com/parents/parents-ict-portal/"]]}
+  - "The portal lists Tyro for families to view attendance, timetables and behaviour. It also links to Office 365. I’d check with colleagues where to enter marks, how families receive feedback and how to flag a concern about progress."
+  - {"heading": "Which comparison am I making?"}
+  - "A student’s progress against their own earlier work is one question. Their position relative to classmates is another. I’d read the questions and marking criteria before deciding how much a difference in scores can tell me."
   - heading: "Where did the two standard deviations come from?"
-  - "For each paper, subtract the class mean from the student’s mark and divide by that paper’s class standard deviation. For example, 75% against a mean of 65% with a standard deviation of 10 percentage points gives z = +1. A later 55% with the same mean and standard deviation gives z = −1. These figures illustrate a change in relative standing. Athena’s individual baseline is a separate comparison."
+  - "For each paper, subtract the class mean from the student’s mark and divide by that paper’s class standard deviation. For example, 75% against a mean of 65% with a standard deviation of 10 percentage points gives z = +1. A later 55% with the same mean and standard deviation gives z = −1. These figures illustrate a change in relative standing."
   - heading: "What did the student say?"
   - "The Second Year decline is the starting point. The cooling experiment, conversation and two reports are rehearsal details. Use your own recollection of the student’s explanation, your actions and the evidence you saw. Check which group the scores refer to before naming the class or year."
   - heading: "What if the change extended beyond Science?"
@@ -1609,8 +1597,8 @@ questions:
   - "If several pairs lose their way at the same transition, change how you teach it. Leave one instruction and a sample set of axes in view. Let everyone rehearse the first step with a partner. This is Universal Design for Learning in practice. Ask next time whether students can make the transition with fewer reminders."
   - {"heading": "What do the national guidelines add?"}
   - "The national guidelines describe additional support when the ordinary classroom response is insufficient. A sanction needs to be timely, fair and proportionate. Explain the link between the action and its consequence, hear the student’s account and teach a better way of handling the situation."
-  - {"heading": "When would you involve the Year Head at St Caimin’s?"}
-  - "I deal with minor breaches. For an incident that warrants a journal note, I seek a parent’s countersignature. If the note and appropriate sanction have not brought about improvement, or if the incident is more serious, I send the Year Head an incident sheet or use the online referral system. A serious incident can require a direct referral."
+  - {"heading": "When would you involve the Year Head?"}
+  - "I address minor disruption promptly and check whether the student can rejoin the activity. If it persists or the incident is serious, I follow the school’s referral procedure. If safety is at risk, I seek immediate assistance."
   - {"heading": "What happens after referral?"}
   - "I record what I saw and heard, the effect on others, the support and consequence, and the response. I agree a target with the student and colleagues, involve home through the agreed route and set a review point. For example, can each partner finish explaining one result without being interrupted? I welcome the student at the next lesson and follow up on that target."
   entry-routine:
@@ -1717,20 +1705,19 @@ questions:
   - heading: How would you share the work?
   - Offer the task, an accessible version and one question for checking independent understanding. Invite colleagues to bring back anonymous examples of the claims students made. Together decide which part of the task is worth improving. That gives the panel a concrete picture of working with you.
   whole-school-guidance:
-  - heading: What stood out in the plan?
-  - The school asked students about access to support in September 2025. In one group, about 93 per cent knew who the Guidance Counsellor was. Around half did not know how to make an appointment with the Guidance Counsellor or the Chaplain. That distinction matters. A student can name the right person and still be unsure how to ask for help.
-  - The plan proposed a “Who to Go To” campaign, classroom reminders and visits to both offices during First Year induction. It set a target of at least 90 per cent knowing how to make an appointment by May 2026. That was a target. The plan does not report whether it was reached.
+  - {"heading": "How does a student find support?", "links": [["St Mary’s CBS, Portlaoise · Guidance and Support", "https://portlaoisecbs.com/guidance-support/"]]}
+  - "The school describes subject-choice workshops for Third Year and TY and individual careers guidance for Sixth Years. I’d check that a student knows how to contact the guidance team and help them identify the question they want to ask."
   - heading: How does guidance show up in an ordinary lesson?
-  - Think of your question at the end of homework. “Which part were you least sure of?” A student points to the first line of a graph question. Ask them to talk it through, try another example and decide what to practise next. Check the new example together tomorrow. That is educational guidance in the classroom. The school calls it Learning to Learn.
+  - Think of your question at the end of homework. “Which part were you least sure of?” A student points to the first line of a graph question. Ask them to talk it through, try another example and decide what to practise next. Check the new example together tomorrow. That is educational guidance in the classroom.
   - The personal and social dimension might be noticing that a usually confident student has stopped volunteering. A private conversation gives them a chance to explain. Career development might start when a student sees the same graph being used to interpret measurements in a workplace.
   - heading: Guidance for all, for some and for a few
-  - For all, build reflection into lessons and explain where the subject can lead. First Years sample optional subjects and reflect on what they discover. For some, a small group might need extra help comparing Senior Cycle options. For a few, a difficult transition or personal crisis may call for individual specialist support. Stay involved as their teacher and check how they are getting on.
-  - St Caimin’s has separate Junior and Senior Student Support Teams. The plan describes weekly meetings, a named person responsible for following up and an update at the next meeting. Students can seek help themselves and subject teachers can refer. The Chaplain has the main responsibility for personal counselling. The Guidance Counsellor leads on educational and vocational guidance.
+  - For all, build reflection into lessons and explain where the subject can lead. For some, a small group might need extra help comparing Senior Cycle options. For a few, a difficult transition or personal crisis may call for individual specialist support. Stay involved as their teacher and check how they are getting on.
+  - "When support is needed, agree with the appropriate colleague who will follow up. Check back with the student. A referral matters only if the student can access the help they need."
   - heading: What if a student wants to change level?
-  - Ask, “What has prompted this now? Which part is causing difficulty? What would you like to keep open?” Listen to the student, review work over time and agree what support might help. The plan describes CAT4 results as one part of the picture. A test score alone cannot settle the decision.
-  - For a Senior Cycle change, the student brings a note to the Vice-Principal, who checks feasibility and consults the teachers involved. Moving from Higher to Ordinary Level Maths or dropping a Science can affect course entry. The Guidance Counsellor discusses the implications and shares the relevant entry requirements. The student and parent or guardian review and sign the form before it goes back to the Vice-Principal for confirmation.
-  - heading: What could you bring to Shannon?
-  - Use the visit to the University of Limerick as your own example. Students heard about how researchers use mathematical modelling in their work. Then describe what you would like to do here. The plan suggests stronger links with local employers through Science Week.
+  - Ask, “What has prompted this now? Which part is causing difficulty? What would you like to keep open?” Listen to the student, review work over time and agree what support might help. A test score alone cannot settle the decision.
+  - "Before a change of subject or level, I’d ask the guidance team to check the implications for the routes the student is considering. I’d discuss the evidence with the student and family and follow the school’s current arrangements."
+  - {"heading": "How could you connect Maths to careers?"}
+  - Use the visit to the University of Limerick as your own example. Students heard about how researchers use mathematical modelling in their work. Then describe what you would like to do here. One possibility is to invite a local employer to contribute to Science Week.
   - A technician could bring in a set of measurements and explain how they decide whether a component is within tolerance. Students could plot the readings, explain their decision and ask how the technician trained. Give apprenticeships, further education and university routes equal attention. Finish by asking each student to name one skill they used and one route they would like to explore.
   education-care-facilities:
   - heading: Connect the equipment to the student
@@ -1745,42 +1732,23 @@ questions:
   - heading: Make the exchange reciprocal
   - Thank the colleague for one observation that surprised you. Decide what to try and invite them back to see the effect. Offer to observe a question of their choosing. The value for both of you lies in a shared enquiry into learning.
   sip-evolution:
-  - {"heading":"St Caimin’s published priorities · 2012–2027"}
-  - "The school’s archive contains nine documents. The dates below distinguish targets from reported outcomes. The 2022–23 archive link opens the 2021–22 report. The 2024–25 plan describes the preceding year’s consultation."
-  - {"heading":"2012–16 · Literacy, numeracy and Learning to Learn"}
-  - "The first cycle focused on reading, common literacy strategies, estimation, fractions, percentages, attitudes to Maths and independent learning. The Mathematics department shared approaches to percentages and graphing across subjects. Students could plot their results in their journals and track their own progress."
-  - {"heading":"2016–18 · Managing Myself"}
-  - "The school prioritised students setting learning targets and asking for explanations when they needed them. Students reviewed Christmas results with tutors, planned for improvement and used success criteria to judge their work."
-  - {"heading":"2018–19 · Assessment and reporting"}
-  - "The school reviewed continuous assessment, feedback in lessons and reports, and arrangements for parent–teacher meetings. The 2018–20 plan asked departments to agree assessment schedules and make feedback specific enough for students to act on."
-  - {"heading":"2019–20 · Consolidating earlier priorities"}
-  - "The school continued its existing plans. It extended study skills and goal setting into Second Year, developed formative comments for reports and provided professional learning on assessment for learning, including learning intentions and success criteria."
-  - {"heading":"2020–21 · Feedback, continuous assessment and digital learning"}
-  - "The school reviewed assessment and reporting, extended Learning to Learn and supported its Digital Learning Plan. Staff explored how to share learning intentions and success criteria digitally and give students formative feedback."
-  - {"heading":"2021–22 · Homework and student responsibility"}
-  - "The school wanted more students to make a genuine attempt at homework and submit it on time. Actions included differentiated tasks, student feedback on task design, formative feedback and supported study."
-  - {"heading":"2022–23 · Homework target and wellbeing review"}
-  - "The 2021–22 report set a target to reduce recorded instances of ‘no homework’ from 56% to 46% by the end of 2022–23. The 2024–25 plan also records the school’s review of wellbeing and the impact of the pandemic."
-  - {"heading":"2023–24 · Consultation reported in the following plan"}
-  - "Surveys and focus groups explored participation in extracurricular activities and its relationship with wellbeing and engagement. The school also considered healthy eating and how inclusive teaching could address learning missed during school closures."
-  - {"heading":"2024–25 · Participation, healthy eating and differentiation","jump":"2024–25"}
-  - "The school aimed to support attendance and attainment through extracurricular activities, improve healthy eating options and give students more choice in how they learn. Page 5 of the original plan identifies differentiated teaching, assessment and homework, with Universal Design for Learning resources in subject plans."
-  - "The target was to raise the proportion of students reporting varied learning opportunities from 73% to 80%. The next report records whole-staff training and changes to subject schemes of work. It does not report an outcome for that 80% target."
-  - {"heading":"2025–26 · Wellbeing, attendance and sustainability"}
-  - "The school targeted greater satisfaction with healthy food options, fewer students missing at least 20 days and more effective recycling. It continued to monitor participation and differentiation."
-  - "The attendance target was a fall from 21% to 12%. The next report records 15.3%, an improvement of 5.7 percentage points. The report also records five recycling bins collected each week, meeting the target."
-  - {"heading":"2026–27 · AI, assessment and academic integrity","jump":"2026–27"}
-  - "The school wants teachers and students to use AI effectively and ethically. The plan gives particular attention to Additional Assessment Components, the accuracy of AI responses and students’ capacity to think independently."
-  - "Three targets guide the work. The school aims to establish agreed guidance on AI, increase staff confidence in guiding students from 50% to at least 75%, and ensure at least 75% of the Transition Year students, first-year Leaving Certificate students and parents surveyed understand acceptable use in assessments. Wellbeing, attendance and sustainability remain under review."
+  - {"heading": "What did we learn from reviewing two papers?", "jump": "Assessment"}
+  - "In the Second Year example, the joint review changed the papers. It clarified what the questions would let us judge. To show a change in learning, I’d need to compare student responses over time."
+  - {"heading": "Which part of the question is causing difficulty?", "jump": "Access"}
+  - "A student can calculate the cost of three tickets but misses a booking fee charged once per order. Ask them to sketch the purchase and point to each cost. If the wording is the obstacle, simplify it while keeping the decision about the fee."
+  - {"heading": "What would independent work look like?", "jump": "Independence"}
+  - "A worked example can show how to handle a fixed cost. Next time, present a different context, such as a delivery charge plus a price per item. Ask the student to choose a representation and explain why one cost is counted only once."
+  - {"heading": "What could I bring to a department meeting?", "jump": "Review"}
+  - "Bring two anonymised attempts, the original task and the support offered. Ask a colleague which decision the student made independently. Agree one change to the next task and a date to compare the work again."
   inspection-sse:
   - heading: "What would a baseline look like?"
   - "Your proposed focus is independent problem-solving. Give a mixed set of questions without naming the method. Count who selects a suitable method and who can justify it. Collect the student’s explanation of what helped or hindered them. Compare samples with a colleague before agreeing the target."
-  - heading: "What has the school already done?"
-  - "The Cycle 1 review gives an example of common approaches to estimation, percentages and graphing. The 2016–2018 plan develops student goal setting. The next reports address feedback, digital assessment and homework. The 2024–2025 plan includes differentiation, and the 2025–2026 plan sets attendance, wellbeing and sustainability targets."
+  - {"heading": "What can a published example tell us?", "links": [["St Mary’s CBS, Portlaoise · Digital Learning Framework 2018–21, p. 4", "https://portlaoisecbs.com/wp-content/uploads/2021/04/Digital-Learning-Framework-2018.2021.pdf#page=4"]]}
+  - "The school used staff feedback to inform digital planning in 2018. I’d ask what the current focus is and add a question for students. “Which part of the feedback helped you decide what to do next?” Compare their replies with the changes they actually made."
   - heading: "How do you distinguish progress from meeting a target?"
-  - "The previous attendance aim was to reduce the proportion missing 20 days or more from 21% to 12%. The next report records 15.3%. That is an improvement of 5.7 percentage points, with 3.3 points still to go. Check the groups compared before proposing a cause."
-  - heading: "What could you bring to this year’s priority?"
-  - "The 2026–2027 plan focuses on ethical and effective AI use. In a joint Science and Maths task, ask students to test a generated claim against measurements, explain their choice of method and then evaluate a fresh claim independently. Agree a review date and report which reasoning improved and which part still needs teaching."
+  - "For example, suppose 12 of 24 students initially justified their choices. If 16 of the same 24 now do so against a target of 18, that is progress with two more needed to reach the target. Look at individual changes and the support available on each task."
+  - {"heading": "What could you offer colleagues?"}
+  - "In a joint Science and Maths task, ask students to test a generated claim against measurements, explain their choice of method and then evaluate a fresh claim independently. Agree a review date and report which reasoning improved and which part still needs teaching."
   inspection-looking-at-our-school:
   - heading: Put the framework beside a real task
   - Use the learning and teaching dimension to look at one decision from four perspectives. What students learn, what they experience, what you do as a teacher and what you work on together with colleagues can all be seen in a small set of work.
@@ -1873,7 +1841,7 @@ questions:
   - If you say that you value independence, put a picture beside it. Think of sitting beside a student who waits for you to start every example. You ask, “Show me where you’d begin.” You give them time. On the next example you watch to see which decision they make without you.
   - That moment links your mathematical experience with your learning support work. You can see the structure of the problem, explain it in more than one way and judge when to step back. If the panel wants an example of a resource, you have your visualiser, your expansion frame and your personalised reassessments to draw on.
   - heading: Finish in the school
-  - For St Caimin’s, you can say honestly that you have taught there on short cover and would welcome the opportunity to return. For another school, use the reason that genuinely brings you there. Leave room for the panel to choose which part of your story to explore.
+  - "Close with a concrete contribution. For instance, explain how you’d use one student’s question to plan tomorrow’s starter, then share the revised task with the department."
   recent-science-maths:
   - heading: Answer the timetable question first
   - Use the distinction already in your experience. You taught both subjects together from 2021 to 2024. The greater part of your recent timetable has been Maths and learning support, with Science and Physics cover at Glenstal. Give one example that shows the connection.
@@ -1910,11 +1878,11 @@ questions:
   - Seek advice from the colleague with the appropriate responsibility. Use the agreed secure route and follow through. Confidentiality allows necessary reporting to those responsible for acting. If the matter is a child protection concern, use the safeguarding procedures without delay.
   gdpr:
   - heading: Professional judgement and accountability
-  - "Section 1.6 of St Caimin’s policy assigns controller responsibility to the Board and co-ordination to the Principal. The school determines the purpose and lawful basis. As a teacher, I work within that authority and keep a record that I can justify to the student, the family and the school."
+  - "I check the purpose of the record, who needs it and where it belongs. I follow the school’s data protection arrangements and ask for guidance if I am unsure whether information should be shared."
   - heading: How much of a report should travel?
   - "Suppose a Science teacher needs to plan a laboratory session. A student may need a visual sequence, an agreed role and a quieter position. I share the agreed provision and any essential medical or safety information with the appropriate staff. A wider circulation of clinical history would require a separate justification."
   - heading: A parent asks for all my notes
-  - "I recognise that as a possible subject access request, even if it is made orally. I record when I received it, refer it immediately under the school’s Data Subject Rights Procedure and preserve records in every relevant format. The response is normally due within one month."
+  - "I recognise that as a possible subject access request, even if it is made orally. I record when I received it, refer it immediately under the school’s agreed procedure and preserve records in every relevant format. The response is normally due within one month."
   - "A parent may be entitled to act for the student. The school considers the student’s evolving capacity, wishes and best interests, the authority of the requester and any third-party information. I assist the search and leave decisions about access and redaction to the controller."
   - heading: Introducing a digital resource
   - "If I can test an assessment tool with invented responses, I do. Before processing identifiable work, the school needs to consider the purpose, provider, access, retention and security. A Data Protection Impact Assessment is required before processing likely to pose a high risk to people’s rights and freedoms."
@@ -1989,7 +1957,7 @@ questions:
   - heading: Which part of this post draws on your range?
   - "Take a single Science investigation. Ask one student to choose a measuring scale, another to explain the shape of the graph and a third to challenge the conclusion. Describe how your experience in Maths, Science and learning support helps you plan access and challenge together."
   - heading: What would the school see in the first few weeks?
-  - "You have taught here on short cover. Keep that experience distinct from what you would do on return. Agree common language for estimation and graphing, check the learning with a fresh task and share an anonymised example with colleagues."
+  - "Agree common language for estimation and graphing, check the learning with a fresh task and share an anonymised example with colleagues."
   - heading: Where do the school’s values enter the answer?
   - "Suppose a student in a group notices an important error but finds writing slow. Give them time to explain the observation and a genuine role in testing it. That is a concrete way to show care, fairness and intellectual challenge in the same lesson."
   maths-reform-resignations:

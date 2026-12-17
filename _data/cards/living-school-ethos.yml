@@ -6,49 +6,32 @@
   "created_at": "2026-12-12",
   "headingPrompts": true,
   "answer": [
-    "I’d want every student in St Caimin’s to be able to say, “He knows me, he listens to me and he expects me to do well.”",
-    "Care starts with knowing each student’s baseline. I monitor changes in engagement or progress and check in privately when something shifts.",
-    "Respect means taking students’ views seriously, protecting their dignity and addressing difficulties discreetly.",
-    "I build community by sharing what works with colleagues and contacting home with good news as well as concerns.",
-    "My work in special classes and my experience outside teaching have shaped my approach to inclusion. I’ve planned for Level 1 and Level 2 Learning Programmes.",
-    "For me, equality means every student gets a worthwhile challenge, with the support they need to take it on.",
-    "Justice means intervening when a student is excluded or demeaned.",
-    "Fairness means hearing each account, applying the school’s Code of Behaviour consistently and following up."
+    "I’d want every student to be able to say, “He knows me, he listens to me and he expects me to do well.” That’s what “From each, their best” means to me.",
+    "Take a Maths lesson. I might ask everyone to make as many different rectangles as they can with all 24 square tiles. Turning a rectangle around doesn’t give us a new one.",
+    "A student who finds the written instructions difficult could show me an arrangement and explain it. Then I’d ask, “How can you prove you’ve found them all?” The student who needed help reading the question might be the first to see the proof.",
+    "If someone laughs at an attempt, I step in. I want that student to feel able to offer the next idea. I’d check in privately and pay attention to who joins in next time."
   ],
   "headings": [
     {
-      "heading": "Care",
-      "recall": "Care starts with knowing each student’s baseline. I monitor changes in engagement or progress and check in privately when something shifts."
+      "heading": "Expectations",
+      "recall": "What would each student say about being in my class?"
+    },
+    {
+      "heading": "One shared problem",
+      "recall": "Use 24 tiles, counting rotations once."
+    },
+    {
+      "heading": "Inclusion and challenge",
+      "recall": "Remove a reading barrier and keep the proof open to everybody."
     },
     {
       "heading": "Respect",
-      "recall": "Respect means taking students’ views seriously, protecting their dignity and addressing difficulties discreetly."
-    },
-    {
-      "heading": "Community",
-      "recall": "I build community by sharing what works with colleagues and contacting home with good news as well as concerns."
-    },
-    {
-      "heading": "Inclusion",
-      "recall": "My work in special classes and my experience outside teaching have shaped my approach to inclusion. I’ve planned for Level 1 and Level 2 Learning Programmes."
-    },
-    {
-      "heading": "Equality",
-      "recall": "For me, equality means every student gets a worthwhile challenge, with the support they need to take it on."
-    },
-    {
-      "heading": "Justice",
-      "recall": "Justice means intervening when a student is excluded or demeaned."
-    },
-    {
-      "heading": "Fairness",
-      "recall": "Fairness means hearing each account, applying the school’s Code of Behaviour consistently and following up."
+      "recall": "Act on ridicule, follow up and notice who contributes."
     }
   ],
   "searchAliases": [
-    "St Caimin’s",
-    "St Caimins",
-    "seven core values",
+    "Portlaoise CBS",
+    "From each, their best",
     "care",
     "respect",
     "community",
@@ -56,19 +39,26 @@
     "equality",
     "justice",
     "fairness",
-    "gifted"
+    "gifted",
+    "24 tiles",
+    "factor pairs"
   ],
   "longAnswer": [
     {
-      "heading": "Previous answer (kept for comparison)",
+      "heading": "Why four rectangles?",
       "paragraphs": [
-        "I’d want every student in St Caimin’s to be able to say, “He knows me, he listens to me and he expects me to do well.”",
-        "Care starts with noticing when a student who usually contributes goes quiet. I check in privately. Respect is how I handle a wrong answer. I say, “Talk me through your thinking,” and I expect the class to listen.",
-        "I build community by sharing what works with colleagues and ringing home with good news as well as concerns.",
-        "My work in Dún Chaoin, a special class, shaped how I think about inclusion. If we’re working on money, I’d plan with the student and the team for them to choose and pay for their own lunch in the canteen.",
-        "For me, equality means everyone gets a challenge. I might ask the whole class to make rectangles using all 24 square tiles. A student with a reading difficulty can build one and explain it. I’d ask a gifted student, “How can you prove you’ve found them all?”",
-        "Justice means I step in when a student is mocked, even in a busy corridor. Fairness means I listen to each account, apply the school’s code consistently and check afterwards that the behaviour has stopped."
+        "The whole-number side lengths are 1 by 24, 2 by 12, 3 by 8 and 4 by 6. If both sides were at least 5, we’d need at least 25 tiles. That rules out any further possibilities."
+      ]
+    },
+    {
+      "heading": "How else do I live that out?",
+      "paragraphs": [
+        "I check in privately if a student who usually contributes goes quiet. I share what works with colleagues and contact home with good news as well as concerns.",
+        "My work in a special class has shaped how I think about inclusion. I’ve planned for Level 1 and Level 2 Learning Programmes. If the agreed aim is independence with money, I’d plan with the student and the team for them to choose and pay for their own lunch in the canteen.",
+        "When someone is mocked I intervene promptly. I listen to each account, apply the school’s Code of Behaviour consistently and check afterwards that the behaviour has stopped."
       ]
     }
-  ]
+  ],
+  "sourceLabel": "St Mary’s CBS, Portlaoise · Mission statement",
+  "sourceHref": "https://portlaoisecbs.com/who-we-are/"
 }

@@ -23,12 +23,12 @@ const inspectionReading = (() => {
  ];
  // Keep each report once. A topic can point to its own page and reading cue.
  // The year is the inspection year.
- const shannon = "St Caimin’s Community School, Shannon";
+ const portlaoise = "St Mary’s CBS, Portlaoise";
  const register = "https://www.gov.ie/en/school-reports/";
  const groups = {
-  caimins: ["St Caimin’s", shannon + " · 91447I", "?roll_number=91447I"],
+  portlaoise: ["Portlaoise CBS", portlaoise + " · 63430G", "?roll_number=63430G"],
   maths: ["Maths", "Mathematics", "?subject=Mathematics"],
-  science: ["Science", "Science and combined science subjects", "?subject=Science"],
+  science: ["Science", "Science, combined science subjects and Computer Science", "?subject=Science"],
   lca: ["LCA Maths", "Leaving Certificate Applied · Mathematical Applications", "?subject=Mathematics+%26+Mathematical+Applications"],
   special: ["Special schools", "Special schools", "?school_level=SPECIAL+EDUCATION"],
   l1lp: ["L1LP", "Junior Cycle · Level 1 Learning Programme"],
@@ -45,58 +45,25 @@ const inspectionReading = (() => {
   }
   return {type, school, year, page, cue, url, topics, extra};
  }
- const otherIrishCopy = "https://assets.gov.ie/static/documents/09fe3ad4/st-caimins-community-school-tullyvarraga-shannon-clare-b37313d3-2877-4d89-b6e.pdf";
  const reports = [
-  report("caimins", "English", shannon, 2025, 3,
-   "Help students retain vocabulary, revisit learning intentions and plan jointly for team teaching.",
-   "https://assets.gov.ie/static/documents/91447I_Subject_Inspection_43195_20250228.pdf"),
-  report("caimins", "Business Studies", shannon, 2023, 3,
-   "Use examples of students’ work to model quality before self-assessment and classroom-based assessments.",
-   "https://assets.gov.ie/static/documents/09fe3ad4/st-caimins-community-school-tullyvarraga-shannon-clare-c29046e6-85a0-4b0f-8b5.pdf"),
-  report("caimins whole inclusion", "Whole-school evaluation", shannon, 2019, 4,
-   "Target support at identified needs and make formative feedback more consistent across lessons.",
-   "https://assets.gov.ie/static/documents/09fe3ad4/st-caimins-community-school-tullyvarraga-shannon-clare-f8195e35-9a73-4ac4-83e.pdf"),
-  report("caimins", "English", shannon, 2018, 3,
-   "Share teaching approaches and class plans systematically across the department.",
-   "https://assets.gov.ie/static/documents/09fe3ad4/st-caimins-community-school-tullyvarraga-shannon-clare-638fab7f-bb53-422c-b82.pdf"),
-  report("caimins", "Gaeilge", shannon, 2017, 10,
-   "Extend collaborative learning and vary assessment across the language skills.",
-   "https://assets.gov.ie/static/documents/09fe3ad4/st-caimins-community-school-8b16a988-a839-492e-897a-63cad7b6c5ea.pdf", {
-    "irish": [3, "Moltaí i nGaeilge"]
-   }),
-  report("caimins", "Wood & Construction Studies", shannon, 2015, 2,
-   "Build on strong oral feedback with written next steps. Include Construction Studies in TY.",
-   "https://assets.gov.ie/static/documents/09fe3ad4/st-caimins-community-school-19b3dca0-ba55-4905-8733-7e4639d074b6.pdf", {
-    "ty": [2, "Include aspects of Construction Studies in the TY programme."]
-   }),
-  report("caimins maths", "Mathematics", shannon, 2015, 3,
-   "Teachers used prior knowledge, higher-order questions and wait time to adapt lessons.",
-   "https://assets.gov.ie/static/documents/09fe3ad4/st-caimins-community-school-4d652ede-f013-4c52-aea2-abb6aa82936b.pdf", {
-    "summary": [2, "Findings and recommendations"],
-    "ty": [4, "Inspectors commended the mixed-ability approach to first-year and TY Mathematics."]
-   }),
-  report("caimins whole", "Whole-school evaluation", shannon, 2012, 3,
-   "Set measurable targets from baseline evidence and check whether the strategies work.",
-   "https://assets.gov.ie/static/documents/09fe3ad4/st-caimins-community-school-11e0e0bd-ca13-46ea-9a1c-f2fdddb10688.pdf"),
-  report("caimins", "English", shannon, 2011, 2,
-   "Extend active learning, team teaching and opportunities for personal reading.",
-   "https://assets.gov.ie/static/documents/09fe3ad4/st-caimins-community-school-15aa8be8-75b8-4618-9b27-76811624bc65.pdf"),
-  report("caimins", "Home Economics", shannon, 2008, "_Toc214100726",
-   "Differentiate practical work in mixed-ability classes. The Department index labels this file as Wood and Construction Studies.",
-   "https://assets.gov.ie/static/documents/09fe3ad4/st-caimins-community-school-shannon-clare.htm"),
-  report("caimins", "Guidance", shannon, 2008, "_Toc214099817",
-   "Coordinate Guidance with SPHE and involve students, families and community representatives in planning.",
-   "https://assets.gov.ie/static/documents/09fe3ad4/st-caimins-community-school-shannon-clare-56190f45-117c-4bea-9783-59ca371ac2e.htm"),
-  report("caimins inclusion", "Special educational needs", shannon, 2010, 8,
-   "Inspectors commended retesting and recommended tracking the impact of support and extending team teaching.",
-   "https://assets.gov.ie/static/documents/09fe3ad4/st-caimins-secondary-school-shannon-clare.pdf", {
-    "maths lca": [3, "Team teaching supported LCA students in Mathematics, Gaeilge and Vocational Preparation."],
-    "support": [3, "Team teaching in LCA Maths"],
-    "voice": [6, "Student views on team teaching"]
-   }),
-  report("caimins science", "Science", shannon, 2007, "_Toc184549281",
-   "Recognise the skills students demonstrate while carrying out practical work when awarding marks.",
-   "https://assets.gov.ie/static/documents/09fe3ad4/st-caimins-community-school-tullyvarraga-shannon-clare.htm"),
+  report("portlaoise science", "Computer Science", portlaoise, 2023, 4,
+   "The inspector saw effective pair work and recommended more planned collaboration and peer assessment.",
+   "https://portlaoisecbs.com/wp-content/uploads/2023/06/63430G_Subject-Inspection_33635_20230210.pdf"),
+  report("portlaoise", "French", portlaoise, 2020, 3,
+   "The report recommends directing more questions to individuals to check learning and pitch the challenge.",
+   "https://portlaoisecbs.com/wp-content/uploads/2020/03/63430G_Subject-Inspection_14633_20200129.pdf"),
+  report("portlaoise", "SPHE", portlaoise, 2017, 4,
+   "Inspectors saw discussion, pair work or group work in every lesson. Some activities needed clearer structure.",
+   "https://portlaoisecbs.com/wp-content/uploads/2019/09/63430G_Subject-Inspection_4819_20171005.pdf"),
+  report("portlaoise", "Business subjects", portlaoise, 2016, 3,
+   "In the strongest lessons students knew what they should learn and reviewed their progress before finishing.",
+   "https://www.portlaoisecbs.com/wp-content/uploads/2016/08/Business-Subjects-Inspection-Report-Jan-2016.pdf"),
+  report("portlaoise ty", "Transition Year", portlaoise, 2014, 3,
+   "A teacher used a survey to plan activities around students’ interests. One Irish lesson involved commentary on Gaelic football.",
+   "https://www.portlaoisecbs.com/wp-content/uploads/2016/02/Transition-Year-Inspection-Report2014.pdf"),
+  report("portlaoise whole inclusion", "Whole-school evaluation", portlaoise, 2012, 3,
+   "In 2012 inspectors recommended recording how allocated supports related to individual learning needs.",
+   "https://www.portlaoisecbs.com/wp-content/uploads/2016/02/Whole-School-Inspection-Report-May-2012.pdf"),
   report("maths", "Mathematics", "St Joseph’s CBS, Fairview", 2025, 3,
    "Develop conceptual understanding and give students time to reason independently.",
    "https://stjosephsfairview.ie/wp-content/uploads/2026/01/Subject-inspection-Maths-Jan-2025.pdf", {
@@ -484,7 +451,7 @@ const inspectionReading = (() => {
   const [page, cue] = reading;
   const row = element("div");
   row.dataset.reportTitle = type + " · " + school + " · " + year;
-  const isSchool = group === "caimins";
+  const isSchool = group === "portlaoise";
   const tag = element("strong", "", isSchool ? String(year) : type);
   const links = element("div", "report-links");
   const main = readingLink(item, page, isSchool ? type : school + " · " + year);
@@ -500,7 +467,7 @@ const inspectionReading = (() => {
  function searchReading(item, group, words) {
   const primary = item.topics.get(group) || [item.page, item.cue];
   if (!words.length) return primary;
-  const context = [item.school, item.type, item.year, item.school === shannon ? "91447I" : "", ...[...item.topics.keys()].map(k => groups[k].slice(0,2).join(" "))].join(" ");
+  const context = [item.school, item.type, item.year, item.school === portlaoise ? "63430G" : "", ...[...item.topics.keys()].map(k => groups[k].slice(0,2).join(" "))].join(" ");
   // All reports can match a topic-specific passage and link straight to that page.
   const choices = group === "all" ? [primary, ...item.topics.values()] : [primary];
   return choices.find(([,cue]) => {
@@ -535,7 +502,7 @@ const inspectionReading = (() => {
   reset.type = "button";
   empty.append("No matching reports. ", reset);
   const collections = new Map();
-  let selected = "caimins";
+  let selected = "portlaoise";
   function display() {
    const words = normalise(search.value).trim().split(/\s+/).filter(Boolean);
    const rows = [];
@@ -549,7 +516,7 @@ const inspectionReading = (() => {
    empty.hidden = !!rows.length;
   }
   function select(key) {
-   selected = collections.has(key) ? key : "caimins";
+   selected = collections.has(key) ? key : "portlaoise";
    search.value = "";
    for (const a of filters.children) {
     if (a.dataset.collection === selected) a.setAttribute("aria-current","true");
@@ -559,11 +526,12 @@ const inspectionReading = (() => {
    const query = groups[selected][2];
    source.href = register + (query || "");
    source.textContent = query ? "Department records ↗" : "Search gov.ie ↗";
-   list.classList.toggle("shannon-reports", selected === "caimins");
+   list.classList.toggle("single-school-reports", selected === "portlaoise");
    note.replaceChildren();
-   if (selected === "caimins") {
-    note.append("The Department lists 14 records. Its ", external(otherIrishCopy + "#page=10", "second Gaeilge entry"),
-     " repeats the same report. The SEN report dates the inspection to 23 November 2010. The register files it under 2008.");
+   if (selected === "portlaoise") {
+    note.append(external("https://acrobat.adobe.com/id/urn:aaid:sc:EU:9d217a9d-24a4-43c9-afae-d5cc2a1a017c", "Whole-school evaluation · February 2025 ↗"),
+     " · ", external("https://portlaoisecbs.com/des-inspection-reports/", "School inspection archive ↗"),
+     ". The six earlier reports below describe practice at the time of each inspection.");
    } else if (selected === "lca") {
     note.textContent = "Includes LCA teaching, joint subject inspections, follow-through and programme evaluations covering numeracy. Some recommendations apply to the whole mathematics department.";
    } else if (selected === "l1lp" || selected === "l2lp") {

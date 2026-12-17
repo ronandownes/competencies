@@ -1,5 +1,437 @@
 // Each point gives the PDF page (0 if unpaged), heading, key point and explanation.
 const readingSummaries = {
+  "literacy-implementation": {
+    "lead": "How could Maths and Science teachers agree on one measurable improvement?",
+    "points": [
+      [
+        14,
+        "Across subjects",
+        "The plan connects numeracy with digital and financial literacy.",
+        "A common approach to choosing graph scales can travel across subjects."
+      ],
+      [
+        18,
+        "Agree a measure",
+        "Use assessment evidence to define a time-bound target.",
+        "Choose comparable tasks and agree which part of the solution will count as evidence."
+      ],
+      [
+        19,
+        "Plan for access",
+        "Build inclusive design into the task.",
+        "Give students an accessible way to show how they chose a scale."
+      ]
+    ],
+    "example": "I would compare two sets of work on graph scales, ask students what helped and check for transfer to a Science investigation."
+  },
+  "digital-strategy-2027": {
+    "lead": "Which part of learning improves when I introduce a digital tool?",
+    "points": [
+      [
+        22,
+        "Teaching decision",
+        "Start with the intended learning and choose a tool that helps students reason.",
+        "Ask students to predict what they expect to see before changing the display."
+      ],
+      [
+        28,
+        "Access",
+        "Consider which students might need another way to take part.",
+        "Offer a labelled diagram and an explanation alongside an interactive graph."
+      ],
+      [
+        38,
+        "Reflection",
+        "Review the effect on learning.",
+        "Compare explanations before and after the activity."
+      ]
+    ],
+    "example": "I’d ask students to predict how a change in slope will affect a line. I’d then ask them to sketch another line independently on paper."
+  },
+  "jc-maths-assessment-guidelines": {
+    "lead": "What does the investigation reveal about a student’s own mathematical reasoning? Check the arrangements for the relevant cohort.",
+    "points": [
+      [
+        9,
+        "Authenticity",
+        "Students need to be able to explain their own decisions.",
+        "Ask how they decided which information to use."
+      ],
+      [
+        10,
+        "Investigation",
+        "A mathematical investigation gives students choices about how to tackle the problem.",
+        "Ask what they tried and why they changed their approach."
+      ],
+      [
+        34,
+        "Feedback",
+        "Feedback can help a student see a specific way to improve their work.",
+        "Allow time to act on a comment and explain the revision."
+      ]
+    ],
+    "example": "I’d ask a student to explain why they chose a particular graph. I’d give them a chance to improve the labels and reconsider whether the diagram supports their conclusion."
+  },
+  "cbs-homework": {
+    "lead": "How will I know what a student can now do independently?",
+    "points": [
+      [
+        2,
+        "Choose the purpose",
+        "Homework gives students another chance to practise a skill or investigate an idea.",
+        "Revision, model making and preparation for an assessment all count."
+      ],
+      [
+        3,
+        "Make the work accessible",
+        "Students record homework in their journal.",
+        "Teachers put each lesson’s work on Teams so that absent students can catch up."
+      ],
+      [
+        6,
+        "Check the learning",
+        "Teachers adapt the length and challenge of tasks to students’ needs and give feedback.",
+        "This edition mentions VSware for recording missed work. Check which system the school uses now."
+      ]
+    ],
+    "example": "I would set two short equations and ask students to mark the first step they found difficult. I would use those steps to choose the next morning’s worked example."
+  },
+  "cbs-behaviour": {
+    "lead": "How can I protect everyone’s chance to learn while responding fairly to disruption?",
+    "points": [
+      [
+        3,
+        "Set the tone",
+        "Teachers recognise good work and respond to students consistently and courteously.",
+        "They keep a record of serious incidents and repeated difficulties."
+      ],
+      [
+        6,
+        "Recognise progress",
+        "A teacher can praise a contribution in class or draw the Year Head’s attention to it.",
+        "The code also suggests a positive note in the student’s journal."
+      ],
+      [
+        7,
+        "Respond proportionately",
+        "Teachers can usually address an isolated disruption in class.",
+        "For persistent disruption, the referral process can involve agreeing a strategy with parents, while serious incidents may go straight to senior management."
+      ]
+    ],
+    "example": "If a student repeatedly interrupts a partner’s explanation, I would pause the pair, agree who explains and who checks the next solution, then recognise a thoughtful question from the listener."
+  },
+  "cbs-aen-assessment": {
+    "lead": "What does the test result add to what I have seen in class?",
+    "points": [
+      [
+        2,
+        "Look beyond a score",
+        "The AEN team considers classroom observations, family information and the student’s own perspective alongside test results.",
+        "A student’s command of English can affect performance on a test."
+      ],
+      [
+        4,
+        "Read the profile",
+        "CAT4 looks at verbal, non-verbal, quantitative and spatial reasoning.",
+        "The policy highlights the relevance of reasoning with diagrams to Maths and Science."
+      ],
+      [
+        5,
+        "Check attainment",
+        "The Progress Test in Maths gives teachers a separate measure of mathematical attainment.",
+        "Teachers can compare this evidence with their own judgements about a student’s work."
+      ]
+    ],
+    "example": "I would give the same ratio problem first in words and then as a diagram. I would compare how the student sets up each solution before deciding what support to try."
+  },
+  "cbs-solas": {
+    "lead": "What will help a student take part in the next mainstream Maths lesson?",
+    "points": [
+      [
+        5,
+        "Prepare for participation",
+        "The special class can support learning before or after a mainstream lesson.",
+        "The timetable reflects individual needs and can change during the year."
+      ],
+      [
+        6,
+        "Give notice of tests",
+        "Subject teachers give students advance notice of class tests.",
+        "The policy allows students in the special class to take a classroom test there with support."
+      ],
+      [
+        8,
+        "Agree a learning target",
+        "The class teacher remains responsible for each student’s progress.",
+        "The class teacher and special class team agree targets and adapt classroom activities to help students reach them."
+      ]
+    ],
+    "example": "I would share a labelled triangle with the Solas team before a lesson on trigonometry. In class I would check whether the student can identify the hypotenuse when I rotate the triangle."
+  },
+  "cbs-guidance": {
+    "lead": "Where does Maths help a student make an informed choice about the future? This copy covers 2024/25 and has no ratification date on its cover.",
+    "points": [
+      [
+        9,
+        "Include subject teachers",
+        "The plan gives subject teachers a role in guidance alongside specialist staff.",
+        "Departments can build relevant guidance activities into their subject plans."
+      ],
+      [
+        10,
+        "Show what a subject involves",
+        "The school used workshops and sample lessons to help students choose Senior Cycle subjects.",
+        "Teachers explained what students would study and how their work would be assessed."
+      ],
+      [
+        12,
+        "Connect with Guidance",
+        "Sixth years can benefit from group sessions and individual guidance when planning their next steps.",
+        "The plan covers routes into apprenticeships, work, further education and higher education."
+      ]
+    ],
+    "example": "I would ask sixth years to compare the weekly travel and accommodation costs of two fictional training routes. I would direct individual questions about eligibility to the guidance counsellor."
+  },
+  "cbs-aen": {
+    "lead": "What evidence would help the support team understand a difficulty in Maths?",
+    "points": [
+      [
+        1,
+        "Identify useful evidence",
+        "The brochure lists assessments of reading, mathematics and handwriting.",
+        "The Maths measures include the Progress Test in Maths and a Drumcondra test."
+      ],
+      [
+        2,
+        "Choose the setting",
+        "The team provides support individually, in small groups or through team teaching.",
+        "The choice depends on the student’s needs and available staffing."
+      ],
+      [
+        2,
+        "Review together",
+        "Mainstream teachers help identify the particular difficulty to work on.",
+        "The team reviews support and can set further targets with input from students and families."
+      ]
+    ],
+    "example": "I would show the support teacher two examples where a student chose the correct operation but misaligned decimal places. We could try a place-value grid and check a fresh calculation together."
+  },
+  "cbs-links": {
+    "lead": "How can the family and I agree on a useful next step?",
+    "points": [
+      [
+        2,
+        "Invite a conversation",
+        "Parents can discuss progress privately at a parent–teacher meeting.",
+        "If the scheduled time is unsuitable, the policy suggests arranging another appointment with the Year Head."
+      ],
+      [
+        2,
+        "Share progress",
+        "The policy provides for two formal reports each year.",
+        "The 2021 document refers to VSware. The school’s parents’ portal now lists Tyro."
+      ],
+      [
+        4,
+        "Coordinate support",
+        "The home–school liaison coordinator works with tutors and the Care Team on students’ needs.",
+        "The role includes monitoring unexplained absences and advising on individual attendance plans."
+      ]
+    ],
+    "example": "At a parent–teacher meeting I would show one problem the student can now solve, ask how practice is going at home and agree on a short task to review in a fortnight."
+  },
+  "cbs-bi": {
+    "lead": "How do I respond to a concern and help check that the behaviour has stopped?",
+    "points": [
+      [
+        12,
+        "Listen and refer",
+        "Listen privately, reassure the student and refer the concern promptly to the Year Head, Deputy Principal or Principal.",
+        "The Year Head leads the response with support from senior management."
+      ],
+      [
+        13,
+        "Involve families",
+        "When bullying has occurred, the school contacts the families involved early to discuss action.",
+        "If a student is worried about parents being told, the school plans with the student how to handle that conversation."
+      ],
+      [
+        14,
+        "Record and review",
+        "The staff dealing with the incident record facts on Appendix A, including dates and the views of students and parents.",
+        "The Year Head or senior management checks back with students and parents within 20 school days of initial contact and reviews the response if bullying continues."
+      ]
+    ],
+    "example": "If I noticed repeated ridicule when a student explained a solution, I would stop it, check in privately and refer the concern without delay. I would record what I saw and monitor subsequent group work."
+  },
+  "cbs-attendance": {
+    "lead": "What can I do when absences begin to interrupt a student’s learning?",
+    "points": [
+      [
+        2,
+        "Take the roll",
+        "Subject teachers check attendance throughout the day.",
+        "This 2021 policy highlights the first lessons in the morning and after lunch. Check the current recording system with the school."
+      ],
+      [
+        4,
+        "Raise concerns early",
+        "The Year Head contacts parents when a pattern of attendance causes concern.",
+        "Tutors, guidance staff and school leaders can help the family identify practical supports."
+      ],
+      [
+        5,
+        "Support a return",
+        "The Care Team tracks students who need help with attendance.",
+        "The strategy encourages staff to recognise improvement and help students re-engage with school."
+      ]
+    ],
+    "example": "I would record attendance and flag repeated absences to the Year Head. On the student’s return I would use one short question to find the first missed step and plan a manageable catch-up task."
+  },
+  "cbs-aup": {
+    "lead": "What must I check before sharing work on screen or online?",
+    "points": [
+      [
+        4,
+        "Teach safe use",
+        "Teachers explain appropriate online behaviour in language students can understand.",
+        "The policy requires teachers to report incidents of online bullying."
+      ],
+      [
+        7,
+        "Protect private information",
+        "Staff only share confidential information with people who need it for their role.",
+        "The policy places specific restrictions on using personal information in presentations, training and testing."
+      ],
+      [
+        8,
+        "Protect accounts",
+        "Staff keep school passwords private and separate from passwords for personal accounts.",
+        "Anyone who suspects that someone else knows their password must change it immediately."
+      ]
+    ],
+    "example": "For a statistics lesson I would build a small fictional dataset and project only the prepared worksheet. I would keep the class register and individual results off screen."
+  },
+  "cbs-wse": {
+    "lead": "Which decisions about a lesson can I justify from the work students produce? The school’s copy records a November 2024 visit. Its cover retains a draft label and page 13 records publication in February 2025.",
+    "points": [
+      [
+        5,
+        "Build on prior learning",
+        "In effective lessons teachers linked the intention to something students already knew and returned to it before the end.",
+        "Pairs worked well when each partner knew the goal, the role and the time available."
+      ],
+      [
+        5,
+        "Plan the level of challenge",
+        "Inspectors found that relying heavily on teacher talk and the same handout for everyone could leave some students disengaged.",
+        "They recommended planning for different needs and giving students a more active part in lessons."
+      ],
+      [
+        6,
+        "Check the reasoning",
+        "Strong questioning gave students time to expand on their answers.",
+        "The report recommends matching assessment to learning outcomes. Written feedback helped most when it addressed the success criteria."
+      ]
+    ],
+    "example": "I’d ask for two mental methods for 3 × 14. In pairs, one student would sketch 3(x + 4) and the other explain the 12. I’d finish with 5(y + 2) and ask everyone to explain the 10 independently."
+  },
+  "cbs-safeguarding": {
+    "lead": "Which local arrangements do I need to know before I start teaching?",
+    "points": [
+      [
+        1,
+        "Identify the contacts",
+        "The school names its designated liaison person and deputy on the first page.",
+        "Check the staff notice for the current contacts and how to reach them."
+      ],
+      [
+        1,
+        "Apply the statement",
+        "The statement covers school activities and procedures for managing identified risks.",
+        "Read the separate risk assessment when planning activities outside the usual classroom routine."
+      ],
+      [
+        2,
+        "Keep training up to date",
+        "The statement sets out arrangements for information and training for staff.",
+        "It also describes how the board reviews the statement and makes it available to the school community."
+      ]
+    ],
+    "example": "Before arranging an individual Maths session, I’d check the agreed room, visibility and supervision arrangements. I’d make sure I knew the current reporting route for a concern."
+  },
+  "cbs-risk": {
+    "lead": "How does the setting change the arrangements I need to check?",
+    "points": [
+      [
+        1,
+        "Map the activity",
+        "The assessment lists one-to-one teaching, learning support and counselling.",
+        "Check which procedures apply to the setting before arranging a session."
+      ],
+      [
+        2,
+        "Recognise the risks",
+        "The school identifies supervision, online communication and individual teaching as areas of risk.",
+        "Consider how a concern would be recognised and reported promptly."
+      ],
+      [
+        3,
+        "Check local procedures",
+        "The school describes arrangements for providing the safeguarding statement to new staff and supporting training.",
+        "Ask where to find the current procedures and how to reach the designated liaison person."
+      ]
+    ],
+    "example": "Before an individual Maths session I’d check the approved room and supervision arrangements. I’d use the agreed school channels to communicate about the session."
+  },
+  "cbs-incident": {
+    "lead": "How can I support students while the school coordinates its response?",
+    "points": [
+      [
+        2,
+        "Recognise the scope",
+        "A critical incident can overwhelm the school’s usual capacity to respond.",
+        "The policy includes events on trips and in the wider community."
+      ],
+      [
+        3,
+        "Use agreed information",
+        "The response team checks facts and coordinates what staff communicate.",
+        "Staff have a role in supervision and in keeping the atmosphere calm."
+      ],
+      [
+        4,
+        "Support the return",
+        "Planning continues as students return to school.",
+        "Staff watch for continuing distress and bring concerns to the appropriate team."
+      ]
+    ],
+    "example": "I would follow the school briefing, maintain a familiar opening routine where appropriate and let the team know privately if a student needed extra support."
+  },
+  "cbs-digital": {
+    "lead": "How did the school use evidence to plan professional learning? This earlier plan gives an example of the process.",
+    "points": [
+      [
+        1,
+        "Start with learning",
+        "The school linked its digital plan to its self-evaluation of teaching and learning.",
+        "Its stated aim was to support engagement and access for different learners."
+      ],
+      [
+        4,
+        "Ask staff",
+        "The digital learning team used a staff questionnaire and discussion to identify needs.",
+        "The school considered short demonstrations and colleagues who could offer practical support."
+      ],
+      [
+        5,
+        "Share and review",
+        "The plan focused on collaboration between teachers.",
+        "It asked teachers to evaluate tools together and share approaches that helped students learn."
+      ]
+    ],
+    "example": "I’d show colleagues how a graphing tool can reveal a misconception about slope. We could compare students’ explanations before and after the demonstration and check them again on paper."
+  },
   "killaloe-group-work": {
     lead: "Every English lesson observed in Killaloe offered pair or group work. The inspector’s account of those six lessons shows how much the quality of the task mattered.",
     points: [
@@ -64,289 +496,13 @@ const readingSummaries = {
     example: "I’d show the incorrect step from 3x + 5 = 17 to 3x = 17. I’d ask what happened to each side and how to restore equality. Once students explain why the right-hand side must become 12, I’d ask them to solve 4x − 3 = 13 and check their answer by substitution."
   },
   "gov-privacy": {
-    lead: "This January 2026 policy explains how the Department of Children, Disability and Equality meets its own data protection obligations. It is a useful public-sector example. At St Caimin’s, staff follow the school’s own procedures.",
+    lead: "This January 2026 policy explains how the Department of Children, Disability and Equality meets its own data protection obligations. It is a useful public-sector example. School staff should check their own school’s procedures.",
     points: [
       [6, "Purpose and lawful basis", "The Department identifies a lawful basis for each use of personal data and limits collection to what the service requires.", "Its two main grounds are a legal obligation and performance of a public task. Using information for a new purpose requires separate consideration."],
       [7, "Accuracy, retention and security", "Records must be accurate, retained for a justified period and protected against unauthorised access or loss.", "The Department considers who needs access, how it would restore records after an incident and how it can test its safeguards."],
       [8, "Accountability and individual rights", "The Department documents its processing activities and assesses proposals that may create a high risk for individuals.", "Privacy notices explain the use of personal information. A person may seek access or correction. Whether a record can be erased depends on the circumstances."]
     ],
     example: "If I design an assessment form, I can justify each field by the decision it informs. If I can check understanding anonymously, I have no reason to collect a student’s name."
-  },
-  "caimins-asiam-student": {
-    "lead": "St Caimin’s invited students in every year to help make the school more autism-friendly. Their job was to suggest changes alongside parents and staff.",
-    "points": [
-      [
-        1,
-        "Who could take part?",
-        "The invitation was open to all year groups.",
-        "A student could approach their year representative or any Student Council member."
-      ],
-      [
-        1,
-        "What would they do?",
-        "Student representatives would meet staff and parents.",
-        "They were asked to offer their own views on how the school could improve."
-      ],
-      [
-        1,
-        "What did the project aim to change?",
-        "The project looked at teaching, inclusion and understanding of autism.",
-        "Students could identify what made participation difficult and help the group think through solutions."
-      ]
-    ],
-    "example": "I’d ask a student to talk me through joining a lab group. If choosing a partner is the difficult part, we could agree pairs in advance and check how that feels."
-  },
-  "caimins-asiam-parent": {
-    "lead": "The school invited parents to work with students and staff to review inclusion, agree targets and put changes into practice.",
-    "points": [
-      [
-        1,
-        "Working group",
-        "Parents would meet online each month with management, staff and student representatives.",
-        "A parent could bring a perspective on what happens before and after the school day."
-      ],
-      [
-        1,
-        "Self-evaluation",
-        "An online toolkit supported reflection on inclusion across school life.",
-        "The areas included teaching and learning, school culture, leadership and staff development. Schools could also share practice with one another."
-      ],
-      [
-        1,
-        "Targets",
-        "The group would set and act on short, medium and long-term priorities.",
-        "The leaflet describes the plan. Ask the school what students and parents found useful afterwards."
-      ]
-    ],
-    "example": "I’d ask what a student finds most tiring about changing rooms. We could try a photo of the destination and check with the student and family whether the change helped."
-  },
-  "caimins-sen": {
-    lead: "Start with the young person’s strengths and the particular barrier. Match the intensity of support to need and agree how to tell whether it helps.",
-    points: [
-      [5, "Inclusion", "Ask what makes it easier to take part, then check who actually participates.", "The policy draws on the NCSE inclusion review and the NCCA definition of exceptional ability. A young person may need both help with writing and harder mathematical work."],
-      [13, "My role", "The subject teacher plans for the learner and consults the SEN team.", "Use the support plan, listen to the student and compare work across settings. Agree a manageable change that can be used consistently by several teachers."],
-      [14, "Three levels", "Support for All, School Support for Some and School Support Plus for a Few describe increasing intensity.", "Page 20 gives examples of supports. Review a specific target with the student and colleagues before deciding whether to maintain, adjust or reduce help."]
-    ],
-    example: "A student explains a graph accurately but loses the scale when copying. Give them labelled axes, then check whether they can plot a fresh set of points independently."
-  },
-  "caimins-guidance": {
-    lead: "Guidance is a whole-school responsibility. A subject teacher helps students understand themselves, make informed choices and find the right person for further help.",
-    points: [
-      [5, "Three areas", "Personal and social development, educational choices and career exploration all belong in guidance.", "A discussion about confidence in Science can lead naturally to subject choice and possible routes into employment or further education."],
-      [18, "My part", "Notice changes, teach study skills, give accurate subject information and follow up on concerns.", "The plan sets out different roles for subject teachers, the guidance team and chaplain. Know whom to contact and help the student make the connection."],
-      [102, "A decision", "Talk through the consequences before a student changes Maths level or drops Science.", "About half of Senior Cycle students knew how to make an appointment, compared with about 82% in Junior Cycle. The plan aimed for at least 90% by May 2026. Pages 111 and 115 distinguish the survey from the target."]
-    ],
-    example: "Before a student leaves Higher Level Maths, I’d look at recent work with them, identify what is causing difficulty and help them check course requirements with Guidance."
-  },
-  "caimins-code": {
-    lead: "The Code links learning, relationships and behaviour. Teach the expected behaviour, recognise it and respond consistently when learning is interrupted.",
-    points: [
-      [7, "Expectations", "Make respect, punctuality, preparation and participation concrete in daily routines.", "Page 9 sets out how the journal supports homework and communication. A student returning from an activity needs a practical way to find the work they missed."],
-      [12, "Recognition", "Notice the behaviour worth repeating. Use specific praise and the school’s recognition systems.", "A quiet acknowledgement can reinforce the precise action a student took. Aim to notice improvement and contribution as well as attainment."],
-      [20, "Response", "Deal with routine disruption promptly, record facts and use the school’s referral process when needed.", "The subject teacher handles minor breaches. Where a journal note is warranted, the parent countersigns it. If that and an appropriate sanction have not worked, or the incident is more serious, refer to the Year Head by incident sheet or online."]
-    ],
-    example: "For repeated calling out, I’d restate the turn-taking routine, speak privately, apply the agreed consequence and check the student can rejoin the work."
-  },
-  "caimins-safeguarding": {
-    lead: "Know the school’s safeguarding procedures before a concern arises. Listen calmly, report promptly and remember that a registered teacher has a personal mandated responsibility.",
-    points: [
-      [2, "Know the route", "Identify the Designated Liaison Person and the deputy from the current school statement.", "The board adopts the Department’s 2025 procedures. Check the named contacts in school and use the deputy when the DLP is unavailable."],
-      [4, "Act promptly", "Listen without leading questions, avoid promises of secrecy and report the concern to the DLP without delay.", "Record the facts and the child’s own words securely. Where the statutory threshold is met, ensure the mandated report is made to Tusla, jointly or individually."],
-      [6, "Prevent harm", "The risk assessment connects ordinary school activities to practical safeguards.", "Check arrangements for supervision, one-to-one contact and activities outside the usual classroom. If there is immediate danger, seek emergency help without delay."]
-    ],
-    example: "A student begins to tell me something worrying after class. I’d give them time, explain that I must share it with people who can help and follow the reporting procedure immediately."
-  },
-  "caimins-bi": {
-    lead: "Hear the student, act discreetly and keep checking until the bullying has stopped. The local recording form is Appendix B.",
-    points: [
-      [9, "Reporting", "Students can approach a teacher or use the confidential online form.", "Reassure the student, protect privacy and find out what happened sensitively. The school lists the people responsible for addressing bullying, including subject teachers."],
-      [10, "Action", "Record what happened, involve parents early and take the student’s views into account.", "Use Appendix B on page 17. Record the form of bullying, the dates, the people consulted and the actions agreed. Follow child protection procedures where a safeguarding concern arises."],
-      [10, "Follow-up", "Re-engage with the students and parents within 20 school days of the initial engagement.", "Check sooner where needed. Establish whether the behaviour has ceased and whether support is working. Review the action if the behaviour continues."]
-    ],
-    example: "I’d put a review date in the school system and check privately whether the student feels safe going back to the place where it happened."
-  },
-  "caimins-admission": {
-    lead: "St Caimin’s is a co-educational, multi-denominational Community School. Its admission policy is also a concise source for its ethos and joint patronage.",
-    points: [
-      [2, "Patronage", "The Bishop of Killaloe and Limerick and Clare Education and Training Board are joint patrons.", "The opening sections describe the history and character of the school. The annual admission notice provides the dates for the relevant intake."],
-      [3, "Seven values", "Care, respect, community, inclusion, equality, justice and fairness shape the school’s approach to education.", "Section 4 links these values to excellence in teaching and learning. The study copy adds a cover, so this is page 2 in the original."],
-      [4, "Daily practice", "Students learn to take responsibility for themselves, for others and for the environment.", "In an interview, choose an ordinary classroom decision that shows the values in action. Explain how you check its effect on students."]
-    ],
-    example: "In a Science practical, rotate who handles equipment, reads the scale and explains the result. Check whose voice is still missing."
-  },
-  "caimins-assessment": {
-    lead: "Assessment informs teaching and gives students and families useful information about progress. The school combines classroom evidence, formal assessments and tracking.",
-    points: [
-      [4, "Teacher records", "Use regular formative and summative assessment and keep results in the agreed systems.", "The policy identifies Teams, VSware and teacher records. A score becomes useful when the student knows what to practise and the teacher revisits the difficulty."],
-      [8, "Classroom assessment", "Plan classroom-based work with colleagues and agree what quality looks like.", "Check the current arrangements for the relevant cohort before using historical assessment dates or task requirements from this policy."],
-      [9, "Tracking", "Use patterns in previous results to identify questions worth asking about progress.", "Page 13 also covers standardised testing and review. Interpret results alongside classwork, student reflection, opportunity to learn and contextual information."]
-    ],
-    example: "A class does well on routine substitution but struggles to build an equation from words. I’d teach that translation explicitly and check it with a new problem."
-  },
-  "caimins-aup": {
-    lead: "School technology supports learning within clear boundaries. Use approved accounts and platforms, protect information and teach students what responsible use looks like.",
-    points: [
-      [3, "Scope", "The policy applies to school activity carried out on personal devices as well as school equipment.", "Check the purpose of the task and the permitted service before students sign in. The same professional boundaries apply online."],
-      [5, "Communication", "Microsoft 365 is the school’s shared platform for communication and learning.", "Use school accounts, check recipients and permissions, and protect passwords. Keep private feedback separate from material intended for the whole class."],
-      [7, "Images", "Check the school’s permission arrangements before taking, storing or sharing images.", "A photograph of a practical may also show faces, names, screens or student work. Consider whether a picture of the apparatus alone would do."]
-    ],
-    example: "To model a graph, I’d post an anonymous worked example in Teams and return individual feedback through a private assignment."
-  },
-  "caimins-rights": {
-    "lead": "St Caimin’s procedure sets out how the school handles requests for access to personal data under Article 15.",
-    "points": [
-      [
-        1,
-        "Recognise the request",
-        "A person may ask whether the school holds their data and seek a copy.",
-        "Record when the request arrived and notify the person responsible for data protection immediately."
-      ],
-      [
-        2,
-        "Verify authority",
-        "The school checks identity and the authority of anyone acting for the data subject.",
-        "Preserve relevant records and assist the search. A request involving a student also requires consideration of that student’s rights."
-      ],
-      [
-        2,
-        "Respond securely",
-        "The normal response period is one month from receipt.",
-        "Use an accessible format. The person responsible for handling the request decides what can lawfully be disclosed."
-      ]
-    ],
-    "example": "If asked for the notes from a meeting about several students, I would refer the request and preserve the original notes so the school can assess third-party information."
-  },
-  "caimins-data": {
-    "lead": "St Caimin’s assigns responsibility as data controller to the Board of Management. The Principal co-ordinates implementation. I am accountable for the records I create, consult and share in my role.",
-    "points": [
-      [
-        4,
-        "Lawful processing",
-        "The school identifies a lawful basis for each purpose. Processing health data also requires an Article 9 condition.",
-        "A student’s result is personal data. A diagnosis disclosed in a report attracts additional protection. Consent is one possible lawful basis and must allow genuine choice."
-      ],
-      [
-        15,
-        "Access and retention",
-        "Share the information each colleague needs to perform their role. Keep records accurate, secure and subject to the retention schedule.",
-        "Refer access requests promptly to the person responsible for data protection. Preserve the records. The school checks authority and considers other people’s rights."
-      ],
-      [
-        7,
-        "Response to a breach",
-        "Report immediately through school procedures, contain any further exposure and record the facts, impact and remedial action.",
-        "The controller assesses risk. Article 33 generally requires notification to the DPC without undue delay and, where feasible, within 72 hours of awareness unless risk is unlikely. Likely high risk also engages Article 34 on informing those affected, subject to exceptions."
-      ]
-    ],
-    "example": "For a laboratory practical I would share the agreed adjustments and critical safety information with the relevant teacher. I would need a separate reason to forward an entire assessment report."
-  },
-  "caimins-homework": {
-    lead: "Homework should consolidate learning and develop independence. The policy shares responsibility between the teacher, the student, the family and the school.",
-    points: [
-      [2, "Purpose", "Choose a task the student can start and complete at an appropriate level.", "The policy includes practice, preparation and study skills. Vary the amount or format where needed while preserving the learning goal."],
-      [3, "Responsibilities", "Teachers can set written, oral or practical work. Students record tasks and catch up on missed work.", "The school also identifies Homework Club and after-school study. Agree how an absent student will find the task and obtain help."],
-      [4, "Follow-through", "Check homework, use the journal for communication and respond to recurring difficulties.", "The duration guidelines refer to overall study. Coordinate expectations and find out what caused a missed task before deciding how to respond."]
-    ],
-    example: "For factorising, I’d set two familiar examples and ask students to identify the step they found hardest. That gives me a starting point for the next lesson."
-  },
-  "caimins-materials": {
-    lead: "The school distinguishes books and core classroom resources supplied through the scheme from equipment students bring themselves.",
-    points: [
-      [2, "Books", "Students retain textbooks from last year. The scheme provides the new textbooks listed by the school.", "Confirm which book and edition the class has before setting work that depends on a particular page."],
-      [2, "Everyday equipment", "Pens, pencils, a ruler and basic stationery appear on the family list.", "The list also includes folders and subject-specific storage. Make the routine predictable so a missing item does not consume lesson time."],
-      [2, "Mathematics", "The list includes a mathematical set and a mesh folder for Maths.", "Other subjects have additional items. Check the current school list before communicating equipment requirements to families."]
-    ],
-    example: "Have a spare set available discreetly. A student who forgets a protractor can still take part in constructing and measuring an angle."
-  },
-  "caimins-induction": {
-    lead: "Induction helps new staff find their feet. The school distinguishes general orientation, student placement and the structured Droichead process for newly qualified teachers.",
-    points: [
-      [5, "First days", "Learn supervision duties, reporting lines, attendance procedures and the school’s information systems.", "Find out where to access current policies, whom to contact about a student and how to get support from the subject department."],
-      [8, "Droichead", "The school-based strand gives a newly qualified teacher structured opportunities to learn through practice.", "The policy describes professional conversations and observation. Check the applicable Teaching Council requirements for the teacher’s cohort."],
-      [10, "Support team", "Trained colleagues work together to guide the teacher through professional learning.", "Agree a focus for observation, discuss what students did and decide what to try next. Keep professional conversations respectful and confidential."]
-    ],
-    example: "Even as an experienced teacher, I’d ask a colleague to walk me through the referral system and the department’s assessment arrangements in my first week."
-  },
-  "sse-cycle": {
-    lead: "Cycle 1 connected literacy, numeracy and learning to learn. Average reading age rose by 6.39 months against a six-month improvement target.",
-    points: [
-      [2, "Targets", "The school wanted reading age to rise by six months and more students to estimate before calculating.", "The target for encouragement to estimate went from 54% to 65%. The target for success with fractions and percentages went from 24.78% to 40%. These measures answer different questions."],
-      [3, "Evidence", "The reported average gain in reading age was 6.39 months.", "This is the average change between tests. It cannot tell us how much any particular student improved or what caused the change."],
-      [4, "Routine", "Build estimation and graph skills into ordinary subject teaching.", "Shared approaches help students recognise the same skill in a new setting. A Science graph is an opportunity to revisit scales and units."]
-    ],
-    example: "Before doing a percentage calculation, I’d ask whether the answer should be closer to ten, fifty or a hundred and ask students to justify their estimate."
-  },
-  "sse-managing": {
-    lead: "The 2016–18 plan asked students to take more control of learning by setting a target, choosing an action and reviewing progress.",
-    points: [
-      [2, "Continuity", "Reading, numeracy and graph routines carried forward from Cycle 1.", "Embedding a routine means students meet it often enough to use it without waiting for a particular teacher."],
-      [3, "Starting point", "Only 14% of students surveyed reported always setting their own learning targets.", "This is a self-report about frequency. Look at students’ actual plans and work as a second source of evidence."],
-      [4, "Action", "Use Christmas results to identify an improvement and agree a target for summer.", "Sharing success criteria helps students identify the exact change they need to make. Build in an earlier checkpoint so they can revise the plan."]
-    ],
-    example: "Instead of asking for a higher mark, I’d have a student identify one recurring error, practise it and show me a corrected example next week."
-  },
-  "sse-2018": {
-    lead: "The 2018–19 report brought classroom feedback, reporting to families and the coordination of assessments into the same improvement plan.",
-    points: [
-      [2, "Starting point", "Departments reviewed what had carried over from literacy and numeracy work.", "A strategy written into a subject plan still needs to appear in lessons. Ask students to show where they used it."],
-      [5, "Feedback", "Reports should tell students how to improve a specific part of their work.", "The plan draws on NCCA formative feedback materials. A useful comment identifies something the learner can act on before the next assessment."],
-      [6, "Coordination", "Agree timing and communicate arrangements for continuous assessment.", "A shared calendar makes it easier for staff and students to anticipate busy periods and plan the work involved."]
-    ],
-    example: "A useful report comment might be “You select the correct graph. Now label both axes with units and check that each interval represents the same change.”"
-  },
-  "sse-2019": {
-    lead: "The 2019–20 review found that students valued assessment for learning where they experienced it. The next challenge was consistency across classes.",
-    points: [
-      [2, "Review", "The school checked study skills, goal setting and classroom assessment.", "Student experience can vary between subjects even where teachers have received the same training. Look at the work produced."],
-      [3, "Staff learning", "Teachers shared practical examples, report comments and approaches to success criteria.", "An internal resource bank and department discussions gave staff a way to adapt an example to their own subject."],
-      [4, "Home", "Families were encouraged to support revision planning, reflection and progress tracking.", "A parent can ask the student to explain what needs improving, how they will practise it and when they will check it."]
-    ],
-    example: "I’d share one anonymous piece of work with a colleague, compare the feedback we would give and decide how to make the next step clearer."
-  },
-  "sse-2020": {
-    lead: "The 2020–21 review connected the Digital Learning Plan with assessment for learning. The important question was what students did with feedback.",
-    points: [
-      [2, "Priorities", "The school continued its work on assessment arrangements and feedback during disruption.", "The report records an extension of the earlier improvement cycle. The school used that time to review how digital learning could support existing goals."],
-      [5, "Evidence", "Staff and student feedback helped the school assess classroom and online practice.", "Gathering responses is useful when it leads to a decision about teaching. Check whether students recognise the criteria for success."],
-      [6, "Practice", "Staff shared ICT examples and developed study and goal-setting supports.", "School newsletters and collaboration gave departments practical approaches to trial. Students requesting additional help could receive more focused support."]
-    ],
-    example: "After a short online quiz, I’d show two anonymous methods, have students explain the difference and use a new question to see whether the misconception persists."
-  },
-  "sse-2021": {
-    lead: "This 2021–22 report sets a homework target for 2022–23. Keep the date of the evidence separate from the year of the proposed action.",
-    points: [
-      [2, "Listen", "The school gathered student feedback about learning and reviewed progress on digital feedback.", "A survey can uncover barriers. Check a sample of work or talk to students before choosing a response."],
-      [3, "Target", "The plan sought to move its VSware measure of missing homework from 56% to 46%.", "That is a proposed reduction of ten percentage points. The report sets a target and does not establish that it was achieved."],
-      [3, "Action", "Vary homework activities and give feedback on completed work.", "Departments can coordinate expectations. Ask whether the length, wording, materials or underlying skill made it hard to start."]
-    ],
-    example: "Offer a choice between annotating a worked example and explaining an error aloud. Check the same mathematical reasoning in both responses."
-  },
-  "sse-2024": {
-    lead: "The 2024–25 plan linked wellbeing with participation, food choices and how teachers adapt lessons so more students experience success.",
-    points: [
-      [2, "Student voice", "The school used surveys and focus groups to examine daily experiences.", "The reported 51% satisfaction with physical activity gave the school a starting point for planning wider participation."],
-      [4, "Participation", "The plan aimed to raise satisfaction with physical activity to 60%.", "A calendar and more opportunities are actions. Student feedback and participation give different kinds of evidence about their effect."],
-      [6, "Differentiation", "Teachers were asked to vary methods and tasks while keeping a worthwhile challenge.", "A student can show the same understanding through a graph, a diagram or a spoken explanation. Compare their success against common criteria."]
-    ],
-    example: "In Science, let students choose how to explain a cooling curve. Everyone still has to identify the trend and back it up with two readings."
-  },
-  "sse-2025": {
-    lead: "The 2025–26 school priorities were healthy eating, attendance and sustainability. Each offers a practical connection between wellbeing and teaching.",
-    points: [
-      [3, "Evidence", "Student feedback, attendance data and a waste review informed the choice of priorities.", "The plan aimed to raise satisfaction with healthy choices from 37% to 46%. The sustainability work also looked at contamination of recycling. Survey views and measured waste answer different questions."],
-      [5, "Attendance", "The plan aimed to reduce the share missing 20 days or more from 21% to 12%.", "Monitor patterns early, work with the agreed school contacts and make it easier for a returning student to rejoin learning."],
-      [6, "Sustainability", "Education about sorting waste goes alongside practical monitoring.", "Counts or weights collected consistently over time can show whether a change is working. Keep the comparison fair by using comparable periods."]
-    ],
-    example: "Students could calculate the percentage of incorrectly sorted items in an anonymous waste audit and propose how they would measure improvement."
-  },
-  "caimins-sse": {
-    lead: "St Caimin’s has one new focus for 2026–27, ethical and effective AI use in teaching, learning and Additional Assessment Components. Wellbeing, attendance and sustainability remain under review.",
-    points: [
-      [2, "Review of 2025–26", "Satisfaction with healthy options rose from 37% to 65%. Weekly recycling collections rose from four bins to five.", "The share missing 20 days or more fell from 21% to 15.3%, still above the 12% target. Ask what helps students return to learning."],
-      [4, "Guidance and staff confidence", "The first two targets cover school guidance, a one-page subject guide and a rise in staff confidence from 50% to at least 75%.", "On page 3, 80% of teachers and 75% of students surveyed reported using AI. Page 5 sets out training, shared resources and a December confidence check."],
-      [6, "Students and parents", "The third target is for at least 75% of TY and first-year Leaving Certificate students and parents to understand appropriate AI use.", "A workshop register shows who attended. A scenario, quiz or reflection tests understanding. The plan sets March 2027 for the student check."]
-    ],
-    example: "I’d ask whether a student can submit an AI-written conclusion if they declare it. They must write their own conclusion. I’d use the answers to improve our subject guide."
   },
   "autism-guide": {
     lead: "Build an individual picture of how the student communicates, regulates, participates and learns. Change the environment and teaching, then check the effect with the student.",

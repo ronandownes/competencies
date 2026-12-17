@@ -3,50 +3,39 @@
   "cardTitle": "SSE Numeracy",
   "domain": "Assessment, Reporting and Feedback",
   "created_at": "2026-12-14",
-  "question": "What did the Cycle 1 numeracy targets tell you, and how would you contribute in Maths and Science?",
+  "question": "How would you check whether students can use a numeracy skill across Maths and Science?",
   "answer": [
-    "What struck me was that the school looked at three different things. Were students encouraged to estimate? Could they work with fractions and percentages? Did they like Maths?",
-    "In Cycle 1, the target for students reporting encouragement to estimate in all their classes went from 54% to 65%. The target for success with fractions and percentages was 24.78% to 40%, and for liking Maths it was 54% to 60%.",
-    "I’d build estimation into a Science practical. Before measuring, I might ask, “Roughly how much is three quarters of a 200 millilitre beaker?” Afterwards, I’d ask students to express their measurement as a percentage of the capacity.",
-    "I’d agree a similar task with colleagues and check it again independently in a new context. I’d ask students separately whether they were estimating more often and how they felt about Maths."
+    "I’d agree one skill with colleagues and check it in both subjects. Can students use a familiar fraction to judge whether a percentage makes sense?",
+    "In Maths, I’d ask, “You scored 38 out of 50. Is that more or less than three quarters? How do you know?” I’d listen to the estimate before asking for the exact percentage.",
+    "In a Science practical, I might ask, “Roughly how much is three quarters of 200 millilitres?” Afterwards I’d ask students to express their own measurement as a percentage of 200 millilitres.",
+    "I’d check again in a new context without reminding them to estimate. I’d record who chose the strategy independently and who converted the fraction correctly. I’d ask separately how confident they felt."
   ],
   "headings": [
     {
-      "heading": "Estimate",
-      "recall": "What struck me was that the school looked at three different things. Were students encouraged to estimate? Could they work with fractions and percentages? Did they like Maths?"
+      "heading": "one skill",
+      "recall": "I’d agree one skill with colleagues and check it in both subjects. Can students use a familiar fraction to judge whether a percentage makes sense?"
     },
     {
-      "heading": "Fractions and percentages",
-      "recall": "What struck me was that the school looked at three different things. Were students encouraged to estimate? Could they work with fractions and percentages? Did they like Maths?"
-    },
-    {
-      "heading": "54% to 65%",
-      "recall": "In Cycle 1, the target for students reporting encouragement to estimate in all their classes went from 54% to 65%. The target for success with fractions and percentages was 24.78% to 40%, and for liking Maths it was 54% to 60%."
-    },
-    {
-      "heading": "24.78% to 40%",
-      "recall": "In Cycle 1, the target for students reporting encouragement to estimate in all their classes went from 54% to 65%. The target for success with fractions and percentages was 24.78% to 40%, and for liking Maths it was 54% to 60%."
-    },
-    {
-      "heading": "54% to 60%",
-      "recall": "In Cycle 1, the target for students reporting encouragement to estimate in all their classes went from 54% to 65%. The target for success with fractions and percentages was 24.78% to 40%, and for liking Maths it was 54% to 60%."
+      "heading": "38 out of 50",
+      "recall": "In Maths, I’d ask, “You scored 38 out of 50. Is that more or less than three quarters? How do you know?” I’d listen to the estimate before asking for the exact percentage."
     },
     {
       "heading": "Science practical",
-      "recall": "I’d build estimation into a Science practical. Before measuring, I might ask, “Roughly how much is three quarters of a 200 millilitre beaker?” Afterwards, I’d ask students to express their measurement as a percentage of the capacity."
+      "recall": "In a Science practical, I might ask, “Roughly how much is three quarters of 200 millilitres?” Afterwards I’d ask students to express their own measurement as a percentage of 200 millilitres."
     },
     {
-      "heading": "New context",
-      "recall": "I’d agree a similar task with colleagues and check it again independently in a new context. I’d ask students separately whether they were estimating more often and how they felt about Maths."
+      "heading": "new context",
+      "recall": "I’d check again in a new context without reminding them to estimate. I’d record who chose the strategy independently and who converted the fraction correctly. I’d ask separately how confident they felt."
     }
   ],
   "searchAliases": [
     "school self-evaluation",
     "school improvement plan",
     "SIP",
-    "Cycle One",
     "numeracy targets",
-    "common approach to graphing"
+    "estimation",
+    "fractions and percentages",
+    "transfer of learning"
   ],
   "guideParagraph": 1
 }

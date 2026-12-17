@@ -3,36 +3,28 @@
   "cardTitle": "SSE Reading",
   "domain": "Assessment, Reporting and Feedback",
   "created_at": "2026-12-14",
-  "question": "How would you evaluate the six-month reading-age target and find out whether students enjoy reading?",
+  "question": "How would you evaluate a reading initiative and find out whether students enjoy reading?",
   "answer": [
-    "The Cycle 1 target was an increase of six months in reading age. The school reported an average gain of 6.39 months. On that measure the average exceeded the target.",
-    "My next question would be, “Over what period, and for which students?” I’d look at who completed both assessments, the spread of the gains and who still needed support.",
+    "I’d look at reading progress and enjoyment separately. If the average score rises, I want to know which students improved and who still needs support.",
+    "I’d check who completed both assessments, how far apart they were and whether the results are comparable. Then I’d look at what the students can actually do with a new text.",
     "I also ask students what they enjoyed reading and where they lost interest. In Science I might ask, “Which part of that explanation helped you understand the graph? What would you like to read more about?”",
     "I’d use that feedback to choose the next text, teach the key vocabulary and check whether students can explain a fresh passage in their own words."
   ],
   "headings": [
     {
-      "heading": "Six months",
-      "recall": "The Cycle 1 target was an increase of six months in reading age. The school reported an average gain of 6.39 months. On that measure the average exceeded the target."
+      "heading": "reading progress",
+      "recall": "I’d look at reading progress and enjoyment separately. If the average score rises, I want to know which students improved and who still needs support."
     },
     {
-      "heading": "Average gain of 6.39 months",
-      "recall": "The Cycle 1 target was an increase of six months in reading age. The school reported an average gain of 6.39 months. On that measure the average exceeded the target."
+      "heading": "both assessments",
+      "recall": "I’d check who completed both assessments, how far apart they were and whether the results are comparable. Then I’d look at what the students can actually do with a new text."
     },
     {
-      "heading": "Who completed both assessments",
-      "recall": "My next question would be, “Over what period, and for which students?” I’d look at who completed both assessments, the spread of the gains and who still needed support."
-    },
-    {
-      "heading": "The spread",
-      "recall": "My next question would be, “Over what period, and for which students?” I’d look at who completed both assessments, the spread of the gains and who still needed support."
-    },
-    {
-      "heading": "Enjoyed reading",
+      "heading": "enjoyed reading",
       "recall": "I also ask students what they enjoyed reading and where they lost interest. In Science I might ask, “Which part of that explanation helped you understand the graph? What would you like to read more about?”"
     },
     {
-      "heading": "In their own words",
+      "heading": "in their own words",
       "recall": "I’d use that feedback to choose the next text, teach the key vocabulary and check whether students can explain a fresh passage in their own words."
     }
   ],
@@ -40,9 +32,8 @@
     "reading age",
     "reading enjoyment",
     "literacy target",
-    "accelerated reading",
     "student voice",
-    "plus six months",
-    "school self-evaluation"
+    "school self-evaluation",
+    "comprehension"
   ]
 }

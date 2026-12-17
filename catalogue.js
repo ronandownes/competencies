@@ -201,15 +201,6 @@ for(const topic of ["assessment","teaching","planning","safeguarding","experienc
   documentsByTopic[topic].unshift(aiV2);
 }
 documentsByTopic["digital"]=[aiV2,15];
-const senPolicy=studyFiles.length;
-studyFiles.push("Community-School-SEN-Policy-Highlighted-V1.pdf");
-markedPages.push([3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,20,21,22,23,24,25,26]);
-documentsByTopic.inclusion.unshift(senPolicy);
-const guidancePlan=studyFiles.length;
-const guidanceSource=sourceRegistry.documents["caimins-guidance"];
-studyFiles.push(guidanceSource.localPath.split("/").pop());
-markedPages.push([5,6,7,8,9,10,11,13,15,16,18,19,25,27,28,31,32,35,38,40,41,42,45,46,48,49,50,53,54,56,57,58,59,61,62,65,68,69,70,73,74,75,76,77,81,84,86,88,89,91,92,94,95,97,98,99,100,101,102,103,105,107,108,109,110,111,112,115,116]);
-documentsByTopic.contribution.unshift(guidancePlan);
 // Each registered book has one destination for its cover, reading notes and page picker.
 const registeredBooks=new Map();
 const bookIndex=new Map();
@@ -401,15 +392,15 @@ function domainBooks(topic,domain,q) {
     if(!url?.startsWith("https://") || !/\.pdf$/i.test(url) || url.includes("/competencies/reading/") || covered.has(url) || links.has(url))continue;
     links.set(url,publicationTitles.get(url)||label||decodeURIComponent(url.split("/").pop()).replace(/[-_]/g," ").replace(/\.pdf$/i,""));
   }
-  const sse=["assessment","contribution"].includes(topic) ? sourceRegistry.sse.map(id=>bookIndex.get(id)) : [];
+  const sse=(sourceRegistry.sse || []).map(id=>bookIndex.get(id)).filter(i=>school.includes(i));
   const selected=Object.keys(sourceRegistry.references[q?.id]||{}).map(id=>bookIndex.get(id)).filter(i=>i!=null);
   // Keep the booklet and its two companions together even when the question has its own reading.
   const featured=topic==="autism"
     ? [studyIndex.get("Autism"),bookIndex.get("autism-indicators"),bookIndex.get("autism-note")]
     : guide.map(id=>bookIndex.get(id));
   const priority=["gdpr","secure"].includes(q?.id)
-    ? [bookIndex.get("caimins-data"), bookIndex.get("toolkit"), bookIndex.get("gov-privacy"), aiV2, studyIndex.get("Continuum-of-Support"), studyIndex.get("Inclusive-Education")] : [];
-  const other=[...new Set([...priority.filter(i=>i!=null),...featured.filter(i=>i!=null),...selected,...questionReadings(q).map(r=>r.index),...school,
+    ? [bookIndex.get("toolkit"), bookIndex.get("gov-privacy"), aiV2, studyIndex.get("Continuum-of-Support"), studyIndex.get("Inclusive-Education")] : [];
+  const other=[...new Set([...priority.filter(i=>i!=null),...selected,...featured.filter(i=>i!=null),...questionReadings(q).map(r=>r.index),...school,
     ...(documentsByTopic[topic]||[]),...members.flatMap(m=>questionReadings(m).map(r=>r.index))])].filter(i=>!sse.includes(i));
   return {sse,other,links};
 }
@@ -503,12 +494,12 @@ function ethosNotes(selected){
   return section;
 }
 
-// Put the current school plan and the later national guidance before the archive.
+// Separate dated school evidence from national guidance.
 function currentSseReading(selected){
   const panel=document.createElement("section");
   panel.className="current-sse";
   const title=document.createElement("h3");
-  title.textContent="St Caimin’s · School self-evaluation 2026–27";
+  title.textContent="School self-evaluation and classroom evidence";
   panel.append(title);
   const nav=document.createElement("nav");
   nav.className="study-links";
@@ -521,7 +512,7 @@ function currentSseReading(selected){
   const files=document.createElement("div");
   files.className="study-links";
   for(const [id,label,href] of [
-    ["caimins-sse","2026–27 plan · Highlighted PDF",readingUrl(sources["caimins-sse"])+"#page=3"],
+    ["cbs-wse","Portlaoise CBS · Teaching and learning, 2025",readingUrl(sources["cbs-wse"])+"#page=5"],
     ["ai-schools-v2","AI V2 · Highlighted PDF",studyUrl(aiV2,3)]
   ]){
     const row=document.createElement("div");
@@ -701,7 +692,7 @@ function showStudyMaterial(domain, entry){
     notes.append(links);
   }
   const relatedAI = {
-    "digital":["contribution/ai-plan","St Caimin’s · AI and school improvement"],
+    "digital":["contribution/ai-plan","AI and school improvement"],
     teaching:["digital/ai-differentiation","ICT, AI and Digital Learning · Differentiation"],
     inclusion:["digital/ai-differentiation","ICT, AI and Digital Learning · Differentiation"],
     assessment:["digital/ai-assessment","AI · Assessment"],
@@ -735,6 +726,11 @@ function showStudyMaterial(domain, entry){
   const bar=document.createElement("div");
   bar.className="cover-tools";
   bar.innerHTML='<strong>Highlighted PDFs</strong><button type="button" aria-label="Smaller covers">−</button><button type="button" aria-label="Larger covers">+</button>';
+  const schoolLink=document.createElement("a");
+  schoolLink.className="school-directory";
+  schoolLink.href="./portlaoise.html";
+  schoolLink.textContent="All CBS documents →";
+  bar.append(schoolLink);
   const grid=document.createElement("div");
   grid.className="cover-grid";
   const reports=document.createElement("div");
@@ -764,7 +760,6 @@ function showStudyMaterial(domain, entry){
       const p=doc.passages[index]?.page;
       if(p && markedPages[i].includes(p) && !chosen(i))return p;
     }
-    if(Number(i)===senPolicy && !chosen(i)) return 20;
     if(Number(i)===aiV2 && ["gdpr","secure"].includes(selected?.id))return 21;
     if(Number(i)===aiV2 && !chosen(i)) return ({planning:6,teaching:16,inclusion:17})[topic] || 29;
     const reading=chosen(i);
@@ -798,7 +793,7 @@ function showStudyMaterial(domain, entry){
     const label=a.cloneNode(false);
     label.removeAttribute("aria-label");
     label.className="file-title";
-    label.textContent=i===senPolicy?"A Community School SEN Policy":i===aiV2?"V2 · AI in Schools":i===aiV1?"V1 · AI in Schools":name;
+    label.textContent=i===aiV2?"V2 · AI in Schools":i===aiV1?"V1 · AI in Schools":name;
     tile.insertBefore(label,a.nextSibling);
     if(doc){
       const focus=document.createElement("small");
@@ -810,7 +805,7 @@ function showStudyMaterial(domain, entry){
       }
       tile.dataset.book=doc.id;
       label.after(focus);
-      if(doc.localPath && nationalReading.policies[doc.id])citations.append(policyLinks(doc.id,doc));
+      if(nationalReading.policies[doc.id])citations.append(policyLinks(doc.id,doc));
       (sse.includes(i)?reports:grid).append(tile);
     }else{
       const institution=document.createElement("small");
@@ -865,7 +860,7 @@ function showStudyMaterial(domain, entry){
     heading.textContent="School documents and their sources";
     const hint=document.createElement("p");
     hint.className="sources-hint";
-    hint.textContent="Page numbers open the school policy. The links beside them open the guidance it cites.";
+    hint.textContent="Page numbers open the school policy. Links marked Related offer further reading.";
     study.append(heading,hint,citations);
   }
   // Expose the remaining PDFs without repeating a source already next to a policy.
@@ -1040,9 +1035,9 @@ function arrangeCards() {
       if (domainSlug(domain) === "contribution") {
         const reports = document.createElement("a");
         reports.className = "ty-jump";
-        reports.href = "#/inspection/reports/caimins";
+        reports.href = "#/inspection/reports/portlaoise";
         reports.textContent = "School reports";
-        reports.onclick = () => { if (location.hash === reports.hash) inspectionReading.openReports("caimins"); };
+        reports.onclick = () => { if (location.hash === reports.hash) inspectionReading.openReports("portlaoise"); };
         const findings = document.createElement("a");
         findings.className = "ty-jump";
         findings.href = "./inspection-findings.html#science";
@@ -1229,9 +1224,9 @@ function openLinkedQuestion() {
       return;
     }
     readingRoute=true;
-    try { selectView("domains", id === "caimins" ? "Applications" : questionById.get(id)?.domain || interviewMap[0].key); }
+    try { selectView("domains", id === "portlaoise" ? "Applications" : questionById.get(id)?.domain || interviewMap[0].key); }
     finally { readingRoute=false; }
-    startRehearsal(id === "caimins" ? {school:true} : questionById.has(id) ? {id} : {all:true});
+    startRehearsal(id === "portlaoise" ? {school:true} : questionById.has(id) ? {id} : {all:true});
     return;
   }
   if (!entry && !domain && hash && section !== "cues") return;

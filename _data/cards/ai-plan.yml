@@ -1,7 +1,7 @@
 {
   "cue": "AI",
-  "cardTitle": "St Caimin’s · AI and school improvement",
-  "question": "How could you help the Science and Mathematics departments at St Caimin’s trial and evaluate AI?",
+  "cardTitle": "AI and school improvement",
+  "question": "How could you help the Science and Mathematics departments trial and evaluate AI?",
   "domain": "Community and Wider School Contribution",
   "created_at": "2026-12-14",
   "headingPrompts": true,
@@ -32,32 +32,6 @@
     {
       "heading": "Evidence of learning",
       "recall": "Can students evaluate a new claim unaided? Share the evidence with colleagues."
-    }
-  ],
-  "documentSummary": [
-    {
-      "heading": "Possible action · Teaching and learning",
-      "points": [
-        "Trial one teaching or learning approach involving AI in each participating department."
-      ]
-    },
-    {
-      "heading": "Possible action · Academic integrity",
-      "points": [
-        "Clarify what assistance is permitted in homework, coursework and projects."
-      ]
-    },
-    {
-      "heading": "Possible action · AI literacy",
-      "points": [
-        "Teach a lesson on responsible AI use, bias and academic honesty."
-      ]
-    },
-    {
-      "heading": "Possible action · Collaborative practice",
-      "points": [
-        "Share examples of effective practice within departments and across the school."
-      ]
     }
   ],
   "longAnswer": [
@@ -98,9 +72,5 @@
     "evidence of their reasoning",
     "evaluate a fresh claim unaided"
   ],
-  "recallPrompt": "What would I trial, what would students do independently and what evidence would I share?",
-  "sourceLabel": "St Caimin’s · School Improvement Plan 2026–2027",
-  "sourceHref": "https://www.saintcaimins.ie/_files/ugd/7faa15_5a68a7bf06b6452c878e255285859e5a.pdf",
-  "resourceLabel": "St Caimin’s · School self-evaluation reports",
-  "resourceHref": "https://www.saintcaimins.ie/sse"
+  "recallPrompt": "What would I trial, what would students do independently and what evidence would I share?"
 }

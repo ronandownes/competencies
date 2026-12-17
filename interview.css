@@ -355,3 +355,6 @@ body.plain-signposts .guide-anchor strong{font-weight:inherit}
 #question-area .answer-choices button[aria-pressed=true]{color:white;background:#12675b;border-color:#12675b}
 #question-area .answer-choices button:hover{text-decoration:underline}
 #question-area .answer-choices button:focus-visible{outline:2px solid #183a50;outline-offset:2px}
+
+.domain-study .school-directory {margin-left:.5rem;font-size:.88rem;font-weight:600;color:#12695d}
+.domain-study .cover-grid [data-book^="cbs-"] .file-title {line-height:1.28}

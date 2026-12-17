@@ -25,13 +25,17 @@ required.update(['Student-Voice', 'Reluctant-Learner', 'CAT4'])
 missing = sorted(required - data.keys())
 assert not missing, f'Add summaries for {missing}'
 for key, rows in slides.items():
-    assert 0 < len(rows) <= 20, key
+    # The full national AI V2 briefing uses 35 slides. Keep the 20-slide cap elsewhere.
+    if key == 'ai-schools-v2':
+        assert len(rows) == 35, key
+    else:
+        assert 0 < len(rows) <= 20, key
     for page, quote, *rest in rows:
         assert isinstance(page, int) and page >= 0, key
         assert quote.strip() or (len(rest) >= 2 and rest[0].strip() and rest[1].strip()), key
         if len(rest) > 3 and rest[3]:
             assert rest[2] and rest[3].startswith('https://'), key
-for key in ('caimins-data', 'toolkit', 'gov-privacy', 'ai-schools-v2', 'continuum', 'inclusion-advice'):
+for key in ('toolkit', 'gov-privacy', 'continuum', 'inclusion-advice'):
     assert 15 <= len(slides[key]) <= 20, key
 for key, summary in data.items():
     assert key in slides, f'Add slides for {key}'
@@ -46,11 +50,16 @@ for key, summary in data.items():
             assert isinstance(page, int) and page >= 0 and block['heading'].strip() and block['paragraphs'], key
         continue
     assert summary['lead'].strip() and summary['example'].strip(), key
-    assert len(summary['points']) == 3, key
+    assert len(summary['points']) == (14 if key == 'ai-schools-v2' else 3), key
     for page, title, short, detail in summary['points']:
         assert isinstance(page, int) and page >= 0, key
         assert title.strip() and short.strip() and detail.strip(), key
     path = registry.get(key, {}).get('localPath')
+    if 'pages' in registry.get(key, {}):
+        limit = registry[key]['pages']
+        assert all(0 <= row[0] <= limit for row in slides[key]), key
+        assert all(0 < point[0] <= limit for point in summary['points']), key
+        assert all(0 < item['page'] <= limit for item in registry[key]['passages']), key
     if path and shutil.which('pdfinfo'):
         info = subprocess.check_output(['pdfinfo', str(ROOT / path)], text=True)
         pages = int(re.search(r'^Pages:\s+(\d+)', info, re.M)[1])

@@ -309,7 +309,6 @@
     if (d.original && key(d.original)!==key(d.url)) links.append(link("Original ↗",d.original));
     if (isPack(d)) links.prepend(link("All highlighted passages ↗","./continuum-slides/"));
     if(d.id==="toolkit") links.append(link("DPC guidance ↗","https://www.dataprotection.ie/en/dpc-guidance/data-protection-toolkit-schools"));
-    if(d.id==="caimins-data") links.append(link("School GDPR documents ↗","https://www.saintcaimins.ie/gdpr-material"));
     find("#qr-scroll").scrollTop = 0;
   }
   prev.onclick = () => render(index-1);

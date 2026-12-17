@@ -985,7 +985,7 @@ function addGuide(extras,question,dive) {
  const bar=document.createElement("div");
  bar.className="dive-bar";
  const audio=document.createElement("button");
- audio.type="button";audio.className="dive-play";audio.textContent=question.report ? "Listen to report" : "Listen to the guide";
+ audio.type="button";audio.className="dive-play";audio.textContent=question.report ? "Listen to the plan" : "Listen to the guide";
  audio.addEventListener("click",()=>listenAnswer(question,"dive",audio));
  const duration=document.createElement("span");
  const words=readGuide(question).join(" ").trim().split(/\s+/).length;
@@ -993,9 +993,9 @@ function addGuide(extras,question,dive) {
  bar.append(audio,duration);
  if(question.report){
   const years=document.createElement("button");
-  years.type="button";years.textContent="2012–2027 timeline";
+  years.type="button";years.textContent="Six-week trial";
   years.onclick=()=>{
-   const title=guide.querySelector("[data-history-start]");
+   const title=guide.querySelector("[data-trial-start]");
    if(title){title.focus({preventScroll:true});title.scrollIntoView({block:"center"});}
   };
   bar.append(years,questionLink(question.guideFor));
@@ -1012,8 +1012,8 @@ function addGuide(extras,question,dive) {
    node.setAttribute("aria-label","From your answer");
    renderSignpostedLine(node,question,i);
   }else node.textContent=line.title || line.heading || line;
-  if(question.report && line.heading && line===deepDives.questions[question.guideFor][0]){
-   node.dataset.historyStart="";node.tabIndex=-1;
+  if(question.report && line.heading && line===question.report[0]){
+   node.dataset.trialStart="";node.tabIndex=-1;
   }
   if(line.heading && line.jump){
    const jump=document.createElement("button");
